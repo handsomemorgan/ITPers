@@ -1,0 +1,293 @@
+{
+  "year": 2010,
+  "source": "https://edp.zju.edu.cn/news/53",
+  "title": "浙江大学管理学院｜创新与创业管理强化班（ITP）创业琅琊榜",
+  "expected": null,
+  "note": "管理学院报道提到从2010级起学制变为两年半。未核得整届录取名单。",
+  "status": "部分实名",
+  "people": [
+    {
+      "name": "杨世远",
+      "kind": "校友报道",
+      "status": "人物资料",
+      "summary": "曾联合创办智能购物车公司 Caper，随后把技术方向转向能够在真实商业场景中持续工作的机器人。",
+      "category": "创业/科技",
+      "org": "DYNA Robotics",
+      "role": "联合创始人",
+      "asof": "2026-12",
+      "education": "浙大信息与通信工程本科，加州大学洛杉矶分校计算机硕士。英文名 York Yang。",
+      "career": "2016 年参与创办 Caper AI 并任 CTO，公司后由 Instacart 收购。2024 年与 Lindon Gao、Jason Ma 创立 DYNA。2026 年在公司官网撰文讨论机器人部署成本和可靠性。",
+      "life": "在 I Talk Party 嘉宾介绍中，他将通用具身智能机器人的商业化列为工作重点。",
+      "tag": "国际业务",
+      "rank": 1,
+      "sources": [
+        {
+          "title": "I Talk Party 公开活动资料（2025 年，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "https://finance.ifeng.com/c/8iAN3rANMsk",
+          "title": "浙大校友在美国造机器人，完成数千万美元种子轮融资"
+        },
+        {
+          "url": "https://www.leaderobot.com/news/5398",
+          "title": "浙大校友美国&上海造具身机器人 成立7个月 获种子轮1.7亿融资 上海硬件研发中心年薪百万招人！ - 机器人大讲堂"
+        },
+        {
+          "url": "https://www.dyna.co/news/robotics-bubble",
+          "title": "DYNA 官网 York Yang 署名文章"
+        },
+        {
+          "url": "https://m.chinaventure.com.cn/news/114-20261209-394398.html",
+          "title": "投中网｜DYNA Robotics 的创始团队与商业化"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026",
+          "kind": "行业访谈",
+          "title": "从智能购物车到机器人部署的成本核算",
+          "text": "团队交流中提到，杨世远和合伙人在 Caper 时曾探索同一设备如何进入更多门店。转向机器人后，他们把不同场地之间的适配成本和部署后的长期稳定性纳入产品评估。",
+          "match": "原档案和来源同时列出杨世远与DYNA Robotics，组织、人物及业务方向一致。",
+          "sources": [
+            {
+              "title": "Dyna的三位联创，算了一笔机器人上岗的账 - NE时代",
+              "url": "https://www.ne-time.cn/web/article/40411"
+            },
+            {
+              "title": "三个华人小伙，叠毛巾叠出200亿 | 投中网",
+              "url": "https://www.chinaventure.com.cn/news/114-20261209-394398.html"
+            }
+          ]
+        },
+        {
+          "date": "2025-09",
+          "kind": "创业",
+          "title": "DYNA Robotics 完成 1.2 亿美元融资",
+          "text": "杨世远等三位联合创始人组建的 DYNA 在美国与上海建设团队。2025 年 9 月报道披露新一轮融资，公司以商业场景中重复性较高的操作任务检验机器人产品。",
+          "match": "原档案和来源同时列出杨世远与DYNA Robotics，组织、人物及业务方向一致。",
+          "sources": [
+            {
+              "title": "两地共建团队，这家具身智能机器人创企完成1.2亿美元新一轮融资！ - 科技区角",
+              "url": "https://www.x-techcon.com/article/49766.html"
+            },
+            {
+              "title": "三个华人小伙，叠毛巾叠出200亿 | 投中网",
+              "url": "https://www.chinaventure.com.cn/news/114-20261209-394398.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "易昊翔",
+      "kind": "校友报道",
+      "status": "人物资料",
+      "summary": "从非侵入式脑电信号采集起步，推动可穿戴设备、生理信号分析和交互产品开发。",
+      "category": "创业/科技",
+      "org": "杭州回车电子科技有限公司",
+      "role": "创始人",
+      "asof": "官网与项目库未标更新日",
+      "education": "浙江大学生物医学工程专业。管院琅琊榜称 2010 级，2013 级录取名册另将同名者列入校友组。",
+      "career": "2014 年创办回车科技，2019 年率队在第五届中国“互联网+”大学生创新创业大赛获亚军。36氪项目库列其为法定代表人。",
+      "life": "在采访中回顾了从校园比赛接触天使投资人、逐步学习商业化的经历。",
+      "caution": "管院榜单标注 2010 级。2013 级录取表另有同名校友，保留两处出处。",
+      "tag": "国内代表",
+      "rank": 31,
+      "sources": [
+        {
+          "url": "https://edp.zju.edu.cn/news/53",
+          "title": "浙江大学管理学院《ITP 创业琅琊榜》"
+        },
+        {
+          "url": "https://pitchhub.36kr.com/project/1713072203344389",
+          "title": "回车科技 | 项目信息-36氪"
+        },
+        {
+          "url": "https://entertech.cn/aboutus.html",
+          "title": "关于回车科技 - 脑机接口、生物反馈 VR 的领先技术解决方案提供商"
+        },
+        {
+          "url": "https://china.zjol.com.cn/gnxw/201910/t20191017_11200525.shtml",
+          "title": "探索人类的大脑 这支浙大团队的项目很科幻-时政新闻-浙江在线"
+        },
+        {
+          "url": "https://zjnews.zjol.com.cn/zjnews/zjxw/201601/t20160113_582443.shtml",
+          "title": "高校如何锻造现象级创业潮-浙江新闻-浙江在线"
+        }
+      ]
+    },
+    {
+      "name": "杨东哲",
+      "kind": "活动资料",
+      "status": "人物资料",
+      "summary": "从教育、电商和投资转到智能算力集群的建设与运营。",
+      "category": "创业/科技",
+      "org": "杭州云之清科技",
+      "role": "董事长（活动资料）",
+      "asof": "2026-12",
+      "career": "据 2026 年 I Talk Party 主持材料，本科毕业后曾多次创业。",
+      "caution": "本条依据活动材料整理，未附可独立查阅的履历原文。职务和经历仅限活动资料所指时间。",
+      "rank": 50,
+      "sources": [
+        {
+          "title": "I Talk Party 公开活动资料（2026 年，未附原件）",
+          "archival": true
+        }
+      ]
+    },
+    {
+      "name": "徐松杰",
+      "kind": "校友会记录",
+      "status": "人物资料",
+      "note": "强化班同学会2013新年公告署名，标为10级。当时列入秘书处工作人员名单。",
+      "summary": "主持新型土压力无线实时检测系统项目，参加第七届全国大学生创新创业年会展板展示。",
+      "category": "科研/工程",
+      "org": "浙江大学建筑工程学院",
+      "role": "大学生创新项目负责人（在校时）",
+      "asof": "2014 年校方报道及毕业访谈",
+      "education": "浙大建工学院校友名册将其列入 2010 级土木工程专业。",
+      "career": "校友访谈称其为浙江大学高性能建筑结构与材料研究所硕士研究生，毕业时签约中国建筑国际集团（香港）。",
+      "caution": "签约单位仅反映毕业当时情况。",
+      "rank": 60,
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20131206163545id_/http://itper.org/index.php/Index/viewPost/id/17",
+          "title": "ITP 原站存档｜2013新年祝福及强化班同学会秘书处工作人员名单"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.ccea.zju.edu.cn/_upload/article/files/10/b8/f814249b4251b2c4685c8ca6c076/f8be696f-24dc-4a34-9e0d-e2e1e7b7afdd.pdf",
+          "title": "浙大建工学院校友名册（第 75 页，2010 级土木工程）"
+        },
+        {
+          "url": "https://ugrs.zju.edu.cn/2014/1022/c28259a1813864/page.htm",
+          "title": "我校参加第七届全国大学生创新创业年会获优秀学术论文奖"
+        },
+        {
+          "url": "https://m.sohu.com/n/485692199/",
+          "title": "毕业生访谈｜浙大高性能建筑结构与材料研究所徐松杰"
+        }
+      ]
+    },
+    {
+      "name": "朱玮莹",
+      "kind": "校友活动",
+      "status": "校友记录",
+      "major": "国际经济与贸易",
+      "note": "2017年集体演唱浙大120周年校庆主打歌《最美青春遇见你》。按报道中所列本科年级归档。",
+      "summary": "2017年集体演唱浙大120周年校庆主打歌《最美青春遇见你》。按报道中所列本科年级归档。",
+      "enroll": [
+        {
+          "url": "https://www.sohu.com/a/140445884_329003",
+          "title": "浙江大学120周年校庆主打歌首发｜集体演唱者名单"
+        }
+      ]
+    },
+    {
+      "name": "韩帅",
+      "kind": "校友会记录",
+      "status": "校友记录",
+      "note": "强化班同学会2013新年公告署名，标为10级。当时列入秘书处工作人员名单。",
+      "summary": "强化班同学会2013新年公告署名，标为10级。当时列入秘书处工作人员名单。",
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20131206163545id_/http://itper.org/index.php/Index/viewPost/id/17",
+          "title": "ITP 原站存档｜2013新年祝福及强化班同学会秘书处工作人员名单"
+        }
+      ]
+    },
+    {
+      "name": "王晓翔",
+      "kind": "校友会记录",
+      "status": "校友记录",
+      "note": "强化班同学会2013新年公告署名，标为10级。当时列入秘书处工作人员名单。",
+      "summary": "强化班同学会2013新年公告署名，标为10级。当时列入秘书处工作人员名单。",
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20131206163545id_/http://itper.org/index.php/Index/viewPost/id/17",
+          "title": "ITP 原站存档｜2013新年祝福及强化班同学会秘书处工作人员名单"
+        }
+      ]
+    },
+    {
+      "name": "王云帆",
+      "kind": "校友会记录",
+      "status": "校友记录",
+      "note": "强化班同学会2013新年公告署名，标为10级。当时列入秘书处工作人员名单。",
+      "summary": "仅有校友名册或活动记录，未确认后续职业经历。",
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20131206163545id_/http://itper.org/index.php/Index/viewPost/id/17",
+          "title": "ITP 原站存档｜2013新年祝福及强化班同学会秘书处工作人员名单"
+        }
+      ]
+    },
+    {
+      "name": "周源",
+      "kind": "校友会记录",
+      "status": "校友记录",
+      "note": "强化班同学会2013新年公告署名，标为10级。当时列入秘书处工作人员名单。",
+      "summary": "强化班同学会2013新年公告署名，标为10级。当时列入秘书处工作人员名单。",
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20131206163545id_/http://itper.org/index.php/Index/viewPost/id/17",
+          "title": "ITP 原站存档｜2013新年祝福及强化班同学会秘书处工作人员名单"
+        }
+      ]
+    },
+    {
+      "name": "付嫱",
+      "kind": "校友会记录",
+      "status": "校友记录",
+      "note": "强化班同学会2013新年公告署名，标为10级。当时列入秘书处工作人员名单。",
+      "summary": "强化班同学会2013新年公告署名，标为10级。当时列入秘书处工作人员名单。",
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20131206163545id_/http://itper.org/index.php/Index/viewPost/id/17",
+          "title": "ITP 原站存档｜2013新年祝福及强化班同学会秘书处工作人员名单"
+        }
+      ]
+    },
+    {
+      "name": "李淼",
+      "kind": "校友会记录",
+      "status": "校友记录",
+      "note": "强化班同学会2013新年公告署名，标为10级。当时列入秘书处工作人员名单。",
+      "summary": "强化班同学会2013新年公告署名，标为10级。当时列入秘书处工作人员名单。",
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20131206163545id_/http://itper.org/index.php/Index/viewPost/id/17",
+          "title": "ITP 原站存档｜2013新年祝福及强化班同学会秘书处工作人员名单"
+        }
+      ]
+    },
+    {
+      "name": "吕铖",
+      "kind": "校友会记录",
+      "status": "校友记录",
+      "note": "强化班同学会2013新年公告署名，标为10级。当时列入秘书处工作人员名单。",
+      "summary": "强化班同学会2013新年公告署名，标为10级。当时列入秘书处工作人员名单。",
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20131206163545id_/http://itper.org/index.php/Index/viewPost/id/17",
+          "title": "ITP 原站存档｜2013新年祝福及强化班同学会秘书处工作人员名单"
+        }
+      ]
+    },
+    {
+      "name": "王轶伦",
+      "kind": "校友会记录",
+      "status": "校友记录",
+      "note": "强化班同学会2013新年公告署名，标为10级。当时列入秘书处工作人员名单。",
+      "summary": "强化班同学会2013新年公告署名，标为10级。当时列入秘书处工作人员名单。",
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20131206163545id_/http://itper.org/index.php/Index/viewPost/id/17",
+          "title": "ITP 原站存档｜2013新年祝福及强化班同学会秘书处工作人员名单"
+        }
+      ]
+    }
+  ]
+}

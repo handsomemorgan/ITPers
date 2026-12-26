@@ -1,0 +1,862 @@
+{
+  "year": 2011,
+  "source": "http://office.ckc.zju.edu.cn/2012/1121/c54306a1803361/page.htm",
+  "title": "关于公布竺可桢学院创新与创业管理强化班录取名单的通知",
+  "expected": 40,
+  "note": "校方公布40人。两处缺字有一处由访学报道补齐，另一处保留□。",
+  "status": "录取名单",
+  "people": [
+    {
+      "name": "蒋晓莹",
+      "kind": "录取公示",
+      "status": "人物资料",
+      "group": "本科生",
+      "major": "外语学院 · 法语",
+      "summary": "曾在校创业，进入香飘飘后从互联网业务转向品牌管理，2026 年 8 月当选副董事长。",
+      "category": "企业管理/消费",
+      "org": "香飘飘食品股份有限公司",
+      "role": "副董事长",
+      "asof": "2026-08",
+      "education": "浙大法语专业，辅修创新与创业管理。",
+      "career": "曾联合创办杭州全都来了网络科技有限公司。2016 年负责香飘飘互联网创新中心，2019 年任互联网事业部总经理，2022 年任品牌创新中心总经理。2026 年 8 月由董事会选举为副董事长。",
+      "tag": "国内代表",
+      "rank": 25,
+      "enroll": [
+        {
+          "url": "http://office.ckc.zju.edu.cn/2012/1121/c54306a1803361/page.htm",
+          "title": "关于公布竺可桢学院创新与创业管理强化班录取名单的通知"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://m.sohu.com/a/942902877_121627717",
+          "title": "潮起新生代 | “奶茶姐姐”蒋晓莹：“磕”奶茶长大，要让消费者喝得快乐、健康"
+        },
+        {
+          "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12534781&stockid=603711",
+          "title": "香飘飘 2026 年 8 月选举公司副董事长的公告"
+        },
+        {
+          "url": "https://wap.stockstar.com/detail/AN2026082500042300",
+          "title": "香飘飘: 香飘飘关于选举公司副董事长的公告内容摘要"
+        }
+      ]
+    },
+    {
+      "name": "沈燚明",
+      "kind": "录取公示",
+      "status": "人物资料",
+      "group": "本科生",
+      "major": "电气学院 · 电气工程及其自动化",
+      "note": "校方录取公告姓名中间字缺失。按同期年级、姓名及后续南洋理工大学访学报道补字，仍待原表复核。",
+      "summary": "在新加坡南洋理工大学电机实验室研究永磁电机设计与分析，尤其关注直接驱动用直线电机。",
+      "category": "科研",
+      "org": "南洋理工大学",
+      "role": "博士后研究员",
+      "asof": "2026-01-26",
+      "education": "2015 年、2020 年分别取得浙江大学电气工程学士、博士学位。",
+      "career": "2020—2022 年在浙江大学电气工程学院做博士后。其后加入南洋理工大学电气与电子工程学院。",
+      "life": "2026 年 1 月接待 ITP 新加坡研学团，结合电机驱动与机器人关节研究讨论成果转化。",
+      "rank": 50,
+      "enroll": [
+        {
+          "url": "http://office.ckc.zju.edu.cn/2012/1121/c54306a1803361/page.htm",
+          "title": "关于公布竺可桢学院创新与创业管理强化班录取名单的通知"
+        },
+        {
+          "url": "https://www.sohu.com/a/980184408_121124334",
+          "title": "ITP｜对外交流：创路寻径，求索致远"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.sohu.com/a/980184408_121124334",
+          "title": "ITP 新加坡研学记录（转载）"
+        },
+        {
+          "url": "https://personal.ntu.edu.sg/chtlee/details-page/details-page-shen-yiming.html",
+          "title": "南洋理工大学电机实验室｜Shen Yiming"
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2012/1121/c54306a1803361/page.htm",
+          "title": "关于公布竺可桢学院创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "费铮豪",
+      "kind": "录取公示",
+      "status": "人物资料",
+      "group": "本科生",
+      "major": "生工食品学院 · 生物系统工程",
+      "summary": "研究农业机器人。曾联合创办深圳千木知微科技，负责果园无人拖拉机智能驾驶系统。",
+      "category": "科研/创业",
+      "org": "加州大学戴维斯分校",
+      "role": "助理教授（据个人主页）",
+      "asof": "2026-09",
+      "education": "2011—2015 年就读浙江大学，获生物系统工程、工商管理（创业管理）双学士学位。2020 年获加州大学戴维斯分校生物系统工程博士学位。",
+      "career": "2020—2021 年在加州大学戴维斯分校从事博士后研究。2021—2023 年在千木知微任智能副总裁。2023 年加入浙大杭州国际科创中心。个人主页列出 2026 年起任加州大学戴维斯分校助理教授，研究农业机械自主导航、果实感知与采摘。",
+      "tag": "国际学术",
+      "rank": 60,
+      "enroll": [
+        {
+          "url": "http://office.ckc.zju.edu.cn/2012/1121/c54306a1803361/page.htm",
+          "title": "关于公布竺可桢学院创新与创业管理强化班录取名单的通知"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://hic.zju.edu.cn/2023/0904/c72951a2797279/page.htm",
+          "title": "浙江大学杭州国际科创中心｜费铮豪"
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2012/1121/c54306a1803361/page.htm",
+          "title": "关于公布竺可桢学院创新与创业管理强化班录取名单的通知"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-09",
+          "kind": "文章",
+          "title": "Is Visual Fruit Detection Solved by Vision-Language Models, and What Remains? — In the GPT-6 Astra Era and Beyond",
+          "text": "以果实识别为例，讨论视觉语言模型能解决哪些农业检测问题，还有哪些田间难题。",
+          "match": "本人研究主页列明浙江大学生物系统工程、创新与创业管理双专业及加州大学戴维斯分校任教经历，作品由本人逐项列出。",
+          "sources": [
+            {
+              "title": "作者原文",
+              "url": "https://zhenghaofei.github.io/blog/fruit-detection-is-solved-by-vlms/"
+            },
+            {
+              "url": "https://zhenghaofei.github.io/",
+              "title": "Zhenghao Fei｜个人科研主页"
+            }
+          ]
+        },
+        {
+          "date": "2026-08",
+          "kind": "文章",
+          "title": "An Empirical Study of Robot Policies Trained on UMI-Style Data",
+          "text": "比较用手持式示教数据训练的机器人控制策略，记录在采摘任务中的实验观察。",
+          "match": "本人研究主页列明浙江大学生物系统工程、创新与创业管理双专业及加州大学戴维斯分校任教经历，作品由本人逐项列出。",
+          "sources": [
+            {
+              "title": "作者原文",
+              "url": "https://huggingface.co/blog/zfff/umi-models"
+            },
+            {
+              "url": "https://zhenghaofei.github.io/",
+              "title": "Zhenghao Fei｜个人科研主页"
+            }
+          ]
+        },
+        {
+          "date": "2026-08",
+          "kind": "文章",
+          "title": "Train Robot Policy using LeRobot Framework with UMI Data",
+          "text": "在 Hugging Face 社区介绍农业机器人研究中如何连接示教数据和 LeRobot 训练框架。",
+          "match": "本人研究主页列明浙江大学生物系统工程、创新与创业管理双专业及加州大学戴维斯分校任教经历，作品由本人逐项列出。",
+          "sources": [
+            {
+              "title": "作者原文",
+              "url": "https://huggingface.co/blog/zfff/umi-lerobot"
+            },
+            {
+              "url": "https://zhenghaofei.github.io/",
+              "title": "Zhenghao Fei｜个人科研主页"
+            }
+          ]
+        },
+        {
+          "date": "2026",
+          "kind": "科研",
+          "title": "SROI V2: Redesigned UMI-Style Handheld Strawberry Robotics Operation Data-Acquisition Device and Robot End-Effector",
+          "text": "团队公开第二代草莓采摘研究装置的设计，把手持数据采集与机械臂末端执行器结合起来。",
+          "match": "本人研究主页列明浙江大学生物系统工程、创新与创业管理双专业及加州大学戴维斯分校任教经历，作品由本人逐项列出。",
+          "sources": [
+            {
+              "title": "课题介绍",
+              "url": "https://agroboticsresearch.github.io/sroi_v2/"
+            },
+            {
+              "url": "https://zhenghaofei.github.io/",
+              "title": "Zhenghao Fei｜个人科研主页"
+            }
+          ]
+        },
+        {
+          "date": "2026",
+          "kind": "科研",
+          "title": "GEAR-Seg: Grounded Explainable Agent for Reasoning Segmentation",
+          "text": "研究利用可解释的智能体完成图像分割，重点是理解推理过程与图像区域的关系。",
+          "match": "本人研究主页列明浙江大学生物系统工程、创新与创业管理双专业及加州大学戴维斯分校任教经历，作品由本人逐项列出。",
+          "sources": [
+            {
+              "title": "课题介绍",
+              "url": "https://agroboticsresearch.github.io/GEAR-Seg/"
+            },
+            {
+              "url": "https://zhenghaofei.github.io/",
+              "title": "Zhenghao Fei｜个人科研主页"
+            }
+          ]
+        },
+        {
+          "date": "2025",
+          "kind": "论文",
+          "title": "Learning to Pick: A Visuomotor Policy for Clustered Strawberry Picking",
+          "text": "在预印本中讨论视觉与操作协同，研究如何从密集果丛中采摘单颗草莓。",
+          "match": "本人研究主页列明浙江大学生物系统工程、创新与创业管理双专业及加州大学戴维斯分校任教经历，作品由本人逐项列出。",
+          "sources": [
+            {
+              "title": "论文与作者",
+              "url": "https://arxiv.org/abs/2509.14530"
+            },
+            {
+              "url": "https://zhenghaofei.github.io/",
+              "title": "Zhenghao Fei｜个人科研主页"
+            }
+          ]
+        },
+        {
+          "date": "2025",
+          "kind": "论文",
+          "title": "Learn from Foundation Model: Fruit Detection Model without Manual Annotation",
+          "text": "在 Pattern Recognition 发表果实检测研究，讨论怎样利用基础模型减少人工标注。",
+          "match": "本人研究主页列明浙江大学生物系统工程、创新与创业管理双专业及加州大学戴维斯分校任教经历，作品由本人逐项列出。",
+          "sources": [
+            {
+              "title": "论文与作者",
+              "url": "https://doi.org/10.1016/j.patcog.2025.112799"
+            },
+            {
+              "url": "https://zhenghaofei.github.io/",
+              "title": "Zhenghao Fei｜个人科研主页"
+            }
+          ]
+        },
+        {
+          "date": "2024",
+          "kind": "论文",
+          "title": "Optimization-based Motion Planning for Autonomous Agricultural Vehicles Turning in Constrained Headlands",
+          "text": "在 Journal of Field Robotics 研究农机如何在狭窄地头规划转弯路径。",
+          "match": "本人研究主页列明浙江大学生物系统工程、创新与创业管理双专业及加州大学戴维斯分校任教经历，作品由本人逐项列出。",
+          "sources": [
+            {
+              "title": "论文与作者",
+              "url": "https://doi.org/10.1002/rob.22374"
+            },
+            {
+              "url": "https://zhenghaofei.github.io/",
+              "title": "Zhenghao Fei｜个人科研主页"
+            }
+          ]
+        },
+        {
+          "date": "2024",
+          "kind": "论文",
+          "title": "A Robotic Orchard Platform Increases Harvest Throughput by Controlling Worker Vertical Positioning and Platform Speed",
+          "text": "参与果园采摘平台研究，分析工人作业高度和平台速度如何影响单位时间采收量。",
+          "match": "本人研究主页列明浙江大学生物系统工程、创新与创业管理双专业及加州大学戴维斯分校任教经历，作品由本人逐项列出。",
+          "sources": [
+            {
+              "title": "论文与作者",
+              "url": "https://doi.org/10.1016/j.compag.2024.108735"
+            },
+            {
+              "url": "https://zhenghaofei.github.io/",
+              "title": "Zhenghao Fei｜个人科研主页"
+            }
+          ]
+        },
+        {
+          "date": "2022",
+          "kind": "论文",
+          "title": "Row-sensing Templates: A Generic 3D Sensor-based Approach to Robot Localization with Respect to Orchard Row Centerlines",
+          "text": "以果树行中心线为定位参照，研究机器人在不同果园场景下的三维感知。",
+          "match": "本人研究主页列明浙江大学生物系统工程、创新与创业管理双专业及加州大学戴维斯分校任教经历，作品由本人逐项列出。",
+          "sources": [
+            {
+              "title": "论文与作者",
+              "url": "https://doi.org/10.1002/rob.22072"
+            },
+            {
+              "url": "https://zhenghaofei.github.io/",
+              "title": "Zhenghao Fei｜个人科研主页"
+            }
+          ]
+        },
+        {
+          "date": "2021",
+          "kind": "论文",
+          "title": "Enlisting 3D Crop Models and GANs for More Data Efficient and Generalizable Fruit Detection",
+          "text": "在 ICCV 农业视觉研讨会上研究怎样利用三维作物模型和生成式模型减少果实检测的数据需求。",
+          "match": "本人研究主页列明浙江大学生物系统工程、创新与创业管理双专业及加州大学戴维斯分校任教经历，作品由本人逐项列出。",
+          "sources": [
+            {
+              "title": "论文与作者",
+              "url": "https://openaccess.thecvf.com/content/ICCV2021W/CVPPA/html/Fei_Enlisting_3D_Crop_Models_and_GANs_for_More_Data_Efficient_ICCVW_2021_paper.html"
+            },
+            {
+              "url": "https://zhenghaofei.github.io/",
+              "title": "Zhenghao Fei｜个人科研主页"
+            }
+          ]
+        },
+        {
+          "date": "2020",
+          "kind": "论文",
+          "title": "Estimation of Worker Fruit-picking Rates with an Instrumented Picking Bag",
+          "text": "参与带有传感器的采摘袋研究，希望以更少的人工记录估计单人采摘效率。",
+          "match": "本人研究主页列明浙江大学生物系统工程、创新与创业管理双专业及加州大学戴维斯分校任教经历，作品由本人逐项列出。",
+          "sources": [
+            {
+              "title": "论文与作者",
+              "url": "https://doi.org/10.13031/trans.13981"
+            },
+            {
+              "url": "https://zhenghaofei.github.io/",
+              "title": "Zhenghao Fei｜个人科研主页"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "叶泰航",
+      "kind": "录取公示",
+      "status": "人物资料",
+      "group": "本科生",
+      "major": "信电系 · 信息与通信工程",
+      "summary": "曾在甲骨文和 WhatsApp 工作，2025 年访谈介绍其带队负责数据平台。",
+      "category": "大厂/科技",
+      "org": "Oracle、WhatsApp（曾任）",
+      "role": "数据平台团队负责人（访谈时）",
+      "asof": "2025-04-28",
+      "education": "浙江大学 2011 级通信工程，2015 年赴康奈尔大学学习计算机工程。",
+      "career": "在美国从事科技工作。访谈未说明当时所在的具体公司及职级。",
+      "life": "在校友播客中分享赴美学习工作、硅谷人才流动与人工智能对软件开发岗位的影响。",
+      "rank": 60,
+      "enroll": [
+        {
+          "url": "http://office.ckc.zju.edu.cn/2012/1121/c54306a1803361/page.htm",
+          "title": "关于公布竺可桢学院创新与创业管理强化班录取名单的通知"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.xiaoyuzhoufm.com/episode/680f17c58aed253fa3f55ccc",
+          "title": "Z Talk 第 6 期｜叶泰航访谈"
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2012/1121/c54306a1803361/page.htm",
+          "title": "关于公布竺可桢学院创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "卢丹燕",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "传媒学院 · 广告学",
+      "summary": "名册所列院系或专业为传媒学院，广告学。见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "http://office.ckc.zju.edu.cn/2012/1121/c54306a1803361/page.htm",
+          "title": "关于公布竺可桢学院创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "刘斯洋",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "传媒学院 · 广告学",
+      "summary": "名册所列院系或专业为传媒学院，广告学。见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "http://office.ckc.zju.edu.cn/2012/1121/c54306a1803361/page.htm",
+          "title": "关于公布竺可桢学院创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "蔡行健",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "电气学院 · 电气工程及其自动化",
+      "summary": "名册所列院系或专业为电气学院，电气工程及其自动化。见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "http://office.ckc.zju.edu.cn/2012/1121/c54306a1803361/page.htm",
+          "title": "关于公布竺可桢学院创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "李依燃",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "电气学院 · 电子信息工程",
+      "summary": "名册所列院系或专业为电气学院，电子信息工程。见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "http://office.ckc.zju.edu.cn/2012/1121/c54306a1803361/page.htm",
+          "title": "关于公布竺可桢学院创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "林淼",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "电气学院 · 电气工程及其自动化",
+      "summary": "名册所列院系或专业为电气学院，电气工程及其自动化。见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "http://office.ckc.zju.edu.cn/2012/1121/c54306a1803361/page.htm",
+          "title": "关于公布竺可桢学院创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "孟沈扬",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "电气学院 · 电气工程及其自动化",
+      "summary": "名册所列院系或专业为电气学院，电气工程及其自动化。见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "http://office.ckc.zju.edu.cn/2012/1121/c54306a1803361/page.htm",
+          "title": "关于公布竺可桢学院创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "张瀚元",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "电气学院 · 电子信息工程",
+      "summary": "名册所列院系或专业为电气学院，电子信息工程。见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "http://office.ckc.zju.edu.cn/2012/1121/c54306a1803361/page.htm",
+          "title": "关于公布竺可桢学院创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "姚陈凯",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "生工食品学院 · 食品科学与工程",
+      "summary": "名册所列院系或专业为生工食品学院，食品科学与工程。见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "http://office.ckc.zju.edu.cn/2012/1121/c54306a1803361/page.htm",
+          "title": "关于公布竺可桢学院创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "丁一舟",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "电气学院 · 自动化（电气）",
+      "summary": "名册所列院系或专业为电气学院，自动化（电气）。见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "http://office.ckc.zju.edu.cn/2012/1121/c54306a1803361/page.htm",
+          "title": "关于公布竺可桢学院创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "王韵涵",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "光电系 · 信息工程（光电）",
+      "summary": "名册所列院系或专业为光电系，信息工程（光电）。见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "http://office.ckc.zju.edu.cn/2012/1121/c54306a1803361/page.htm",
+          "title": "关于公布竺可桢学院创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "胡子昂",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "机械学院 · 工业工程",
+      "summary": "名册所列院系或专业为机械学院，工业工程。见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "http://office.ckc.zju.edu.cn/2012/1121/c54306a1803361/page.htm",
+          "title": "关于公布竺可桢学院创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "刘亮",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "计算机学院 · 数字媒体技术",
+      "summary": "名册所列院系或专业为计算机学院，数字媒体技术。见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "http://office.ckc.zju.edu.cn/2012/1121/c54306a1803361/page.htm",
+          "title": "关于公布竺可桢学院创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "王越",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "计算机学院 · 计算机科学与技术",
+      "summary": "名册所列院系或专业为计算机学院，计算机科学与技术。见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "http://office.ckc.zju.edu.cn/2012/1121/c54306a1803361/page.htm",
+          "title": "关于公布竺可桢学院创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "赵柳琳",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "建工学院 · 建筑学（含景观学方向）",
+      "summary": "名册所列院系或专业为建工学院，建筑学（含景观学方向）。见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "http://office.ckc.zju.edu.cn/2012/1121/c54306a1803361/page.htm",
+          "title": "关于公布竺可桢学院创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "李越鹏",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "建工学院 · 建筑学",
+      "summary": "名册所列院系或专业为建工学院，建筑学。见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "http://office.ckc.zju.edu.cn/2012/1121/c54306a1803361/page.htm",
+          "title": "关于公布竺可桢学院创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "陈苑",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "建工学院 · 土木工程",
+      "summary": "名册所列院系或专业为建工学院，土木工程。见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "http://office.ckc.zju.edu.cn/2012/1121/c54306a1803361/page.htm",
+          "title": "关于公布竺可桢学院创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "王汗青",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "教育学院 · 教育学",
+      "summary": "名册所列院系或专业为教育学院，教育学。见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "http://office.ckc.zju.edu.cn/2012/1121/c54306a1803361/page.htm",
+          "title": "关于公布竺可桢学院创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "梁思宇",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "经济学院 · 国际经济与贸易",
+      "summary": "名册所列院系或专业为经济学院，国际经济与贸易。见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "http://office.ckc.zju.edu.cn/2012/1121/c54306a1803361/page.htm",
+          "title": "关于公布竺可桢学院创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "杜雷",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "经济学院 · 金融学",
+      "summary": "名册所列院系或专业为经济学院，金融学。见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "http://office.ckc.zju.edu.cn/2012/1121/c54306a1803361/page.htm",
+          "title": "关于公布竺可桢学院创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "胡静",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "经济学院 · 金融学",
+      "summary": "名册所列院系或专业为经济学院，金融学。见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "http://office.ckc.zju.edu.cn/2012/1121/c54306a1803361/page.htm",
+          "title": "关于公布竺可桢学院创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "周□聿",
+      "kind": "录取公示",
+      "status": "姓名缺字",
+      "group": "本科生",
+      "major": "控制系 · 自动化（控制）",
+      "note": "原网页姓名中间一字乱码，暂以方框标记，待核原始名单。",
+      "summary": "名册所列院系或专业为控制系，自动化（控制）。见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "http://office.ckc.zju.edu.cn/2012/1121/c54306a1803361/page.htm",
+          "title": "关于公布竺可桢学院创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "谷裴祯",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "控制系 · 自动化（控制）",
+      "summary": "名册所列院系或专业为控制系，自动化（控制）。见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "http://office.ckc.zju.edu.cn/2012/1121/c54306a1803361/page.htm",
+          "title": "关于公布竺可桢学院创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "张力寰",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "控制系 · 自动化（控制）",
+      "summary": "名册所列院系或专业为控制系，自动化（控制）。见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "http://office.ckc.zju.edu.cn/2012/1121/c54306a1803361/page.htm",
+          "title": "关于公布竺可桢学院创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "林婷婷",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "控制系 · 自动化（控制）",
+      "summary": "名册所列院系或专业为控制系，自动化（控制）。见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "http://office.ckc.zju.edu.cn/2012/1121/c54306a1803361/page.htm",
+          "title": "关于公布竺可桢学院创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "李松原",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "控制系 · 自动化（控制）",
+      "summary": "名册所列院系或专业为控制系，自动化（控制）。见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "http://office.ckc.zju.edu.cn/2012/1121/c54306a1803361/page.htm",
+          "title": "关于公布竺可桢学院创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "柳雪萍",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "控制系 · 自动化（控制）",
+      "summary": "名册所列院系或专业为控制系，自动化（控制）。见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "http://office.ckc.zju.edu.cn/2012/1121/c54306a1803361/page.htm",
+          "title": "关于公布竺可桢学院创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "史民浩",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "能源工程学系 · 能源与环境系统工程",
+      "summary": "名册所列院系或专业为能源工程学系，能源与环境系统工程。见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "http://office.ckc.zju.edu.cn/2012/1121/c54306a1803361/page.htm",
+          "title": "关于公布竺可桢学院创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "陈黎文",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "农生学院 · 园艺",
+      "summary": "名册所列院系或专业为农生学院，园艺。见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "http://office.ckc.zju.edu.cn/2012/1121/c54306a1803361/page.htm",
+          "title": "关于公布竺可桢学院创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "周天琪",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "农生学院 · 农学",
+      "summary": "名册所列院系或专业为农生学院，农学。见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "http://office.ckc.zju.edu.cn/2012/1121/c54306a1803361/page.htm",
+          "title": "关于公布竺可桢学院创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "徐悦青",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "农生学院 · 农学",
+      "summary": "名册所列院系或专业为农生学院，农学。见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "http://office.ckc.zju.edu.cn/2012/1121/c54306a1803361/page.htm",
+          "title": "关于公布竺可桢学院创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "甄京",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "人文学院 · 艺术设计",
+      "summary": "名册所列院系或专业为人文学院，艺术设计。见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "http://office.ckc.zju.edu.cn/2012/1121/c54306a1803361/page.htm",
+          "title": "关于公布竺可桢学院创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "徐流畅",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "心理系 · 心理学",
+      "summary": "名册所列院系或专业为心理系，心理学。见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "http://office.ckc.zju.edu.cn/2012/1121/c54306a1803361/page.htm",
+          "title": "关于公布竺可桢学院创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "史超遨",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "信电系 · 信息与通信工程",
+      "summary": "名册所列院系或专业为信电系，信息与通信工程。见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "http://office.ckc.zju.edu.cn/2012/1121/c54306a1803361/page.htm",
+          "title": "关于公布竺可桢学院创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "倪阳",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "信电系 · 信息与通信工程",
+      "summary": "名册所列院系或专业为信电系，信息与通信工程。见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "http://office.ckc.zju.edu.cn/2012/1121/c54306a1803361/page.htm",
+          "title": "关于公布竺可桢学院创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "沈红",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "药学院 · 药学",
+      "summary": "名册所列院系或专业为药学院，药学。见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "http://office.ckc.zju.edu.cn/2012/1121/c54306a1803361/page.htm",
+          "title": "关于公布竺可桢学院创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "夏顺杰",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "医学院 · 临床医学",
+      "summary": "名册所列院系或专业为医学院，临床医学。见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "http://office.ckc.zju.edu.cn/2012/1121/c54306a1803361/page.htm",
+          "title": "关于公布竺可桢学院创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    }
+  ]
+}

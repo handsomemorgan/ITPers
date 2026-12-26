@@ -1,0 +1,1614 @@
+{
+  "year": 2018,
+  "source": "http://office.ckc.zju.edu.cn/2019/1226/c54306a1908497/page.htm",
+  "title": "关于公布竺可桢学院2018级创新与创业管理强化班录取名单的通知",
+  "expected": 60,
+  "note": "本科 40 人、研究生 9 人、校友 11 人。两处姓名与原图有异，主列按竺院公告，原图写法见名册说明。",
+  "recruit": "http://office.ckc.zju.edu.cn/2019/1111/c54306a1771121/page.htm",
+  "recruitTitle": "关于竺可桢学院2018级创新与创业管理强化班招生的通知",
+  "status": "录取名单",
+  "people": [
+    {
+      "name": "蒋辰星",
+      "kind": "录取公示",
+      "status": "人物资料",
+      "group": "本科生",
+      "major": "控制科学与工程学院",
+      "note": "本科生。",
+      "summary": "曾研究空中机器人和三维视觉，加入通义千问团队后从事视觉语言模型研究。",
+      "category": "科研/大厂",
+      "org": "阿里巴巴通义千问团队",
+      "role": "研究员（据本人主页）",
+      "asof": "2026",
+      "education": "2018—2022 年浙江大学自动化本科，辅修 ITP。2022—2026 年在香港科技大学电子与计算机工程系攻读并取得博士学位，师从沈劭劼。",
+      "career": "本科期间在浙大 FAST 实验室担任研究助理，随后在阿里巴巴达摩院自动驾驶实验室实习。个人主页列有 IEEE Robotics and Automation Letters 2023 年度最佳论文奖、2026 年港科大红鸟学术卓越奖。",
+      "life": "喜爱书法，本科期间担任浙大学生书画社部门负责人。作品曾在浙江大学、成均馆大学和杭州国画院展出。",
+      "tag": "国内代表",
+      "rank": 11,
+      "enroll": [
+        {
+          "title": "2018 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2019/1226/c54306a1908497/page.htm",
+          "title": "关于公布竺可桢学院2018级创新与创业管理强化班录取名单的通知"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://jiang-cx.github.io/hobbies/",
+          "title": "蒋辰星｜书法作品与社团经历"
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2019/1226/c54306a1908497/page.htm",
+          "title": "关于公布竺可桢学院2018级创新与创业管理强化班录取名单的通知"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026",
+          "kind": "论文",
+          "title": "H-OmniStereo: Zero-Shot Omnidirectional Stereo Matching with Heading-Aligned Normal Priors",
+          "text": "第一作者，在 IEEE Robotics and Automation Letters 讨论全景图像中的立体匹配和三维感知。",
+          "match": "蒋辰星的中英文主页明确记载 2018 年进入浙江大学、ITP 辅修和港科大博士经历，作者本人逐篇列出论文。",
+          "sources": [
+            {
+              "title": "蒋辰星｜论文清单",
+              "url": "https://jiang-cx.github.io/publications/"
+            },
+            {
+              "url": "https://jiang-cx.github.io/",
+              "title": "蒋辰星｜个人主页与研究经历"
+            }
+          ]
+        },
+        {
+          "date": "2026",
+          "kind": "论文",
+          "title": "WaterSplat-SLAM: Photorealistic Monocular SLAM in Underwater Environment",
+          "text": "并列第一作者，研究水下场景中的单目定位与三维重建。本人主页列出 RSS 水下三维重建研讨会最佳论文奖。",
+          "match": "蒋辰星的中英文主页明确记载 2018 年进入浙江大学、ITP 辅修和港科大博士经历，作者本人逐篇列出论文。",
+          "sources": [
+            {
+              "title": "蒋辰星｜论文清单",
+              "url": "https://jiang-cx.github.io/publications/"
+            },
+            {
+              "url": "https://jiang-cx.github.io/",
+              "title": "蒋辰星｜个人主页与研究经历"
+            }
+          ]
+        },
+        {
+          "date": "2026",
+          "kind": "论文",
+          "title": "Geometry-Grounded Gaussian Splatting",
+          "text": "第二作者，在 SIGGRAPH Asia 的工作中探讨三维场景几何信息与图像渲染的结合。",
+          "match": "蒋辰星的中英文主页明确记载 2018 年进入浙江大学、ITP 辅修和港科大博士经历，作者本人逐篇列出论文。",
+          "sources": [
+            {
+              "title": "蒋辰星｜论文清单",
+              "url": "https://jiang-cx.github.io/publications/"
+            },
+            {
+              "url": "https://jiang-cx.github.io/",
+              "title": "蒋辰星｜个人主页与研究经历"
+            }
+          ]
+        },
+        {
+          "date": "2024",
+          "kind": "论文",
+          "title": "H3-Mapping: Quasi-Heterogeneous Feature Grids for Real-time Dense Mapping Using Hierarchical Hybrid Representation",
+          "text": "第一作者，在 IEEE Robotics and Automation Letters 延续实时稠密建图研究，讨论如何分配不同特征的信息容量。",
+          "match": "蒋辰星的中英文主页明确记载 2018 年进入浙江大学、ITP 辅修和港科大博士经历，作者本人逐篇列出论文。",
+          "sources": [
+            {
+              "title": "蒋辰星｜论文清单",
+              "url": "https://jiang-cx.github.io/publications/"
+            },
+            {
+              "url": "https://jiang-cx.github.io/",
+              "title": "蒋辰星｜个人主页与研究经历"
+            }
+          ]
+        },
+        {
+          "date": "2024",
+          "kind": "论文",
+          "title": "WING: Wheel-Inertial-Neural Odometry with Ground Manifold Constraints",
+          "text": "第一作者，在 IEEE Transactions on Intelligent Vehicles 研究融合多种传感信息的车辆定位方法。",
+          "match": "蒋辰星的中英文主页明确记载 2018 年进入浙江大学、ITP 辅修和港科大博士经历，作者本人逐篇列出论文。",
+          "sources": [
+            {
+              "title": "蒋辰星｜论文清单",
+              "url": "https://jiang-cx.github.io/publications/"
+            },
+            {
+              "url": "https://jiang-cx.github.io/",
+              "title": "蒋辰星｜个人主页与研究经历"
+            }
+          ]
+        },
+        {
+          "date": "2023",
+          "kind": "论文",
+          "title": "H2-Mapping: Real-time Dense Mapping Using Hierarchical Hybrid Representation",
+          "text": "第一作者，在 IEEE Robotics and Automation Letters 发表实时稠密建图研究，个人主页注明获最佳论文奖。",
+          "match": "蒋辰星的中英文主页明确记载 2018 年进入浙江大学、ITP 辅修和港科大博士经历，作者本人逐篇列出论文。",
+          "sources": [
+            {
+              "title": "蒋辰星｜论文清单",
+              "url": "https://jiang-cx.github.io/publications/"
+            },
+            {
+              "url": "https://jiang-cx.github.io/",
+              "title": "蒋辰星｜个人主页与研究经历"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "徐坚",
+      "kind": "录取公示",
+      "status": "人物资料",
+      "group": "校友",
+      "old": "杭州再启信息科技有限公司",
+      "note": "录取时单位为杭州再启信息科技有限公司，此后任职待核。",
+      "summary": "为人工智能企业提供数据服务，早期经历集中在面向企业的互联网产品运营和市场拓展。",
+      "category": "创业/科技",
+      "org": "杭州再启信息科技有限公司",
+      "role": "小马数据 CEO（项目库记载）",
+      "asof": "资料未标日期",
+      "education": "浙大软件工程专业毕业。",
+      "career": "参与过多项企业服务类互联网创业。36氪小马数据项目将其列为 CEO，运营主体与录取公告一致。",
+      "rank": 50,
+      "enroll": [
+        {
+          "title": "2018 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2019/1226/c54306a1908497/page.htm",
+          "title": "关于公布竺可桢学院2018级创新与创业管理强化班录取名单的通知"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://pitchhub.36kr.com/project/2144849790223622",
+          "title": "小马数据 | 项目信息-36氪"
+        },
+        {
+          "url": "https://m.zhipin.com/companys/92dca0d9db78468d03F_3926GA~~.html",
+          "title": "「杭州再启信息科技有限公司招聘」-BOSS直聘"
+        }
+      ]
+    },
+    {
+      "name": "毛周涵",
+      "kind": "录取公示",
+      "status": "人物资料",
+      "group": "本科生",
+      "major": "教育学院",
+      "note": "本科生。",
+      "summary": "在浙大师生书信交流报道中分享了对班主任和学生沟通方式的看法。",
+      "category": "人文/校园",
+      "org": "浙江大学教育学院",
+      "role": "学生受访者（报道时）",
+      "asof": "在校访谈",
+      "education": "受访时为浙江大学教育学院 2018 级学生。",
+      "rank": 60,
+      "enroll": [
+        {
+          "title": "2018 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2019/1226/c54306a1908497/page.htm",
+          "title": "关于公布竺可桢学院2018级创新与创业管理强化班录取名单的通知"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.thepaper.cn/newsDetail_forward_5369400",
+          "title": "纸短情长！这位浙大老师写上百封信和同学聊天谈心话人生"
+        }
+      ]
+    },
+    {
+      "name": "林瑞潇",
+      "kind": "录取公示",
+      "status": "人物资料",
+      "group": "本科生",
+      "major": "计算机科学与技术学院",
+      "note": "本科生。",
+      "summary": "带领项目团队开发数字版权保护与交易工具，支持作者和内容平台进行作品比对和存证。",
+      "category": "创业/校园",
+      "org": "阿蚂神护项目",
+      "role": "项目负责人",
+      "asof": "2021-10",
+      "education": "2018 级 ITP，本科录取名单所列院系为浙江大学计算机科学与技术学院。",
+      "career": "浙江省第七届“互联网+”大赛金奖名单列其为阿蚂神护负责人。项目依托浙大计算机学院 Incas 实验室，综合图片和视频检索、隐私计算与区块链技术，面向创作者和版权持有企业。",
+      "rank": 60,
+      "enroll": [
+        {
+          "title": "2018 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2019/1226/c54306a1908497/page.htm",
+          "title": "关于公布竺可桢学院2018级创新与创业管理强化班录取名单的通知"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://zdpx.zju.edu.cn/news1.aspx?fl=301&id=9270",
+          "title": "浙江大学继续教育学院｜项目负责人及产品介绍"
+        },
+        {
+          "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/ed6b039b780f4bb28a891ce5880e8fd2.pdf#page=2",
+          "title": "浙江省教育厅｜第七届省赛金奖第 2 项"
+        }
+      ]
+    },
+    {
+      "name": "赵子健",
+      "kind": "录取公示",
+      "status": "人物资料",
+      "group": "本科生",
+      "major": "传媒与国际文化学院",
+      "note": "本科生。",
+      "summary": "本科读传播学，后来攻读法学硕士，与林群书共同参与 AI 数据服务创业。",
+      "category": "创业/科技",
+      "org": "整数智能",
+      "role": "联合创始人、首席运营官",
+      "asof": "2024",
+      "education": "浙江大学 2018 级传播学，辅修 ITP。2023 年投资界报道其为浙大法学硕士生。",
+      "career": "曾参与浙大计算机学院“云创计划”。学院介绍其与林群书参与的麻辣数据在浙江大学计算机创新技术研究院孵化。2023 年整数智能披露完成数千万元 Pre-A 轮融资。 “求是强鹰实践成长计划”开班活动列其为联合创始人、首席运营官。",
+      "life": "在一次面试主题播客中，他分享了如何找出问题、拆分问题并设计对照实验。",
+      "rank": 60,
+      "enroll": [
+        {
+          "title": "2018 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2019/1226/c54306a1908497/page.htm",
+          "title": "关于公布竺可桢学院2018级创新与创业管理强化班录取名单的通知"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.xiaoyuzhoufm.com/episode/6308c73e4ee49e5ecd8b8f95",
+          "title": "播客｜赵子健的传播学和 ITP 经历"
+        },
+        {
+          "url": "https://news.pedaily.cn/202306/514939.shtml",
+          "title": "投资界｜整数智能联合创始人及融资"
+        },
+        {
+          "url": "https://www.sohu.com/a/753817415_121123685",
+          "title": "浙大计算机学院｜云创计划项目"
+        },
+        {
+          "url": "https://www.jtyggroup.com/m/news_view.aspx?Fid=t2%3A4%3A2&Id=1576&TypeId=4",
+          "title": "金田阳光集团｜求是强鹰实践成长计划分享"
+        }
+      ]
+    },
+    {
+      "name": "陈小雨",
+      "kind": "录取公示",
+      "status": "人物资料",
+      "group": "研究生",
+      "major": "计算机科学与技术学院",
+      "note": "研究生。",
+      "summary": "从情感计算与多模态交互研究出发，把陪伴机器人技术用到数字电视和博物馆导览。",
+      "category": "创业/科研",
+      "org": "杭州像素跃迁科技有限公司",
+      "role": "创始人",
+      "asof": "2026-04-07",
+      "education": "2016 年本科毕业于浙江大学过程装备与控制工程专业，2022 年获浙大计算机学院设计学博士学位。浙大 2018 级 ITP 录取通知将其列于研究生组。",
+      "career": "2022 年 9 月创办像素跃迁。曾在浙大国际设计研究院从事博士后研究，带队与华数集团旗下中广有线合作研发家庭 AI 管家。因成本过高未能量产，团队随后把交互功能接入电视大屏系统。",
+      "life": "学生时代从用鼠标时的手腕不适得到灵感，设计磁悬浮腕托。据《杭州日报》采访，此产品累计售出五万多件。",
+      "rank": 60,
+      "enroll": [
+        {
+          "title": "2018 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2019/1226/c54306a1908497/page.htm",
+          "title": "关于公布竺可桢学院2018级创新与创业管理强化班录取名单的通知"
+        }
+      ],
+      "sources": [
+        {
+          "url": "http://office.ckc.zju.edu.cn/2019/1226/c54306a1908497/page.htm",
+          "title": "浙大｜2018 级录取名单"
+        },
+        {
+          "url": "https://www.10100.com/article/23877414",
+          "title": "ITP 转载｜陈小雨与华数合作项目"
+        },
+        {
+          "url": "https://hznews.hangzhou.com.cn/chengshi/content/2026-04/07/content_9202278.htm",
+          "title": "杭州日报｜陈小雨创业访谈"
+        }
+      ]
+    },
+    {
+      "name": "刘王锐",
+      "kind": "录取公示",
+      "status": "人物资料",
+      "group": "研究生",
+      "major": "教育学院",
+      "note": "研究生。",
+      "summary": "从事升学规划与生涯教育，参与浙大学生职业发展指导。",
+      "category": "创业/教育",
+      "org": "锐意升学",
+      "role": "创始人、CEO",
+      "asof": "2026",
+      "education": "浙大竺可桢学院校友，录取时为教育学院研究生组。",
+      "career": "在浙江大学做过求职与创业分享，后被聘为启真探业导师。",
+      "life": "参与浙大基础学科与学生实习实践相关公益支持。",
+      "rank": 60,
+      "enroll": [
+        {
+          "title": "2018 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2019/1226/c54306a1908497/page.htm",
+          "title": "关于公布竺可桢学院2018级创新与创业管理强化班录取名单的通知"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://m.jiemian.com/article/15306385.html",
+          "title": "锐意升学CEO刘王锐正式受聘浙江大学启真探业导师 | 界面新闻"
+        },
+        {
+          "url": "https://news.sina.com.cn/sx/2024-11-16/detail-incwftuh8654319.shtml",
+          "title": "锐哥说升学&杭州第二中学 | 浙江多元升学规划讲座圆满落幕|杭州第二中学|浙江省|高考"
+        }
+      ]
+    },
+    {
+      "name": "胡黎",
+      "kind": "录取公示",
+      "status": "人物资料",
+      "group": "校友",
+      "old": "杭州中科云智科技有限公司",
+      "note": "录取时单位为杭州中科云智科技有限公司，此后任职待核。",
+      "summary": "录取表中的单位与企业信息平台所列主体一致，公司业务涉及人工智能系统及产品。",
+      "category": "企业管理/科技",
+      "org": "杭州中科云智科技有限公司",
+      "role": "董事（工商资料）",
+      "asof": "登记页未标更新日",
+      "career": "公开企业信息主要人员栏列胡黎为董事，未核实其后续分工。",
+      "rank": 60,
+      "enroll": [
+        {
+          "title": "2018 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2019/1226/c54306a1908497/page.htm",
+          "title": "关于公布竺可桢学院2018级创新与创业管理强化班录取名单的通知"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://m.shuidi.cn/company-9a82d29b96033ceca42ef106050a9301.html",
+          "title": "杭州中科云智科技有限公司 - 水滴信用"
+        }
+      ]
+    },
+    {
+      "name": "陈晖",
+      "kind": "录取公示",
+      "status": "人物资料",
+      "group": "校友",
+      "old": "杭州巧创科技有限公司",
+      "note": "录取时单位为杭州巧创科技有限公司，此后任职待核。",
+      "summary": "从事机器人教育相关业务，录取时单位与巧客机器人项目主体一致。",
+      "category": "创业/科技",
+      "org": "杭州巧创科技有限公司",
+      "role": "巧客机器人创始人、总经理",
+      "asof": "资料未标日期",
+      "career": "36氪项目库列其为杭州巧创科技有限公司总经理，企业登记信息列为法定代表人。",
+      "rank": 60,
+      "enroll": [
+        {
+          "title": "2018 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2019/1226/c54306a1908497/page.htm",
+          "title": "关于公布竺可桢学院2018级创新与创业管理强化班录取名单的通知"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://m.shuidi.cn/company-12232e0d09d5e68e485df48c95480753.html",
+          "title": "杭州巧创科技有限公司 - 水滴信用"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2018-05-31",
+          "kind": "企业",
+          "title": "巧客机器人",
+          "text": "浙江大学报道将其列为巧客机器人创始人。团队面向青少年开设机器人课程，与培训机构合作办学，也为学校提供科普课程。2017年12月成立杭州巧创科技有限公司。",
+          "match": "校友名册所列单位与校网报道、企业资料所载项目主体一致。",
+          "sources": [
+            {
+              "title": "巧客机器人：成为青少年科技导师",
+              "url": "https://www.zju.edu.cn/2018/0531/c33065a1512691/pagem.htm"
+            },
+            {
+              "title": "巧客机器人 | 项目信息-36氪",
+              "url": "https://pitchhub.36kr.com/project/1678410591450117"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "许墨涵",
+      "kind": "录取公示",
+      "status": "人物资料",
+      "group": "校友",
+      "old": "杭州分治科技有限公司",
+      "note": "录取时单位为杭州分治科技有限公司，此后任职待核。",
+      "summary": "参与数字资产信息与量化平台的市场工作。",
+      "category": "创业/科技",
+      "org": "OldDriver／钱包圈",
+      "role": "市场负责人（报道时）",
+      "asof": "2018",
+      "education": "浙江大学毕业。",
+      "career": "在浙大系创业报道中以 OldDriver 首席营销官身份受访，谈到团队还开发了钱包圈应用。录取名单单位为杭州分治科技有限公司。",
+      "caution": "上述平台与录取单位的股权关系未查证。",
+      "rank": 60,
+      "enroll": [
+        {
+          "title": "2018 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2019/1226/c54306a1908497/page.htm",
+          "title": "关于公布竺可桢学院2018级创新与创业管理强化班录取名单的通知"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.sohu.com/a/249330859_100180364",
+          "title": "算力智库│直击中国区块链界的强大存在——浙大系"
+        },
+        {
+          "url": "https://www.sohu.com/a/259556019_100217347",
+          "title": "直击中国区块链界的强大存在——“浙大系”"
+        }
+      ]
+    },
+    {
+      "name": "金圣涵",
+      "kind": "录取公示",
+      "status": "人物资料",
+      "group": "校友",
+      "old": "杭州壹诺节能科技有限公司",
+      "note": "录取时单位为杭州壹诺节能科技有限公司。",
+      "summary": "从机械工程研究转入科技投资，任金沙江联合资本投资总监，兼任壹诺节能总经理。2024 年 5 月至 2025 年 8 月兼任日联科技董事。",
+      "category": "投资/企业管理",
+      "org": "金沙江联合资本、杭州壹诺节能",
+      "role": "投资总监、总经理，曾任日联科技董事",
+      "asof": "2017—2025",
+      "rank": 64,
+      "enroll": [
+        {
+          "title": "2018 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2019/1226/c54306a1908497/page.htm",
+          "title": "关于公布竺可桢学院2018级创新与创业管理强化班录取名单的通知"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2024-05至2025-08",
+          "kind": "企业",
+          "title": "日联科技",
+          "text": "2024年5月至2025年8月担任日联科技董事。2025年报列明了该段任期。",
+          "match": "日联科技年报同时列出杭州壹诺节能科技有限公司及金沙江联合资本，前者是其校友组录取单位。",
+          "sources": [
+            {
+              "title": "上交所 · 日联科技集团股份有限公司2025年年度报告，第68页",
+              "url": "https://big5.sse.com.cn/site/cht/www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-04-18/688531_20260418_BVFE.pdf#page=68"
+            }
+          ]
+        },
+        {
+          "date": "2020",
+          "kind": "企业",
+          "title": "杭州壹诺节能科技有限公司",
+          "text": "日联科技2025年报载，其自2020年起兼任杭州壹诺节能科技有限公司总经理。",
+          "match": "日联科技年报同时列出杭州壹诺节能科技有限公司及金沙江联合资本，前者是其校友组录取单位。",
+          "sources": [
+            {
+              "title": "上交所 · 日联科技集团股份有限公司2025年年度报告，第68页",
+              "url": "https://big5.sse.com.cn/site/cht/www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-04-18/688531_20260418_BVFE.pdf#page=68"
+            }
+          ]
+        },
+        {
+          "date": "2017-08",
+          "kind": "企业",
+          "title": "金沙江联合资本",
+          "text": "浙大能源与环境系统工程学士，后在美国伊利诺伊大学香槟分校取得机械工程硕士、博士学位。2017年8月加入金沙江联合资本，任投资总监，侧重新能源、节能环保及先进制造。",
+          "match": "日联科技年报同时列出杭州壹诺节能科技有限公司及金沙江联合资本，前者是其校友组录取单位。",
+          "sources": [
+            {
+              "title": "金圣涵 - 金沙江联合",
+              "url": "https://m.gsrunited.com/col.jsp?id=113"
+            },
+            {
+              "title": "上交所 · 日联科技集团股份有限公司2025年年度报告，第68页",
+              "url": "https://big5.sse.com.cn/site/cht/www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-04-18/688531_20260418_BVFE.pdf#page=68"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "黄开洋",
+      "kind": "录取公示",
+      "status": "人物资料",
+      "group": "本科生",
+      "major": "能源工程学院",
+      "note": "本科生。",
+      "summary": "黄开洋独立署名，单位为浙大动力机械及车辆工程研究所。《现代机械》论文以仿真评估增程式电动汽车的节能表现。",
+      "category": "科研",
+      "org": "能源工程学院",
+      "role": "研究成果",
+      "asof": "2026-04-23",
+      "rank": 64,
+      "enroll": [
+        {
+          "title": "2018 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2019/1226/c54306a1908497/page.htm",
+          "title": "关于公布竺可桢学院2018级创新与创业管理强化班录取名单的通知"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-04-23",
+          "kind": "论文",
+          "title": "基于强化学习算法的增程式电动汽车能量管理策略研究",
+          "text": "黄开洋独立署名，单位为浙大动力机械及车辆工程研究所。《现代机械》论文以仿真评估增程式电动汽车的节能表现。",
+          "match": "浙江大学能源工程学院名册与期刊列出的作者、下属研究所和工程方向相符。",
+          "sources": [
+            {
+              "title": "《现代机械》｜论文摘要与署名",
+              "url": "https://xdjx.cbpt.cnki.net/portal/journal/portal/client/paper/71a27434e82a2294de9e3869753607cb"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "赵以诺",
+      "kind": "录取公示",
+      "status": "人物资料",
+      "group": "研究生",
+      "major": "心理学",
+      "note": "研究生。",
+      "summary": "浙江大学硕士学位论文，后被《心理学报》关于内卷心理的论文引用。",
+      "category": "科研",
+      "org": "心理学",
+      "role": "研究成果",
+      "asof": "2021",
+      "rank": 64,
+      "enroll": [
+        {
+          "title": "2018 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2019/1226/c54306a1908497/page.htm",
+          "title": "关于公布竺可桢学院2018级创新与创业管理强化班录取名单的通知"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2021",
+          "kind": "论文",
+          "title": "资源稀缺性对过度努力的影响",
+          "text": "浙江大学硕士学位论文，后被《心理学报》关于内卷心理的论文引用。",
+          "match": "参考文献同时给出赵以诺、浙江大学、硕士论文和 2021 年，匹配 2018 级心理学研究生的姓名、方向及时间。",
+          "sources": [
+            {
+              "title": "《心理学报》相关研究｜参考文献",
+              "url": "https://journal.psych.ac.cn/xlxb/CN/article/downloadArticleFile.do?attachType=PDF&id=15683#page=16"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "黄强豪",
+      "kind": "录取公示",
+      "status": "人物资料",
+      "group": "研究生",
+      "major": "控制科学与工程学院",
+      "note": "研究生。",
+      "summary": "参与结直肠癌病理图像分级研究，也参与安吉余村机器人教育基地筹划，把控制技术带进乡村科普课程。",
+      "category": "科研/校园项目",
+      "org": "浙江大学控制学院",
+      "role": "科研助理、机器人科普项目参与者",
+      "asof": "2024-12",
+      "rank": 64,
+      "enroll": [
+        {
+          "title": "2018 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2019/1226/c54306a1908497/page.htm",
+          "title": "关于公布竺可桢学院2018级创新与创业管理强化班录取名单的通知"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2024-12",
+          "kind": "论文",
+          "title": "结直肠癌免疫组化图像分级诊断方法",
+          "text": "以浙江大学控制科学与工程学院为署名单位，作为第二作者参与医学图像分级研究，论文发表于《电子科技》。",
+          "match": "期刊作者名单与单位编号明确指向浙大控制学院，与本人名册一致。",
+          "sources": [
+            {
+              "title": "结直肠癌免疫组化图像分级诊断方法",
+              "url": "https://journal.xidian.edu.cn/dzkj/CN/10.16180/j.cnki.issn1007-7820.2024.12.004"
+            }
+          ]
+        },
+        {
+          "date": "2023-02-03",
+          "kind": "项目",
+          "title": "余村机器人创新教育基地",
+          "text": "时任浙江大学控制科学与工程学院科研助理，参与在安吉余村筹划机器人创新教育基地，引入七款机器人，结合当地竹林、农田等场景组织科技体验。",
+          "match": "《人民日报海外版》报道明确列出姓名与浙江大学控制学院，符合研究生名册。",
+          "sources": [
+            {
+              "title": "“全球合伙人” 同谋共富路（新时代新征程新伟业）",
+              "url": "https://paper.people.com.cn/rmrbhwb/html/2023-02/03/content_25962841.htm"
+            }
+          ]
+        },
+        {
+          "date": "2022",
+          "kind": "项目",
+          "title": "走进机器人",
+          "text": "代表浙大控制学院在永嘉县小学开展机器人科普课，从温度控制讲到视觉感知、差速控制，结合机器人案例与学生互动。",
+          "match": "科普报道列明姓名、学院，与余村机器人教育活动报道相互印证。",
+          "sources": [
+            {
+              "title": "“科普进校园 科普向未来”科普教育活动走进永嘉县小学",
+              "url": "https://www.thepaper.cn/newsDetail_forward_19967036"
+            },
+            {
+              "title": "“全球合伙人” 同谋共富路（新时代新征程新伟业）",
+              "url": "https://paper.people.com.cn/rmrbhwb/html/2023-02/03/content_25962841.htm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "蔡洲翔",
+      "kind": "录取公示",
+      "status": "项目报道",
+      "group": "本科生",
+      "major": "环境与资源学院",
+      "note": "本科生。",
+      "summary": "浙江大学环境与资源学院蔡洲翔在省重点研发计划预验收交流会上汇报子课题考核、研究成果和后续计划。",
+      "category": "科研",
+      "org": "环境与资源学院",
+      "role": "科研记录",
+      "asof": "2024-08",
+      "rank": 68,
+      "enroll": [
+        {
+          "title": "2018 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2019/1226/c54306a1908497/page.htm",
+          "title": "关于公布竺可桢学院2018级创新与创业管理强化班录取名单的通知"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2024-08",
+          "kind": "科研",
+          "title": "区域碳达峰碳中和关键技术研究及集成示范",
+          "text": "浙江大学环境与资源学院蔡洲翔在省重点研发计划预验收交流会上汇报子课题考核、研究成果和后续计划。",
+          "match": "会议纪要明确记载姓名、浙江大学环境与资源学院，均与名册一致。",
+          "sources": [
+            {
+              "title": "浙江生态文明研究院｜项目预验收交流会",
+              "url": "https://www.zeca.ac.cn/h-nd-384.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "沈明伟",
+      "kind": "录取公示",
+      "status": "历史去向",
+      "group": "校友",
+      "old": "杭州趣讯科技有限公司",
+      "note": "录取时单位为杭州趣讯科技有限公司，此后任职待核。",
+      "summary": "录取时单位为杭州趣讯科技有限公司。之后的职业变动尚无可靠资料。",
+      "rank": 85,
+      "enroll": [
+        {
+          "title": "2018 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2019/1226/c54306a1908497/page.htm",
+          "title": "关于公布竺可桢学院2018级创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "朱献",
+      "kind": "录取公示",
+      "status": "历史去向",
+      "group": "校友",
+      "old": "杭州锐舜网络科技有限公司",
+      "note": "录取时单位为杭州锐舜网络科技有限公司，此后任职待核。",
+      "summary": "录取时单位为杭州锐舜网络科技有限公司。之后的职业变动尚无可靠资料。",
+      "rank": 85,
+      "enroll": [
+        {
+          "title": "2018 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2019/1226/c54306a1908497/page.htm",
+          "title": "关于公布竺可桢学院2018级创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "赵杭波",
+      "kind": "录取公示",
+      "status": "历史去向",
+      "group": "校友",
+      "old": "苏州可爱网络科技有限公司",
+      "note": "录取时单位为苏州可爱网络科技有限公司，此后任职待核。",
+      "summary": "录取时单位为苏州可爱网络科技有限公司。之后的职业变动尚无可靠资料。",
+      "rank": 85,
+      "enroll": [
+        {
+          "title": "2018 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2019/1226/c54306a1908497/page.htm",
+          "title": "关于公布竺可桢学院2018级创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "翁微军",
+      "kind": "录取公示",
+      "status": "历史去向",
+      "group": "校友",
+      "old": "杭州启汇科技有限公司",
+      "note": "录取时单位为杭州启汇科技有限公司，此后任职待核。",
+      "summary": "录取时单位为杭州启汇科技有限公司。之后的职业变动尚无可靠资料。",
+      "rank": 85,
+      "enroll": [
+        {
+          "title": "2018 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2019/1226/c54306a1908497/page.htm",
+          "title": "关于公布竺可桢学院2018级创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "李良",
+      "kind": "录取公示",
+      "status": "历史去向",
+      "group": "校友",
+      "old": "万科集团",
+      "note": "录取时单位为万科集团，此后任职待核。",
+      "summary": "录取时单位为万科集团。之后的职业变动尚无可靠资料。",
+      "rank": 85,
+      "enroll": [
+        {
+          "title": "2018 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2019/1226/c54306a1908497/page.htm",
+          "title": "关于公布竺可桢学院2018级创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "徐罗钲",
+      "kind": "录取公示",
+      "status": "历史去向",
+      "group": "校友",
+      "old": "杭州海康威视数字技术股份有限公司",
+      "note": "录取时单位为杭州海康威视数字技术股份有限公司，此后任职待核。",
+      "summary": "录取时单位为杭州海康威视数字技术股份有限公司。之后的职业变动尚无可靠资料。",
+      "rank": 85,
+      "enroll": [
+        {
+          "title": "2018 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2019/1226/c54306a1908497/page.htm",
+          "title": "关于公布竺可桢学院2018级创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "李国耀",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "竺可桢学院",
+      "note": "本科生。",
+      "summary": "名册所列院系或专业为竺可桢学院。见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "title": "2018 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2019/1226/c54306a1908497/page.htm",
+          "title": "关于公布竺可桢学院2018级创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "郑宇辰",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "竺可桢学院",
+      "note": "本科生。",
+      "summary": "名册所列院系或专业为竺可桢学院。见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "title": "2018 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2019/1226/c54306a1908497/page.htm",
+          "title": "关于公布竺可桢学院2018级创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "付潇",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "信息与电子工程学院",
+      "note": "本科生。",
+      "summary": "名册所列院系或专业为信息与电子工程学院。见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "title": "2018 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2019/1226/c54306a1908497/page.htm",
+          "title": "关于公布竺可桢学院2018级创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "马千里",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "信息与电子工程学院",
+      "note": "本科生。",
+      "summary": "名册所列院系或专业为信息与电子工程学院。见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "title": "2018 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2019/1226/c54306a1908497/page.htm",
+          "title": "关于公布竺可桢学院2018级创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "陈诺",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "外国语言文化与国际交流学院",
+      "note": "本科生。",
+      "summary": "名册所列院系或专业为外国语言文化与国际交流学院。见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "title": "2018 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2019/1226/c54306a1908497/page.htm",
+          "title": "关于公布竺可桢学院2018级创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "程序",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "农业与生物技术学院",
+      "note": "本科生。",
+      "summary": "名册所列院系或专业为农业与生物技术学院。见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "title": "2018 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2019/1226/c54306a1908497/page.htm",
+          "title": "关于公布竺可桢学院2018级创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "钱志强",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "农业与生物技术学院",
+      "note": "本科生。",
+      "summary": "名册所列院系或专业为农业与生物技术学院。见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "title": "2018 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2019/1226/c54306a1908497/page.htm",
+          "title": "关于公布竺可桢学院2018级创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "忻铄",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "控制科学与工程学院",
+      "note": "本科生。",
+      "summary": "名册所列院系或专业为控制科学与工程学院。见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "title": "2018 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2019/1226/c54306a1908497/page.htm",
+          "title": "关于公布竺可桢学院2018级创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "姜帆",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "控制科学与工程学院",
+      "note": "本科生。",
+      "summary": "名册所列院系或专业为控制科学与工程学院。见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "title": "2018 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2019/1226/c54306a1908497/page.htm",
+          "title": "关于公布竺可桢学院2018级创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "陈正举",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "经济学院",
+      "note": "本科生。",
+      "summary": "名册所列院系或专业为经济学院。见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "title": "2018 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2019/1226/c54306a1908497/page.htm",
+          "title": "关于公布竺可桢学院2018级创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "马嘉悦",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "建筑工程学院",
+      "note": "本科生。",
+      "summary": "名册所列院系或专业为建筑工程学院。见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "title": "2018 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2019/1226/c54306a1908497/page.htm",
+          "title": "关于公布竺可桢学院2018级创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "丁子钰",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "建筑工程学院",
+      "note": "本科生。",
+      "summary": "名册所列院系或专业为建筑工程学院。见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "title": "2018 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2019/1226/c54306a1908497/page.htm",
+          "title": "关于公布竺可桢学院2018级创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "蒋凯琪",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "计算机科学与技术学院",
+      "note": "本科生。",
+      "summary": "名册所列院系或专业为计算机科学与技术学院。见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "title": "2018 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2019/1226/c54306a1908497/page.htm",
+          "title": "关于公布竺可桢学院2018级创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "李扬",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "计算机科学与技术学院",
+      "note": "本科生。",
+      "summary": "名册所列院系或专业为计算机科学与技术学院。见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "title": "2018 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2019/1226/c54306a1908497/page.htm",
+          "title": "关于公布竺可桢学院2018级创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "刘晓钦",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "计算机科学与技术学院",
+      "note": "本科生。",
+      "summary": "名册所列院系或专业为计算机科学与技术学院。见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "title": "2018 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2019/1226/c54306a1908497/page.htm",
+          "title": "关于公布竺可桢学院2018级创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "吴天昊",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "机械工程学院",
+      "note": "本科生。",
+      "summary": "名册所列院系或专业为机械工程学院。见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "title": "2018 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2019/1226/c54306a1908497/page.htm",
+          "title": "关于公布竺可桢学院2018级创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "傅淑婧",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "机械工程学院",
+      "note": "本科生。",
+      "summary": "名册所列院系或专业为机械工程学院。见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "title": "2018 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2019/1226/c54306a1908497/page.htm",
+          "title": "关于公布竺可桢学院2018级创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "孙昊天",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "光电科学与工程学院",
+      "note": "本科生。",
+      "summary": "名册所列院系或专业为光电科学与工程学院。见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "title": "2018 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2019/1226/c54306a1908497/page.htm",
+          "title": "关于公布竺可桢学院2018级创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "张振华",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "光电科学与工程学院",
+      "note": "本科生。",
+      "summary": "名册所列院系或专业为光电科学与工程学院。见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "title": "2018 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2019/1226/c54306a1908497/page.htm",
+          "title": "关于公布竺可桢学院2018级创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "虞倩静",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "公共体育与艺术部",
+      "note": "本科生。",
+      "summary": "名册所列院系或专业为公共体育与艺术部。见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "title": "2018 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2019/1226/c54306a1908497/page.htm",
+          "title": "关于公布竺可桢学院2018级创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "马立",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "法学院",
+      "note": "本科生。",
+      "summary": "名册所列院系或专业为法学院。见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "title": "2018 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2019/1226/c54306a1908497/page.htm",
+          "title": "关于公布竺可桢学院2018级创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "刘晨",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "电气工程学院",
+      "note": "本科生。",
+      "summary": "名册所列院系或专业为电气工程学院。见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "title": "2018 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2019/1226/c54306a1908497/page.htm",
+          "title": "关于公布竺可桢学院2018级创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "李洪博",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "电气工程学院",
+      "note": "本科生。",
+      "summary": "名册所列院系或专业为电气工程学院。见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "title": "2018 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2019/1226/c54306a1908497/page.htm",
+          "title": "关于公布竺可桢学院2018级创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "姚喆雨",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "地球科学学院",
+      "note": "本科生。",
+      "summary": "名册所列院系或专业为地球科学学院。见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "title": "2018 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2019/1226/c54306a1908497/page.htm",
+          "title": "关于公布竺可桢学院2018级创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "叶逸昱",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "地球科学学院",
+      "note": "本科生。",
+      "summary": "名册所列院系或专业为地球科学学院。见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "title": "2018 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2019/1226/c54306a1908497/page.htm",
+          "title": "关于公布竺可桢学院2018级创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "陈金婉逸",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "传媒与国际文化学院",
+      "note": "本科生。",
+      "summary": "名册所列院系或专业为传媒与国际文化学院。见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "title": "2018 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2019/1226/c54306a1908497/page.htm",
+          "title": "关于公布竺可桢学院2018级创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "陈力嫣",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "传媒与国际文化学院",
+      "note": "本科生。",
+      "summary": "名册所列院系或专业为传媒与国际文化学院。见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "title": "2018 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2019/1226/c54306a1908497/page.htm",
+          "title": "关于公布竺可桢学院2018级创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "徐冰清",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "传媒与国际文化学院",
+      "note": "本科生。",
+      "summary": "名册所列院系或专业为传媒与国际文化学院。见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "title": "2018 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2019/1226/c54306a1908497/page.htm",
+          "title": "关于公布竺可桢学院2018级创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "郑杰平",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "材料科学与工程学院",
+      "note": "本科生。",
+      "summary": "名册所列院系或专业为材料科学与工程学院。见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "title": "2018 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2019/1226/c54306a1908497/page.htm",
+          "title": "关于公布竺可桢学院2018级创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "徐文彬",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "研究生",
+      "major": "计算机科学与技术学院",
+      "note": "研究生。",
+      "summary": "名册所列院系或专业为计算机科学与技术学院。见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "title": "2018 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2019/1226/c54306a1908497/page.htm",
+          "title": "关于公布竺可桢学院2018级创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "蒋德志",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "研究生",
+      "major": "工程师学院",
+      "note": "研究生。",
+      "summary": "名册所列院系或专业为工程师学院。见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "title": "2018 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2019/1226/c54306a1908497/page.htm",
+          "title": "关于公布竺可桢学院2018级创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "方志强",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "研究生",
+      "major": "工程师学院",
+      "note": "研究生。",
+      "summary": "名册所列院系或专业为工程师学院。见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "title": "2018 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2019/1226/c54306a1908497/page.htm",
+          "title": "关于公布竺可桢学院2018级创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "徐律涛",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "研究生",
+      "major": "计算机科学与技术学院",
+      "note": "研究生。",
+      "summary": "名册所列院系或专业为计算机科学与技术学院。见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "title": "2018 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2019/1226/c54306a1908497/page.htm",
+          "title": "关于公布竺可桢学院2018级创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "郭政邦",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "农业与生物技术学院",
+      "note": "竺院正式录取公告列为郭政邦。提供的2018级本科生名单图同一行写作郭邦政，按竺院公告收录。",
+      "summary": "名册所列院系或专业为农业与生物技术学院。见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "title": "2018 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2019/1226/c54306a1908497/page.htm",
+          "title": "关于公布竺可桢学院2018级创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "依力哈木·阿布都沙拉木",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "控制科学与工程学院",
+      "note": "竺院正式录取公告列为依力哈木·阿布都沙拉木。提供的2018级本科生名单图同一行写作依力哈木·阿不都沙拉木，按竺院公告收录。",
+      "summary": "名册所列院系或专业为控制科学与工程学院。见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "title": "2018 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2019/1226/c54306a1908497/page.htm",
+          "title": "关于公布竺可桢学院2018级创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "潘之禾",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "心理与行为科学系",
+      "note": "竺院正式录取公告列为心理与行为科学系，提供的2018级名单图简称心理与行为学系。",
+      "summary": "名册所列院系或专业为心理与行为科学系。见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "title": "2018 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2019/1226/c54306a1908497/page.htm",
+          "title": "关于公布竺可桢学院2018级创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "王一冲",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "生物医学工程与仪器科学学院",
+      "note": "竺院正式录取公告列为生物医学工程与仪器科学学院，提供的2018级名单图简称生物医学工程与仪器学院。",
+      "summary": "名册所列院系或专业为生物医学工程与仪器科学学院。见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "title": "2018 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2019/1226/c54306a1908497/page.htm",
+          "title": "关于公布竺可桢学院2018级创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "江彤玲",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "生物医学工程与仪器科学学院",
+      "note": "竺院正式录取公告列为生物医学工程与仪器科学学院，提供的2018级名单图简称生物医学工程与仪器学院。",
+      "summary": "名册所列院系或专业为生物医学工程与仪器科学学院。见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "title": "2018 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2019/1226/c54306a1908497/page.htm",
+          "title": "关于公布竺可桢学院2018级创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    },
+    {
+      "name": "宋凯莉",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "研究生",
+      "major": "计算机科学与技术学院",
+      "note": "竺院正式录取公告简称计算机学院，提供的2018级研究生名单图列为计算机科学与技术学院。",
+      "summary": "名册所列院系或专业为计算机科学与技术学院。见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "title": "2018 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2019/1226/c54306a1908497/page.htm",
+          "title": "关于公布竺可桢学院2018级创新与创业管理强化班录取名单的通知"
+        }
+      ]
+    }
+  ]
+}

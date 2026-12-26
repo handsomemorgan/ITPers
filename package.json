@@ -1,0 +1,15 @@
+{
+  "name": "itpers",
+  "private": true,
+  "type": "module",
+  "description": "浙大 ITP 人物志 · 校友共创版",
+  "homepage": "https://itpers.morganouyang.cn/",
+  "repository": "github:handsomemorgan/ITPers",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "check": "node scripts/check.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node --test test/*.test.mjs",
+    "index": "node scripts/coverage.mjs"
+  }
+}

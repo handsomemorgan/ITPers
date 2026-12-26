@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>浙大 ITP 人物志 · @@SPAN@@ 级</title>
+    <link rel="icon" href="@@ICON@@" />
+    <style>
+      @@CSS@@
+    </style>
+  </head>
+  <body>
+    <header class="top spaced">
+      <button class="brand" id="home" aria-label="返回全部年级">
+        <img src="@@ICON@@" alt="" /><b>浙大 <i>ITP</i> 人物志</b
+        ><span class="school">共创版 · 浙江大学竺可桢学院<br />创新与创业管理强化班</span>
+      </button>
+      <div class="ops flex">
+        <button class="btn" id="about">
+          <svg viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="9" />
+            <path d="M12 11v5m0-9v.2" /></svg
+          >收录说明</button
+        ><a
+          class="download btn"
+          href="https://github.com/handsomemorgan/ITPers/issues/new/choose"
+          target="_blank"
+          rel="noreferrer"
+          >参与共创 ↗</a
+        >
+      </div>
+    </header>
+    <div class="wrap">
+      <aside aria-label="选择年级">
+        <div class="ashead spaced">
+          年级索引<button title="切换年级顺序" aria-label="切换年级顺序" id="sort">
+            <svg viewBox="0 0 24 24"><path d="M3 6h11M3 12h8M3 18h5M18 4v16m-4-4 4 4 4-4" /></svg>
+          </button>
+        </div>
+        <div id="all"></div>
+        <nav id="years"></nav>
+      </aside>
+      <main>
+        <div class="hero spaced">
+          <div>
+            <div class="eyebrow">ITP DIRECTORY &nbsp; / &nbsp; @@SPAN@@</div>
+            <h1 id="title">历届人物</h1>
+          </div>
+          <label class="search"
+            ><svg viewBox="0 0 24 24">
+              <circle cx="10.5" cy="10.5" r="7" />
+              <path d="m16 16 5 5" /></svg
+            ><input
+              type="search"
+              id="query"
+              placeholder="搜索姓名、公司、课题或项目"
+              aria-label="搜索姓名、公司、课题或项目"
+              autocomplete="off"
+            /><kbd>/</kbd></label
+          >
+        </div>
+        <div class="meta" id="meta"></div>
+        <div id="tabs" aria-label="按领域或代表人物筛选"></div>
+        <div class="controls spaced">
+          <label class="pick" id="mobile"
+            ><select id="yearMobile" aria-label="按年级筛选"></select
+            ><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" /></svg
+          ></label>
+          <div class="countbox">
+            <span id="count" aria-live="polite"></span><button id="reset" hidden>重置</button>
+          </div>
+          <div class="spaced" id="tools">
+            <label class="pick"
+              ><select id="mode" aria-label="资料类型">
+                <option value="0">全部资料</option>
+                <option value="9">研究与业务</option>
+                <option value="10">企业与投资</option>
+                <option value="11">创赛与项目</option>
+                <option value="12">论文与研究</option>
+                <option value="1">人物履历</option>
+                <option value="3">历史去向</option>
+                <option value="4">录取名单</option>
+                <option value="5">拟录取</option>
+                <option value="7">姓名缺字</option>
+                <option value="8">2014 级起</option></select
+              ><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" /></svg
+            ></label>
+            <div class="views">
+              <button
+                class="on"
+                id="grid"
+                title="卡片视图"
+                aria-label="卡片视图"
+                aria-pressed="true"
+              >
+                <svg viewBox="0 0 24 24">
+                  <path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z" />
+                </svg>
+              </button>
+              <button id="list" title="列表视图" aria-label="列表视图" aria-pressed="false">
+                <svg viewBox="0 0 24 24">
+                  <path d="M8 5h13M8 12h13M8 19h13M3 5h.5M3 12h.5M3 19h.5" />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+        <section id="cards" aria-label="人物目录"></section>
+        <button id="more" class="more btn" hidden>查看更多</button>
+        <footer class="spaced">
+          <button id="csv" class="btn">导出筛选结果 CSV ↓</button
+          ><span
+            ><a href="https://itpers.morganouyang.cn/" target="_blank" rel="noreferrer"
+              >线上完整版与 Excel ↗</a
+            ></span
+          ><button class="btn" id="coverage">查看年级覆盖与来源 ↗</button>
+        </footer>
+      </main>
+    </div>
+    <dialog id="modal" aria-labelledby="mtitle">
+      <div class="dtop spaced">
+        <span id="mtitle">人物档案</span
+        ><button id="close" aria-label="关闭" autofocus>
+          <svg viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18" /></svg>
+        </button>
+      </div>
+      <div id="inside"></div>
+      <div class="dbtm spaced">
+        <button id="prev">← 上一位</button><span id="position"></span
+        ><button id="next">下一位 →</button>
+      </div>
+    </dialog>
+    <script id="directory" type="application/json">
+      @@DATA@@
+    </script>
+    <script>
+      @@JS@@
+    </script>
+  </body>
+</html>

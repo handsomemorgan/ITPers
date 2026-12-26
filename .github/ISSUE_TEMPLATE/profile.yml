@@ -1,0 +1,37 @@
+name: 人物资料补充与勘误
+description: 补充可核实的公开经历，或更正人物资料中的错误。
+title: "【人物】"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        每次请提交一位人物。Issue 公开可见，请勿上传私人材料、证件、学号或联系方式。
+        2025 级仅记录拟录取信息，请勿提交该级个人履历或照片。
+  - type: input
+    id: person
+    attributes:
+      label: 名录中的年级与姓名
+      description: 请按现有记录填写。年级不明时请写“年级待核”。
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: 建议补充或更正的内容
+      description: 请指出原文位置、建议写法和事实发生时间。涉及项目时，请写清本人分工。
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 公开来源与身份核对依据
+      description: 每条附原文链接、发布日期及对应段落或页码。说明如何通过院系、年级或机构等信息确认是同一人。
+    validations:
+      required: true
+  - type: checkboxes
+    id: review
+    attributes:
+      label: 提交前确认
+      options:
+        - label: 我已核对公开来源，未提交隐私信息或未经确认的同名者经历。
+          required: true

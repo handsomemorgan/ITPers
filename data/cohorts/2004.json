@@ -1,0 +1,192 @@
+{
+  "year": 2004,
+  "source": "https://zdzsc.zju.edu.cn/2007/0918/c87256a934924/page.htm",
+  "title": "浙大04创新与创业管理强化班获全国先进班集体标兵",
+  "expected": null,
+  "note": "2007年校方报道当时有60名同学。未核得整届录取名单。",
+  "status": "部分实名",
+  "people": [
+    {
+      "name": "段威",
+      "kind": "校友报道",
+      "status": "人物资料",
+      "summary": "早年参与 UC 的海外拓展，后创立移动广告技术公司汇量科技，在全球应用开发者与广告主之间提供营销服务。",
+      "category": "创业/企业管理",
+      "org": "汇量科技 Mobvista",
+      "role": "联合创始人、执行董事",
+      "asof": "2026-09",
+      "education": "浙大系统科学系，2004 级 ITP。",
+      "career": "2008 年赴华为做海外市场产品，2010 年加入 UC，曾任国际业务部副总监。汇量科技于 2018 年在香港上市。2026 年 3 月辞去董事会主席和提名委员会主席职务，按公告留任执行董事。",
+      "life": "在校报访谈中，他谈到跨专业同学之间的讨论让自己接触到经管和人文知识，也锻炼了与人沟通的能力。",
+      "caution": "港交所公告已更新早年榜单上的 CEO 头衔。",
+      "tag": "国际业务",
+      "rank": 5,
+      "sources": [
+        {
+          "url": "https://edp.zju.edu.cn/news/53",
+          "title": "浙江大学管理学院《ITP 创业琅琊榜》"
+        },
+        {
+          "url": "https://www.zju.edu.cn/2019/1227/c44176a1900441/page.htm",
+          "title": "浙江大学校报《ITPer 说》"
+        },
+        {
+          "url": "https://www.zju.edu.cn/2019/1029/c41542a1735821/pagem.htm",
+          "title": "获首届教育部杰出教学奖的浙大创业导师"
+        },
+        {
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0311/2026031100365_c.pdf#page=1",
+          "title": "汇量科技 2026 年 3 月 11 日董事会变动公告"
+        },
+        {
+          "url": "https://www.mobvista.cn/about-us",
+          "title": "Mobvista | 关于我们"
+        },
+        {
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0918/2026091801491_c.pdf#page=77",
+          "title": "汇量科技 2026 年中期报告"
+        },
+        {
+          "url": "https://www.sohu.com/a/349370962_175828",
+          "title": "杭州未来科技城发布的 ITP 20 周年论坛嘉宾介绍"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-03",
+          "kind": "企业动态",
+          "title": "汇量科技业绩发布会说明董事会调整",
+          "text": "公司在业绩发布会上解释，曹晓欢兼任主席及 CEO 后，战略决策与日常经营由同一人统筹。段威卸任主席后仍担任执行董事。",
+          "match": "原档案和来源同时列出段威与汇量科技 Mobvista，组织、人物及业务方向一致。",
+          "sources": [
+            {
+              "title": "汇量科技2025 年年度业绩发布会",
+              "url": "https://assets-official.mobvista.com/v3/file-link/2026/03/12/CN-%E6%B1%87%E9%87%8F%E7%A7%91%E6%8A%802025%E5%B9%B4%E5%B9%B4%E5%BA%A6%E4%B8%9A%E7%BB%A9%E5%8F%91%E5%B8%83%E4%BC%9A%E9%80%9F%E8%AE%B0.pdf#page=9"
+            },
+            {
+              "title": "汇量科技2025年经调整净利增93.5%至1.2亿元 | 联合早报",
+              "url": "https://www.zaobao.com.sg/finance/singapore/story20260311-8716218"
+            }
+          ]
+        },
+        {
+          "date": "2025-02-27",
+          "kind": "企业动态",
+          "title": "汇量科技披露 Mintegral 业务出售磋商",
+          "text": "段威以时任董事会主席身份签发公告，披露就出售 Mintegral 及营销技术服务与潜在买家磋商。该公告仅能证明当时在谈判，无法据此认定交易已经完成。",
+          "match": "原档案和来源同时列出段威与汇量科技 Mobvista，组织、人物及业务方向一致。",
+          "sources": [
+            {
+              "title": "广告发家的株洲青年，洽谈出售百亿级平台 - 21财经",
+              "url": "https://m.21jingji.com/article/20250303/herald/e0ed61a8520f07b3503d79db06d5d814.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "郑凯还",
+      "kind": "校友报道",
+      "status": "人物资料",
+      "summary": "长期投资科技企业，参与投资轻松筹、鹿客科技、甄云科技。2026 年公开谈及人工智能产业链、高端装备及生物医药投资。",
+      "category": "投资/VC",
+      "org": "德同资本、轻松健康集团",
+      "role": "首席投资官、轻松健康非执行董事",
+      "asof": "2026-12-07",
+      "education": "轻松健康年报载明，2004—2008 年在浙江大学学习电子信息工程，2008 年完成 ITP 课程并获竺可桢荣誉证书。",
+      "career": "曾先后任职浙大网新和银江技术。2011 年 11 月加入德同，后成为合伙人。2025 年 4 月起出任轻松健康非执行董事，参与商业和投资战略决策。2026 年 12 月以德同资本首席投资官身份出席投资界圆桌论坛。",
+      "tag": "国内代表",
+      "rank": 13,
+      "sources": [
+        {
+          "url": "https://static.cninfo.com.cn/finalpage/2026-04-17/1225123138.PDF#page=41",
+          "title": "轻松健康集团 2025 年报｜郑凯还履历（PDF 第 41 页）"
+        },
+        {
+          "url": "https://news.pedaily.cn/202612/572864.shtml",
+          "title": "投资界｜AI 应用圆桌实录"
+        },
+        {
+          "url": "https://media.qimingpian.cn/2024/04/26/fc114d485925af1b1dc7233d6de9214d.html",
+          "title": "企名片｜德同团队与投资项目"
+        }
+      ]
+    },
+    {
+      "name": "朱挺",
+      "kind": "校友报道",
+      "status": "人物资料",
+      "summary": "经历浏览器、教育和家庭数据存储三个行业，也持续分享自己的价值投资实践。",
+      "category": "创业/大厂/投资",
+      "org": "飞牛私有云",
+      "role": "创始人、前 UC 浏览器总经理",
+      "asof": "2025",
+      "education": "浙江大学 2004 级信电专业。",
+      "career": "曾任阿里移动事业群 UC 浏览器总经理，先后创办神算子教育、果肉网校，之后转向 NAS 操作系统飞牛私有云。",
+      "life": "2025 年接受 Z Talk 访谈，讲述如何把价值投资的判断方式用于经营。",
+      "caution": "投资实践指个人分享，未将其列为机构 VC。",
+      "tag": "国内代表",
+      "rank": 22,
+      "sources": [
+        {
+          "url": "https://www.xiaoyuzhoufm.com/episode/679c9176247d51713c06a1e5",
+          "title": "EP1. 段永平“门外弟子”朱挺的投资和创业实践 - Z Talk | 小宇宙 - 听播客，上小宇宙"
+        },
+        {
+          "url": "https://kc.bjgov.cn/?id=98&lang=en&r=guest",
+          "title": "朱挺 · Innovation & AI Expo · 11th China Ent. Conf. · Innovation &"
+        }
+      ]
+    },
+    {
+      "name": "程远",
+      "kind": "校友报道",
+      "status": "人物资料",
+      "summary": "参与美国 Box 企业云存储的早期开发，回国后在杭州创办亿方云，提供企业文件管理与协同服务。",
+      "category": "创业/科技",
+      "org": "亿方云",
+      "role": "创始人",
+      "asof": "并购后访谈",
+      "education": "浙江大学软件工程学士，卡内基梅隆大学计算机科学硕士。",
+      "career": "在 Box 负责核心功能和分布式存储系统重构。2013 年底回国创业。亿方云后被 360 收购，他曾公开分享企业并购后的选择。",
+      "life": "他在亿方云访谈中回忆，选择杭州是因为曾在这里求学四年，创业团队也吸收了浙大学弟学妹。",
+      "tag": "国际业务",
+      "rank": 60,
+      "sources": [
+        {
+          "url": "https://m.thepaper.cn/newsDetail_forward_4823065",
+          "title": "钱江晚报｜ITP 二十周年校友企业家榜单"
+        },
+        {
+          "url": "https://www.sohu.com/a/155274506_712209",
+          "title": "亿方云创始人程远回校交流"
+        },
+        {
+          "url": "https://www.fangcloud.com/news/6032.html",
+          "title": "亿方云：做中国企业的云端大脑-亿方云"
+        },
+        {
+          "url": "https://pitchhub.36kr.com/project/1958649483203588",
+          "title": "亿方云 | 项目信息-36氪"
+        },
+        {
+          "url": "https://www.36dianping.com/dianping/5550930022",
+          "title": "回看黑帕云、GrowingIO、今目标，谢谢你们在凌晨4点去训练-36Kr企服点评"
+        }
+      ]
+    },
+    {
+      "name": "王秋实",
+      "kind": "校友会记录",
+      "status": "校友记录",
+      "note": "强化班同学会2013新年公告署名，标为04级。当时担任秘书处顾问。",
+      "summary": "强化班同学会2013新年公告署名，标为04级。当时担任秘书处顾问。",
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20131206163545id_/http://itper.org/index.php/Index/viewPost/id/17",
+          "title": "ITP 原站存档｜2013新年祝福及强化班同学会秘书处工作人员名单"
+        }
+      ]
+    }
+  ]
+}

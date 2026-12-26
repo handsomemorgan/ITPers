@@ -1,0 +1,106 @@
+{
+  "year": 0,
+  "note": "仅在公开材料中确认 ITP 经历，未查到可靠年级。",
+  "expected": null,
+  "status": "年级未明",
+  "people": [
+    {
+      "name": "李浩川",
+      "kind": "年级待核",
+      "status": "人物资料",
+      "summary": "曾任每日互动副总经理、董事会秘书，后公开讨论数据安全与大模型治理。",
+      "category": "企业管理",
+      "org": "每日互动股份有限公司",
+      "role": "首席合规官（据公司报道）",
+      "asof": "2026",
+      "education": "浙江大学建筑工程学院土木工程专业、竺可桢学院创新与创业管理强化班本科毕业。",
+      "career": "早年在每日互动负责总经办、法务部工作。2019 年出任副总经理、董事会秘书，2022 年 5 月任期届满离任。公司后续新闻称其为首席合规官。",
+      "caution": "浙江证监局因每日互动信息披露违法行为，于 2021 年 10 月 18 日对时任副总经理、董事会秘书李浩川给予警告并罚款 60 万元。",
+      "rank": 60,
+      "sources": [
+        {
+          "url": "https://static.cninfo.com.cn/finalpage/2019-06-06/1206337469.PDF#page=9",
+          "title": "每日互动｜2019 年第二届董事会第一次会议决议及简历"
+        },
+        {
+          "url": "https://www.csrc.gov.cn/zhejiang/c103940/c1493858/content.shtml",
+          "title": "中国证监会浙江监管局｜行政处罚决定书〔2021〕19 号"
+        },
+        {
+          "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=9088322&stockid=300766",
+          "title": "每日互动｜2022 年度报告"
+        },
+        {
+          "url": "https://ge.cn/news/news-details/551",
+          "title": "每日互动｜政企 AI 产品与合规"
+        },
+        {
+          "url": "https://www.fdsm.fudan.edu.cn/2026/0513/c2693a52159/page.htm",
+          "title": "复旦大学｜文旅产业创新研讨会"
+        }
+      ]
+    },
+    {
+      "name": "宋扬",
+      "kind": "年级待核",
+      "status": "人物资料",
+      "summary": "围绕儿童研学、营地和亲子教育开展创业，也曾回到 ITP 担任创业导师。",
+      "category": "创业/教育",
+      "org": "皓石教育",
+      "role": "创始人、CEO（据企业手册）",
+      "asof": "2025-07 企业材料",
+      "education": "浙江大学电子信息工程学士、教育经济管理博士，获竺可桢学院创新与创业管理强化班荣誉学位。",
+      "career": "皓石教育 2021 年产品材料列为 CEO、创始人，2023 年团队材料列为董事长兼总裁。曾担任浙江大学文旅 MBA 讲师、浙江旅游职业学院企业导师，参与发起杭州学习生活促进会。",
+      "life": "企业资料记载曾赴美国、瑞士及俄罗斯访学。",
+      "rank": 60,
+      "sources": [
+        {
+          "url": "https://img.jiarixiaodui.com/company/doc/2021/07/15/F6kQZAIix8hczGaSdDRmLbfHt1lETq.pdf#page=105",
+          "title": "皓石教育｜创始团队（2021）"
+        },
+        {
+          "url": "https://img.jiarixiaodui.com/company/doc/2023/05/31/5ekgpBaP0JAdXItSZv278xqGQ3nhiy.pdf#page=9",
+          "title": "皓石教育｜管理团队及 ITP 经历（2023）"
+        },
+        {
+          "url": "https://img.jiarixiaodui.com/company/doc/2025/07/15/QpdcyIHsa4gCX2D9klm8wBvrnAqZUW.pdf#page=5",
+          "title": "皓石教育｜团队介绍（2025）"
+        }
+      ],
+      "updates": [
+        {
+          "date": "论坛报道",
+          "kind": "行业访谈",
+          "title": "全龄化研学国际论坛",
+          "text": "以浙江皓石教育科技集团董事长身份参与研讨，围绕基础教育中研学课程的个性化、安全保障、评价机制及校外资源整合交流。",
+          "match": "企业名称、姓名和董事长职务与已有机构材料相符。年级仍待核。",
+          "sources": [
+            {
+              "title": "皓石教育｜融合与共创研学论坛",
+              "url": "https://www.zjrocksprings.com/qiyedongtai/311.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Wen Wang",
+      "kind": "年级待核",
+      "status": "人物资料",
+      "summary": "研究食品工程与可持续设计，探索如何将豆渣、酿造副产物等转化为可用原料。",
+      "category": "科研",
+      "org": "新加坡理工大学（SIT）",
+      "role": "副教授",
+      "asof": "机构主页未标日期",
+      "education": "浙江大学生物工程学士，教师主页明确列出浙江大学 ITP 经历。另获新加坡国立大学技术管理研究生证书及新加坡－麻省理工学院联盟化学与制药工程博士学位。",
+      "career": "在新加坡理工大学食品、化学与生物技术学科任教，研究领域还包括仿生材料和以人为本的产品设计。中文姓名与 ITP 年级尚待查证，沿用英文署名。",
+      "rank": 60,
+      "sources": [
+        {
+          "url": "https://www.singaporetech.edu.sg/directory/faculty/wen-wang",
+          "title": "新加坡理工大学｜Wen Wang"
+        }
+      ]
+    }
+  ]
+}

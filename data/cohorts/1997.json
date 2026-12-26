@@ -1,0 +1,488 @@
+{
+  "year": 1997,
+  "source": "https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm",
+  "title": "浙江大学强化班校友会｜1997级校友名册（2005年存档，链接至去向统计页）",
+  "expected": null,
+  "note": "2005年存档的强化班校友名册列27人。非录取名单，去向仅反映当时。",
+  "status": "校友名册",
+  "people": [
+    {
+      "name": "徐颂华",
+      "kind": "校友名册",
+      "status": "人物资料",
+      "history": "Yale University",
+      "note": "2005年存档，名册所列单位记载“Yale University”。仅代表当时记录。",
+      "summary": "从智能书法创作转向医学大数据研究。其团队开发的眼动追踪辅助诊断系统获得 2013 年 R&D 100 奖。",
+      "category": "科研",
+      "org": "西安交通大学",
+      "role": "教授、博士生导师",
+      "asof": "院校主页未标日期",
+      "education": "2001 年毕业于浙江大学竺可桢学院混合班，后获美国耶鲁大学博士学位并从事博士后研究。",
+      "career": "在西安交通大学研究计算机辅助医疗决策、跨媒体信息分析和智能信息系统，主持国家自然科学基金重大国际合作项目等研究。",
+      "life": "在浙大读书时做了一个能模拟书法创作的程序，把认知心理学、美学和计算机技术结合起来，获第七届“挑战杯”全国个人一等奖。",
+      "tag": "国内代表",
+      "rank": 20,
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm",
+          "title": "浙江大学强化班校友会｜1997级校友名册（2005年存档，链接至去向统计页）"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://zdjy.zju.edu.cn/review/toReview?dbID=23&dbName=ZHEJIANGDAXUEBAO&sysID=20021",
+          "title": "浙大校报｜智能书法作品专访"
+        },
+        {
+          "url": "https://www.hitsz.edu.cn/news/2018/0717/c15a16091/page.htm",
+          "title": "哈尔滨工业大学（深圳）｜讲者简介"
+        },
+        {
+          "url": "https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm",
+          "title": "浙江大学强化班校友会｜1997级校友名册（2005年存档，链接至去向统计页）"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2005",
+          "kind": "论文",
+          "title": "综合推理与智能书法创作",
+          "text": "第一作者、通讯作者，与潘云鹤等在《自动化学报》发表智能书法研究，讨论计算机如何参与汉字书法创作。",
+          "match": "西安交大主页及《自动化学报》作者信息可与浙大书法研究经历及合作导师交叉核对。",
+          "sources": [
+            {
+              "title": "综合推理与智能书法创作",
+              "url": "https://aas.net.cn/article/id/13311"
+            },
+            {
+              "url": "https://www.xjtu.edu.cn/jsnr.jsp?wbtreeid=1632&wbwbxjtuteacherid=1957",
+              "title": "西安交通大学｜徐颂华"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "杜江华",
+      "kind": "校友名册",
+      "status": "人物资料",
+      "note": "据2005年存档的强化班校友名册。",
+      "summary": "先从事云计算与企业服务，离开七牛云后再创业，切入物联网设备和软件服务。",
+      "category": "创业/科技",
+      "org": "七牛云／牛利智能",
+      "role": "七牛云创始合伙人、牛利智能联合创始人",
+      "asof": "2022",
+      "education": "浙江大学机械电子工程专业本科，首届 ITP 学员。",
+      "career": "曾任七牛云执行副总裁。2019 年成立的牛利智能由他参与创办，2022 年浙大创业校友榜将其列为董事长。",
+      "life": "他在浙大校报回忆，七牛云最初一批客户来自天使投资机构的客户网络。",
+      "caution": "董事长为报道时点职务。",
+      "tag": "国内代表",
+      "rank": 26,
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm",
+          "title": "浙江大学强化班校友会｜1997级校友名册（2005年存档，链接至去向统计页）"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.zju.edu.cn/2019/1227/c44176a1900441/page.htm",
+          "title": "浙江大学校报《ITPer 说》"
+        },
+        {
+          "url": "https://m.thepaper.cn/newsDetail_forward_18489044",
+          "title": "2022 浙大创业校友独角兽与未来独角兽榜单"
+        },
+        {
+          "url": "https://pitchhub.36kr.com/project/1679630609683203",
+          "title": "牛利智能 | 项目信息-36氪"
+        },
+        {
+          "url": "https://www.36kr.com/p/920033238239112",
+          "title": "36氪首发 | 推出AIOT SaaS平台，「牛利智能」获1200万元天使轮融资-36氪"
+        }
+      ]
+    },
+    {
+      "name": "施晨霞",
+      "kind": "校友名册",
+      "status": "人物资料",
+      "history": "华信邮电咨询设计研究院",
+      "note": "2005年存档，名册所列单位记载“华信邮电咨询设计研究院”。仅代表当时记录。",
+      "summary": "国家发改委 2011 年公布的咨询工程师相关材料中，施晨霞对应通信信息专业及华信邮电咨询设计研究院有限公司。该记录只确认当年从业单位。",
+      "category": "通信",
+      "org": "华信邮电咨询设计研究院",
+      "role": "通信信息方向",
+      "asof": "2011",
+      "rank": 64,
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm",
+          "title": "浙江大学强化班校友会｜1997级校友名册（2005年存档，链接至去向统计页）"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2011",
+          "kind": "职业记录",
+          "title": "华信邮电咨询设计研究院通信信息方向",
+          "text": "国家发改委 2011 年公布的咨询工程师相关材料中，施晨霞对应通信信息专业及华信邮电咨询设计研究院有限公司。该记录只确认当年从业单位。",
+          "match": "姓名、机构完整名称与校友会毕业去向逐项对应。",
+          "sources": [
+            {
+              "title": "国家发展改革委｜咨询工程人员名单第 65 页",
+              "url": "https://www.ndrc.gov.cn/xxgk/zcfb/gg/201101/W020190905484873425343.pdf#page=65"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "欧阳杨",
+      "kind": "校友名册",
+      "status": "人物资料",
+      "history": "浙江大学计算机科学技术学院",
+      "note": "2005年存档，名册所列单位记载“浙江大学计算机科学技术学院”。仅代表当时记录。",
+      "summary": "浙大校报访谈记录其为计算机科学与技术学院计算机应用技术专业 2001 级博士生。访谈时已自主创业，未披露企业名称。",
+      "category": "创业/科研",
+      "org": "浙江大学计算机学院",
+      "role": "博士生，后自主创业",
+      "asof": "校报访谈",
+      "rank": 64,
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm",
+          "title": "浙江大学强化班校友会｜1997级校友名册（2005年存档，链接至去向统计页）"
+        }
+      ],
+      "updates": [
+        {
+          "date": "校报访谈",
+          "kind": "创业",
+          "title": "从计算机应用技术研究到创业",
+          "text": "浙大校报访谈记录其为计算机科学与技术学院计算机应用技术专业 2001 级博士生。访谈时已自主创业，未披露企业名称。",
+          "match": "名册中的浙大计算机学院去向、2001 级读博时间与校报访谈相符。",
+          "sources": [
+            {
+              "title": "浙江大学校报｜师生访谈",
+              "url": "https://www.zju.edu.cn/deb_66738/listm.htm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "施蔚霁",
+      "kind": "校友名册",
+      "status": "历史去向",
+      "history": "IBM · 工程师",
+      "note": "2005年存档，名册所列单位记载“IBM · 工程师”。仅代表当时记录。",
+      "summary": "2005 年校友会存档记载的去向为IBM · 工程师。后续经历待核。",
+      "rank": 85,
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm",
+          "title": "浙江大学强化班校友会｜1997级校友名册（2005年存档，链接至去向统计页）"
+        }
+      ]
+    },
+    {
+      "name": "曾吉",
+      "kind": "校友名册",
+      "status": "历史去向",
+      "history": "UT斯达康 · 软件研发工程师",
+      "note": "2005年存档，名册所列单位记载“UT斯达康 · 软件研发工程师”。仅代表当时记录。",
+      "summary": "2005 年校友会存档记载的去向为UT斯达康 · 软件研发工程师。后续经历待核。",
+      "rank": 85,
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm",
+          "title": "浙江大学强化班校友会｜1997级校友名册（2005年存档，链接至去向统计页）"
+        }
+      ]
+    },
+    {
+      "name": "黄轶华",
+      "kind": "校友名册",
+      "status": "历史去向",
+      "history": "上海航道勘查设计研究院 上海",
+      "note": "2005年存档，名册所列单位记载“上海航道勘查设计研究院 上海”。仅代表当时记录。",
+      "summary": "2005 年校友会存档记载的去向为上海航道勘查设计研究院 上海。后续经历待核。",
+      "rank": 85,
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm",
+          "title": "浙江大学强化班校友会｜1997级校友名册（2005年存档，链接至去向统计页）"
+        }
+      ]
+    },
+    {
+      "name": "刘翔",
+      "kind": "校友名册",
+      "status": "历史去向",
+      "history": "University of Florida",
+      "note": "2005年存档，名册所列单位记载“University of Florida”。仅代表当时记录。",
+      "summary": "2005 年校友会存档记载的去向为University of Florida。后续经历待核。",
+      "rank": 85,
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm",
+          "title": "浙江大学强化班校友会｜1997级校友名册（2005年存档，链接至去向统计页）"
+        }
+      ]
+    },
+    {
+      "name": "陆震",
+      "kind": "校友名册",
+      "status": "历史去向",
+      "history": "上海华为",
+      "note": "2005年存档，名册所列单位记载“上海华为”。仅代表当时记录。",
+      "summary": "2005 年校友会存档记载的去向为上海华为。后续经历待核。",
+      "rank": 85,
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm",
+          "title": "浙江大学强化班校友会｜1997级校友名册（2005年存档，链接至去向统计页）"
+        }
+      ]
+    },
+    {
+      "name": "鲍可捷",
+      "kind": "校友名册",
+      "status": "历史去向",
+      "history": "University of Toronto（原表英文拼写有误，待核）",
+      "note": "2005年存档，名册所列单位记载“University of Toronto（原表英文拼写有误，待核）”。仅代表当时记录。",
+      "summary": "2005 年校友会存档记载的去向为University of Toronto（原表英文拼写有误，待核）。后续经历待核。",
+      "rank": 85,
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm",
+          "title": "浙江大学强化班校友会｜1997级校友名册（2005年存档，链接至去向统计页）"
+        }
+      ]
+    },
+    {
+      "name": "郑泳凌",
+      "kind": "校友名册",
+      "status": "历史去向",
+      "history": "Ohio State University",
+      "note": "2005年存档，名册所列单位记载“Ohio State University”。仅代表当时记录。",
+      "summary": "2005 年校友会存档记载的去向为Ohio State University。后续经历待核。",
+      "rank": 85,
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm",
+          "title": "浙江大学强化班校友会｜1997级校友名册（2005年存档，链接至去向统计页）"
+        }
+      ]
+    },
+    {
+      "name": "姚扬勇",
+      "kind": "校友名册",
+      "status": "名单记录",
+      "note": "据2005年存档的强化班校友名册。",
+      "summary": "见强化班校友会历史名册，毕业去向待核。",
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm",
+          "title": "浙江大学强化班校友会｜1997级校友名册（2005年存档，链接至去向统计页）"
+        }
+      ]
+    },
+    {
+      "name": "张婷",
+      "kind": "校友名册",
+      "status": "名单记录",
+      "note": "据2005年存档的强化班校友名册。",
+      "summary": "见强化班校友会历史名册，毕业去向待核。",
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm",
+          "title": "浙江大学强化班校友会｜1997级校友名册（2005年存档，链接至去向统计页）"
+        }
+      ]
+    },
+    {
+      "name": "陈飞飞",
+      "kind": "校友名册",
+      "status": "名单记录",
+      "note": "据2005年存档的强化班校友名册。",
+      "summary": "见强化班校友会历史名册，毕业去向待核。",
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm",
+          "title": "浙江大学强化班校友会｜1997级校友名册（2005年存档，链接至去向统计页）"
+        }
+      ]
+    },
+    {
+      "name": "袁忠平",
+      "kind": "校友名册",
+      "status": "名单记录",
+      "note": "据2005年存档的强化班校友名册。",
+      "summary": "见强化班校友会历史名册，毕业去向待核。",
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm",
+          "title": "浙江大学强化班校友会｜1997级校友名册（2005年存档，链接至去向统计页）"
+        }
+      ]
+    },
+    {
+      "name": "胡翌博",
+      "kind": "校友名册",
+      "status": "名单记录",
+      "note": "据2005年存档的强化班校友名册。",
+      "summary": "见强化班校友会历史名册，毕业去向待核。",
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm",
+          "title": "浙江大学强化班校友会｜1997级校友名册（2005年存档，链接至去向统计页）"
+        }
+      ]
+    },
+    {
+      "name": "陈婕",
+      "kind": "校友名册",
+      "status": "名单记录",
+      "note": "据2005年存档的强化班校友名册。",
+      "summary": "见强化班校友会历史名册，毕业去向待核。",
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm",
+          "title": "浙江大学强化班校友会｜1997级校友名册（2005年存档，链接至去向统计页）"
+        }
+      ]
+    },
+    {
+      "name": "高晶",
+      "kind": "校友名册",
+      "status": "名单记录",
+      "note": "据2005年存档的强化班校友名册。",
+      "summary": "见强化班校友会历史名册，毕业去向待核。",
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm",
+          "title": "浙江大学强化班校友会｜1997级校友名册（2005年存档，链接至去向统计页）"
+        }
+      ]
+    },
+    {
+      "name": "程艺兰",
+      "kind": "校友名册",
+      "status": "名单记录",
+      "note": "据2005年存档的强化班校友名册。",
+      "summary": "见强化班校友会历史名册，毕业去向待核。",
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm",
+          "title": "浙江大学强化班校友会｜1997级校友名册（2005年存档，链接至去向统计页）"
+        }
+      ]
+    },
+    {
+      "name": "区宇辉",
+      "kind": "校友名册",
+      "status": "名单记录",
+      "note": "据2005年存档的强化班校友名册。",
+      "summary": "见强化班校友会历史名册，毕业去向待核。",
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm",
+          "title": "浙江大学强化班校友会｜1997级校友名册（2005年存档，链接至去向统计页）"
+        }
+      ]
+    },
+    {
+      "name": "吴文明",
+      "kind": "校友名册",
+      "status": "名单记录",
+      "note": "据2005年存档的强化班校友名册。",
+      "summary": "见强化班校友会历史名册，毕业去向待核。",
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm",
+          "title": "浙江大学强化班校友会｜1997级校友名册（2005年存档，链接至去向统计页）"
+        }
+      ]
+    },
+    {
+      "name": "深继翔",
+      "kind": "校友名册",
+      "status": "名单记录",
+      "note": "据2005年存档的强化班校友名册。",
+      "summary": "见强化班校友会历史名册，毕业去向待核。",
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm",
+          "title": "浙江大学强化班校友会｜1997级校友名册（2005年存档，链接至去向统计页）"
+        }
+      ]
+    },
+    {
+      "name": "钱聪",
+      "kind": "校友名册",
+      "status": "名单记录",
+      "note": "据2005年存档的强化班校友名册。",
+      "summary": "见强化班校友会历史名册，毕业去向待核。",
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm",
+          "title": "浙江大学强化班校友会｜1997级校友名册（2005年存档，链接至去向统计页）"
+        }
+      ]
+    },
+    {
+      "name": "洪宇",
+      "kind": "校友名册",
+      "status": "名单记录",
+      "note": "据2005年存档的强化班校友名册。",
+      "summary": "见强化班校友会历史名册，毕业去向待核。",
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm",
+          "title": "浙江大学强化班校友会｜1997级校友名册（2005年存档，链接至去向统计页）"
+        }
+      ]
+    },
+    {
+      "name": "王敕",
+      "kind": "校友名册",
+      "status": "校友记录",
+      "note": "据2005年存档的强化班校友名册。",
+      "summary": "仅有校友名册或活动记录，未确认后续职业经历。",
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm",
+          "title": "浙江大学强化班校友会｜1997级校友名册（2005年存档，链接至去向统计页）"
+        }
+      ]
+    },
+    {
+      "name": "程舒明",
+      "kind": "校友名册",
+      "status": "名单记录",
+      "note": "据2005年存档的强化班校友名册。",
+      "summary": "见强化班校友会历史名册，毕业去向待核。",
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm",
+          "title": "浙江大学强化班校友会｜1997级校友名册（2005年存档，链接至去向统计页）"
+        }
+      ]
+    },
+    {
+      "name": "谢立琼",
+      "kind": "校友名册",
+      "status": "名单记录",
+      "note": "据2005年存档的强化班校友名册。",
+      "summary": "见强化班校友会历史名册，毕业去向待核。",
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm",
+          "title": "浙江大学强化班校友会｜1997级校友名册（2005年存档，链接至去向统计页）"
+        }
+      ]
+    }
+  ]
+}

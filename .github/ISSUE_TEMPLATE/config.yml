@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 先核对本届名单与资料来源
+    url: https://github.com/handsomemorgan/ITPers/blob/main/docs/years.md
+    about: 按年级查看数据、原文链接及已有缺口。

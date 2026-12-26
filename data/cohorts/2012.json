@@ -1,0 +1,159 @@
+{
+  "year": 2012,
+  "source": "https://web.archive.org/web/20141011124253id_/http://itper.org/index.php/Index/viewPost/id/26",
+  "title": "ITP 原站存档｜录取名单公布",
+  "expected": null,
+  "note": "2013 年 11 月公告仍在，所附两张名单图片未取得。公开报道另有班长及校友姓名。",
+  "status": "部分实名",
+  "people": [
+    {
+      "name": "许旸洋",
+      "kind": "校友报道",
+      "status": "人物资料",
+      "major": "自动化",
+      "note": "校友创业观察报道明确标注为2012级ITP校友。",
+      "summary": "投资人工智能应用、生产力工具和全球化软件，项目包括宇树科技与 D5 Render。",
+      "category": "投资/VC",
+      "org": "初心资本",
+      "role": "合伙人",
+      "asof": "2026-12 查阅",
+      "education": "浙江大学自动化专业，2012 级 ITP。",
+      "career": "曾就职于达晨创投。初心资本团队页记载其于 2015 年加入，累计参与超过 40 个早期项目投资，另有亦方创新、乐逸智能等项目。主导创业人才跟踪计划，2021 年入选福布斯中国 30 Under 30。",
+      "life": "2024 年在中国企业未来之星峰会上分享人工智能对创业团队分工的影响。",
+      "tag": "国内代表",
+      "rank": 50,
+      "enroll": [
+        {
+          "url": "https://www.10100.com/article/33769626",
+          "title": "浙大校友创业观察｜7家浙大系投资机构荣获中国最佳早期投资机构"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.10100.com/article/33769626",
+          "title": "浙大校友创业观察｜校友投资机构"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026 年官网记录",
+          "kind": "投资",
+          "title": "从 D5 Render 到宇树科技的投资与人才发掘",
+          "text": "初心资本列出的投资项目包括渲染工具 D5 Render、宇树科技、外骨骼企业亦方创新、智能拖挂式房车开发商乐逸智能和辅助出行企业若创科技。他还负责机构的人才与项目研究体系，主导匠心人才库计划。",
+          "match": "原档案和来源同时列出许旸洋与初心资本，组织、人物及业务方向一致。",
+          "sources": [
+            {
+              "title": "初心 - 初心团队",
+              "url": "https://www.monadventures.com/zh/team/"
+            }
+          ]
+        },
+        {
+          "date": "2024-07-27",
+          "kind": "投资",
+          "title": "中国企业未来之星峰会：AI 如何改变小团队创业",
+          "text": "以初心资本合伙人身份参加《中国企业家》主办的圆桌讨论，介绍 AI 工具如何让个人或小团队承担以往需要多人协作的工作。",
+          "match": "原档案和来源同时列出许旸洋与初心资本，组织、人物及业务方向一致。",
+          "sources": [
+            {
+              "title": "初心资本许旸洋：一个人就是一支队伍，AI赋能下超级个体的崛起丨初心内参",
+              "url": "https://www.monadventures.com/zh/insights/31/"
+            },
+            {
+              "title": "初心 - 初心团队",
+              "url": "https://www.monadventures.com/zh/team/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "张子宣",
+      "kind": "活动资料",
+      "status": "人物资料",
+      "summary": "2025 年 I Talk Party 的嘉宾资料显示，他从事大健康领域的 AI 产品工作。",
+      "category": "科技",
+      "role": "大健康 AI 产品经理",
+      "asof": "2025-12",
+      "career": "当时关注生成式人工智能在产业中的应用。",
+      "rank": 50,
+      "sources": [
+        {
+          "title": "I Talk Party 公开活动资料（2025 年，未附原件）",
+          "archival": true
+        }
+      ],
+      "caution": "本条依据活动材料整理，未附可独立查阅的履历原文。职务和经历仅限活动资料所指时间。"
+    },
+    {
+      "name": "邱涵",
+      "kind": "校友报道",
+      "status": "人物资料",
+      "major": "法学",
+      "note": "学校报道其大二进入ITP，按本科入学年份归为2012级。",
+      "summary": "从法学跨到思想政治教育，在校期间和同伴开办主打烛光晚宴的餐厅。",
+      "category": "校园创业/教育",
+      "org": "浙江大学",
+      "role": "跨专业深造与校园创业经历",
+      "asof": "2020-01",
+      "education": "2012 年入读浙江大学光华法学院。大二参加 ITP，之后保研至浙江大学马克思主义学院。",
+      "career": "与参加校园厨艺比赛的朋友一起尝试餐饮创业，后在校内任研博会主席。尚未确认毕业后的职业情况。",
+      "life": "曾获浙大厨神大赛第一名，喜欢徒步与潜水，也曾在直播中分享烹饪和旅行体验。",
+      "rank": 60,
+      "enroll": [
+        {
+          "url": "https://www.zju.edu.cn/dsb_17101/list.htm",
+          "title": "浙江大学报｜邱涵跨专业学习经历"
+        },
+        {
+          "url": "https://k.sina.com.cn/article_5653577646_150fabfae00100k1dm.html",
+          "title": "新浪转载｜邱涵2012年入学及强化班经历"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.zju.edu.cn/dsb_17101/list.htm",
+          "title": "浙江大学报｜跨专业学习与校园创业"
+        },
+        {
+          "url": "https://k.sina.com.cn/article_5653577646_150fabfae00100k1dm.html",
+          "title": "人物报道｜入学年级与专业"
+        },
+        {
+          "url": "https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?appid=hwbrowser&channel=-1&cpid=666&ctype=news&docid=1051081lahy20200122&dy_scenario=relate&emuiver=&ifl=zh_CN&r=CN&sdkVersion=&tn=f4fa81e319bebf8cb21ab915f2459a98078f6b5cce44a5077b553e47fbeb237d&to_app=hwbrowser",
+          "title": "人物专访｜读研与校园生活"
+        }
+      ]
+    },
+    {
+      "name": "杜美欣",
+      "kind": "校园报道",
+      "status": "人物资料",
+      "note": "2016 年报道注明其为 2012 级 ITP 班长。",
+      "summary": "在采访中回顾强化班如何利用角色扮演、同学分组和创业者授课，让学生练习企业决策。",
+      "category": "校友活动",
+      "org": "浙江大学 ITP",
+      "role": "2012 级班长",
+      "asof": "2016-01",
+      "life": "曾分享同学模拟 CEO、COO 和 CFO 讨论管理问题的课堂经历。",
+      "caution": "班长身份与在校经历可核，毕业后的职业去向待核。",
+      "rank": 60,
+      "enroll": [
+        {
+          "url": "https://zjnews.zjol.com.cn/zjnews/zjxw/201601/t20160113_582443.shtml",
+          "title": "浙江在线｜高校如何锻造现象级创业潮"
+        },
+        {
+          "url": "https://mnews.chazidian.com/news309063/",
+          "title": "高校如何锻造现象级创业潮｜2012 级班长访谈转载"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://zjnews.zjol.com.cn/zjnews/zjxw/201601/t20160113_582443.shtml",
+          "title": "高校如何锻造现象级创业潮-浙江新闻-浙江在线"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1374 @@
+{
+  "year": 2013,
+  "source": "https://web.archive.org/web/20150215214251id_/http://itper.org/index.php/Index/viewPost/id/39",
+  "title": "ITP 官网存档｜关于公布创新与创业管理强化班录取名单的通知",
+  "expected": 60,
+  "note": "2014年12月正式录取本科生40人、校友12人、研究生8人。已据强化班原站两张名单图核对。",
+  "status": "录取名单",
+  "people": [
+    {
+      "name": "黄步威",
+      "kind": "录取公示",
+      "status": "人物资料",
+      "group": "本科生",
+      "note": "2014年12月录取，录取组别为本科生。依据强化班官网两张名单图转录。",
+      "summary": "从浙大药学院走向蛋白质设计研究，参与创办美国 AI 药物研发公司 Xaira。公司在 2024 年启动时获得超过 10 亿美元的融资承诺。",
+      "category": "创业/科研",
+      "org": "Xaira Therapeutics",
+      "role": "联合创始人、研究者",
+      "asof": "2026-10",
+      "education": "浙大药学院本科，约翰斯·霍普金斯大学生物医学工程硕士，华盛顿大学生物工程博士，博士导师为 David Baker。",
+      "career": "博士阶段从事蛋白质设计。2024 年参与创办 Xaira。2026 年公司发布抗体设计研究，署名名单中有 Buwei Huang。",
+      "life": "他在本科阶段已希望创办药企，为补充商业知识选读 ITP。",
+      "caution": "融资承诺对应公司创立时的公告口径，不能当作个人财富或实际到账额。",
+      "tag": "国际业务",
+      "rank": 8,
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20150215214251id_/http://itper.org/index.php/Index/viewPost/id/39",
+          "title": "ITP 官网存档｜关于公布创新与创业管理强化班录取名单的通知"
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2014/1202/c54306a1767531/page.htm",
+          "title": "竺可桢学院｜ITP 13级招生工作正式完成"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://finance.sina.com.cn/jjxw/2025-05-22/doc-inexmwyy6921927.shtml",
+          "title": "浙大学子创业一天就融到10亿美元|浙大"
+        },
+        {
+          "url": "https://news.pedaily.cn/202405/533951.shtml",
+          "title": "投资界｜黄步威的求学与 Xaira 创办经历"
+        },
+        {
+          "url": "https://finance.sina.com.cn/roll/2024-11-06/doc-incvckzz0125108.shtml",
+          "title": "黄步威博士的研究与毕业去向"
+        },
+        {
+          "url": "https://www.geekwire.com/2024/inside-the-seattle-labs-of-xaira-the-ai-powered-startup-launched-with-1b-from-investors/",
+          "title": "GeekWire｜走访 Xaira 西雅图实验室"
+        },
+        {
+          "url": "https://www.xaira.com/news/de-novo-design-of-progressable-antibodies-to-therapeutic-targets",
+          "title": "Xaira Therapeutics 抗体设计研究及署名"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2024-09-25",
+          "kind": "论文",
+          "title": "Designed endocytosis-inducing proteins degrade targets and amplify signals",
+          "text": "作为第一作者参与 David Baker 和 Carolyn Bertozzi 团队的跨学科合作，成果发表于 Nature，研究方向为蛋白质设计。",
+          "match": "学术报道明确点名黄步威为第一作者，同一创业团队信息与浙大校友特写中的药学院、ITP 和 Xaira 经历相符。",
+          "sources": [
+            {
+              "title": "2024年诺贝尔化学奖得主创立的AI制药公司，种子轮即获10亿美元融资医药新闻-ByDrug-一站式医药资源共享中心-医药魔方",
+              "url": "https://bydrug.pharmcube.com/news/detail/30452496bce2eb0d71096e53820ce969"
+            },
+            {
+              "title": "浙大学子创业一天就融到10亿美元",
+              "url": "https://www.ctdsb.net/c1673_202505/2448137.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "倪王泽",
+      "kind": "录取公示",
+      "status": "人物资料",
+      "group": "本科生",
+      "note": "2014年12月录取，录取组别为本科生。依据强化班官网两张名单图转录。",
+      "summary": "研究人工智能安全、大模型推理加速、时空数据库与机器人集群调度。",
+      "category": "科研",
+      "org": "浙江大学计算机科学与技术学院",
+      "role": "百人计划研究员、博士生导师",
+      "asof": "2026-11-06",
+      "education": "浙江大学工学学士，后在香港科技大学攻读硕士及博士。强化班官网 2014 年 12 月录取公告将其列在本科生名单。",
+      "career": "在香港科技大学高级数据库与区块链研究组开展研究。浙大教师主页列为浙江大学－元杰瑞智机器人异构集群联合研发中心执行主任。兼任中国计算机学会区块链、信息系统两个专业委员会执行委员。",
+      "tag": "国内代表",
+      "rank": 10,
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20150215214251id_/http://itper.org/index.php/Index/viewPost/id/39",
+          "title": "ITP 官网存档｜关于公布创新与创业管理强化班录取名单的通知"
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2014/1202/c54306a1767531/page.htm",
+          "title": "竺可桢学院｜ITP 13级招生工作正式完成"
+        }
+      ],
+      "sources": [
+        {
+          "title": "I Talk Party 公开活动资料（2026 年，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "https://cse.hkust.edu.hk/blockchain/index.html",
+          "title": "港科大｜高级数据库与区块链研究组"
+        },
+        {
+          "url": "https://icsr.zju.edu.cn/jsdw/",
+          "title": "浙大网络空间安全研究中心师资页"
+        },
+        {
+          "url": "https://web.archive.org/web/20150215214251id_/http://itper.org/index.php/Index/viewPost/id/39",
+          "title": "ITP 官网存档｜关于公布创新与创业管理强化班录取名单的通知"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026",
+          "kind": "论文",
+          "title": "QCFuse: Query-Aware Cache Fusion via Compressed View for Efficient RAG Serving",
+          "text": "通讯作者，在 Proceedings of the VLDB Endowment 发表检索增强生成服务效率研究。",
+          "match": "论文直接注明通讯作者 Wangze Ni 及浙江大学计算机学院，与浙大教师主页对应。",
+          "sources": [
+            {
+              "title": "QCFuse: Query-Aware Cache Fusion via Compressed View for Efficient RAG Serving",
+              "url": "https://www.vldb.org/pvldb/vol20/p677-ni.pdf#page=1"
+            },
+            {
+              "url": "https://person.zju.edu.cn/niwangze",
+              "title": "浙江大学教师主页｜倪王泽"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "李景元",
+      "kind": "录取公示",
+      "status": "人物资料",
+      "group": "校友",
+      "note": "2014年12月录取，录取组别为校友。依据强化班官网两张名单图转录。",
+      "summary": "将 3D 打印技术用到食品和零售场景，开发可打印巧克力的甜点自动售货机。",
+      "category": "创业/科技",
+      "org": "时印科技／杭州盼打科技有限公司",
+      "role": "创始人",
+      "asof": "2024-09",
+      "education": "浙江大学工业设计专业。2013 级录取表将其列入校友组。",
+      "career": "曾任三维扫描仪企业 CTO。2015 年创办时印科技，后在盼打科技将技术用于自助零售。2024 年访谈列其为董事长兼 CEO。",
+      "life": "曾回到 ITP 担任创业导师，参与杭州浙大校友会计软分会工作。",
+      "tag": "国内代表",
+      "rank": 19,
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20150215214251id_/http://itper.org/index.php/Index/viewPost/id/39",
+          "title": "ITP 官网存档｜关于公布创新与创业管理强化班录取名单的通知"
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2014/1202/c54306a1767531/page.htm",
+          "title": "竺可桢学院｜ITP 13级招生工作正式完成"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://edp.zju.edu.cn/news/53",
+          "title": "浙江大学管理学院《ITP 创业琅琊榜》"
+        },
+        {
+          "url": "https://www.qxzh.zj.cn/art/2024/9/2/art_1228965109_58930678.html",
+          "title": "盼打创始人李景元： 我的甜点贩卖机，可以打印巧克力"
+        },
+        {
+          "url": "https://pitchhub.36kr.com/project/1678476134740999",
+          "title": "时印科技 | 项目信息-36氪"
+        }
+      ]
+    },
+    {
+      "name": "易昊翔",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "校友",
+      "note": "2014年12月录取，录取组别为校友。依据强化班官网两张名单图转录。 管院创业榜另记 2010 级易昊翔，校友组与本科年级可能不同。",
+      "summary": "见竺院录取名单，未核实后续经历。",
+      "rank": 31,
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20150215214251id_/http://itper.org/index.php/Index/viewPost/id/39",
+          "title": "ITP 官网存档｜关于公布创新与创业管理强化班录取名单的通知"
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2014/1202/c54306a1767531/page.htm",
+          "title": "竺可桢学院｜ITP 13级招生工作正式完成"
+        },
+        {
+          "url": "https://edp.zju.edu.cn/news/53",
+          "title": "浙江大学管理学院《ITP 创业琅琊榜》"
+        }
+      ]
+    },
+    {
+      "name": "郭世超",
+      "kind": "录取公示",
+      "status": "人物资料",
+      "group": "本科生",
+      "note": "2014年12月录取，录取组别为本科生。依据强化班官网两张名单图转录。",
+      "summary": "2025 年 I Talk Party 材料收录了他的校友寄语，鼓励同学保持好奇心并亲自实践。",
+      "category": "校友活动",
+      "role": "校友分享",
+      "asof": "2025-12",
+      "rank": 60,
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20150215214251id_/http://itper.org/index.php/Index/viewPost/id/39",
+          "title": "ITP 官网存档｜关于公布创新与创业管理强化班录取名单的通知"
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2014/1202/c54306a1767531/page.htm",
+          "title": "竺可桢学院｜ITP 13级招生工作正式完成"
+        }
+      ],
+      "sources": [
+        {
+          "title": "I Talk Party 公开活动资料（2025 年，未附原件）",
+          "archival": true
+        }
+      ],
+      "caution": "本条依据活动材料整理，未附可独立查阅的履历原文。职务和经历仅限活动资料所指时间。"
+    },
+    {
+      "name": "郭洋",
+      "kind": "录取公示",
+      "status": "人物资料",
+      "group": "本科生",
+      "note": "2014年12月录取，录取组别为本科生。依据强化班官网两张名单图转录。",
+      "summary": "在浙大读书期间尝试解决校园闲置物品的流通问题。",
+      "category": "创业/校园项目",
+      "org": "云格子铺",
+      "role": "创始人（在校项目）",
+      "asof": "2016-05",
+      "education": "浙江大学本科，2013 级录取名册在列。",
+      "career": "联合团队经营校内闲置物品分享平台。2015 年在浙江大学紫金创业元空间基金设立活动上，以云格子铺创始人身份代表学生发言。",
+      "rank": 60,
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20150215214251id_/http://itper.org/index.php/Index/viewPost/id/39",
+          "title": "ITP 官网存档｜关于公布创新与创业管理强化班录取名单的通知"
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2014/1202/c54306a1767531/page.htm",
+          "title": "竺可桢学院｜ITP 13级招生工作正式完成"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.zju.edu.cn/2015/1230/c41533a63481/page.htm",
+          "title": "“浙江大学紫金创业元空间基金”设立"
+        },
+        {
+          "url": "https://zjnews.zjol.com.cn/zjnews/jhnews/201605/t20160509_1539712.shtml",
+          "title": "兰溪95后CEO上了央视《新闻联播》-浙江新闻-浙江在线"
+        },
+        {
+          "url": "https://zjnews.zjol.com.cn/zjnews/zjxw/201601/t20160113_582443.shtml",
+          "title": "高校如何锻造现象级创业潮-浙江新闻-浙江在线"
+        }
+      ]
+    },
+    {
+      "name": "苏凯麒",
+      "kind": "录取公示",
+      "status": "人物资料",
+      "group": "研究生",
+      "note": "2014年12月录取，录取组别为研究生。依据强化班官网两张名单图转录。",
+      "summary": "博士期间参与海洋科研项目，毕业时选择赴西北地区基层工作。",
+      "category": "科研/公共服务",
+      "org": "浙江大学",
+      "role": "生物医学工程博士（报道时）",
+      "asof": "2018-04",
+      "education": "浙大生物医学工程研究所博士生，2017 年获评浙大十佳大学生。",
+      "career": "曾承担海洋公益科研项目工作，获竺可桢奖学金。浙大在 2018 年专访中记载了他选择前往西北的经历。",
+      "life": "读博期间参与为四川凉山学生筹集助学金与结对捐助。",
+      "rank": 60,
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20150215214251id_/http://itper.org/index.php/Index/viewPost/id/39",
+          "title": "ITP 官网存档｜关于公布创新与创业管理强化班录取名单的通知"
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2014/1202/c54306a1767531/page.htm",
+          "title": "竺可桢学院｜ITP 13级招生工作正式完成"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.zju.edu.cn/2018/0419/c33095a1513298/pagem.htm",
+          "title": "十年浙大人,一份家国情"
+        },
+        {
+          "url": "https://www.sohu.com/a/223943090_329003",
+          "title": "从“低分飘过”到发表25篇SCI，浙大学长告诉你，想要变得优秀，何时努力都不晚！"
+        }
+      ]
+    },
+    {
+      "name": "王暾",
+      "kind": "录取公示",
+      "status": "人物资料",
+      "group": "校友",
+      "note": "2014年12月录取，录取组别为校友。依据强化班官网两张名单图转录。",
+      "summary": "2011 年毕业于浙大光电系，曾在美国劳伦斯伯克利国家实验室访问。2011 年底创办杭州赤霄科技，把机器视觉用于工业材料表面质量检测。2013 年率队获杭州大学生创业大赛特等奖，2023 年报道披露公司完成 A 轮融资。",
+      "category": "创业/校园项目",
+      "org": "杭州赤霄科技",
+      "role": "创始人",
+      "asof": "2023-02",
+      "rank": 64,
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20150215214251id_/http://itper.org/index.php/Index/viewPost/id/39",
+          "title": "ITP 官网存档｜关于公布创新与创业管理强化班录取名单的通知"
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2014/1202/c54306a1767531/page.htm",
+          "title": "竺可桢学院｜ITP 13级招生工作正式完成"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2023-02",
+          "kind": "创业",
+          "title": "赤霄科技创始人",
+          "text": "2011 年毕业于浙大光电系，曾在美国劳伦斯伯克利国家实验室访问。2011 年底创办杭州赤霄科技，把机器视觉用于工业材料表面质量检测。2013 年率队获杭州大学生创业大赛特等奖，2023 年报道披露公司完成 A 轮融资。",
+          "match": "强化班录取组别是校友。浙大官网和同期高校报道同时注明王暾、浙大本科、早于强化班录取的毕业时间及同一创业项目。",
+          "sources": [
+            {
+              "title": "浙江大学｜赤霄科技获创新中国全国赛综合专场第四名",
+              "url": "https://www.zju.edu.cn/2013/0917/c32861a1518968/pagem.htm"
+            },
+            {
+              "title": "浙江大学：创业教育面向所有学生-高教研究所",
+              "url": "https://heri.xiyou.edu.cn/info/1014/6398.htm"
+            },
+            {
+              "title": "第三届杭州大学生创业大赛决出最高奖 - 杭州新政 - 杭州网",
+              "url": "https://hznews.hangzhou.com.cn/xinzheng/yaolan/content/2013-05/30/content_4755318.htm"
+            },
+            {
+              "title": "「赤霄科技」完成数千万元A轮融资",
+              "url": "https://www.citmt.cn/news/202302/91695.html"
+            }
+          ]
+        },
+        {
+          "date": "2013-09",
+          "kind": "创赛",
+          "title": "赤霄科技与“创新中国”全国总决赛",
+          "text": "以赤霄科技总经理身份带领团队参与“创新中国”。浙大介绍团队在大学科技园孵化，把机器视觉用于制造业检测。",
+          "match": "光电背景、劳伦斯伯克利国家实验室经历、姓名与公司全称相互对应。",
+          "sources": [
+            {
+              "title": "浙江大学｜科技园入园企业赤霄科技参加创新中国",
+              "url": "https://www.zju.edu.cn/2013/0917/c32861a1518968/pagem.htm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "刘俊飙",
+      "kind": "录取公示",
+      "status": "人物资料",
+      "group": "校友",
+      "note": "2014年12月录取，录取组别为校友。依据强化班官网两张名单图转录。",
+      "summary": "在浙江大学信电系获电路与系统博士学位，研究嵌入式系统。2018 年创业报道记载，他与戴珅懿、王爽组建妞诺科技，将脑电信号分析应用于医疗器械。浙江省经信厅文件亦列刘俊飙任职杭州妞诺科技。",
+      "category": "创业",
+      "org": "杭州妞诺科技",
+      "role": "联合创业者",
+      "asof": "2018",
+      "rank": 64,
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20150215214251id_/http://itper.org/index.php/Index/viewPost/id/39",
+          "title": "ITP 官网存档｜关于公布创新与创业管理强化班录取名单的通知"
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2014/1202/c54306a1767531/page.htm",
+          "title": "竺可桢学院｜ITP 13级招生工作正式完成"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2018",
+          "kind": "创业",
+          "title": "杭州妞诺科技联合创业者",
+          "text": "在浙江大学信电系获电路与系统博士学位，研究嵌入式系统。2018 年创业报道记载，他与戴珅懿、王爽组建妞诺科技，将脑电信号分析应用于医疗器械。浙江省经信厅文件亦列刘俊飙任职杭州妞诺科技。",
+          "match": "ITP 名单列其为校友，创业报道点明刘俊飙的浙大博士身份及早年合作团队，浙江省经信厅文件再次确认公司和姓名。",
+          "sources": [
+            {
+              "title": "妞诺科技开创脑电行业新模式，神经类疾病患者的福音 - 《网络安全与数据治理》（原《信息技术与网络安全》",
+              "url": "https://www.pcachina.com/article/3000085869"
+            },
+            {
+              "title": "瞄准癫痫、阿尔兹海默症等神经类疾病，妞诺科技开创AI引导下的脑电行业新模式",
+              "url": "https://www.sohu.com/a/240457944_133140"
+            },
+            {
+              "title": "浙江省经信厅｜杭州妞诺科技人员记录",
+              "url": "https://jxt.zj.gov.cn/module/download/downfile.jsp?classid=0&filename=2e22bfe8b02e45bba17b997038e2decd.pdf#page=9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "陈树葳",
+      "kind": "录取公示",
+      "status": "项目报道",
+      "group": "本科生",
+      "note": "2014年12月录取，录取组别为本科生。依据强化班官网两张名单图转录。",
+      "summary": "从食品科学与工程转向管理，参与睡眠眼罩和利珀科技创赛项目，做过校庆文创推广，后在网易严选实习。",
+      "category": "校园项目",
+      "org": "利珀科技参赛团队、网易严选",
+      "role": "参赛队员、商务助理实习生",
+      "asof": "2018-05",
+      "rank": 68,
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20150215214251id_/http://itper.org/index.php/Index/viewPost/id/39",
+          "title": "ITP 官网存档｜关于公布创新与创业管理强化班录取名单的通知"
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2014/1202/c54306a1767531/page.htm",
+          "title": "竺可桢学院｜ITP 13级招生工作正式完成"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2018-05",
+          "kind": "项目",
+          "title": "“求是 WS 鸡”校庆文创推广与网易严选实习",
+          "text": "参与浙大校庆特别版纪念品推广，联络社团及校园宣传人，拍摄照片、撰写图文。校方专访记载 2,000 只纪念品售罄。2017 年转入浙大管理学院读研，访谈时在网易严选任商务助理实习生。",
+          "match": "浙大人物专访所述本科经历和 2017 级研究生身份衔接，国赛队伍名单另载同校同名成员。",
+          "sources": [
+            {
+              "title": "一个有管理梦的工科生",
+              "url": "https://www.zju.edu.cn/2018/0503/c33085a1513100/page.htm"
+            }
+          ]
+        },
+        {
+          "date": "2017",
+          "kind": "创赛",
+          "title": "脑电睡眠眼罩与利珀科技参赛团队",
+          "text": "在浙大读食品科学与工程本科时，参与利用脑电监测睡眠的眼罩项目，团队修改商业计划书和路演材料后获“创青春”国赛金奖。另在第三届“互联网+”大赛中列为杭州利珀科技项目队员。没有据此认定其在该公司的职务。",
+          "match": "浙大人物专访所述本科经历和 2017 级研究生身份衔接，国赛队伍名单另载同校同名成员。",
+          "sources": [
+            {
+              "title": "一个有管理梦的工科生",
+              "url": "https://www.zju.edu.cn/2018/0503/c33085a1513100/page.htm"
+            },
+            {
+              "title": "第三届中国“互联网+”大学生创新创业大赛获奖名单",
+              "url": "https://new.qhfx.edu.cn/info/xy/cxcy/201711/t20171116_1566888.shtml"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "陈锦生",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "note": "2014年12月录取，录取组别为本科生。依据强化班官网两张名单图转录。",
+      "summary": "见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20150215214251id_/http://itper.org/index.php/Index/viewPost/id/39",
+          "title": "ITP 官网存档｜关于公布创新与创业管理强化班录取名单的通知"
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2014/1202/c54306a1767531/page.htm",
+          "title": "竺可桢学院｜ITP 13级招生工作正式完成"
+        }
+      ]
+    },
+    {
+      "name": "祝一帆",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "note": "2014年12月录取，录取组别为本科生。依据强化班官网两张名单图转录。",
+      "summary": "见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20150215214251id_/http://itper.org/index.php/Index/viewPost/id/39",
+          "title": "ITP 官网存档｜关于公布创新与创业管理强化班录取名单的通知"
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2014/1202/c54306a1767531/page.htm",
+          "title": "竺可桢学院｜ITP 13级招生工作正式完成"
+        }
+      ]
+    },
+    {
+      "name": "彭畅",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "note": "2014年12月录取，录取组别为本科生。依据强化班官网两张名单图转录。",
+      "summary": "见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20150215214251id_/http://itper.org/index.php/Index/viewPost/id/39",
+          "title": "ITP 官网存档｜关于公布创新与创业管理强化班录取名单的通知"
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2014/1202/c54306a1767531/page.htm",
+          "title": "竺可桢学院｜ITP 13级招生工作正式完成"
+        }
+      ]
+    },
+    {
+      "name": "刘冉起",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "note": "2014年12月录取，录取组别为本科生。依据强化班官网两张名单图转录。",
+      "summary": "见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20150215214251id_/http://itper.org/index.php/Index/viewPost/id/39",
+          "title": "ITP 官网存档｜关于公布创新与创业管理强化班录取名单的通知"
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2014/1202/c54306a1767531/page.htm",
+          "title": "竺可桢学院｜ITP 13级招生工作正式完成"
+        }
+      ]
+    },
+    {
+      "name": "郑家齐",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "note": "2014年12月录取，录取组别为本科生。依据强化班官网两张名单图转录。",
+      "summary": "见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20150215214251id_/http://itper.org/index.php/Index/viewPost/id/39",
+          "title": "ITP 官网存档｜关于公布创新与创业管理强化班录取名单的通知"
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2014/1202/c54306a1767531/page.htm",
+          "title": "竺可桢学院｜ITP 13级招生工作正式完成"
+        }
+      ]
+    },
+    {
+      "name": "陈敏",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "note": "2014年12月录取，录取组别为本科生。依据强化班官网两张名单图转录。",
+      "summary": "见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20150215214251id_/http://itper.org/index.php/Index/viewPost/id/39",
+          "title": "ITP 官网存档｜关于公布创新与创业管理强化班录取名单的通知"
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2014/1202/c54306a1767531/page.htm",
+          "title": "竺可桢学院｜ITP 13级招生工作正式完成"
+        }
+      ]
+    },
+    {
+      "name": "施宇晨",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "note": "2014年12月录取，录取组别为本科生。依据强化班官网两张名单图转录。",
+      "summary": "见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20150215214251id_/http://itper.org/index.php/Index/viewPost/id/39",
+          "title": "ITP 官网存档｜关于公布创新与创业管理强化班录取名单的通知"
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2014/1202/c54306a1767531/page.htm",
+          "title": "竺可桢学院｜ITP 13级招生工作正式完成"
+        }
+      ]
+    },
+    {
+      "name": "童予皓",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "note": "2014年12月录取，录取组别为本科生。依据强化班官网两张名单图转录。",
+      "summary": "见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20150215214251id_/http://itper.org/index.php/Index/viewPost/id/39",
+          "title": "ITP 官网存档｜关于公布创新与创业管理强化班录取名单的通知"
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2014/1202/c54306a1767531/page.htm",
+          "title": "竺可桢学院｜ITP 13级招生工作正式完成"
+        }
+      ]
+    },
+    {
+      "name": "郭宣宏",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "note": "2014年12月录取，录取组别为本科生。依据强化班官网两张名单图转录。",
+      "summary": "见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20150215214251id_/http://itper.org/index.php/Index/viewPost/id/39",
+          "title": "ITP 官网存档｜关于公布创新与创业管理强化班录取名单的通知"
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2014/1202/c54306a1767531/page.htm",
+          "title": "竺可桢学院｜ITP 13级招生工作正式完成"
+        }
+      ]
+    },
+    {
+      "name": "周丽君",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "note": "2014年12月录取，录取组别为本科生。依据强化班官网两张名单图转录。",
+      "summary": "见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20150215214251id_/http://itper.org/index.php/Index/viewPost/id/39",
+          "title": "ITP 官网存档｜关于公布创新与创业管理强化班录取名单的通知"
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2014/1202/c54306a1767531/page.htm",
+          "title": "竺可桢学院｜ITP 13级招生工作正式完成"
+        }
+      ]
+    },
+    {
+      "name": "赵人娴",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "note": "2014年12月录取，录取组别为本科生。依据强化班官网两张名单图转录。",
+      "summary": "见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20150215214251id_/http://itper.org/index.php/Index/viewPost/id/39",
+          "title": "ITP 官网存档｜关于公布创新与创业管理强化班录取名单的通知"
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2014/1202/c54306a1767531/page.htm",
+          "title": "竺可桢学院｜ITP 13级招生工作正式完成"
+        }
+      ]
+    },
+    {
+      "name": "丁越",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "note": "2014年12月录取，录取组别为本科生。依据强化班官网两张名单图转录。",
+      "summary": "见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20150215214251id_/http://itper.org/index.php/Index/viewPost/id/39",
+          "title": "ITP 官网存档｜关于公布创新与创业管理强化班录取名单的通知"
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2014/1202/c54306a1767531/page.htm",
+          "title": "竺可桢学院｜ITP 13级招生工作正式完成"
+        }
+      ]
+    },
+    {
+      "name": "李启玄",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "note": "2014年12月录取，录取组别为本科生。依据强化班官网两张名单图转录。",
+      "summary": "见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20150215214251id_/http://itper.org/index.php/Index/viewPost/id/39",
+          "title": "ITP 官网存档｜关于公布创新与创业管理强化班录取名单的通知"
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2014/1202/c54306a1767531/page.htm",
+          "title": "竺可桢学院｜ITP 13级招生工作正式完成"
+        }
+      ]
+    },
+    {
+      "name": "王钲皓",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "note": "2014年12月录取，录取组别为本科生。依据强化班官网两张名单图转录。",
+      "summary": "见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20150215214251id_/http://itper.org/index.php/Index/viewPost/id/39",
+          "title": "ITP 官网存档｜关于公布创新与创业管理强化班录取名单的通知"
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2014/1202/c54306a1767531/page.htm",
+          "title": "竺可桢学院｜ITP 13级招生工作正式完成"
+        }
+      ]
+    },
+    {
+      "name": "严忻怡",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "note": "2014年12月录取，录取组别为本科生。依据强化班官网两张名单图转录。",
+      "summary": "见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20150215214251id_/http://itper.org/index.php/Index/viewPost/id/39",
+          "title": "ITP 官网存档｜关于公布创新与创业管理强化班录取名单的通知"
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2014/1202/c54306a1767531/page.htm",
+          "title": "竺可桢学院｜ITP 13级招生工作正式完成"
+        }
+      ]
+    },
+    {
+      "name": "张一舟",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "note": "2014年12月录取，录取组别为本科生。依据强化班官网两张名单图转录。",
+      "summary": "见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20150215214251id_/http://itper.org/index.php/Index/viewPost/id/39",
+          "title": "ITP 官网存档｜关于公布创新与创业管理强化班录取名单的通知"
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2014/1202/c54306a1767531/page.htm",
+          "title": "竺可桢学院｜ITP 13级招生工作正式完成"
+        }
+      ]
+    },
+    {
+      "name": "丁严华",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "note": "2014年12月录取，录取组别为本科生。依据强化班官网两张名单图转录。",
+      "summary": "见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20150215214251id_/http://itper.org/index.php/Index/viewPost/id/39",
+          "title": "ITP 官网存档｜关于公布创新与创业管理强化班录取名单的通知"
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2014/1202/c54306a1767531/page.htm",
+          "title": "竺可桢学院｜ITP 13级招生工作正式完成"
+        }
+      ]
+    },
+    {
+      "name": "郑亚波",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "note": "2014年12月录取，录取组别为本科生。依据强化班官网两张名单图转录。",
+      "summary": "见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20150215214251id_/http://itper.org/index.php/Index/viewPost/id/39",
+          "title": "ITP 官网存档｜关于公布创新与创业管理强化班录取名单的通知"
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2014/1202/c54306a1767531/page.htm",
+          "title": "竺可桢学院｜ITP 13级招生工作正式完成"
+        }
+      ]
+    },
+    {
+      "name": "吕宇洋",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "note": "2014年12月录取，录取组别为本科生。依据强化班官网两张名单图转录。",
+      "summary": "见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20150215214251id_/http://itper.org/index.php/Index/viewPost/id/39",
+          "title": "ITP 官网存档｜关于公布创新与创业管理强化班录取名单的通知"
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2014/1202/c54306a1767531/page.htm",
+          "title": "竺可桢学院｜ITP 13级招生工作正式完成"
+        }
+      ]
+    },
+    {
+      "name": "陈铖",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "note": "2014年12月录取，录取组别为本科生。依据强化班官网两张名单图转录。",
+      "summary": "见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20150215214251id_/http://itper.org/index.php/Index/viewPost/id/39",
+          "title": "ITP 官网存档｜关于公布创新与创业管理强化班录取名单的通知"
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2014/1202/c54306a1767531/page.htm",
+          "title": "竺可桢学院｜ITP 13级招生工作正式完成"
+        }
+      ]
+    },
+    {
+      "name": "邱钦怡",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "note": "2014年12月录取，录取组别为本科生。依据强化班官网两张名单图转录。",
+      "summary": "见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20150215214251id_/http://itper.org/index.php/Index/viewPost/id/39",
+          "title": "ITP 官网存档｜关于公布创新与创业管理强化班录取名单的通知"
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2014/1202/c54306a1767531/page.htm",
+          "title": "竺可桢学院｜ITP 13级招生工作正式完成"
+        }
+      ]
+    },
+    {
+      "name": "顾凌竹",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "note": "2014年12月录取，录取组别为本科生。依据强化班官网两张名单图转录。",
+      "summary": "见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20150215214251id_/http://itper.org/index.php/Index/viewPost/id/39",
+          "title": "ITP 官网存档｜关于公布创新与创业管理强化班录取名单的通知"
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2014/1202/c54306a1767531/page.htm",
+          "title": "竺可桢学院｜ITP 13级招生工作正式完成"
+        }
+      ]
+    },
+    {
+      "name": "唐若兰",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "note": "2014年12月录取，录取组别为本科生。依据强化班官网两张名单图转录。",
+      "summary": "见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20150215214251id_/http://itper.org/index.php/Index/viewPost/id/39",
+          "title": "ITP 官网存档｜关于公布创新与创业管理强化班录取名单的通知"
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2014/1202/c54306a1767531/page.htm",
+          "title": "竺可桢学院｜ITP 13级招生工作正式完成"
+        }
+      ]
+    },
+    {
+      "name": "梁李江",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "note": "2014年12月录取，录取组别为本科生。依据强化班官网两张名单图转录。",
+      "summary": "见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20150215214251id_/http://itper.org/index.php/Index/viewPost/id/39",
+          "title": "ITP 官网存档｜关于公布创新与创业管理强化班录取名单的通知"
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2014/1202/c54306a1767531/page.htm",
+          "title": "竺可桢学院｜ITP 13级招生工作正式完成"
+        }
+      ]
+    },
+    {
+      "name": "何苗",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "note": "2014年12月录取，录取组别为本科生。依据强化班官网两张名单图转录。",
+      "summary": "见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20150215214251id_/http://itper.org/index.php/Index/viewPost/id/39",
+          "title": "ITP 官网存档｜关于公布创新与创业管理强化班录取名单的通知"
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2014/1202/c54306a1767531/page.htm",
+          "title": "竺可桢学院｜ITP 13级招生工作正式完成"
+        }
+      ]
+    },
+    {
+      "name": "沈天琦",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "note": "2014年12月录取，录取组别为本科生。依据强化班官网两张名单图转录。",
+      "summary": "见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20150215214251id_/http://itper.org/index.php/Index/viewPost/id/39",
+          "title": "ITP 官网存档｜关于公布创新与创业管理强化班录取名单的通知"
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2014/1202/c54306a1767531/page.htm",
+          "title": "竺可桢学院｜ITP 13级招生工作正式完成"
+        }
+      ]
+    },
+    {
+      "name": "刘佳辰",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "note": "2014年12月录取，录取组别为本科生。依据强化班官网两张名单图转录。",
+      "summary": "见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20150215214251id_/http://itper.org/index.php/Index/viewPost/id/39",
+          "title": "ITP 官网存档｜关于公布创新与创业管理强化班录取名单的通知"
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2014/1202/c54306a1767531/page.htm",
+          "title": "竺可桢学院｜ITP 13级招生工作正式完成"
+        }
+      ]
+    },
+    {
+      "name": "孙晗",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "note": "2014年12月录取，录取组别为本科生。依据强化班官网两张名单图转录。",
+      "summary": "见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20150215214251id_/http://itper.org/index.php/Index/viewPost/id/39",
+          "title": "ITP 官网存档｜关于公布创新与创业管理强化班录取名单的通知"
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2014/1202/c54306a1767531/page.htm",
+          "title": "竺可桢学院｜ITP 13级招生工作正式完成"
+        }
+      ]
+    },
+    {
+      "name": "李馨雨",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "note": "2014年12月录取，录取组别为本科生。依据强化班官网两张名单图转录。",
+      "summary": "见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20150215214251id_/http://itper.org/index.php/Index/viewPost/id/39",
+          "title": "ITP 官网存档｜关于公布创新与创业管理强化班录取名单的通知"
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2014/1202/c54306a1767531/page.htm",
+          "title": "竺可桢学院｜ITP 13级招生工作正式完成"
+        }
+      ]
+    },
+    {
+      "name": "王少枫",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "note": "2014年12月录取，录取组别为本科生。依据强化班官网两张名单图转录。",
+      "summary": "见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20150215214251id_/http://itper.org/index.php/Index/viewPost/id/39",
+          "title": "ITP 官网存档｜关于公布创新与创业管理强化班录取名单的通知"
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2014/1202/c54306a1767531/page.htm",
+          "title": "竺可桢学院｜ITP 13级招生工作正式完成"
+        }
+      ]
+    },
+    {
+      "name": "田胜旺",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "note": "2014年12月录取，录取组别为本科生。依据强化班官网两张名单图转录。",
+      "summary": "见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20150215214251id_/http://itper.org/index.php/Index/viewPost/id/39",
+          "title": "ITP 官网存档｜关于公布创新与创业管理强化班录取名单的通知"
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2014/1202/c54306a1767531/page.htm",
+          "title": "竺可桢学院｜ITP 13级招生工作正式完成"
+        }
+      ]
+    },
+    {
+      "name": "苏楠淇",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "note": "2014年12月录取，录取组别为本科生。依据强化班官网两张名单图转录。",
+      "summary": "见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20150215214251id_/http://itper.org/index.php/Index/viewPost/id/39",
+          "title": "ITP 官网存档｜关于公布创新与创业管理强化班录取名单的通知"
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2014/1202/c54306a1767531/page.htm",
+          "title": "竺可桢学院｜ITP 13级招生工作正式完成"
+        }
+      ]
+    },
+    {
+      "name": "吴作中",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "note": "2014年12月录取，录取组别为本科生。依据强化班官网两张名单图转录。",
+      "summary": "见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20150215214251id_/http://itper.org/index.php/Index/viewPost/id/39",
+          "title": "ITP 官网存档｜关于公布创新与创业管理强化班录取名单的通知"
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2014/1202/c54306a1767531/page.htm",
+          "title": "竺可桢学院｜ITP 13级招生工作正式完成"
+        }
+      ]
+    },
+    {
+      "name": "孙根",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "note": "2014年12月录取，录取组别为本科生。依据强化班官网两张名单图转录。",
+      "summary": "见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20150215214251id_/http://itper.org/index.php/Index/viewPost/id/39",
+          "title": "ITP 官网存档｜关于公布创新与创业管理强化班录取名单的通知"
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2014/1202/c54306a1767531/page.htm",
+          "title": "竺可桢学院｜ITP 13级招生工作正式完成"
+        }
+      ]
+    },
+    {
+      "name": "余佩芸",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "本科生",
+      "note": "2014年12月录取，录取组别为本科生。依据强化班官网两张名单图转录。",
+      "summary": "见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20150215214251id_/http://itper.org/index.php/Index/viewPost/id/39",
+          "title": "ITP 官网存档｜关于公布创新与创业管理强化班录取名单的通知"
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2014/1202/c54306a1767531/page.htm",
+          "title": "竺可桢学院｜ITP 13级招生工作正式完成"
+        }
+      ]
+    },
+    {
+      "name": "孙云云",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "校友",
+      "note": "2014年12月录取，录取组别为校友。依据强化班官网两张名单图转录。",
+      "summary": "见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20150215214251id_/http://itper.org/index.php/Index/viewPost/id/39",
+          "title": "ITP 官网存档｜关于公布创新与创业管理强化班录取名单的通知"
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2014/1202/c54306a1767531/page.htm",
+          "title": "竺可桢学院｜ITP 13级招生工作正式完成"
+        }
+      ]
+    },
+    {
+      "name": "朱沈杰",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "校友",
+      "note": "2014年12月录取，录取组别为校友。依据强化班官网两张名单图转录。",
+      "summary": "见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20150215214251id_/http://itper.org/index.php/Index/viewPost/id/39",
+          "title": "ITP 官网存档｜关于公布创新与创业管理强化班录取名单的通知"
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2014/1202/c54306a1767531/page.htm",
+          "title": "竺可桢学院｜ITP 13级招生工作正式完成"
+        }
+      ]
+    },
+    {
+      "name": "陶仁",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "校友",
+      "note": "2014年12月录取，录取组别为校友。依据强化班官网两张名单图转录。",
+      "summary": "见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20150215214251id_/http://itper.org/index.php/Index/viewPost/id/39",
+          "title": "ITP 官网存档｜关于公布创新与创业管理强化班录取名单的通知"
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2014/1202/c54306a1767531/page.htm",
+          "title": "竺可桢学院｜ITP 13级招生工作正式完成"
+        }
+      ]
+    },
+    {
+      "name": "刘彦斌",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "校友",
+      "note": "2014年12月录取，录取组别为校友。依据强化班官网两张名单图转录。",
+      "summary": "见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20150215214251id_/http://itper.org/index.php/Index/viewPost/id/39",
+          "title": "ITP 官网存档｜关于公布创新与创业管理强化班录取名单的通知"
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2014/1202/c54306a1767531/page.htm",
+          "title": "竺可桢学院｜ITP 13级招生工作正式完成"
+        }
+      ]
+    },
+    {
+      "name": "裴艳林",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "校友",
+      "note": "2014年12月录取，录取组别为校友。依据强化班官网两张名单图转录。",
+      "summary": "见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20150215214251id_/http://itper.org/index.php/Index/viewPost/id/39",
+          "title": "ITP 官网存档｜关于公布创新与创业管理强化班录取名单的通知"
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2014/1202/c54306a1767531/page.htm",
+          "title": "竺可桢学院｜ITP 13级招生工作正式完成"
+        }
+      ]
+    },
+    {
+      "name": "言侃",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "校友",
+      "note": "2014年12月录取，录取组别为校友。依据强化班官网两张名单图转录。",
+      "summary": "见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20150215214251id_/http://itper.org/index.php/Index/viewPost/id/39",
+          "title": "ITP 官网存档｜关于公布创新与创业管理强化班录取名单的通知"
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2014/1202/c54306a1767531/page.htm",
+          "title": "竺可桢学院｜ITP 13级招生工作正式完成"
+        }
+      ]
+    },
+    {
+      "name": "石蕊",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "校友",
+      "note": "2014年12月录取，录取组别为校友。依据强化班官网两张名单图转录。",
+      "summary": "见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20150215214251id_/http://itper.org/index.php/Index/viewPost/id/39",
+          "title": "ITP 官网存档｜关于公布创新与创业管理强化班录取名单的通知"
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2014/1202/c54306a1767531/page.htm",
+          "title": "竺可桢学院｜ITP 13级招生工作正式完成"
+        }
+      ]
+    },
+    {
+      "name": "廖振魁",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "校友",
+      "note": "2014年12月录取，录取组别为校友。依据强化班官网两张名单图转录。",
+      "summary": "见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20150215214251id_/http://itper.org/index.php/Index/viewPost/id/39",
+          "title": "ITP 官网存档｜关于公布创新与创业管理强化班录取名单的通知"
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2014/1202/c54306a1767531/page.htm",
+          "title": "竺可桢学院｜ITP 13级招生工作正式完成"
+        }
+      ]
+    },
+    {
+      "name": "郎逸聪",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "研究生",
+      "note": "2014年12月录取，录取组别为研究生。依据强化班官网两张名单图转录。",
+      "summary": "见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20150215214251id_/http://itper.org/index.php/Index/viewPost/id/39",
+          "title": "ITP 官网存档｜关于公布创新与创业管理强化班录取名单的通知"
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2014/1202/c54306a1767531/page.htm",
+          "title": "竺可桢学院｜ITP 13级招生工作正式完成"
+        }
+      ]
+    },
+    {
+      "name": "陆鹏程",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "研究生",
+      "note": "2014年12月录取，录取组别为研究生。依据强化班官网两张名单图转录。",
+      "summary": "见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20150215214251id_/http://itper.org/index.php/Index/viewPost/id/39",
+          "title": "ITP 官网存档｜关于公布创新与创业管理强化班录取名单的通知"
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2014/1202/c54306a1767531/page.htm",
+          "title": "竺可桢学院｜ITP 13级招生工作正式完成"
+        }
+      ]
+    },
+    {
+      "name": "王禹嵋",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "研究生",
+      "note": "2014年12月录取，录取组别为研究生。依据强化班官网两张名单图转录。",
+      "summary": "见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20150215214251id_/http://itper.org/index.php/Index/viewPost/id/39",
+          "title": "ITP 官网存档｜关于公布创新与创业管理强化班录取名单的通知"
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2014/1202/c54306a1767531/page.htm",
+          "title": "竺可桢学院｜ITP 13级招生工作正式完成"
+        }
+      ]
+    },
+    {
+      "name": "周睿",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "研究生",
+      "note": "2014年12月录取，录取组别为研究生。依据强化班官网两张名单图转录。",
+      "summary": "见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20150215214251id_/http://itper.org/index.php/Index/viewPost/id/39",
+          "title": "ITP 官网存档｜关于公布创新与创业管理强化班录取名单的通知"
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2014/1202/c54306a1767531/page.htm",
+          "title": "竺可桢学院｜ITP 13级招生工作正式完成"
+        }
+      ]
+    },
+    {
+      "name": "叶雅露",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "研究生",
+      "note": "2014年12月录取，录取组别为研究生。依据强化班官网两张名单图转录。",
+      "summary": "见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20150215214251id_/http://itper.org/index.php/Index/viewPost/id/39",
+          "title": "ITP 官网存档｜关于公布创新与创业管理强化班录取名单的通知"
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2014/1202/c54306a1767531/page.htm",
+          "title": "竺可桢学院｜ITP 13级招生工作正式完成"
+        }
+      ]
+    },
+    {
+      "name": "侯方迪",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "研究生",
+      "note": "2014年12月录取，录取组别为研究生。依据强化班官网两张名单图转录。",
+      "summary": "见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20150215214251id_/http://itper.org/index.php/Index/viewPost/id/39",
+          "title": "ITP 官网存档｜关于公布创新与创业管理强化班录取名单的通知"
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2014/1202/c54306a1767531/page.htm",
+          "title": "竺可桢学院｜ITP 13级招生工作正式完成"
+        }
+      ]
+    },
+    {
+      "name": "潘风山",
+      "kind": "录取公示",
+      "status": "名单记录",
+      "group": "研究生",
+      "note": "2014年12月录取，录取组别为研究生。依据强化班官网两张名单图转录。",
+      "summary": "见竺院录取名单，未核实后续经历。",
+      "enroll": [
+        {
+          "url": "https://web.archive.org/web/20150215214251id_/http://itper.org/index.php/Index/viewPost/id/39",
+          "title": "ITP 官网存档｜关于公布创新与创业管理强化班录取名单的通知"
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2014/1202/c54306a1767531/page.htm",
+          "title": "竺可桢学院｜ITP 13级招生工作正式完成"
+        }
+      ]
+    }
+  ]
+}

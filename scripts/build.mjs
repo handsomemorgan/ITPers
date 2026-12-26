@@ -1,0 +1,10 @@
+import { mkdirSync, writeFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { root, compile } from './directory.mjs';
+import { renderPage } from './render.mjs';
+const data = compile();
+const output = join(root, 'dist');
+mkdirSync(output, { recursive: true });
+writeFileSync(join(output, 'index.html'), renderPage(data));
+writeFileSync(join(output, 'directory.json'), JSON.stringify(data) + '\n');
+console.log('构建完成。打开 dist/index.html 即可浏览，结构化数据见 dist/directory.json。');

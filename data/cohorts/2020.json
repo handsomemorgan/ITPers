@@ -1,0 +1,1510 @@
+{
+  "year": 2020,
+  "source": "http://office.ckc.zju.edu.cn/2021/1110/c54306a2440463/page.htm",
+  "title": "竺院 2020 级专家面试名单（只作姓名和院系复核）",
+  "expected": 60,
+  "note": "所提供四张录取名单合计 60 人，本科 50 人、研究生 5 人、校友 5 人。本科原图序号 45 重复，按实际姓名计。校方链接为专家面试公告，仅用于核对姓名与院系。",
+  "recruit": "http://office.ckc.zju.edu.cn/2021/1008/c54306a2427994/page.htm",
+  "recruitTitle": "关于竺可桢学院2020级创新与创业管理强化班招生的通知",
+  "status": "录取名册",
+  "people": [
+    {
+      "name": "沈骏一",
+      "kind": "录取名册",
+      "status": "人物资料",
+      "group": "本科生",
+      "major": "控制科学与工程学院",
+      "summary": "研究大语言模型系统、智能体工作流与推理优化，参与 Double、Helium 等研究项目。",
+      "category": "科研",
+      "org": "新加坡国立大学计算机学院",
+      "role": "计算机科学博士生",
+      "asof": "2026-07-08",
+      "education": "2020—2024 年就读浙江大学自动化专业，辅修竺可桢学院 ITP。2024 年起在新加坡国立大学攻读计算机科学博士学位。",
+      "career": "加入 Yao Lu 指导的 Scalable AI Lab。个人主页列明，2026 年 Helium 获 SIGMOD 接收，Double 获 ACL 口头报告资格。",
+      "life": "个人主页列出的兴趣包括动漫、游戏、旅行和摄影。2026 年 1 月带领 ITP 学员参观新加坡国立大学。",
+      "rank": 50,
+      "enroll": [
+        {
+          "title": "2020 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2021/1110/c54306a2440463/page.htm",
+          "title": "竺院 2020 级专家面试名单（只作姓名和院系复核）"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.sohu.com/a/980184408_121124334",
+          "title": "ITP 新加坡研学记录（转载）"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026",
+          "kind": "论文",
+          "title": "CodeReel: Accelerating Code-to-Video Agents with Exact Frame Reuse and Blocking-Aware Scheduling",
+          "text": "第一作者，预印本探讨如何复用已经生成的画面，缩短代码生成视频的等待时间。",
+          "match": "沈骏一中英文主页列有浙大至新加坡国立大学的教育经历及论文，ITP 身份另有校友资料。",
+          "sources": [
+            {
+              "title": "沈骏一｜本人研究与发表清单",
+              "url": "https://j1shen.github.io/"
+            }
+          ]
+        },
+        {
+          "date": "2026",
+          "kind": "论文",
+          "title": "DynBranch: Speculative Subgraph Reuse for Dynamic Agentic LLM Serving",
+          "text": "第一作者，预印本研究如何在不同的智能体任务之间复用计算。",
+          "match": "沈骏一中英文主页列有浙大至新加坡国立大学的教育经历及论文，ITP 身份另有校友资料。",
+          "sources": [
+            {
+              "title": "沈骏一｜本人研究与发表清单",
+              "url": "https://j1shen.github.io/"
+            }
+          ]
+        },
+        {
+          "date": "2026",
+          "kind": "论文",
+          "title": "Double: Breaking the Acceleration Limit via Double Retrieval Speculative Parallelism",
+          "text": "第三作者，研究大模型推理提速。本人主页标注为 ACL 2026 口头报告及最佳论文候选。",
+          "match": "沈骏一中英文主页列有浙大至新加坡国立大学的教育经历及论文，ITP 身份另有校友资料。",
+          "sources": [
+            {
+              "title": "沈骏一｜本人研究与发表清单",
+              "url": "https://j1shen.github.io/"
+            }
+          ]
+        },
+        {
+          "date": "2026",
+          "kind": "论文",
+          "title": "SpecBranch: Speculative Decoding via Hybrid Drafting and Rollback-Aware Branch Parallelism",
+          "text": "共同第一作者，在 ICLR 2026 展示了平行处理语言模型候选输出的研究。",
+          "match": "沈骏一中英文主页列有浙大至新加坡国立大学的教育经历及论文，ITP 身份另有校友资料。",
+          "sources": [
+            {
+              "title": "沈骏一｜本人研究与发表清单",
+              "url": "https://j1shen.github.io/"
+            }
+          ]
+        },
+        {
+          "date": "2026",
+          "kind": "论文",
+          "title": "Lumilake: An Agentic Analytics Engine for AI4Science",
+          "text": "第三作者，研究适用于科学数据分析的智能体工作流，获 CAIS 2026 研讨会接收。",
+          "match": "沈骏一中英文主页列有浙大至新加坡国立大学的教育经历及论文，ITP 身份另有校友资料。",
+          "sources": [
+            {
+              "title": "沈骏一｜本人研究与发表清单",
+              "url": "https://j1shen.github.io/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "燕天润",
+      "kind": "录取名册",
+      "status": "人物资料",
+      "group": "本科生",
+      "major": "能源工程学院",
+      "summary": "嘉宾介绍记录了在 TikTok 商业化 Creative AI 部门的产品经历。",
+      "category": "大厂/科技",
+      "org": "TikTok",
+      "role": "商业化 AI 产品经理（活动资料）",
+      "asof": "2025-12",
+      "education": "浙江大学能源与环境系统工程专业。活动资料称当时为斯坦福大学硕士在读。",
+      "caution": "本条依据活动材料整理，未附可独立查阅的履历原文。职务和经历仅限活动资料所指时间。",
+      "rank": 50,
+      "enroll": [
+        {
+          "title": "2020 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2021/1110/c54306a2440463/page.htm",
+          "title": "竺院 2020 级专家面试名单（只作姓名和院系复核）"
+        }
+      ],
+      "sources": [
+        {
+          "title": "I Talk Party 公开活动资料（2025 年，未附原件）",
+          "archival": true
+        }
+      ]
+    },
+    {
+      "name": "袁泽清",
+      "kind": "录取名册",
+      "status": "人物资料",
+      "group": "本科生",
+      "major": "竺可桢学院",
+      "summary": "从羽毛球比赛中的战术需求出发，探索运动数据可视化与三维场景分析，后来研究生成式人工智能。",
+      "category": "科研/体育/校园项目",
+      "org": "浙江大学",
+      "role": "十佳大学生、学生运动员（报道时）",
+      "asof": "2024-03",
+      "education": "浙大竺可桢学院学生，校方报道记载其计算机科学与技术学院学习经历。",
+      "career": "在巫英才等教师指导下开展体育可视化研究，后参与大模型与三维内容生成研究。",
+      "life": "国家一级运动员，曾获浙江省大学生羽毛球锦标赛男单冠军，获评浙江大学第十四届十佳大学生。",
+      "rank": 50,
+      "enroll": [
+        {
+          "title": "2020 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2021/1110/c54306a2440463/page.htm",
+          "title": "竺院 2020 级专家面试名单（只作姓名和院系复核）"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.thepaper.cn/newsDetail_forward_26649039",
+          "title": "双料得主，你很飒！"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2023",
+          "kind": "创赛",
+          "title": "球视科技",
+          "text": "作为队员参加“球视科技：智能球类生态创造者”项目，获2023年浙江省国际“互联网+”大学生创新创业大赛银奖。",
+          "match": "队内五人与2020级名单相符，指导教师巫英才及体育可视化方向与校方个人报道吻合。",
+          "sources": [
+            {
+              "title": "浙江省教育厅 · 第九届浙江省国际“互联网+”大学生创新创业大赛获奖名单，第14页",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/b3eb0892477045789f80db524e3b5a7d.pdf#page=14"
+            },
+            {
+              "url": "https://xinwen.bjd.com.cn/content/s65f296a6e4b0b0b6f9971fe6.html",
+              "title": "羽毛球叩开科研大门！他获浙大学生最高荣誉"
+            }
+          ]
+        },
+        {
+          "date": "2022",
+          "kind": "论文",
+          "title": "TIVEE: Visual Exploration and Explanation of Badminton Tactics in Immersive Visualizations",
+          "text": "论文合作者，将羽毛球战术数据带进三维沉浸式场景，帮助运动员分析比赛。发表于 IEEE TVCG。",
+          "match": "浙大英文网特写与论文作者 Zeqing Yuan 对应，同为浙大羽毛球运动员及战术可视化项目参与人。",
+          "sources": [
+            {
+              "title": "PubMed｜论文与作者",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/34596547/"
+            },
+            {
+              "title": "浙大英文网｜袁泽清访谈",
+              "url": "https://www.zju.edu.cn/english/_t874/2024/0318/c19573a2891858/page.htm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "李林骏",
+      "kind": "录取名册",
+      "status": "人物资料",
+      "group": "本科生",
+      "major": "材料科学与工程学院",
+      "summary": "带队开发睿思尔科学可视化平台，降低研究者制作科研插图的门槛。2022 年获浙江省“互联网+”大赛金奖。",
+      "category": "创业/校园项目",
+      "org": "杭州睿思开普企业管理有限责任公司",
+      "role": "睿思尔负责人、企业法人（项目库）",
+      "asof": "2022 年报道及项目页",
+      "education": "浙江大学材料科学与工程学院 2020 级本科生。",
+      "career": "高校创业项目库列杭州睿思开普企业管理有限责任公司为运营主体，记载公司于 2022 年 1 月注册，企业法人为李林骏。",
+      "caution": "企业情况来自项目库，未核实当前登记状态。",
+      "rank": 60,
+      "enroll": [
+        {
+          "title": "2020 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2021/1110/c54306a2440463/page.htm",
+          "title": "竺院 2020 级专家面试名单（只作姓名和院系复核）"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.heecshop.cn/school/startup-project/2299.html",
+          "title": "高校创业项目库｜睿思尔成员与企业信息"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2022",
+          "kind": "创赛",
+          "title": "睿思尔",
+          "text": "任睿思尔项目负责人，团队研究科学可视化平台，获第八届中国国际“互联网+”大学生创新创业大赛高教主赛道银奖。",
+          "match": "项目名、姓名、学校与浙大材料学院报道一致。",
+          "sources": [
+            {
+              "title": "第八届中国国际“互联网+”大学生创新创业大赛高教主赛道获奖名单，第44页",
+              "url": "https://jyt.shaanxi.gov.cn/gk/zc/gfxwj_20255/gfxwj_20254/202305/P020250122006955786220.pdf#page=44"
+            },
+            {
+              "url": "https://mse.zju.edu.cn/2022/0803/c50924a2607412/pagem.htm",
+              "title": "浙江大学材料学院｜睿思尔团队获得省赛金奖"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "潘嘉蔚",
+      "kind": "录取名册",
+      "status": "人物资料",
+      "group": "本科生",
+      "major": "心理学与行为科学系",
+      "summary": "参加睿思尔团队，项目在 2022 年第八届浙江省“互联网+”大学生创新创业大赛中获金奖。",
+      "category": "校园项目",
+      "org": "睿思尔",
+      "role": "科学可视化项目成员",
+      "asof": "2022-08",
+      "education": "高校项目库列为浙大心理与行为科学系心理学专业，2020 年入学。",
+      "rank": 60,
+      "enroll": [
+        {
+          "title": "2020 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2021/1110/c54306a2440463/page.htm",
+          "title": "竺院 2020 级专家面试名单（只作姓名和院系复核）"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.heecshop.cn/school/startup-project/2299.html",
+          "title": "高校创业项目库｜睿思尔成员与企业信息"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2022",
+          "kind": "创赛",
+          "title": "睿思尔",
+          "text": "任睿思尔项目队员，团队研究科学可视化平台，获第八届中国国际“互联网+”大学生创新创业大赛高教主赛道银奖。",
+          "match": "项目名、姓名、学校与浙大材料学院报道一致。",
+          "sources": [
+            {
+              "title": "第八届中国国际“互联网+”大学生创新创业大赛高教主赛道获奖名单，第44页",
+              "url": "https://jyt.shaanxi.gov.cn/gk/zc/gfxwj_20255/gfxwj_20254/202305/P020250122006955786220.pdf#page=44"
+            },
+            {
+              "url": "https://mse.zju.edu.cn/2022/0803/c50924a2607412/pagem.htm",
+              "title": "浙江大学材料学院｜睿思尔团队获得省赛金奖"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "蒲观涛",
+      "kind": "录取名册",
+      "status": "人物资料",
+      "group": "本科生",
+      "major": "地球科学学院",
+      "summary": "参与面向海洋遥感的人工智能项目，团队将地学研究与大模型应用结合。",
+      "category": "科研/校园项目",
+      "org": "浙江大学地球科学学院",
+      "role": "“揭榜挂帅”项目团队成员",
+      "asof": "赛事报道",
+      "education": "录取图所列院系为地球科学学院，比赛报道也明确了该团队的学科方向。",
+      "caution": "姓名及研究方向吻合，未据团队成果推断个人承担的具体任务。",
+      "rank": 60,
+      "enroll": [
+        {
+          "title": "2020 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2021/1110/c54306a2440463/page.htm",
+          "title": "竺院 2020 级专家面试名单（只作姓名和院系复核）"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2024-11",
+          "kind": "科研",
+          "title": "海洋生态环境要素智能预报大模型——波塞冬",
+          "text": "作为团队成员参加“挑战杯”揭榜挂帅专项赛，团队尝试用海洋遥感数据预报生态环境变化。",
+          "match": "竞赛介绍列出蒲观涛，注明浙大地球科学学院及海洋遥感研究背景，与名册吻合。",
+          "sources": [
+            {
+              "title": "3擂4特！浙大学子在“揭榜挂帅”中斩获佳绩_团队_项目名称_技术",
+              "url": "https://www.sohu.com/a/830968718_121117455"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "赵安恬",
+      "kind": "录取名册",
+      "status": "人物资料",
+      "group": "本科生",
+      "major": "生物系统工程与食品科学学院",
+      "summary": "作为 Dawn and Darkness 队成员参加 2023 年 ASABE 国际大学生农业机器人设计竞赛。",
+      "category": "科研/校园项目",
+      "org": "浙江大学生工食品学院",
+      "role": "农业机器人竞赛队员",
+      "asof": "2023 年比赛",
+      "career": "团队设计了棉花采收机器人，获标准组亚军与最佳报告奖。",
+      "rank": 60,
+      "enroll": [
+        {
+          "title": "2020 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2021/1110/c54306a2440463/page.htm",
+          "title": "竺院 2020 级专家面试名单（只作姓名和院系复核）"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.thepaper.cn/newsDetail_forward_24300234",
+          "title": "浙大团队在 ASABE 国际农业机器人设计竞赛获奖"
+        }
+      ]
+    },
+    {
+      "name": "方成睿",
+      "kind": "录取名册",
+      "status": "人物资料",
+      "group": "本科生",
+      "major": "竺可桢学院",
+      "summary": "参与校园黑客松社区活动，分享如何快速把想法做成可供体验的产品。",
+      "category": "科技/校园",
+      "org": "浙江大学图灵班",
+      "role": "计算机科学与技术学院本科毕业生",
+      "asof": "2024 年毕业报道",
+      "education": "2020 级图灵班，2024 年计算机科学与技术学院本科毕业。",
+      "life": "在学校报道中谈到，通过编程表达想法、与其他人建立联系。",
+      "rank": 60,
+      "enroll": [
+        {
+          "title": "2020 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2021/1110/c54306a2440463/page.htm",
+          "title": "竺院 2020 级专家面试名单（只作姓名和院系复核）"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://m.thepaper.cn/newsDetail_forward_26151981",
+          "title": "开启浙大人的大胆瞬间!"
+        },
+        {
+          "url": "https://yishu.jingshengya.net/detail/39400",
+          "title": "浙江大学2024年就业质量报告 - 轻松艺考|艺考志愿宝"
+        }
+      ]
+    },
+    {
+      "name": "汪芷淇",
+      "kind": "录取名册",
+      "status": "人物资料",
+      "group": "本科生",
+      "major": "计算机科学与技术学院",
+      "summary": "作为 2024 届工业设计本科毕业生，在学院优秀毕业设计展报道中分享布展与设计表达的经历。",
+      "category": "设计/校园",
+      "org": "浙江大学计算机学院",
+      "role": "工业设计专业本科毕业生",
+      "asof": "2024 年毕业展",
+      "education": "浙江大学工业设计专业，2024 届。",
+      "rank": 60,
+      "enroll": [
+        {
+          "title": "2020 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2021/1110/c54306a2440463/page.htm",
+          "title": "竺院 2020 级专家面试名单（只作姓名和院系复核）"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.shejijingsai.com/2024/07/1158361.html",
+          "title": "浙江大学计算机科学与技术学院2024届工业设计系毕业设计展优秀作品展示 - 设计竞赛网"
+        }
+      ]
+    },
+    {
+      "name": "赵宇骐",
+      "kind": "录取名册",
+      "status": "人物资料",
+      "group": "本科生",
+      "major": "竺可桢学院",
+      "summary": "本科期间研究微纳光子，参加光电、机械和计算机方向的交叉研究项目。",
+      "category": "科研/工程",
+      "org": "浙江大学竺可桢学院",
+      "role": "竺可桢奖学金获得者",
+      "asof": "本科阶段报道",
+      "education": "浙江大学竺可桢学院混合班 2020 级，主修光电信息科学与工程。",
+      "career": "浙大本科生院记录其以独立第一作者发表两篇论文，国家级科研训练项目获优秀结题。",
+      "life": "获 2022 至 2023 学年竺可桢奖学金。",
+      "rank": 60,
+      "enroll": [
+        {
+          "title": "2020 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2021/1110/c54306a2440463/page.htm",
+          "title": "竺院 2020 级专家面试名单（只作姓名和院系复核）"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://ugrs.zju.edu.cn/81370/list6.psp",
+          "title": "浙大本科生院｜赵宇骐的光电研究"
+        },
+        {
+          "url": "https://www.sohu.com/a/729393516_121124334",
+          "title": "喜报 | 竺可桢学院赵宇骐、黄芷铭荣获竺可桢奖学金"
+        }
+      ]
+    },
+    {
+      "name": "朱依婷",
+      "kind": "录取名册",
+      "status": "人物资料",
+      "group": "校友",
+      "old": "绿城未来数智有限公司",
+      "summary": "2018年通过校招入职，从人力资源岗位转向运营，再负责咨询项目。2022年绿城访谈介绍她已担任社区营造负责人。",
+      "category": "企业管理",
+      "org": "绿城未来数智有限公司",
+      "role": "社区营造负责人",
+      "asof": "2022",
+      "rank": 64,
+      "enroll": [
+        {
+          "title": "2020 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2021/1110/c54306a2440463/page.htm",
+          "title": "竺院 2020 级专家面试名单（只作姓名和院系复核）"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2022",
+          "kind": "企业",
+          "title": "绿城未来数智有限公司",
+          "text": "2018年通过校招入职，从人力资源岗位转向运营，再负责咨询项目。2022年绿城访谈介绍她已担任社区营造负责人。",
+          "match": "校友录取单位、姓名与绿城未来数智访谈一致。",
+          "sources": [
+            {
+              "title": "未来领航者 | 刘静：坚守本心、拥抱变化，让未来多一些可能",
+              "url": "https://www.sohu.com/a/588614518_121405533"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "任帅",
+      "kind": "录取名册",
+      "status": "项目报道",
+      "group": "校友",
+      "old": "浙江大学团委实践部",
+      "summary": "2025年任校团委办公室主任，在学生团干部见面会上介绍部门工作。2026年以校团委副书记身份出席第二届中国青年绿色发展创新大赛浙大宣讲活动。",
+      "category": "校园活动",
+      "org": "浙江大学",
+      "role": "校团委副书记",
+      "asof": "2026",
+      "rank": 68,
+      "enroll": [
+        {
+          "title": "2020 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2021/1110/c54306a2440463/page.htm",
+          "title": "竺院 2020 级专家面试名单（只作姓名和院系复核）"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026",
+          "kind": "项目",
+          "title": "浙江大学团委与青年创新创业活动",
+          "text": "2025年任校团委办公室主任，在学生团干部见面会上介绍部门工作。2026年以校团委副书记身份出席第二届中国青年绿色发展创新大赛浙大宣讲活动。",
+          "match": "浙大校团委、姓名与同期校友组录取单位吻合，两场活动均列明任职。",
+          "sources": [
+            {
+              "title": "浙江大学团委实践锻炼学生见面交流会顺利举行",
+              "url": "https://www.sohu.com/a/947545451_121117455"
+            },
+            {
+              "title": "第二届中国青年绿色发展创新大赛｜浙江大学宣讲活动圆满举行",
+              "url": "https://www.sohu.com/a/1037993461_121119270"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "俞谦益",
+      "kind": "录取名册",
+      "status": "项目报道",
+      "group": "本科生",
+      "major": "农业与生物技术学院",
+      "summary": "作为队员参加茶叶、设施园艺和杭白菊脱毒等农业项目，另参与水稻全周期生态百宝箱项目。",
+      "category": "校园项目",
+      "org": "紫金普洱、无土先锋等",
+      "role": "参赛队员",
+      "asof": "2024-01",
+      "rank": 68,
+      "enroll": [
+        {
+          "title": "2020 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2021/1110/c54306a2440463/page.htm",
+          "title": "竺院 2020 级专家面试名单（只作姓名和院系复核）"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2024-01",
+          "kind": "创赛",
+          "title": "清禾益农",
+          "text": "作为浙江大学项目成员参加水稻全周期生态百宝箱项目，获第三届农科学子创新创业大赛全国总决赛二等奖。",
+          "match": "获奖名单列明学校和成员。暑期实践自述另证其为浙大农学院学生。",
+          "sources": [
+            {
+              "title": "第三届农科学子创新创业大赛全国总决赛各赛道获奖名单",
+              "url": "https://cab.cau.edu.cn/module/download/downfile.jsp?classid=0&filename=cc2023446c384d0f9c1a92a5d112dc0c.pdf#page=1"
+            },
+            {
+              "title": "浙江大学农学院”传承红色基因，勇担强农使命“赴临沂、无锡暑期社会实践团感悟 - 科教在线",
+              "url": "https://www.kjjyzx.com/chn/2023/0904/38551.html"
+            },
+            {
+              "title": "信阳农林学院 · 第三届农科学子创新创业大赛全国总决赛在四川举行",
+              "url": "https://www.xyafu.edu.cn/lxya/info/1058/5623.htm"
+            }
+          ]
+        },
+        {
+          "date": "2023",
+          "kind": "创赛",
+          "title": "紫金普洱",
+          "text": "作为队员参加“紫金普洱——一片叶子富了一方百姓”项目，获2023年浙江省国际“互联网+”大学生创新创业大赛金奖。",
+          "match": "农业与生物技术学院名册、农科专项赛及浙大三个农学项目名单相互印证。",
+          "sources": [
+            {
+              "title": "浙江省教育厅 · 第九届浙江省国际“互联网+”大学生创新创业大赛获奖名单，第5页",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/b3eb0892477045789f80db524e3b5a7d.pdf#page=5"
+            },
+            {
+              "title": "第三届全国农科学子创新创业大赛获奖名单",
+              "url": "https://cab.cau.edu.cn/module/download/downfile.jsp?classid=0&filename=cc2023446c384d0f9c1a92a5d112dc0c.pdf#page=1"
+            }
+          ]
+        },
+        {
+          "date": "2023",
+          "kind": "创赛",
+          "title": "无土先锋",
+          "text": "作为队员参加“无土先锋——“SAS+”综合设施园艺系统，播撒全域果蔬种植新奇迹”项目，获2023年浙江省国际“互联网+”大学生创新创业大赛银奖。",
+          "match": "农业与生物技术学院名册、农科专项赛及浙大三个农学项目名单相互印证。",
+          "sources": [
+            {
+              "title": "浙江省教育厅 · 第九届浙江省国际“互联网+”大学生创新创业大赛获奖名单，第16页",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/b3eb0892477045789f80db524e3b5a7d.pdf#page=16"
+            },
+            {
+              "title": "第三届全国农科学子创新创业大赛获奖名单",
+              "url": "https://cab.cau.edu.cn/module/download/downfile.jsp?classid=0&filename=cc2023446c384d0f9c1a92a5d112dc0c.pdf#page=1"
+            }
+          ]
+        },
+        {
+          "date": "2023",
+          "kind": "创赛",
+          "title": "本草益农",
+          "text": "作为队员参加“本草益农——以杭白菊脱毒新技术助力富村兴农”项目，获2023年浙江省国际“互联网+”大学生创新创业大赛银奖。",
+          "match": "农业与生物技术学院名册、农科专项赛及浙大三个农学项目名单相互印证。",
+          "sources": [
+            {
+              "title": "浙江省教育厅 · 第九届浙江省国际“互联网+”大学生创新创业大赛获奖名单，第16页",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/b3eb0892477045789f80db524e3b5a7d.pdf#page=16"
+            },
+            {
+              "title": "第三届全国农科学子创新创业大赛获奖名单",
+              "url": "https://cab.cau.edu.cn/module/download/downfile.jsp?classid=0&filename=cc2023446c384d0f9c1a92a5d112dc0c.pdf#page=1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "邓晴",
+      "kind": "录取名册",
+      "status": "历史去向",
+      "group": "校友",
+      "old": "杭州维翰教育科技集团有限公司",
+      "summary": "录取时单位为杭州维翰教育科技集团有限公司。之后的职业变动尚无可靠资料。",
+      "rank": 85,
+      "enroll": [
+        {
+          "title": "2020 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2021/1110/c54306a2440463/page.htm",
+          "title": "竺院 2020 级专家面试名单（只作姓名和院系复核）"
+        }
+      ]
+    },
+    {
+      "name": "卢贤刚",
+      "kind": "录取名册",
+      "status": "历史去向",
+      "group": "校友",
+      "old": "海卡曼德（北京）机器人科技有限公司",
+      "note": "录取图首字为“海”，面试名单作“梅卡曼德（北京）机器人科技有限公司”。单位写法待核。",
+      "summary": "录取时单位为海卡曼德（北京）机器人科技有限公司。之后的职业变动尚无可靠资料。",
+      "rank": 85,
+      "enroll": [
+        {
+          "title": "2020 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2021/1110/c54306a2440463/page.htm",
+          "title": "竺院 2020 级专家面试名单（只作姓名和院系复核）"
+        }
+      ]
+    },
+    {
+      "name": "胡子鸣",
+      "kind": "录取名册",
+      "status": "历史去向",
+      "group": "校友",
+      "old": "中国国际金融股份有限公司",
+      "summary": "录取时单位为中国国际金融股份有限公司。之后的职业变动尚无可靠资料。",
+      "rank": 85,
+      "enroll": [
+        {
+          "title": "2020 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2021/1110/c54306a2440463/page.htm",
+          "title": "竺院 2020 级专家面试名单（只作姓名和院系复核）"
+        }
+      ]
+    },
+    {
+      "name": "叶子",
+      "kind": "录取名册",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "传媒与国际文化学院",
+      "summary": "名册所列院系或专业为传媒与国际文化学院。已在所提供的录取名单中核对，后续经历待核。",
+      "enroll": [
+        {
+          "title": "2020 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2021/1110/c54306a2440463/page.htm",
+          "title": "竺院 2020 级专家面试名单（只作姓名和院系复核）"
+        }
+      ]
+    },
+    {
+      "name": "朱嘉珺",
+      "kind": "录取名册",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "法学院",
+      "summary": "名册所列院系或专业为法学院。已在所提供的录取名单中核对，后续经历待核。",
+      "enroll": [
+        {
+          "title": "2020 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2021/1110/c54306a2440463/page.htm",
+          "title": "竺院 2020 级专家面试名单（只作姓名和院系复核）"
+        }
+      ]
+    },
+    {
+      "name": "傅心童",
+      "kind": "录取名册",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "公共管理学院",
+      "summary": "名册所列院系或专业为公共管理学院。已在所提供的录取名单中核对，后续经历待核。",
+      "enroll": [
+        {
+          "title": "2020 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2021/1110/c54306a2440463/page.htm",
+          "title": "竺院 2020 级专家面试名单（只作姓名和院系复核）"
+        }
+      ]
+    },
+    {
+      "name": "刘博奕",
+      "kind": "录取名册",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "公共管理学院",
+      "summary": "名册所列院系或专业为公共管理学院。已在所提供的录取名单中核对，后续经历待核。",
+      "enroll": [
+        {
+          "title": "2020 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2021/1110/c54306a2440463/page.htm",
+          "title": "竺院 2020 级专家面试名单（只作姓名和院系复核）"
+        }
+      ]
+    },
+    {
+      "name": "曹张蔚",
+      "kind": "录取名册",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "机械工程学院",
+      "summary": "名册所列院系或专业为机械工程学院。已在所提供的录取名单中核对，后续经历待核。",
+      "enroll": [
+        {
+          "title": "2020 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2021/1110/c54306a2440463/page.htm",
+          "title": "竺院 2020 级专家面试名单（只作姓名和院系复核）"
+        }
+      ]
+    },
+    {
+      "name": "应周骏",
+      "kind": "录取名册",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "计算机科学与技术学院",
+      "summary": "名册所列院系或专业为计算机科学与技术学院。已在所提供的录取名单中核对，后续经历待核。",
+      "enroll": [
+        {
+          "title": "2020 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2021/1110/c54306a2440463/page.htm",
+          "title": "竺院 2020 级专家面试名单（只作姓名和院系复核）"
+        }
+      ]
+    },
+    {
+      "name": "陈雨舒",
+      "kind": "录取名册",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "经济学院",
+      "summary": "名册所列院系或专业为经济学院。已在所提供的录取名单中核对，后续经历待核。",
+      "enroll": [
+        {
+          "title": "2020 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2021/1110/c54306a2440463/page.htm",
+          "title": "竺院 2020 级专家面试名单（只作姓名和院系复核）"
+        }
+      ]
+    },
+    {
+      "name": "柳安琪",
+      "kind": "录取名册",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "经济学院",
+      "summary": "名册所列院系或专业为经济学院。已在所提供的录取名单中核对，后续经历待核。",
+      "enroll": [
+        {
+          "title": "2020 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2021/1110/c54306a2440463/page.htm",
+          "title": "竺院 2020 级专家面试名单（只作姓名和院系复核）"
+        }
+      ]
+    },
+    {
+      "name": "金乐颐",
+      "kind": "录取名册",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "农业与生物技术学院",
+      "summary": "名册所列院系或专业为农业与生物技术学院。已在所提供的录取名单中核对，后续经历待核。",
+      "enroll": [
+        {
+          "title": "2020 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2021/1110/c54306a2440463/page.htm",
+          "title": "竺院 2020 级专家面试名单（只作姓名和院系复核）"
+        }
+      ]
+    },
+    {
+      "name": "潘泽城",
+      "kind": "录取名册",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "生物医学工程与仪器科学学院",
+      "summary": "名册所列院系或专业为生物医学工程与仪器科学学院。已在所提供的录取名单中核对，后续经历待核。",
+      "enroll": [
+        {
+          "title": "2020 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2021/1110/c54306a2440463/page.htm",
+          "title": "竺院 2020 级专家面试名单（只作姓名和院系复核）"
+        }
+      ]
+    },
+    {
+      "name": "杨钧尹",
+      "kind": "录取名册",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "数学科学学院",
+      "summary": "名册所列院系或专业为数学科学学院。已在所提供的录取名单中核对，后续经历待核。",
+      "enroll": [
+        {
+          "title": "2020 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2021/1110/c54306a2440463/page.htm",
+          "title": "竺院 2020 级专家面试名单（只作姓名和院系复核）"
+        }
+      ]
+    },
+    {
+      "name": "许诺",
+      "kind": "录取名册",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "教育学院",
+      "summary": "名册所列院系或专业为教育学院。已在所提供的录取名单中核对，后续经历待核。",
+      "enroll": [
+        {
+          "title": "2020 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2021/1110/c54306a2440463/page.htm",
+          "title": "竺院 2020 级专家面试名单（只作姓名和院系复核）"
+        }
+      ]
+    },
+    {
+      "name": "徐磊",
+      "kind": "录取名册",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "传媒与国际文化学院",
+      "summary": "名册所列院系或专业为传媒与国际文化学院。已在所提供的录取名单中核对，后续经历待核。",
+      "enroll": [
+        {
+          "title": "2020 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2021/1110/c54306a2440463/page.htm",
+          "title": "竺院 2020 级专家面试名单（只作姓名和院系复核）"
+        }
+      ]
+    },
+    {
+      "name": "汪若瑜",
+      "kind": "录取名册",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "电气工程学院",
+      "summary": "名册所列院系或专业为电气工程学院。已在所提供的录取名单中核对，后续经历待核。",
+      "enroll": [
+        {
+          "title": "2020 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2021/1110/c54306a2440463/page.htm",
+          "title": "竺院 2020 级专家面试名单（只作姓名和院系复核）"
+        }
+      ]
+    },
+    {
+      "name": "钟珺",
+      "kind": "录取名册",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "公共管理学院",
+      "summary": "名册所列院系或专业为公共管理学院。已在所提供的录取名单中核对，后续经历待核。",
+      "enroll": [
+        {
+          "title": "2020 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2021/1110/c54306a2440463/page.htm",
+          "title": "竺院 2020 级专家面试名单（只作姓名和院系复核）"
+        }
+      ]
+    },
+    {
+      "name": "王子骏",
+      "kind": "录取名册",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "计算机科学与技术学院",
+      "summary": "名册所列院系或专业为计算机科学与技术学院。已在所提供的录取名单中核对，后续经历待核。",
+      "enroll": [
+        {
+          "title": "2020 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2021/1110/c54306a2440463/page.htm",
+          "title": "竺院 2020 级专家面试名单（只作姓名和院系复核）"
+        }
+      ]
+    },
+    {
+      "name": "陈志坚",
+      "kind": "录取名册",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "建筑工程学院",
+      "summary": "名册所列院系或专业为建筑工程学院。已在所提供的录取名单中核对，后续经历待核。",
+      "enroll": [
+        {
+          "title": "2020 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2021/1110/c54306a2440463/page.htm",
+          "title": "竺院 2020 级专家面试名单（只作姓名和院系复核）"
+        }
+      ]
+    },
+    {
+      "name": "何柔含",
+      "kind": "录取名册",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "经济学院",
+      "summary": "名册所列院系或专业为经济学院。已在所提供的录取名单中核对，后续经历待核。",
+      "enroll": [
+        {
+          "title": "2020 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2021/1110/c54306a2440463/page.htm",
+          "title": "竺院 2020 级专家面试名单（只作姓名和院系复核）"
+        }
+      ]
+    },
+    {
+      "name": "李源",
+      "kind": "录取名册",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "控制科学与工程学院",
+      "summary": "名册所列院系或专业为控制科学与工程学院。已在所提供的录取名单中核对，后续经历待核。",
+      "enroll": [
+        {
+          "title": "2020 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2021/1110/c54306a2440463/page.htm",
+          "title": "竺院 2020 级专家面试名单（只作姓名和院系复核）"
+        }
+      ]
+    },
+    {
+      "name": "王驰",
+      "kind": "录取名册",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "能源工程学院",
+      "summary": "名册所列院系或专业为能源工程学院。已在所提供的录取名单中核对，后续经历待核。",
+      "enroll": [
+        {
+          "title": "2020 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2021/1110/c54306a2440463/page.htm",
+          "title": "竺院 2020 级专家面试名单（只作姓名和院系复核）"
+        }
+      ]
+    },
+    {
+      "name": "朱佳禾",
+      "kind": "录取名册",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "农业与生物技术学院",
+      "summary": "名册所列院系或专业为农业与生物技术学院。已在所提供的录取名单中核对，后续经历待核。",
+      "enroll": [
+        {
+          "title": "2020 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2021/1110/c54306a2440463/page.htm",
+          "title": "竺院 2020 级专家面试名单（只作姓名和院系复核）"
+        }
+      ]
+    },
+    {
+      "name": "雷心意",
+      "kind": "录取名册",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "农业与生物技术学院",
+      "summary": "名册所列院系或专业为农业与生物技术学院。已在所提供的录取名单中核对，后续经历待核。",
+      "enroll": [
+        {
+          "title": "2020 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2021/1110/c54306a2440463/page.htm",
+          "title": "竺院 2020 级专家面试名单（只作姓名和院系复核）"
+        }
+      ]
+    },
+    {
+      "name": "木号晴",
+      "kind": "录取名册",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "人文学院",
+      "summary": "名册所列院系或专业为人文学院。已在所提供的录取名单中核对，后续经历待核。",
+      "enroll": [
+        {
+          "title": "2020 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2021/1110/c54306a2440463/page.htm",
+          "title": "竺院 2020 级专家面试名单（只作姓名和院系复核）"
+        }
+      ]
+    },
+    {
+      "name": "彭鑫霖",
+      "kind": "录取名册",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "数学科学学院",
+      "summary": "名册所列院系或专业为数学科学学院。已在所提供的录取名单中核对，后续经历待核。",
+      "enroll": [
+        {
+          "title": "2020 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2021/1110/c54306a2440463/page.htm",
+          "title": "竺院 2020 级专家面试名单（只作姓名和院系复核）"
+        }
+      ]
+    },
+    {
+      "name": "黄亿",
+      "kind": "录取名册",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "数学科学学院",
+      "summary": "名册所列院系或专业为数学科学学院。已在所提供的录取名单中核对，后续经历待核。",
+      "enroll": [
+        {
+          "title": "2020 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2021/1110/c54306a2440463/page.htm",
+          "title": "竺院 2020 级专家面试名单（只作姓名和院系复核）"
+        }
+      ]
+    },
+    {
+      "name": "吴蔚",
+      "kind": "录取名册",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "心理学与行为科学系",
+      "summary": "名册所列院系或专业为心理学与行为科学系。已在所提供的录取名单中核对，后续经历待核。",
+      "enroll": [
+        {
+          "title": "2020 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2021/1110/c54306a2440463/page.htm",
+          "title": "竺院 2020 级专家面试名单（只作姓名和院系复核）"
+        }
+      ]
+    },
+    {
+      "name": "宗楷翔",
+      "kind": "录取名册",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "医学院",
+      "summary": "名册所列院系或专业为医学院。已在所提供的录取名单中核对，后续经历待核。",
+      "enroll": [
+        {
+          "title": "2020 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2021/1110/c54306a2440463/page.htm",
+          "title": "竺院 2020 级专家面试名单（只作姓名和院系复核）"
+        }
+      ]
+    },
+    {
+      "name": "蓝宁宁",
+      "kind": "录取名册",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "传媒与国际文化学院",
+      "summary": "名册所列院系或专业为传媒与国际文化学院。已在所提供的录取名单中核对，后续经历待核。",
+      "enroll": [
+        {
+          "title": "2020 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2021/1110/c54306a2440463/page.htm",
+          "title": "竺院 2020 级专家面试名单（只作姓名和院系复核）"
+        }
+      ]
+    },
+    {
+      "name": "罗佳丽",
+      "kind": "录取名册",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "公共管理学院",
+      "summary": "名册所列院系或专业为公共管理学院。已在所提供的录取名单中核对，后续经历待核。",
+      "enroll": [
+        {
+          "title": "2020 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2021/1110/c54306a2440463/page.htm",
+          "title": "竺院 2020 级专家面试名单（只作姓名和院系复核）"
+        }
+      ]
+    },
+    {
+      "name": "屠一诺",
+      "kind": "录取名册",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "化学工程与生物工程学院",
+      "summary": "名册所列院系或专业为化学工程与生物工程学院。已在所提供的录取名单中核对，后续经历待核。",
+      "enroll": [
+        {
+          "title": "2020 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2021/1110/c54306a2440463/page.htm",
+          "title": "竺院 2020 级专家面试名单（只作姓名和院系复核）"
+        }
+      ]
+    },
+    {
+      "name": "宋文松",
+      "kind": "录取名册",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "计算机科学与技术学院",
+      "summary": "名册所列院系或专业为计算机科学与技术学院。已在所提供的录取名单中核对，后续经历待核。",
+      "enroll": [
+        {
+          "title": "2020 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2021/1110/c54306a2440463/page.htm",
+          "title": "竺院 2020 级专家面试名单（只作姓名和院系复核）"
+        }
+      ]
+    },
+    {
+      "name": "郑淳远",
+      "kind": "录取名册",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "建筑工程学院",
+      "summary": "名册所列院系或专业为建筑工程学院。已在所提供的录取名单中核对，后续经历待核。",
+      "enroll": [
+        {
+          "title": "2020 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2021/1110/c54306a2440463/page.htm",
+          "title": "竺院 2020 级专家面试名单（只作姓名和院系复核）"
+        }
+      ]
+    },
+    {
+      "name": "李鹏辉",
+      "kind": "录取名册",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "医学院",
+      "summary": "名册所列院系或专业为医学院。已在所提供的录取名单中核对，后续经历待核。",
+      "enroll": [
+        {
+          "title": "2020 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2021/1110/c54306a2440463/page.htm",
+          "title": "竺院 2020 级专家面试名单（只作姓名和院系复核）"
+        }
+      ]
+    },
+    {
+      "name": "姚宗庆",
+      "kind": "录取名册",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "经济学院",
+      "summary": "名册所列院系或专业为经济学院。已在所提供的录取名单中核对，后续经历待核。",
+      "enroll": [
+        {
+          "title": "2020 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2021/1110/c54306a2440463/page.htm",
+          "title": "竺院 2020 级专家面试名单（只作姓名和院系复核）"
+        }
+      ]
+    },
+    {
+      "name": "宋莹",
+      "kind": "录取名册",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "经济学院",
+      "summary": "名册所列院系或专业为经济学院。已在所提供的录取名单中核对，后续经历待核。",
+      "enroll": [
+        {
+          "title": "2020 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2021/1110/c54306a2440463/page.htm",
+          "title": "竺院 2020 级专家面试名单（只作姓名和院系复核）"
+        }
+      ]
+    },
+    {
+      "name": "祝家俊",
+      "kind": "录取名册",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "控制科学与工程学院",
+      "summary": "名册所列院系或专业为控制科学与工程学院。已在所提供的录取名单中核对，后续经历待核。",
+      "enroll": [
+        {
+          "title": "2020 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2021/1110/c54306a2440463/page.htm",
+          "title": "竺院 2020 级专家面试名单（只作姓名和院系复核）"
+        }
+      ]
+    },
+    {
+      "name": "徐至",
+      "kind": "录取名册",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "生物系统工程与食品科学学院",
+      "note": "原图中与上一行序号同为 45，按第 46 行收录。",
+      "summary": "名册所列院系或专业为生物系统工程与食品科学学院。已在所提供的录取名单中核对，后续经历待核。",
+      "enroll": [
+        {
+          "title": "2020 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2021/1110/c54306a2440463/page.htm",
+          "title": "竺院 2020 级专家面试名单（只作姓名和院系复核）"
+        }
+      ]
+    },
+    {
+      "name": "褚天乐",
+      "kind": "录取名册",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "数学科学学院",
+      "summary": "名册所列院系或专业为数学科学学院。已在所提供的录取名单中核对，后续经历待核。",
+      "enroll": [
+        {
+          "title": "2020 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2021/1110/c54306a2440463/page.htm",
+          "title": "竺院 2020 级专家面试名单（只作姓名和院系复核）"
+        }
+      ]
+    },
+    {
+      "name": "俞子墨",
+      "kind": "录取名册",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "外国语言文化与国际交流学院",
+      "summary": "名册所列院系或专业为外国语言文化与国际交流学院。已在所提供的录取名单中核对，后续经历待核。",
+      "enroll": [
+        {
+          "title": "2020 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2021/1110/c54306a2440463/page.htm",
+          "title": "竺院 2020 级专家面试名单（只作姓名和院系复核）"
+        }
+      ]
+    },
+    {
+      "name": "吴航宇",
+      "kind": "录取名册",
+      "status": "名单记录",
+      "group": "研究生",
+      "major": "控制学院与工程－电子信息",
+      "note": "原图写作“控制学院与工程”，照录。",
+      "summary": "名册所列院系或专业为控制学院与工程－电子信息。已在所提供的录取名单中核对，后续经历待核。",
+      "enroll": [
+        {
+          "title": "2020 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2021/1110/c54306a2440463/page.htm",
+          "title": "竺院 2020 级专家面试名单（只作姓名和院系复核）"
+        }
+      ]
+    },
+    {
+      "name": "王馨瑶",
+      "kind": "录取名册",
+      "status": "名单记录",
+      "group": "研究生",
+      "major": "软件学院－工业设计工程",
+      "summary": "名册所列院系或专业为软件学院－工业设计工程。已在所提供的录取名单中核对，后续经历待核。",
+      "enroll": [
+        {
+          "title": "2020 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2021/1110/c54306a2440463/page.htm",
+          "title": "竺院 2020 级专家面试名单（只作姓名和院系复核）"
+        }
+      ]
+    },
+    {
+      "name": "周岩",
+      "kind": "录取名册",
+      "status": "名单记录",
+      "group": "研究生",
+      "major": "光华法学院－国际法",
+      "summary": "名册所列院系或专业为光华法学院－国际法。已在所提供的录取名单中核对，后续经历待核。",
+      "enroll": [
+        {
+          "title": "2020 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2021/1110/c54306a2440463/page.htm",
+          "title": "竺院 2020 级专家面试名单（只作姓名和院系复核）"
+        }
+      ]
+    },
+    {
+      "name": "王子豪",
+      "kind": "录取名册",
+      "status": "名单记录",
+      "group": "研究生",
+      "major": "计院－现代工业设计",
+      "summary": "名册所列院系或专业为计院－现代工业设计。已在所提供的录取名单中核对，后续经历待核。",
+      "enroll": [
+        {
+          "title": "2020 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2021/1110/c54306a2440463/page.htm",
+          "title": "竺院 2020 级专家面试名单（只作姓名和院系复核）"
+        }
+      ]
+    },
+    {
+      "name": "于欢",
+      "kind": "录取名册",
+      "status": "名单记录",
+      "group": "研究生",
+      "major": "机械学院－设计工程与自动化",
+      "summary": "名册所列院系或专业为机械学院－设计工程与自动化。已在所提供的录取名单中核对，后续经历待核。",
+      "enroll": [
+        {
+          "title": "2020 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2021/1110/c54306a2440463/page.htm",
+          "title": "竺院 2020 级专家面试名单（只作姓名和院系复核）"
+        }
+      ]
+    }
+  ]
+}

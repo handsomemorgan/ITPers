@@ -1,0 +1,41 @@
+name: 早期名单线索与缺字
+description: 提供早期公开名册、录取公告或姓名缺字的核对依据。
+title: "【名册】"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请只提交公开网页链接和必要说明。不要粘贴整份名单、上传内部表格，或转录学号、电话等个人信息。
+        面试名单无法证明录取。2025 级仅按拟录取记录。
+  - type: input
+    id: cohort
+    attributes:
+      label: 涉及的 ITP 年级
+      description: 若只知道公告日期，请标明年级待核。
+    validations:
+      required: true
+  - type: dropdown
+    id: issue
+    attributes:
+      label: 线索类型
+      options:
+        - 早期名册或公告
+        - 姓名缺字或异文
+        - 年级或收录状态有误
+        - 遗漏或重复记录
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 公开原文与定位
+      description: 请提供公开可访问的链接、发布机构、日期和页码或行次。旧站可附公开存档链接。
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: 这份资料能确认什么
+      description: 请注明资料属于录取、拟录取或校友记录。补字时写出原显示和有出处的字形，无法辨认处保留“□”。
+    validations:
+      required: true

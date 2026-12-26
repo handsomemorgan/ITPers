@@ -1,0 +1,1630 @@
+{
+  "year": 2015,
+  "source": "https://web.archive.org/web/20170627222314id_/http://itper.org/index.php/Index/viewPost/id/60",
+  "title": "竺可桢学院创新与创业管理强化班2015级录取名单公布",
+  "expected": 60,
+  "note": "所提供整页录取名单共 60 人，本科 40 人、研究生 10 人、校友 10 人。原站公告可查。",
+  "status": "录取名册",
+  "people": [
+    {
+      "name": "黄杨思博",
+      "kind": "录取名册",
+      "status": "人物资料",
+      "group": "本科生",
+      "major": "计算机科学与技术学院",
+      "summary": "在纽约参与 Gemini 推理模型研发，是 Gemini 2.5 Pro 和 Flash 的核心贡献者。",
+      "category": "科研/大厂",
+      "org": "Google DeepMind",
+      "role": "研究科学家",
+      "asof": "2025 年成果及个人主页",
+      "education": "2015—2019 年在浙江大学学习计算机科学与创业管理，后在普林斯顿大学电子与计算机工程系攻读博士，师从李凯与 Sanjeev Arora。",
+      "career": "在哈佛医学院和麻省总医院做访问研究，后到 Meta、Google 研究机器学习隐私。2020 年与团队获贝尔实验室奖二等奖，2023 年获普林斯顿 Wallace Memorial Fellowship。个人主页称她参与了让 Gemini 在 2025 年国际数学奥林匹克竞赛中达到金牌标准的工作。",
+      "tag": "国际学术",
+      "rank": 4,
+      "enroll": [
+        {
+          "title": "2015 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "https://web.archive.org/web/20170627222314id_/http://itper.org/index.php/Index/viewPost/id/60",
+          "title": "竺可桢学院创新与创业管理强化班2015级录取名单公布"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://ugrs.zju.edu.cn/dwjlfwpt/2018/0307/c42842a1859641/page.htm",
+          "title": "浙大｜中英文姓名与 UCLA 项目录取记录"
+        },
+        {
+          "url": "https://hazelsuko07.github.io/yangsibo/assets/pdf/cv.pdf#page=1",
+          "title": "本人履历｜教育、研究和获奖"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2025",
+          "kind": "论文",
+          "title": "Gemini 2.5: Pushing the Frontier with Advanced Reasoning, Multimodality, Long Context, and Next Generation Agentic Capabilities",
+          "text": "Gemini 2.5 推理方向团队成员，个人主页收录了介绍模型推理、多模态和长文本能力的技术报告。",
+          "match": "本人研究主页与浙大中英文交流名单、个人简历的入学年份及创业管理背景对应。",
+          "sources": [
+            {
+              "title": "论文与作者",
+              "url": "https://arxiv.org/abs/2507.06261"
+            },
+            {
+              "url": "https://hazelsuko07.github.io/yangsibo/",
+              "title": "Yangsibo Huang｜研究主页"
+            }
+          ]
+        },
+        {
+          "date": "2025",
+          "kind": "论文",
+          "title": "MUSE: Machine Unlearning Six-Way Evaluation for Language Models",
+          "text": "共同第一作者，ICLR 论文从六个维度评价语言模型遗忘既有训练内容的效果。",
+          "match": "本人研究主页与浙大中英文交流名单、个人简历的入学年份及创业管理背景对应。",
+          "sources": [
+            {
+              "title": "论文与作者",
+              "url": "https://arxiv.org/abs/2407.06460"
+            },
+            {
+              "url": "https://hazelsuko07.github.io/yangsibo/",
+              "title": "Yangsibo Huang｜研究主页"
+            }
+          ]
+        },
+        {
+          "date": "2025",
+          "kind": "论文",
+          "title": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal Behaviors",
+          "text": "共同第一作者，ICLR 论文系统评价不同语言模型对安全边界的判断。",
+          "match": "本人研究主页与浙大中英文交流名单、个人简历的入学年份及创业管理背景对应。",
+          "sources": [
+            {
+              "title": "论文与作者",
+              "url": "https://arxiv.org/abs/2406.14598"
+            },
+            {
+              "url": "https://hazelsuko07.github.io/yangsibo/",
+              "title": "Yangsibo Huang｜研究主页"
+            }
+          ]
+        },
+        {
+          "date": "2024",
+          "kind": "论文",
+          "title": "On Memorization of Large Language Models in Logical Reasoning",
+          "text": "第二作者，预印本讨论逻辑推理测验怎样区分记住答案和理解问题。",
+          "match": "本人研究主页与浙大中英文交流名单、个人简历的入学年份及创业管理背景对应。",
+          "sources": [
+            {
+              "title": "论文与作者",
+              "url": "https://arxiv.org/abs/2410.23123"
+            },
+            {
+              "url": "https://hazelsuko07.github.io/yangsibo/",
+              "title": "Yangsibo Huang｜研究主页"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "佟世天",
+      "kind": "录取名册",
+      "status": "人物资料",
+      "group": "校友",
+      "old": "杭州喝彩网络科技有限公司",
+      "note": "本科为 2009 级，以校友身份进入 2015 级 ITP。",
+      "summary": "从电子婚礼邀请函发现可视化设计的需求，开发在线数字广告制作与投放平台。",
+      "category": "创业/数字广告/校园项目",
+      "org": "喝彩网／杭州生彩网络科技有限公司",
+      "role": "创始人",
+      "asof": "2020 年报道及项目库",
+      "education": "浙江大学电气工程学院 2009 级电子信息工程本科，2013 年毕业。以校友身份进入 2015 级 ITP。",
+      "career": "2013 年开始组建团队，2015 年完成 H5 在线编辑器等产品开发。36氪项目库将其列为杭州生彩网络科技有限公司法定代表人，记录项目在 2018 年获得 A+ 轮融资。",
+      "life": "曾参与浙大子鼠诗社编辑工作及校合唱团。回到 ITP 后，与机械工程学院学生刘光等共同梳理创业项目并参加比赛。",
+      "rank": 60,
+      "enroll": [
+        {
+          "title": "2015 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "https://web.archive.org/web/20170627222314id_/http://itper.org/index.php/Index/viewPost/id/60",
+          "title": "竺可桢学院创新与创业管理强化班2015级录取名单公布"
+        },
+        {
+          "url": "https://www.zju.edu.cn/2018/0426/c33090a1513184/pagem.htm",
+          "title": "浙江大学｜喝彩网：优秀学长带队尝试创新创业"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.thepaper.cn/newsDetail_forward_7017089",
+          "title": "浙大校友访谈｜学长学姐经验分享"
+        },
+        {
+          "url": "https://pitchhub.36kr.com/project/1678352026711048",
+          "title": "36氪｜喝彩网公司及融资信息"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2018-10-19",
+          "kind": "创赛",
+          "title": "喝彩网",
+          "text": "担任人工智能平面设计项目负责人，团队获第四届中国“互联网+”大学生创新创业大赛金奖。2018年浙大报道披露当时累计融资7250万元，项目已启动非华语地区业务。",
+          "match": "学校项目报道列出负责人和公司全称，均与校友组记录一致。",
+          "sources": [
+            {
+              "title": "主赛道全国第一！浙大团队在中国互联网+大赛上勇夺5金!",
+              "url": "https://www.zju.edu.cn/2018/1019/c32861a883968/pagem.htm"
+            },
+            {
+              "title": "喝彩网：优秀学长带队尝试创新创业",
+              "url": "https://www.zju.edu.cn/2018/0426/c33090a1513184/pagem.htm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "刘光",
+      "kind": "录取名册",
+      "status": "人物资料",
+      "group": "本科生",
+      "major": "机械工程学院",
+      "summary": "浙大报道中，他与强化班同学参与 AI 平面设计和广告营销项目喝彩网。",
+      "category": "校园项目",
+      "org": "喝彩网",
+      "role": "学生创业团队成员",
+      "asof": "2019-03",
+      "education": "浙大机械工程学院，2019 年 3 月报道时为大四学生。",
+      "career": "在强化班结识同伴后加入他们的项目。曾在访谈中回顾吴晓波的管理学课程对自己创业观的影响。",
+      "caution": "已在 2015 级录取原图中核对。",
+      "rank": 60,
+      "enroll": [
+        {
+          "title": "2015 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "https://web.archive.org/web/20170627222314id_/http://itper.org/index.php/Index/viewPost/id/60",
+          "title": "竺可桢学院创新与创业管理强化班2015级录取名单公布"
+        },
+        {
+          "url": "https://www.zju.edu.cn/2018/0426/c33090a1513184/pagem.htm",
+          "title": "浙江大学｜喝彩网：优秀学长带队尝试创新创业"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.zju.edu.cn/2019/0329/c32935a1510609/pagem.htm",
+          "title": "浙江大学《学而优则创》"
+        }
+      ]
+    },
+    {
+      "name": "庄心昊",
+      "kind": "录取名册",
+      "status": "人物资料",
+      "group": "本科生",
+      "major": "生命科学学院",
+      "summary": "本科期间参与生物 3D 打印项目“普罗米修斯”，团队参加全国大学生创新创业大赛并获金奖。",
+      "category": "创业竞赛/科研",
+      "org": "普罗米修斯项目",
+      "role": "学生项目负责人之一",
+      "asof": "2019 年前后",
+      "education": "浙江大学生命科学学院 2015 级生物科学专业，辅修 ITP。个人主页记载获推免至中科院上海生科院计算生物学所。",
+      "career": "2018 年浙江大学报道其为普罗米修斯三名负责人中唯一的本科生。他在个人主页列出第四届全国“互联网+”大学生创新创业大赛金奖团队队长经历。后续职位待核。",
+      "rank": 60,
+      "enroll": [
+        {
+          "title": "2015 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "https://web.archive.org/web/20170627222314id_/http://itper.org/index.php/Index/viewPost/id/60",
+          "title": "竺可桢学院创新与创业管理强化班2015级录取名单公布"
+        },
+        {
+          "url": "https://john-theo.github.io/about/",
+          "title": "庄心昊｜个人简介"
+        },
+        {
+          "url": "https://www.zju.edu.cn/2018/0426/c33090a1513200/pagem.htm",
+          "title": "浙江大学｜他说：想在3D打印领域贡献微薄之力"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://john-theo.github.io/about/",
+          "title": "庄心昊｜个人学习与获奖记录"
+        },
+        {
+          "url": "https://www.zju.edu.cn/2018/0426/c33090a1513200/pagem.htm",
+          "title": "浙江大学｜蒲公英创业大赛人物报道"
+        },
+        {
+          "url": "https://www.sohu.com/a/326458896_718399",
+          "title": "第四届大赛金奖项目报道"
+        }
+      ]
+    },
+    {
+      "name": "罗清璟",
+      "kind": "录取名册",
+      "status": "人物资料",
+      "group": "校友",
+      "old": "杭州树洞网络科技有限公司",
+      "summary": "从校园联网工具 OneFi 起步，后来创办树洞网络，推出校园社交应用 Campus。",
+      "category": "创业/企业管理",
+      "org": "杭州树洞网络科技有限公司",
+      "role": "创始人、时任 CEO",
+      "asof": "2015",
+      "education": "2014 年读浙江大学电气专业研究生三年级。",
+      "career": "2014 年带领 OneFi 团队入驻浙江青年创业学院，面向新生推广一键校园网。2015 年成立树洞网络，36氪记载 Campus 于同年 4 月获得经纬创投和迭代资本天使投资。",
+      "rank": 60,
+      "enroll": [
+        {
+          "title": "2015 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "https://web.archive.org/web/20170627222314id_/http://itper.org/index.php/Index/viewPost/id/60",
+          "title": "竺可桢学院创新与创业管理强化班2015级录取名单公布"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://mqjwb.tidenews.com.cn/epaper/article/2014-09-21/2829002",
+          "title": "钱江晚报｜OneFi 的一天"
+        },
+        {
+          "url": "https://zhaosheng.hdu.edu.cn/art.php?aid=787",
+          "title": "杭电｜创新创业论坛"
+        },
+        {
+          "url": "https://pitchhub.36kr.com/project/2316761514592515",
+          "title": "36氪｜Campus 团队及融资"
+        }
+      ]
+    },
+    {
+      "name": "邵建良",
+      "kind": "录取名册",
+      "status": "人物资料",
+      "group": "校友",
+      "old": "杭州融都科技股份有限公司",
+      "summary": "从中国银行的网络金融业务转向金融科技，后在嘉楠耘智负责区块链业务。",
+      "category": "企业管理",
+      "org": "融都科技 / 嘉楠耘智",
+      "role": "曾任融都科技副总裁兼董秘、嘉楠耘智区块链事业部总经理",
+      "asof": "2020-01-20",
+      "education": "2004—2008 年就读浙江大学管理学院。",
+      "career": "2008 年进入中国银行，从人力资源转任网络金融部经理。2015 年加入杭州融都科技，任副总裁兼董事会秘书，参与并购。2020 年杭州网报道其在嘉楠耘智担任区块链事业部总经理。",
+      "life": "2013 年发起金融创新汇，组织杭州金融从业者交流。",
+      "rank": 60,
+      "enroll": [
+        {
+          "title": "2015 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "https://web.archive.org/web/20170627222314id_/http://itper.org/index.php/Index/viewPost/id/60",
+          "title": "竺可桢学院创新与创业管理强化班2015级录取名单公布"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.zaih.com/falcon/mentors/2blvwskd2rv",
+          "title": "在行｜邵建良本人自述"
+        },
+        {
+          "url": "https://pdf.dfcfw.com/pdf/H2_AN201602290013651198_1.pdf#page=33",
+          "title": "融都科技｜年报董秘变动"
+        },
+        {
+          "url": "https://hznews.hangzhou.com.cn/jingji/content/2020-01/20/content_7664328_3.htm",
+          "title": "杭州网｜嘉楠耘智管理团队采访"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2018",
+          "kind": "企业",
+          "title": "比升资本区块链投资基金",
+          "text": "2018年行业报道将这位浙大校友列为比升资本区块链投资基金创始合伙人。",
+          "match": "浙大校友身份、姓名与已核实的区块链从业经历相符。",
+          "sources": [
+            {
+              "title": "算力智库│直击中国区块链界的强大存在——浙大系",
+              "url": "https://www.sohu.com/a/249330859_100180364"
+            },
+            {
+              "title": "邵建良：专注技术创新领域投资，打造创业营推动区块链行业发展 - 腾讯云开发者社区-腾讯云",
+              "url": "https://cloud.tencent.com.cn/developer/news/220468"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "方彦彬",
+      "kind": "录取名册",
+      "status": "人物资料",
+      "group": "校友",
+      "old": "浙江银杏谷投资有限公司",
+      "summary": "在杭州西湖区政府工作后进入投资机构，曾任科创板公司海天瑞声监事。",
+      "category": "投资/VC",
+      "org": "浙江银杏谷投资 / 云仰科技",
+      "role": "曾任银杏谷总裁助理、云仰科技总经理",
+      "asof": "2021-10",
+      "education": "浙江大学硕士。",
+      "career": "2006—2015 年在杭州市西湖区政府工作，2015—2019 年任浙江银杏谷投资总裁助理，2020 年转任云仰科技（杭州）总经理。2017 年 11 月至 2021 年 10 月任海天瑞声监事。",
+      "rank": 60,
+      "enroll": [
+        {
+          "title": "2015 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "https://web.archive.org/web/20170627222314id_/http://itper.org/index.php/Index/viewPost/id/60",
+          "title": "竺可桢学院创新与创业管理强化班2015级录取名单公布"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202102/000589_20210204_OH9I.pdf#page=62",
+          "title": "上交所｜海天瑞声招股说明书"
+        },
+        {
+          "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCI_CorpManagerInfo.php?Name=%EF%BF%BD%EF%BF%BD%EF%BF%BD%EF%BF%BD%EF%BF%BD&Pcode=30592074&stockid=688787",
+          "title": "新浪财经｜海天瑞声监事任期"
+        }
+      ]
+    },
+    {
+      "name": "豆佳",
+      "kind": "录取名册",
+      "status": "人物资料",
+      "group": "校友",
+      "old": "杭州七洋生科技有限公司",
+      "summary": "创办其乐旅行，后来更名为轻旅星球，以海外当地人的视角制作短视频旅行攻略。",
+      "category": "创业/企业管理",
+      "org": "杭州七洋生科技有限公司",
+      "role": "其乐旅行创始人",
+      "asof": "2017-02-10",
+      "education": "2014 年获伦敦大学学院硕士学位。",
+      "career": "回国后曾任职万科、在线教育平台葱课，后进入在线旅游行业。2015 年创业，2016 年转向旅行直播和短视频，项目获尚势资本和光合基金天使投资。",
+      "life": "她在采访中谈到，旅行的乐趣在于尝试融入当地生活，这也影响了她选择旅行内容的方式。",
+      "rank": 60,
+      "enroll": [
+        {
+          "title": "2015 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "https://web.archive.org/web/20170627222314id_/http://itper.org/index.php/Index/viewPost/id/60",
+          "title": "竺可桢学院创新与创业管理强化班2015级录取名单公布"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://pitchhub.36kr.com/project/2316725967424009",
+          "title": "36氪｜轻旅星球"
+        },
+        {
+          "url": "https://media.qimingpian.cn/weixin/73578deb07a0a5c4d412b3ce9920582b.html",
+          "title": "有声Voice｜豆佳访谈"
+        }
+      ]
+    },
+    {
+      "name": "张泽丰",
+      "kind": "录取名册",
+      "status": "人物资料",
+      "group": "校友",
+      "old": "杭州新旦信息技术有限公司",
+      "summary": "创办宠物电商 Dropet，为养宠家庭提供按月订购的定制包裹。",
+      "category": "创业/企业管理",
+      "org": "杭州新旦信息技术有限公司",
+      "role": "Dropet 创始人",
+      "asof": "2016-05-16",
+      "career": "36氪列其为新旦信息创始股东及法定代表人。项目按每只猫狗的档案搭配用品，2016 年 5 月披露完成 200 万元种子轮融资。",
+      "rank": 60,
+      "enroll": [
+        {
+          "title": "2015 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "https://web.archive.org/web/20170627222314id_/http://itper.org/index.php/Index/viewPost/id/60",
+          "title": "竺可桢学院创新与创业管理强化班2015级录取名单公布"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://pitchhub.36kr.com/project/2316705162578435",
+          "title": "36氪｜Dropet 团队、融资及工商记录"
+        }
+      ]
+    },
+    {
+      "name": "靳雪荣",
+      "kind": "录取名册",
+      "status": "人物资料",
+      "group": "研究生",
+      "major": "控制科学与工程学院",
+      "summary": "研究生阶段参与研发浮游植物水下检测装置，成果于 2019 年获发明专利授权。",
+      "category": "科研",
+      "org": "浙江大学",
+      "role": "发明专利共同发明人",
+      "asof": "2019-06-18",
+      "education": "浙江大学控制科学与工程学院研究生。",
+      "career": "与邓璐妍等人共同署名发明专利 CN106872424B，专利权人为浙江大学。装置通过不同波长的光测量浮游植物荧光，监测水体富营养化。2017 年 1 月申请，2019 年 6 月授权。",
+      "rank": 60,
+      "enroll": [
+        {
+          "title": "2015 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "https://web.archive.org/web/20170627222314id_/http://itper.org/index.php/Index/viewPost/id/60",
+          "title": "竺可桢学院创新与创业管理强化班2015级录取名单公布"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://patentimages.storage.googleapis.com/25/ed/2b/7653e9d47518c9/CN106872424B.pdf#page=1",
+          "title": "国家知识产权局｜授权专利首页"
+        },
+        {
+          "url": "https://patents.google.com/patent/CN106872424A/zh",
+          "title": "Google Patents｜专利说明"
+        }
+      ]
+    },
+    {
+      "name": "聂怀龙",
+      "kind": "录取名册",
+      "status": "人物资料",
+      "group": "研究生",
+      "major": "能源工程学院",
+      "summary": "从浙大低温与制冷研究转入投资机构的人力资源管理。",
+      "category": "企业管理",
+      "org": "博源资本",
+      "role": "人力资源总监（课题组记录）",
+      "asof": "2019 年毕业记录，课题组未注明职务更新日",
+      "education": "浙大能源工程学院硕士，2019 年毕业。",
+      "career": "研究课题为小型冰淇淋自动售货机的设计及实验。浙大 Cryoboat 课题组将毕业去向记为博源资本，列示职务为人力资源总监。",
+      "life": "担任过竺院学生会主席、排球队教练和浙大竞技啦啦队队长，曾赴云南景东支教。",
+      "rank": 60,
+      "enroll": [
+        {
+          "title": "2015 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "https://web.archive.org/web/20170627222314id_/http://itper.org/index.php/Index/viewPost/id/60",
+          "title": "竺可桢学院创新与创业管理强化班2015级录取名单公布"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://cryoboat.zju.edu.cn/index/image/team?cid=36&id=144",
+          "title": "浙江大学 Cryoboat｜毕业生去向"
+        },
+        {
+          "url": "https://www.sohu.com/a/234050987_281584",
+          "title": "浙大竺院人｜排球交流活动嘉宾介绍"
+        }
+      ]
+    },
+    {
+      "name": "陈子晗",
+      "kind": "录取名册",
+      "status": "人物资料",
+      "group": "研究生",
+      "major": "化学工程与生物工程学院",
+      "summary": "从浙大生物化工转向上市公司证券事务，2026 年 11 月仍以董事会秘书身份出席投资者活动。",
+      "category": "企业管理",
+      "org": "四方光电股份有限公司",
+      "role": "董事会秘书",
+      "asof": "2026-11-13",
+      "education": "浙江大学生物化工专业，研究生学历。",
+      "career": "曾任金宏气体投资者关系总监、中诚智信工程咨询集团董事会秘书。2023 年 11 月进入四方光电负责证券事务，2026 年 11 月出席公司投资者交流。",
+      "tag": "国内代表",
+      "rank": 60,
+      "enroll": [
+        {
+          "title": "2015 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "https://web.archive.org/web/20170627222314id_/http://itper.org/index.php/Index/viewPost/id/60",
+          "title": "竺可桢学院创新与创业管理强化班2015级录取名单公布"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.gassensor.com.cn/uploadfiles/2025/12/20251202111501998.pdf#page=11",
+          "title": "四方光电｜高级管理人员简历"
+        },
+        {
+          "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=82480936&gather=1&id=12780346",
+          "title": "四方光电｜2026年11月投资者关系活动记录表"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-04",
+          "kind": "企业高管",
+          "title": "四方光电年报中的证券事务履历",
+          "text": "2025 年报披露其此前负责金宏气体投资者关系，后任中诚智信工程咨询集团董事会秘书。2023 年 11 月加入四方光电，负责证券事务。",
+          "match": "公司年报和投资者活动记录中均出现姓名、企业，浙大生物化工专业与名册一致。",
+          "sources": [
+            {
+              "title": "巨潮资讯｜四方光电 2025 年年度报告",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-04-18/1225118862.PDF#page=57"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "柯成龙",
+      "kind": "录取名册",
+      "status": "人物资料",
+      "group": "本科生",
+      "major": "计算机科学与技术学院",
+      "summary": "以浙大计算机科学与技术学院本科生身份参与喝彩网项目，团队获全国大学生创新创业大赛金奖。",
+      "category": "创业/校园项目",
+      "org": "喝彩网（参赛项目）",
+      "role": "2018 年国赛项目成员",
+      "asof": "2018-10-19",
+      "education": "浙江大学计算机科学与技术学院，2015 级本科生。",
+      "career": "校方在第四届中国“互联网+”大学生创新创业大赛获奖项目中将其列为喝彩网团队成员。该项目由佟世天负责，开发面向移动端广告设计的在线编辑工具。公开名单未列其公司职务。",
+      "rank": 60,
+      "enroll": [
+        {
+          "title": "2015 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "https://web.archive.org/web/20170627222314id_/http://itper.org/index.php/Index/viewPost/id/60",
+          "title": "竺可桢学院创新与创业管理强化班2015级录取名单公布"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.zju.edu.cn/2018/1019/c32861a883968/pagem.htm",
+          "title": "浙江大学｜第四届中国“互联网+”大赛金奖团队及成员"
+        }
+      ]
+    },
+    {
+      "name": "吴楚仪",
+      "kind": "录取名册",
+      "status": "人物资料",
+      "group": "本科生",
+      "major": "地球科学学院",
+      "summary": "以浙大地球科学学院本科生身份参与喝彩网项目，团队获全国大学生创新创业大赛金奖。",
+      "category": "创业/校园项目",
+      "org": "喝彩网（参赛项目）",
+      "role": "2018 年国赛项目成员",
+      "asof": "2018-10-19",
+      "education": "浙江大学地球科学学院，2015 级本科生。",
+      "career": "校方在第四届中国“互联网+”大学生创新创业大赛获奖项目中将其列为喝彩网团队成员。该项目由佟世天负责，开发面向移动端广告设计的在线编辑工具。公开名单未列其公司职务。",
+      "rank": 60,
+      "enroll": [
+        {
+          "title": "2015 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "https://web.archive.org/web/20170627222314id_/http://itper.org/index.php/Index/viewPost/id/60",
+          "title": "竺可桢学院创新与创业管理强化班2015级录取名单公布"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.zju.edu.cn/2018/1019/c32861a883968/pagem.htm",
+          "title": "浙江大学｜第四届中国“互联网+”大赛金奖团队及成员"
+        }
+      ]
+    },
+    {
+      "name": "陈念",
+      "kind": "录取名册",
+      "status": "人物资料",
+      "group": "本科生",
+      "major": "外国语言文化与国际交流学院",
+      "summary": "以浙大外国语言文化与国际交流学院本科生身份参与喝彩网项目，团队获全国大学生创新创业大赛金奖。",
+      "category": "创业/校园项目",
+      "org": "喝彩网（参赛项目）",
+      "role": "2018 年国赛项目成员",
+      "asof": "2018-10-19",
+      "education": "浙江大学外国语言文化与国际交流学院，2015 级本科生。",
+      "career": "校方在第四届中国“互联网+”大学生创新创业大赛获奖项目中将其列为喝彩网团队成员。该项目由佟世天负责，开发面向移动端广告设计的在线编辑工具。公开名单未列其公司职务。",
+      "rank": 60,
+      "enroll": [
+        {
+          "title": "2015 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "https://web.archive.org/web/20170627222314id_/http://itper.org/index.php/Index/viewPost/id/60",
+          "title": "竺可桢学院创新与创业管理强化班2015级录取名单公布"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.zju.edu.cn/2018/1019/c32861a883968/pagem.htm",
+          "title": "浙江大学｜第四届中国“互联网+”大赛金奖团队及成员"
+        }
+      ]
+    },
+    {
+      "name": "陈大寅",
+      "kind": "录取名册",
+      "status": "人物资料",
+      "group": "研究生",
+      "major": "公共管理学院",
+      "summary": "2014年在浙大读研期间与两名同学创立“阳澄不等”，2016年推出“不等水产”，开发鱼、虾、蟹、贝等即食产品。2019年以联合创始人兼首席营销官身份入选福布斯中国30岁以下精英榜。",
+      "category": "创业",
+      "org": "杭州不等食品科技有限公司",
+      "role": "联合创始人、首席营销官",
+      "asof": "2019",
+      "rank": 64,
+      "enroll": [
+        {
+          "title": "2015 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "https://web.archive.org/web/20170627222314id_/http://itper.org/index.php/Index/viewPost/id/60",
+          "title": "竺可桢学院创新与创业管理强化班2015级录取名单公布"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2019",
+          "kind": "企业",
+          "title": "杭州不等食品科技有限公司",
+          "text": "2014年在浙大读研期间与两名同学创立“阳澄不等”，2016年推出“不等水产”，开发鱼、虾、蟹、贝等即食产品。2019年以联合创始人兼首席营销官身份入选福布斯中国30岁以下精英榜。",
+          "match": "福布斯的浙大硕士创业时间与研究生名册吻合，另一篇报道列出其社会学研究生背景。",
+          "sources": [
+            {
+              "title": "U30上榜者：陈大寅 | 食品 - 创业",
+              "url": "https://www.forbeschina.com/entrepreneur/45220"
+            },
+            {
+              "title": "2019福布斯 - 中国30位30岁以下精英榜 - 2019年榜单 - 人",
+              "url": "https://forbeschina.com/lists/1725"
+            },
+            {
+              "title": "一入江湖岁月催",
+              "url": "https://www.xinpuzp.com/qiuzhidingwei/10754.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "董白羽",
+      "kind": "录取名册",
+      "status": "人物资料",
+      "group": "本科生",
+      "major": "环境与资源学院",
+      "summary": "第一作者，研究如何通过遥感信息推断复杂城区的建筑高度。2025 年获浙大农业遥感与信息技术博士学位，2026 年 8 月起在浙江农林大学环境与资源学院任教。",
+      "category": "科研",
+      "org": "浙江农林大学环境与资源学院",
+      "role": "教师，农业遥感方向",
+      "asof": "2024—2026",
+      "rank": 64,
+      "enroll": [
+        {
+          "title": "2015 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "https://web.archive.org/web/20170627222314id_/http://itper.org/index.php/Index/viewPost/id/60",
+          "title": "竺可桢学院创新与创业管理强化班2015级录取名单公布"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2024—2026",
+          "kind": "论文",
+          "title": "Integrating physical model-based features and spatial contextual information to estimate building height in complex urban areas",
+          "text": "第一作者，研究如何通过遥感信息推断复杂城区的建筑高度。2025 年获浙大农业遥感与信息技术博士学位，2026 年 8 月起在浙江农林大学环境与资源学院任教。",
+          "match": "浙大农业资源环境团队和浙江农林大学教师简介的中文姓名、博士方向和成果完全对应，符合名册所列环资学院及时间。",
+          "sources": [
+            {
+              "title": "董白羽-浙江农林大学",
+              "url": "https://et.zafu.edu.cn/info/1206/24444.htm"
+            },
+            {
+              "title": "浙江大学农业资源环境学科王珂团队提出用于提取果园的新型融合骨干神经网络",
+              "url": "https://h.mffb.com.cn/a/518836.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "岑诺",
+      "kind": "录取名册",
+      "status": "人物资料",
+      "group": "本科生",
+      "major": "航空航天学院",
+      "summary": "2020年以浙大在读博士、鹰诺科技创始人身份分享创业经历。2022年无人机训练营资料列其为创始人兼CEO，负责青少年无人机与机器人科技教育。",
+      "category": "创业/校园项目",
+      "org": "鹰诺（杭州）教育科技有限公司",
+      "role": "创始人、CEO",
+      "asof": "2022",
+      "rank": 64,
+      "enroll": [
+        {
+          "title": "2015 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "https://web.archive.org/web/20170627222314id_/http://itper.org/index.php/Index/viewPost/id/60",
+          "title": "竺可桢学院创新与创业管理强化班2015级录取名单公布"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2022",
+          "kind": "企业",
+          "title": "鹰诺（杭州）教育科技有限公司",
+          "text": "2020年以浙大在读博士、鹰诺科技创始人身份分享创业经历。2022年无人机训练营资料列其为创始人兼CEO，负责青少年无人机与机器人科技教育。",
+          "match": "浙大赛事记录核对航空航天学院、姓名与无人机项目，创业分享及公司培训资料再次印证。",
+          "sources": [
+            {
+              "title": "浙大×青山｜“青山杯”创业方案大赛第二站开启",
+              "url": "https://www.sohu.com/a/421109110_465921"
+            },
+            {
+              "title": "鹰诺科技FPV无人机训练营",
+              "url": "https://www.sohu.com/a/553394261_120471647"
+            },
+            {
+              "title": "2017浙江大学捷昌驱动杯创新创业大赛顺利闭幕！",
+              "url": "https://www.sohu.com/a/148010409_281584"
+            }
+          ]
+        },
+        {
+          "date": "2021",
+          "kind": "创赛",
+          "title": "鹰诺科技创新教育",
+          "text": "以负责人身份带领浙江大学团队获第七届浙江省国际“互联网+”大学生创新创业大赛银奖。",
+          "match": "省教育厅列明负责人，另有浙大创业分享和公司介绍确认其为鹰诺科技创始人。",
+          "sources": [
+            {
+              "title": "浙江省教育厅 · 第七届浙江省国际“互联网+”大学生创新创业大赛获奖名单，第9页",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/ed6b039b780f4bb28a891ce5880e8fd2.pdf#page=9"
+            },
+            {
+              "title": "浙大×青山｜“青山杯”创业方案大赛第二站开启",
+              "url": "https://www.sohu.com/a/421109110_465921"
+            },
+            {
+              "title": "鹰诺科技FPV无人机训练营",
+              "url": "https://www.sohu.com/a/553394261_120471647"
+            }
+          ]
+        },
+        {
+          "date": "2017-06-09",
+          "kind": "创赛",
+          "title": "鹰巢科技",
+          "text": "任无人机智能收纳装置项目负责人，方案基于物联网信息平台。团队晋级首届浙江大学捷昌驱动杯创新创业大赛创业实践组决赛。",
+          "match": "比赛由ITP承办，决赛表所列姓名、学院与录取资料一致。",
+          "sources": [
+            {
+              "title": "2017浙江大学捷昌驱动杯创新创业大赛顺利闭幕！",
+              "url": "https://www.sohu.com/a/148010409_281584"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "王鹏",
+      "kind": "录取名册",
+      "status": "项目报道",
+      "group": "本科生",
+      "major": "动物科学学院",
+      "summary": "任项目负责人，入围ITP承办的首届浙江大学捷昌驱动杯创新创业大赛创业实践组决赛。",
+      "category": "校园创业",
+      "org": "猴小胖设计服务专家",
+      "role": "项目负责人",
+      "asof": "2017-06-09",
+      "rank": 68,
+      "enroll": [
+        {
+          "title": "2015 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "https://web.archive.org/web/20170627222314id_/http://itper.org/index.php/Index/viewPost/id/60",
+          "title": "竺可桢学院创新与创业管理强化班2015级录取名单公布"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2017-06-09",
+          "kind": "创赛",
+          "title": "猴小胖设计服务专家",
+          "text": "任项目负责人，入围ITP承办的首届浙江大学捷昌驱动杯创新创业大赛创业实践组决赛。",
+          "match": "比赛报道同时列出姓名和动物科学学院，与2015级录取名册一致。",
+          "sources": [
+            {
+              "title": "2017浙江大学捷昌驱动杯创新创业大赛顺利闭幕！",
+              "url": "https://www.sohu.com/a/148010409_281584"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "林绪超",
+      "kind": "录取名册",
+      "status": "历史去向",
+      "group": "校友",
+      "old": "杭州洋学湾教育咨询有限公司",
+      "summary": "录取时单位为杭州洋学湾教育咨询有限公司。之后的职业变动尚无可靠资料。",
+      "rank": 85,
+      "enroll": [
+        {
+          "title": "2015 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "https://web.archive.org/web/20170627222314id_/http://itper.org/index.php/Index/viewPost/id/60",
+          "title": "竺可桢学院创新与创业管理强化班2015级录取名单公布"
+        }
+      ]
+    },
+    {
+      "name": "方明通",
+      "kind": "录取名册",
+      "status": "历史去向",
+      "group": "校友",
+      "old": "浙江每日互动科技网络股份有限公司",
+      "summary": "录取时单位为浙江每日互动科技网络股份有限公司。之后的职业变动尚无可靠资料。",
+      "rank": 85,
+      "enroll": [
+        {
+          "title": "2015 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "https://web.archive.org/web/20170627222314id_/http://itper.org/index.php/Index/viewPost/id/60",
+          "title": "竺可桢学院创新与创业管理强化班2015级录取名单公布"
+        }
+      ]
+    },
+    {
+      "name": "朱贺",
+      "kind": "录取名册",
+      "status": "历史去向",
+      "group": "校友",
+      "old": "浙江大学化学工程与生物工程学院",
+      "summary": "录取时单位为浙江大学化学工程与生物工程学院。之后的职业变动尚无可靠资料。",
+      "rank": 85,
+      "enroll": [
+        {
+          "title": "2015 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "https://web.archive.org/web/20170627222314id_/http://itper.org/index.php/Index/viewPost/id/60",
+          "title": "竺可桢学院创新与创业管理强化班2015级录取名单公布"
+        }
+      ]
+    },
+    {
+      "name": "郝英男",
+      "kind": "录取名册",
+      "status": "历史去向",
+      "group": "校友",
+      "old": "滴滴出行",
+      "summary": "录取时单位为滴滴出行。之后的职业变动尚无可靠资料。",
+      "rank": 85,
+      "enroll": [
+        {
+          "title": "2015 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "https://web.archive.org/web/20170627222314id_/http://itper.org/index.php/Index/viewPost/id/60",
+          "title": "竺可桢学院创新与创业管理强化班2015级录取名单公布"
+        }
+      ]
+    },
+    {
+      "name": "洪少超",
+      "kind": "录取名册",
+      "status": "校友记录",
+      "group": "本科生",
+      "major": "建筑工程学院",
+      "note": "2015 级录取名单及学校报道均可确认其 ITP 经历。校方资料记载其转专业后进入广告学 1601 班。",
+      "summary": "2015 级录取名单及学校报道均可确认其 ITP 经历。校方资料记载其转专业后进入广告学 1601 班。",
+      "enroll": [
+        {
+          "title": "2015 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "https://web.archive.org/web/20170627222314id_/http://itper.org/index.php/Index/viewPost/id/60",
+          "title": "竺可桢学院创新与创业管理强化班2015级录取名单公布"
+        },
+        {
+          "url": "https://www.sohu.com/a/138942946_317170",
+          "title": "校园报道｜你为什么在专业确认后又起心动念？"
+        },
+        {
+          "url": "https://ugrs.zju.edu.cn/2017/0922/c10409a641198/page.htm",
+          "title": "浙江大学本科生院｜2017年9月转专业公示"
+        }
+      ]
+    },
+    {
+      "name": "张涛",
+      "kind": "录取名册",
+      "status": "名单记录",
+      "group": "研究生",
+      "major": "机械工程学院",
+      "summary": "名册所列院系或专业为机械工程学院。已在所提供的录取名单中核对，后续经历待核。",
+      "enroll": [
+        {
+          "title": "2015 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "https://web.archive.org/web/20170627222314id_/http://itper.org/index.php/Index/viewPost/id/60",
+          "title": "竺可桢学院创新与创业管理强化班2015级录取名单公布"
+        }
+      ]
+    },
+    {
+      "name": "徐易扬",
+      "kind": "录取名册",
+      "status": "名单记录",
+      "group": "研究生",
+      "major": "材料科学与工程",
+      "summary": "名册所列院系或专业为材料科学与工程。已在所提供的录取名单中核对，后续经历待核。",
+      "enroll": [
+        {
+          "title": "2015 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "https://web.archive.org/web/20170627222314id_/http://itper.org/index.php/Index/viewPost/id/60",
+          "title": "竺可桢学院创新与创业管理强化班2015级录取名单公布"
+        }
+      ]
+    },
+    {
+      "name": "唐珊",
+      "kind": "录取名册",
+      "status": "名单记录",
+      "group": "研究生",
+      "major": "能源工程学院",
+      "summary": "名册所列院系或专业为能源工程学院。已在所提供的录取名单中核对，后续经历待核。",
+      "enroll": [
+        {
+          "title": "2015 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "https://web.archive.org/web/20170627222314id_/http://itper.org/index.php/Index/viewPost/id/60",
+          "title": "竺可桢学院创新与创业管理强化班2015级录取名单公布"
+        }
+      ]
+    },
+    {
+      "name": "阎劲帆",
+      "kind": "录取名册",
+      "status": "名单记录",
+      "group": "研究生",
+      "major": "经济学院",
+      "summary": "名册所列院系或专业为经济学院。已在所提供的录取名单中核对，后续经历待核。",
+      "enroll": [
+        {
+          "title": "2015 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "https://web.archive.org/web/20170627222314id_/http://itper.org/index.php/Index/viewPost/id/60",
+          "title": "竺可桢学院创新与创业管理强化班2015级录取名单公布"
+        }
+      ]
+    },
+    {
+      "name": "林鸿煜",
+      "kind": "录取名册",
+      "status": "名单记录",
+      "group": "研究生",
+      "major": "生命科学学院",
+      "summary": "名册所列院系或专业为生命科学学院。已在所提供的录取名单中核对，后续经历待核。",
+      "enroll": [
+        {
+          "title": "2015 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "https://web.archive.org/web/20170627222314id_/http://itper.org/index.php/Index/viewPost/id/60",
+          "title": "竺可桢学院创新与创业管理强化班2015级录取名单公布"
+        }
+      ]
+    },
+    {
+      "name": "古丽加玛丽阿",
+      "kind": "录取名册",
+      "status": "名单记录",
+      "group": "研究生",
+      "major": "公共管理学院",
+      "summary": "名册所列院系或专业为公共管理学院。已在所提供的录取名单中核对，后续经历待核。",
+      "enroll": [
+        {
+          "title": "2015 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "https://web.archive.org/web/20170627222314id_/http://itper.org/index.php/Index/viewPost/id/60",
+          "title": "竺可桢学院创新与创业管理强化班2015级录取名单公布"
+        }
+      ]
+    },
+    {
+      "name": "林文丰",
+      "kind": "录取名册",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "生物系统工程与食品科学学院",
+      "summary": "名册所列院系或专业为生物系统工程与食品科学学院。已在所提供的录取名单中核对，后续经历待核。",
+      "enroll": [
+        {
+          "title": "2015 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "https://web.archive.org/web/20170627222314id_/http://itper.org/index.php/Index/viewPost/id/60",
+          "title": "竺可桢学院创新与创业管理强化班2015级录取名单公布"
+        }
+      ]
+    },
+    {
+      "name": "蒋智文",
+      "kind": "录取名册",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "环境与资源学院",
+      "summary": "名册所列院系或专业为环境与资源学院。已在所提供的录取名单中核对，后续经历待核。",
+      "enroll": [
+        {
+          "title": "2015 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "https://web.archive.org/web/20170627222314id_/http://itper.org/index.php/Index/viewPost/id/60",
+          "title": "竺可桢学院创新与创业管理强化班2015级录取名单公布"
+        }
+      ]
+    },
+    {
+      "name": "洪冰鑫",
+      "kind": "录取名册",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "动物科学学院",
+      "summary": "名册所列院系或专业为动物科学学院。已在所提供的录取名单中核对，后续经历待核。",
+      "enroll": [
+        {
+          "title": "2015 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "https://web.archive.org/web/20170627222314id_/http://itper.org/index.php/Index/viewPost/id/60",
+          "title": "竺可桢学院创新与创业管理强化班2015级录取名单公布"
+        }
+      ]
+    },
+    {
+      "name": "马丁",
+      "kind": "录取名册",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "计算机科学与技术学院",
+      "summary": "名册所列院系或专业为计算机科学与技术学院。已在所提供的录取名单中核对，后续经历待核。",
+      "enroll": [
+        {
+          "title": "2015 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "https://web.archive.org/web/20170627222314id_/http://itper.org/index.php/Index/viewPost/id/60",
+          "title": "竺可桢学院创新与创业管理强化班2015级录取名单公布"
+        }
+      ]
+    },
+    {
+      "name": "谢丹怡",
+      "kind": "录取名册",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "竺可桢学院",
+      "summary": "名册所列院系或专业为竺可桢学院。已在所提供的录取名单中核对，后续经历待核。",
+      "enroll": [
+        {
+          "title": "2015 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "https://web.archive.org/web/20170627222314id_/http://itper.org/index.php/Index/viewPost/id/60",
+          "title": "竺可桢学院创新与创业管理强化班2015级录取名单公布"
+        }
+      ]
+    },
+    {
+      "name": "安雨晨",
+      "kind": "录取名册",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "公共管理学院",
+      "summary": "名册所列院系或专业为公共管理学院。已在所提供的录取名单中核对，后续经历待核。",
+      "enroll": [
+        {
+          "title": "2015 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "https://web.archive.org/web/20170627222314id_/http://itper.org/index.php/Index/viewPost/id/60",
+          "title": "竺可桢学院创新与创业管理强化班2015级录取名单公布"
+        }
+      ]
+    },
+    {
+      "name": "姚罡",
+      "kind": "录取名册",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "信息与电子工程学院",
+      "summary": "名册所列院系或专业为信息与电子工程学院。已在所提供的录取名单中核对，后续经历待核。",
+      "enroll": [
+        {
+          "title": "2015 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "https://web.archive.org/web/20170627222314id_/http://itper.org/index.php/Index/viewPost/id/60",
+          "title": "竺可桢学院创新与创业管理强化班2015级录取名单公布"
+        }
+      ]
+    },
+    {
+      "name": "范兆泽",
+      "kind": "录取名册",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "材料科学与工程学院",
+      "summary": "名册所列院系或专业为材料科学与工程学院。已在所提供的录取名单中核对，后续经历待核。",
+      "enroll": [
+        {
+          "title": "2015 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "https://web.archive.org/web/20170627222314id_/http://itper.org/index.php/Index/viewPost/id/60",
+          "title": "竺可桢学院创新与创业管理强化班2015级录取名单公布"
+        }
+      ]
+    },
+    {
+      "name": "严晓雅",
+      "kind": "录取名册",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "人文学院",
+      "summary": "名册所列院系或专业为人文学院。已在所提供的录取名单中核对，后续经历待核。",
+      "enroll": [
+        {
+          "title": "2015 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "https://web.archive.org/web/20170627222314id_/http://itper.org/index.php/Index/viewPost/id/60",
+          "title": "竺可桢学院创新与创业管理强化班2015级录取名单公布"
+        }
+      ]
+    },
+    {
+      "name": "薛伟",
+      "kind": "录取名册",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "计算机科学与技术学院",
+      "summary": "名册所列院系或专业为计算机科学与技术学院。已在所提供的录取名单中核对，后续经历待核。",
+      "enroll": [
+        {
+          "title": "2015 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "https://web.archive.org/web/20170627222314id_/http://itper.org/index.php/Index/viewPost/id/60",
+          "title": "竺可桢学院创新与创业管理强化班2015级录取名单公布"
+        }
+      ]
+    },
+    {
+      "name": "程凡玲",
+      "kind": "录取名册",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "外国语言文化与国际交流学院",
+      "summary": "名册所列院系或专业为外国语言文化与国际交流学院。已在所提供的录取名单中核对，后续经历待核。",
+      "enroll": [
+        {
+          "title": "2015 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "https://web.archive.org/web/20170627222314id_/http://itper.org/index.php/Index/viewPost/id/60",
+          "title": "竺可桢学院创新与创业管理强化班2015级录取名单公布"
+        }
+      ]
+    },
+    {
+      "name": "王婷",
+      "kind": "录取名册",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "经济学院",
+      "summary": "名册所列院系或专业为经济学院。已在所提供的录取名单中核对，后续经历待核。",
+      "enroll": [
+        {
+          "title": "2015 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "https://web.archive.org/web/20170627222314id_/http://itper.org/index.php/Index/viewPost/id/60",
+          "title": "竺可桢学院创新与创业管理强化班2015级录取名单公布"
+        }
+      ]
+    },
+    {
+      "name": "潘婷",
+      "kind": "录取名册",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "传媒与国际文化学院",
+      "summary": "名册所列院系或专业为传媒与国际文化学院。已在所提供的录取名单中核对，后续经历待核。",
+      "enroll": [
+        {
+          "title": "2015 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "https://web.archive.org/web/20170627222314id_/http://itper.org/index.php/Index/viewPost/id/60",
+          "title": "竺可桢学院创新与创业管理强化班2015级录取名单公布"
+        }
+      ]
+    },
+    {
+      "name": "王之毓",
+      "kind": "录取名册",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "经济学院",
+      "summary": "名册所列院系或专业为经济学院。已在所提供的录取名单中核对，后续经历待核。",
+      "enroll": [
+        {
+          "title": "2015 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "https://web.archive.org/web/20170627222314id_/http://itper.org/index.php/Index/viewPost/id/60",
+          "title": "竺可桢学院创新与创业管理强化班2015级录取名单公布"
+        }
+      ]
+    },
+    {
+      "name": "沈磊",
+      "kind": "录取名册",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "数学科学学院",
+      "summary": "名册所列院系或专业为数学科学学院。已在所提供的录取名单中核对，后续经历待核。",
+      "enroll": [
+        {
+          "title": "2015 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "https://web.archive.org/web/20170627222314id_/http://itper.org/index.php/Index/viewPost/id/60",
+          "title": "竺可桢学院创新与创业管理强化班2015级录取名单公布"
+        }
+      ]
+    },
+    {
+      "name": "童欢",
+      "kind": "录取名册",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "生物医学工程与仪器科学学院",
+      "summary": "名册所列院系或专业为生物医学工程与仪器科学学院。已在所提供的录取名单中核对，后续经历待核。",
+      "enroll": [
+        {
+          "title": "2015 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "https://web.archive.org/web/20170627222314id_/http://itper.org/index.php/Index/viewPost/id/60",
+          "title": "竺可桢学院创新与创业管理强化班2015级录取名单公布"
+        }
+      ]
+    },
+    {
+      "name": "李哲",
+      "kind": "录取名册",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "计算机科学与技术学院",
+      "summary": "名册所列院系或专业为计算机科学与技术学院。已在所提供的录取名单中核对，后续经历待核。",
+      "enroll": [
+        {
+          "title": "2015 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "https://web.archive.org/web/20170627222314id_/http://itper.org/index.php/Index/viewPost/id/60",
+          "title": "竺可桢学院创新与创业管理强化班2015级录取名单公布"
+        }
+      ]
+    },
+    {
+      "name": "陈立华",
+      "kind": "录取名册",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "计算机科学与技术学院",
+      "summary": "名册所列院系或专业为计算机科学与技术学院。已在所提供的录取名单中核对，后续经历待核。",
+      "enroll": [
+        {
+          "title": "2015 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "https://web.archive.org/web/20170627222314id_/http://itper.org/index.php/Index/viewPost/id/60",
+          "title": "竺可桢学院创新与创业管理强化班2015级录取名单公布"
+        }
+      ]
+    },
+    {
+      "name": "查玥",
+      "kind": "录取名册",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "竺可桢学院",
+      "summary": "名册所列院系或专业为竺可桢学院。已在所提供的录取名单中核对，后续经历待核。",
+      "enroll": [
+        {
+          "title": "2015 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "https://web.archive.org/web/20170627222314id_/http://itper.org/index.php/Index/viewPost/id/60",
+          "title": "竺可桢学院创新与创业管理强化班2015级录取名单公布"
+        }
+      ]
+    },
+    {
+      "name": "蒋晨恺",
+      "kind": "录取名册",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "计算机科学与技术学院",
+      "summary": "名册所列院系或专业为计算机科学与技术学院。已在所提供的录取名单中核对，后续经历待核。",
+      "enroll": [
+        {
+          "title": "2015 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "https://web.archive.org/web/20170627222314id_/http://itper.org/index.php/Index/viewPost/id/60",
+          "title": "竺可桢学院创新与创业管理强化班2015级录取名单公布"
+        }
+      ]
+    },
+    {
+      "name": "费凡",
+      "kind": "录取名册",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "电气工程学院",
+      "summary": "名册所列院系或专业为电气工程学院。已在所提供的录取名单中核对，后续经历待核。",
+      "enroll": [
+        {
+          "title": "2015 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "https://web.archive.org/web/20170627222314id_/http://itper.org/index.php/Index/viewPost/id/60",
+          "title": "竺可桢学院创新与创业管理强化班2015级录取名单公布"
+        }
+      ]
+    },
+    {
+      "name": "刘纯一",
+      "kind": "录取名册",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "竺可桢学院",
+      "summary": "名册所列院系或专业为竺可桢学院。已在所提供的录取名单中核对，后续经历待核。",
+      "enroll": [
+        {
+          "title": "2015 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "https://web.archive.org/web/20170627222314id_/http://itper.org/index.php/Index/viewPost/id/60",
+          "title": "竺可桢学院创新与创业管理强化班2015级录取名单公布"
+        }
+      ]
+    },
+    {
+      "name": "陈泽希",
+      "kind": "录取名册",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "机械工程学院",
+      "summary": "名册所列院系或专业为机械工程学院。已在所提供的录取名单中核对，后续经历待核。",
+      "enroll": [
+        {
+          "title": "2015 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "https://web.archive.org/web/20170627222314id_/http://itper.org/index.php/Index/viewPost/id/60",
+          "title": "竺可桢学院创新与创业管理强化班2015级录取名单公布"
+        }
+      ]
+    },
+    {
+      "name": "朱仕娅",
+      "kind": "录取名册",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "教育学院",
+      "summary": "名册所列院系或专业为教育学院。已在所提供的录取名单中核对，后续经历待核。",
+      "enroll": [
+        {
+          "title": "2015 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "https://web.archive.org/web/20170627222314id_/http://itper.org/index.php/Index/viewPost/id/60",
+          "title": "竺可桢学院创新与创业管理强化班2015级录取名单公布"
+        }
+      ]
+    },
+    {
+      "name": "吴雪妍",
+      "kind": "录取名册",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "电气工程学院",
+      "summary": "名册所列院系或专业为电气工程学院。已在所提供的录取名单中核对，后续经历待核。",
+      "enroll": [
+        {
+          "title": "2015 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "https://web.archive.org/web/20170627222314id_/http://itper.org/index.php/Index/viewPost/id/60",
+          "title": "竺可桢学院创新与创业管理强化班2015级录取名单公布"
+        }
+      ]
+    },
+    {
+      "name": "张一帆",
+      "kind": "录取名册",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "材料科学与工程学院",
+      "summary": "名册所列院系或专业为材料科学与工程学院。已在所提供的录取名单中核对，后续经历待核。",
+      "enroll": [
+        {
+          "title": "2015 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "https://web.archive.org/web/20170627222314id_/http://itper.org/index.php/Index/viewPost/id/60",
+          "title": "竺可桢学院创新与创业管理强化班2015级录取名单公布"
+        }
+      ]
+    },
+    {
+      "name": "李政沛",
+      "kind": "录取名册",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "竺可桢学院",
+      "summary": "名册所列院系或专业为竺可桢学院。已在所提供的录取名单中核对，后续经历待核。",
+      "enroll": [
+        {
+          "title": "2015 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "https://web.archive.org/web/20170627222314id_/http://itper.org/index.php/Index/viewPost/id/60",
+          "title": "竺可桢学院创新与创业管理强化班2015级录取名单公布"
+        }
+      ]
+    },
+    {
+      "name": "林慧冰",
+      "kind": "录取名册",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "外国语言文化与国际交流学院",
+      "summary": "名册所列院系或专业为外国语言文化与国际交流学院。已在所提供的录取名单中核对，后续经历待核。",
+      "enroll": [
+        {
+          "title": "2015 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "https://web.archive.org/web/20170627222314id_/http://itper.org/index.php/Index/viewPost/id/60",
+          "title": "竺可桢学院创新与创业管理强化班2015级录取名单公布"
+        }
+      ]
+    },
+    {
+      "name": "吴兰亭",
+      "kind": "录取名册",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "外国语言文化与国际交流学院",
+      "summary": "名册所列院系或专业为外国语言文化与国际交流学院。已在所提供的录取名单中核对，后续经历待核。",
+      "enroll": [
+        {
+          "title": "2015 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "https://web.archive.org/web/20170627222314id_/http://itper.org/index.php/Index/viewPost/id/60",
+          "title": "竺可桢学院创新与创业管理强化班2015级录取名单公布"
+        }
+      ]
+    },
+    {
+      "name": "王凯军",
+      "kind": "录取名册",
+      "status": "名单记录",
+      "group": "本科生",
+      "major": "控制科学与工程学院",
+      "summary": "名册所列院系或专业为控制科学与工程学院。已在所提供的录取名单中核对，后续经历待核。",
+      "enroll": [
+        {
+          "title": "2015 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "https://web.archive.org/web/20170627222314id_/http://itper.org/index.php/Index/viewPost/id/60",
+          "title": "竺可桢学院创新与创业管理强化班2015级录取名单公布"
+        }
+      ]
+    }
+  ]
+}

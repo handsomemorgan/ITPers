@@ -1,0 +1,38 @@
+name: 站点问题与建议
+description: 反馈浏览、搜索、筛选、下载或页面显示问题，也可提出改进建议。
+title: "【站点】"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issue 公开可见。请勿提供账号、密码、访问令牌、私人链接、未公开资料或含个人信息的截图。
+  - type: dropdown
+    id: area
+    attributes:
+      label: 涉及功能
+      options:
+        - 年级导航、搜索与筛选
+        - 人物卡片与详情
+        - 链接与下载
+        - 手机或电脑显示
+        - 其他问题或改进建议
+    validations:
+      required: true
+  - type: textarea
+    id: observation
+    attributes:
+      label: 操作步骤与实际情况
+      description: 请描述从哪个页面开始、做了什么、看到了什么。提出建议时可说明使用场景。
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 希望看到的结果
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: 设备与浏览器（选填）
+      placeholder: 例如 iPhone 上的 Safari，或 Windows 上的 Chrome
