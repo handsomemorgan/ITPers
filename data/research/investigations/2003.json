@@ -1,0 +1,206 @@
+[
+  {
+    "id": "2003-梅杰",
+    "title": "教培创业者为何关心一段录音里的背景声",
+    "key": "梅杰既做过教育软件，又要决定语音模型先替哪些用户解决问题。",
+    "story": "教育工具要服务教师和家长，语音产品也要面对不同年龄、环境和表达习惯的人。梅杰在采访中提到，清理得过于干净的音频，在真实场景的效果可能反而下降。与上海交大语音研究者钱彦旻合作后，他承担从研究走到客户的商业化工作。",
+    "now": "2026 年 8 月，团队披露了 Luna-TTS。12 月在临平签约时，梅杰又用机器人看到用户提着重物后主动帮忙的例子，解释语音系统为什么要能听懂环境、及时回应。他同时给出了后续版本计划。",
+    "question": "临平总部计划是否完成、香港服务主体和上海公司的股权关系、下一版产品正式发布时间，均需后续独立文件。",
+    "sources": [
+      {
+        "title": "小麦助教 | 项目信息-36氪",
+        "url": "https://pitchhub.36kr.com/project/1678405613728771"
+      },
+      {
+        "title": "投中网｜钱彦旻、梅杰及两人的商业化分工，2025-11-20",
+        "url": "https://www.chinaventure.com.cn/news/78-20251120-388961.html"
+      },
+      {
+        "title": "AI Founder 请回答｜梅杰谈 VUI Labs 的语音技术与产品，2026-03-10",
+        "url": "https://finance.ifeng.com/c/8rNqLEzPknI"
+      },
+      {
+        "title": "余杭发布｜Luna-TTS 技术及阶段性榜单，2026-08-21",
+        "url": "https://m.thepaper.cn/newsDetail_forward_33828281"
+      },
+      {
+        "title": "杭州网 · 长三角具身智能产业开放合作大会与项目签约，2026-12-05",
+        "url": "https://hznews.hangzhou.com.cn/chengshi/content/2026-12/05/content_9381402.htm"
+      },
+      {
+        "title": "都市快报 · 梅杰谈交互模型、临平总部计划，2026-12-04",
+        "url": "https://www.dskb.cn/articles/2026-12-04/9kKhUtwRk6w"
+      },
+      {
+        "title": "VUI Labs · 2026 年 12 月 1 日生效的用户协议",
+        "url": "https://www.vuilabs.ai/terms"
+      },
+      {
+        "title": "VUI Labs · 2026 年 12 月 1 日隐私政策的服务主体",
+        "url": "https://www.vuilabs.ai/en/privacy"
+      },
+      {
+        "title": "Luna-TTS Family Technical Report · 作者表及论文索引",
+        "url": "https://huggingface.co/papers/2608.11593"
+      }
+    ]
+  },
+  {
+    "id": "2003-于红",
+    "title": "当年谁在用酷家乐，今天谁在为兔咚咚买课",
+    "key": "于红在一篇投资复盘里写到，早期的酷家乐被部分资深设计师看轻，却有人反复使用。新手愿意用，是因为改完设计能立刻给客户看。",
+    "story": "在浙大时她就进过投资机构。后来她先在华兴做财务顾问，再到纪源看项目。作业帮让她看到从搜题需求到教学服务的路径。到 2021 年，她已经加入美团龙珠的投资委员会。",
+    "now": "她后来创办诸小葛，从自己决定投不投，变成要说服家长付费。兔咚咚用动画和互动练习呈现孩子日常遇到的矛盾，应用商店能查到课程的内购价格。另一边，她当年调研的酷家乐已随群核科技在香港上市。",
+    "question": "公开披露能核到两只纪源基金的持股和部分出售记录，不能证明于红本人从中兑现了多少。诸小葛的股东比例、课程续费率和经营收入仍未取得可靠披露。",
+    "sources": [
+      {
+        "title": "新浪财经｜于红，成为王兴合伙人",
+        "url": "https://finance.sina.cn/chanjing/gsxw/2021-06-02/detail-ikqciyzi7359312.d.html"
+      },
+      {
+        "title": "于红署名文章 · 投资七年后的公司与团队观察，GGV 纪源资本，2020-06-24",
+        "url": "https://news.pedaily.cn/202006/456558.shtml"
+      },
+      {
+        "title": "36氪｜于红加入美团龙珠",
+        "url": "https://www.36kr.com/p/1150055144260995"
+      },
+      {
+        "title": "兔咚咚官网 · 诸小葛的产品与团队分工",
+        "url": "https://zhuxiaoge.net/"
+      },
+      {
+        "title": "北京诸小葛公司介绍及工商信息摘要 · BOSS 直聘",
+        "url": "https://m.zhipin.com/companys/1ba7454a1788585a03x90tq7EVQ~.html"
+      },
+      {
+        "title": "苹果中国区 App Store · 兔咚咚 SEL 开发者、版本历史和内购项目",
+        "url": "https://apps.apple.com/cn/app/%E5%85%94%E5%92%9A%E5%92%9Asel/id6760290547"
+      },
+      {
+        "title": "中国好生意 · 对谈于红，情绪课的产品形态和定价，2026 年 12 月",
+        "url": "https://www.xiaoyuzhoufm.com/episode/6b16a64a1cf81347ed86ad7f"
+      },
+      {
+        "title": "港交所 · 群核科技招股章程，PDF 第 10 页，酷家乐和 Coohom",
+        "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0409/2026040900026_c.pdf#page=10"
+      },
+      {
+        "title": "港交所 · 群核科技招股章程，PDF 第 124 页，两只 GGV 基金及优先股",
+        "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0409/2026040900026_c.pdf#page=124"
+      },
+      {
+        "title": "港交所 · 群核科技招股章程，PDF 第 222 页，普通合伙人与两只基金的关系",
+        "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0409/2026040900026_c.pdf#page=222"
+      },
+      {
+        "title": "港交所权益披露 CS20261216E00421 · 两基金分列，12 月 14 日",
+        "url": "https://di.hkex.com.hk/di/NSForm2.aspx?cid=0&cn=1&corpn=Manycore+Tech+Inc.&ed=16%2F12%2F2026&fn=CS20261216E00421&lang=EN&sa1=cl&sa2=ns&sced=16%2F12%2F2026&scsd=16%2F12%2F2025&sd=16%2F12%2F2025&sid=541814&src=Main&srchCorpName=Manycore+Tech+Inc."
+      },
+      {
+        "title": "港交所权益披露 CS20261221E00144 · GGV Capital V L.P.，12 月 17 日",
+        "url": "https://di.hkex.com.hk/di/NSForm2.aspx?cid=0&cn=1&corpn=Manycore+Tech+Inc.&ed=17%2F12%2F2026&fn=CS20261221E00144&lang=EN&sa1=cl&sa2=an&sced=17%2F12%2F2026&scsd=17%2F12%2F2025&sd=17%2F12%2F2025&sid=541814&src=Main&srchCorpName=Manycore+Tech+Inc."
+      }
+    ]
+  },
+  {
+    "id": "2003-林威",
+    "title": "过亿元融资以后，为什么缩回了早教业务",
+    "key": "融资发布会上的扩张方向，后来成了创始人最难取舍的一项业务。",
+    "story": "林威带来的经验是供应链和运营。电商解决了读者推荐之后去哪里买的问题。2018 年公司公开谈及新一轮融资，用早教盒子把内容与实体教具组合销售。做一件早教产品和组建一家独立教育公司，需要不同规模的投入。",
+    "now": "三联和潮新闻的访谈记录了后来的争论。两位创始人一度考虑分头带队，最终收缩当时的早教与线下业务。2025 年报道仍以 CEO 介绍林威，次年有绘本公益的持续记录。",
+    "question": "认缴表里经纬（杭州）和天津紫牛均出现，后者的合伙人中又有经纬（杭州）。缺同一基准日的两层完整股东表，不能相加得出最终权益。",
+    "sources": [
+      {
+        "title": "国际在线 · 2017 年 1 月 13 日 B 轮发布会",
+        "url": "https://news.cri.cn/20170113/e6872e3e-3257-cc52-29ad-273710543bdc.html"
+      },
+      {
+        "title": "亿邦动力网访谈转载 · 林威谈宝洁、供应链与母婴电商",
+        "url": "https://finance.ifeng.com/c/7ZyA1v4rplv"
+      },
+      {
+        "title": "杭州网 · 2018 年 B+ 轮与早教盒子",
+        "url": "https://hznews.hangzhou.com.cn/jingji/content/2018-09/13/content_7066978.htm"
+      },
+      {
+        "title": "三联生活周刊 · 公司分工与放弃扩张的决定，2025 年 5 月",
+        "url": "https://www.lifeweek.com.cn/h5/article/detail.do?artId=246551"
+      },
+      {
+        "title": "潮新闻 · 李丹阳、团队成员回顾 2019 年的战略争论",
+        "url": "https://tidenews.com.cn/news.html?id=3388645"
+      },
+      {
+        "title": "年糕妈妈 11 周年报道 · 服务案例与 CEO 身份，2025 年 8 月",
+        "url": "https://finance.sina.com.cn/roll/2025-08-18/doc-infmkunh2168255.shtml"
+      },
+      {
+        "title": "中国经济新闻网 · 2026 年 12 月绘本微光及其他公益项目",
+        "url": "https://www.cet.com.cn/cms/show-10688657.html"
+      },
+      {
+        "title": "投资界 · 智聪 2019 年核准信息与八名股东认缴额",
+        "url": "https://m.pedaily.cn/data/company/46817"
+      },
+      {
+        "title": "思维造物 2022 招股申报稿 · 紫牛基金企业全称，第 77 页",
+        "url": "https://reportdocs.static.szse.cn/UpFiles/rasinfodisc1/202206/RAS_202206_0001814686E1DF3FE3DFA6D5C6019A3F.pdf#page=77"
+      },
+      {
+        "title": "思维造物 2022 招股申报稿 · 天津紫牛的成立日期、合伙人及所投项目",
+        "url": "https://reportdocs.static.szse.cn/UpFiles/rasinfodisc1/202206/RAS_202206_0001814686E1DF3FE3DFA6D5C6019A3F.pdf#page=78"
+      },
+      {
+        "title": "思维造物 2022 招股申报稿 · 第 593 页，年糕妈妈三轮投资表",
+        "url": "https://reportdocs.static.szse.cn/UpFiles/rasinfodisc1/202206/RAS_202206_0001814686E1DF3FE3DFA6D5C6019A3F.pdf#page=593"
+      }
+    ]
+  },
+  {
+    "id": "2003-门林娟",
+    "title": "从浙大创业班到美国职场研究，管理者的话怎样被员工听见",
+    "key": "一篇署名回忆给出了班级线索，两个学位库把英文姓名连到同一条研究路径。",
+    "story": "香港的硕士论文研究组织和公众的关系。到迈阿密，研究对象变成领导者与员工。之后几篇论文把视角缩到初创公司，考察创业者说了什么、员工怎样回应。",
+    "now": "在佛罗里达大学，她建立了内部沟通研究中心。2026 年，这个中心参与验证了行业调查中的成本模型。同年新论文又把高管的表态与直接上级的沟通分开，研究两者与引入 AI 的关系。",
+    "question": "入班年份有回忆材料，仍缺当年的录取原表。高校记载能确认团队的工作范围，未见具体的咨询收费、企业任职期间或个人权益。",
+    "sources": [
+      {
+        "title": "门林娟 Rita 署名回忆 · 2012 年转载，文中提及 03 级 ITP",
+        "url": "https://blog.sina.cn/dpool/blog/s/blog_5cc9b97c0102du7v.html?pos=6&vt=4"
+      },
+      {
+        "title": "迈阿密大学毕业资料 · Linjuan Men 的浙大本科和香港硕士记录",
+        "url": "https://digitalcollections.library.miami.edu/digital/api/collection/asu0017/id/7173/download#page=9"
+      },
+      {
+        "title": "香港浸会大学学位库 · Linjuan Men，2009 年硕士论文",
+        "url": "https://scholars.hkbu.edu.hk/en/studentTheses/towards-an-integrated-model-of-organization-public-relationships-/"
+      },
+      {
+        "title": "迈阿密大学学位库 · Linjuan Men，2012 年传播学博士论文",
+        "url": "https://scholarship.miami.edu/esploro/outputs/doctoral/The-Effects-of-Organizational-Leadership-on/991031447137702976"
+      },
+      {
+        "title": "佛罗里达大学新闻传播学院 · Linjuan Rita Men，工作与荣誉",
+        "url": "https://www.jou.ufl.edu/staff/rita-men-2/"
+      },
+      {
+        "title": "Routledge · Alexander Godulla 与 Linjuan Rita Men 合编的创业传播研究",
+        "url": "https://www.routledge.com/Start-up-and-Entrepreneurial-Communication-Theoretical-Foundations-and/Godulla-Men/p/book/9781032770734"
+      },
+      {
+        "title": "佛罗里达大学 · 2026 Integral Index 中研究团队的职责",
+        "url": "https://www.jou.ufl.edu/2026/07/02/rita-men-and-the-ufcjc-internal-communication-research-hub-help-validate-results-of-the-2026-integral-index-study-on-employee-engagement/"
+      },
+      {
+        "url": "https://doi.org/10.1177/23294884261464148",
+        "title": "Role of Leadership Communication in Organizations’ AI Adoption: The Impact of CEO Transformational Leadership and Supervisors’ Use of Direction-giving and Empathetic Language"
+      },
+      {
+        "url": "https://doi.org/10.1177/08933189261486032",
+        "title": "A Mixed-Method Approach to Exploring the Role of Strategic Internal Communication in Fostering Employee Passion at Work"
+      }
+    ]
+  }
+]

@@ -1,0 +1,582 @@
+[
+  {
+    "id": "2010-任侃",
+    "other": "",
+    "date": "2026-10",
+    "a": "任侃课题组",
+    "relation": "联合论文",
+    "b": "蚂蚁集团算法工程师房宇辰",
+    "text": "Kairos 由冯坤、兰少成、房宇辰共同一作，任侃通讯。只说明论文合作。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "上科大信息学院｜时序基础模型与智能体五项成果，2026-10-20",
+        "url": "https://sist.shanghaitech.edu.cn/2026/1020/c2858a1128269/page.htm"
+      }
+    ]
+  },
+  {
+    "id": "2010-易昊翔",
+    "other": "1999-方毅",
+    "date": "2026-04 设立",
+    "a": "杭州回车电子科技有限公司",
+    "relation": "直接持股 20%",
+    "b": "杭州每回互动数采科技有限公司",
+    "text": "公司注册资本 500 万元，此股东认缴 100 万元。以募集说明书两页股东表为准。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "每日互动募集说明书｜第 69 页，每回互动基本情况及前两家股东",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-07-08/f241b1a0-1c15-4c61-8a80-1afcacf4021f.PDF#page=69"
+      },
+      {
+        "title": "每日互动募集说明书｜第 70 页，其余四家股东与设立目的",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-07-08/f241b1a0-1c15-4c61-8a80-1afcacf4021f.PDF#page=70"
+      },
+      {
+        "title": "每日互动半年报｜第 22 页，每回互动与双目智能眼镜",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225529667.PDF#page=22"
+      }
+    ]
+  },
+  {
+    "id": "2010-易昊翔",
+    "other": "",
+    "date": "企业摘要查阅时",
+    "a": "易昊翔",
+    "relation": "合伙出资 53.9926%",
+    "b": "杭州昊瞳企业管理合伙企业（有限合伙）",
+    "text": "摘要列认缴约 5.3992 万元，未据此推断底层每项投资的收益分配。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "水滴信用｜杭州昊瞳的合伙份额与对外投资",
+        "url": "https://m.shuidi.cn/company-e7edb84fe084ebf669a629ea275f9b02.html"
+      }
+    ]
+  },
+  {
+    "id": "2010-易昊翔",
+    "other": "",
+    "date": "企业摘要查阅时",
+    "a": "杭州昊瞳企业管理合伙企业（有限合伙）",
+    "relation": "登记摘要 28.7399%",
+    "b": "杭州回车电子科技有限公司",
+    "text": "摘要列认缴 15.5438 万元，36氪展示四舍五入的 28.74%。上层合伙人的份额不能等同于同比例的直接经营权。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "水滴信用｜杭州昊瞳的合伙份额与对外投资",
+        "url": "https://m.shuidi.cn/company-e7edb84fe084ebf669a629ea275f9b02.html"
+      },
+      {
+        "title": "水滴信用｜回车电子的股东与认缴额",
+        "url": "https://m.shuidi.cn/company-54004700f5f45a7afd2dbb692c732e62.html"
+      },
+      {
+        "title": "回车科技 | 项目信息-36氪",
+        "url": "https://pitchhub.36kr.com/project/1713072203344389"
+      }
+    ]
+  },
+  {
+    "id": "2010-易昊翔",
+    "other": "1999-方毅",
+    "date": "2014 年早期",
+    "a": "方毅与张洁",
+    "relation": "创业建议与早期支持",
+    "b": "易昊翔／回车科技",
+    "text": "当事人采访回顾。项目库单列华旦、泰有、天使湾为机构投资方，未披露两人的个人转账。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "杭州网｜易昊翔谈华旦投资及方毅、张洁的早期帮助",
+        "url": "https://hznews.hangzhou.com.cn/jingji/content/2018-07/13/content_7035194_0.htm"
+      },
+      {
+        "title": "回车科技 | 项目信息-36氪",
+        "url": "https://pitchhub.36kr.com/project/1713072203344389"
+      }
+    ]
+  },
+  {
+    "id": "2010-杨世远",
+    "other": "",
+    "date": "2019—2022",
+    "a": "杨世远、高霖、黄一林等",
+    "relation": "外观设计共同署名",
+    "b": "SBOT Technologies Inc.（Caper）",
+    "text": "美国专利号 USD945105S1，转让文件列出六人。专利权转让与企业股权转让分开。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "美国外观设计专利 USD945105S1｜购物车、发明人及转让记录",
+        "url": "https://patents.google.com/patent/USD945105"
+      },
+      {
+        "title": "新民晚报｜从防盗扣到智能购物车，访问联合创始人黄一林，2023-02-27",
+        "url": "https://news.xinmin.cn/2023/02/27/32326522.html"
+      }
+    ]
+  },
+  {
+    "id": "2010-杨世远",
+    "other": "",
+    "date": "2021-10-15",
+    "a": "Maplebear Inc.（Instacart）",
+    "relation": "收购 100% 权益",
+    "b": "SBOT Technologies Inc. d/b/a Caper",
+    "text": "收购方招股书 F-38，公允价值 2.87 亿美元。没有披露可据以还原杨世远个人退出分配的股东清单。",
+    "level": "历史截面",
+    "sources": [
+      {
+        "title": "SEC｜Maplebear 424B4 招股书，F-38 至 F-39，SBOT Technologies Inc. 收购对价与资产分配",
+        "url": "https://www.sec.gov/Archives/edgar/data/1579091/000119312523237900/d55348d424b4.htm"
+      },
+      {
+        "title": "Instacart｜宣布收购 Caper AI，2021-10",
+        "url": "https://company.instacart.com/pressreleases/instacart-acquires-caper-ai-a-leader-in-smart-cart-and-smart-checkout-technology-creating-a-unified-online-and-in-store-commerce-solution-for-retailers"
+      }
+    ]
+  },
+  {
+    "id": "2010-杨世远",
+    "other": "",
+    "date": "2024-09",
+    "a": "杨世远、Lindon Gao、Jason Ma",
+    "relation": "共同创办",
+    "b": "DYNA Robotics",
+    "text": "前两人曾在 Caper 共事。公司与 Caper 的关系是创业团队部分重合，未确认两家公司相互持股。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙大校友在美国造机器人，完成数千万美元种子轮融资",
+        "url": "https://finance.ifeng.com/c/8iAN3rANMsk"
+      },
+      {
+        "title": "新民晚报｜从防盗扣到智能购物车，访问联合创始人黄一林，2023-02-27",
+        "url": "https://news.xinmin.cn/2023/02/27/32326522.html"
+      },
+      {
+        "title": "DYNA｜Lindon Gao 宣布 1.2 亿美元 A 轮融资，2025-09",
+        "url": "https://www.dyna.co/news/series-a"
+      },
+      {
+        "title": "The Robot Daily｜2026-12-02 的融资洽谈报道",
+        "url": "https://therobotdaily.com/dyna-robotics-300m-3b-valuation-talks"
+      }
+    ]
+  },
+  {
+    "id": "2010-杨世远",
+    "other": "",
+    "date": "2025-09",
+    "a": "Robostrategy、CRV、First Round 等",
+    "relation": "参与 1.2 亿美元 A 轮",
+    "b": "DYNA Robotics",
+    "text": "公告另列 NVIDIA Ventures、Amazon Innovation Fund、Salesforce Ventures、Samsung Next、LG Technology Ventures 等，未拆分各家金额与股比。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "DYNA｜Lindon Gao 宣布 1.2 亿美元 A 轮融资，2025-09",
+        "url": "https://www.dyna.co/news/series-a"
+      }
+    ]
+  },
+  {
+    "id": "2010-王云帆",
+    "other": "",
+    "date": "2014 至 2026",
+    "a": "郑臻荣",
+    "relation": "导师、竞赛指导，后列董事",
+    "b": "浙江炽云科技有限公司",
+    "text": "指导关系由学院确认。第三方汇总的董事表出现同名，未推断股权或技术转让。",
+    "level": "交叉核对",
+    "sources": [
+      {
+        "title": "浙大光电学院年度突出案例 · 2014 届王云帆及郑臻荣",
+        "url": "https://www.zju.edu.cn/2019/0322/c32861a1084476/pagem.htm"
+      },
+      {
+        "title": "甲子光年 · 王云帆和管晋回顾从后装到量产的十年，2026-04-22",
+        "url": "https://www.sohu.com/a/1013001359_100016644"
+      },
+      {
+        "title": "水滴点评 · 浙江炽云全部七名股东、董事及核准日期",
+        "url": "https://www.shuididp.cn/yp-a332f7a0ee405329426dc9bd5b281bcc.html"
+      }
+    ]
+  },
+  {
+    "id": "2010-王云帆",
+    "other": "",
+    "date": "官网及 2026 年采访",
+    "a": "王云帆",
+    "relation": "创始人兼 CTO",
+    "b": "浙江炽云科技有限公司",
+    "text": "早期曾以 CEO 身份受访，官网更新后的分工由管晋负责经营。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "炽云官网 · 分工、产品落地和大事记",
+        "url": "https://chiyun.tech/company/"
+      },
+      {
+        "title": "甲子光年 · 王云帆和管晋回顾从后装到量产的十年，2026-04-22",
+        "url": "https://www.sohu.com/a/1013001359_100016644"
+      },
+      {
+        "title": "36氪 2016-01-07 原文转载 · 王云帆的 ITP 10 级、光电与工业设计经历",
+        "url": "https://www.36dianping.com/info/75345.html"
+      }
+    ]
+  },
+  {
+    "id": "2010-王云帆",
+    "other": "",
+    "date": "2017 至 2026",
+    "a": "管晋",
+    "relation": "联合创始人兼 CEO",
+    "b": "浙江炽云科技有限公司",
+    "text": "与王云帆在多件国际申请中共同署名。未查到其 ITP 录取依据。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "炽云官网 · 分工、产品落地和大事记",
+        "url": "https://chiyun.tech/company/"
+      },
+      {
+        "title": "甲子光年 · 王云帆和管晋回顾从后装到量产的十年，2026-04-22",
+        "url": "https://www.sohu.com/a/1013001359_100016644"
+      },
+      {
+        "title": "WO2026025890A1 · 裸眼 3D 图像融合申请",
+        "url": "https://patents.google.com/patent/WO2026025890A1/zh"
+      },
+      {
+        "title": "WO2026051318A1 · 抬头显示装置设计申请",
+        "url": "https://patents.google.com/patent/WO2026051318A1/en"
+      }
+    ]
+  },
+  {
+    "id": "2010-王云帆",
+    "other": "",
+    "date": "2023-03",
+    "a": "惠州市德赛西威汽车电子股份有限公司",
+    "relation": "投资、合作开发",
+    "b": "浙江炽云科技有限公司",
+    "text": "出资方披露 3,000 万元长期股权投资新增额，目的涉及共同研发。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "德赛西威 2023 半年度财务报告 · 长期股权投资追加金额，PDF 第 40 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2023-08-17/1217554336.PDF#page=40"
+      },
+      {
+        "title": "德赛西威 发行审核问询回复 · 炽云注册资本、投资账面价值及采购，PDF 第 31 页",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN202501131641904459_1.pdf#page=31"
+      }
+    ]
+  },
+  {
+    "id": "2010-王云帆",
+    "other": "",
+    "date": "2025",
+    "a": "惠州市德赛西威汽车电子股份有限公司",
+    "relation": "向其采购软件开发和商品",
+    "b": "浙江炽云科技有限公司",
+    "text": "两项年报发生额合计约 761.76 万元，不能作融资。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "德赛西威 2025 年报 · 关联交易采购商品及软件开发，PDF 第 195 页",
+        "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-03-06/1a53e9d0-2e8a-437b-9c3f-0b1062834cf2.PDF#page=195"
+      }
+    ]
+  },
+  {
+    "id": "2010-王云帆",
+    "other": "",
+    "date": "2026-09-29",
+    "a": "上海炽焰云企业管理有限责任公司",
+    "relation": "登记摘要列认缴 672.6336 万元",
+    "b": "浙江炽云科技有限公司",
+    "text": "七名股东之一，按认缴额除以注册资本可复算比例。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "水滴点评 · 浙江炽云全部七名股东、董事及核准日期",
+        "url": "https://www.shuididp.cn/yp-a332f7a0ee405329426dc9bd5b281bcc.html"
+      },
+      {
+        "title": "水滴点评 · 上海炽焰云企业管理有限责任公司股东表，核准日 2024-07-24",
+        "url": "https://www.shuididp.cn/yp-c32526e7e41a0410e2f9db45b165b601.html"
+      }
+    ]
+  },
+  {
+    "id": "2010-王云帆",
+    "other": "",
+    "date": "2026-09-29",
+    "a": "上海炽晋企业管理有限责任公司",
+    "relation": "登记摘要列认缴 181.8678 万元",
+    "b": "浙江炽云科技有限公司",
+    "text": "七名股东之一，按认缴额除以注册资本可复算比例。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "水滴点评 · 浙江炽云全部七名股东、董事及核准日期",
+        "url": "https://www.shuididp.cn/yp-a332f7a0ee405329426dc9bd5b281bcc.html"
+      },
+      {
+        "title": "水滴点评 · 上海炽晋企业管理有限责任公司股东表，核准日 2024-07-24",
+        "url": "https://www.shuididp.cn/yp-5f1c56dbb2e9f1fb60fc740a387d7601.html"
+      }
+    ]
+  },
+  {
+    "id": "2010-王云帆",
+    "other": "",
+    "date": "2026-09-29",
+    "a": "宁波炽云企业管理合伙企业（有限合伙）",
+    "relation": "登记摘要列认缴 145.4986 万元",
+    "b": "浙江炽云科技有限公司",
+    "text": "七名股东之一，按认缴额除以注册资本可复算比例。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "水滴点评 · 浙江炽云全部七名股东、董事及核准日期",
+        "url": "https://www.shuididp.cn/yp-a332f7a0ee405329426dc9bd5b281bcc.html"
+      },
+      {
+        "title": "水滴点评 · 宁波炽云的两个合伙人，核准日 2021-07-22",
+        "url": "https://www.shuididp.cn/yp-3726557807f5542714cd2dbfa2f92701.html"
+      }
+    ]
+  },
+  {
+    "id": "2010-王云帆",
+    "other": "",
+    "date": "2026-09-29",
+    "a": "宁波梅山保税港区小智创业投资合伙企业（有限合伙）",
+    "relation": "登记摘要列认缴 47.1204 万元",
+    "b": "浙江炽云科技有限公司",
+    "text": "七名股东之一，按认缴额除以注册资本可复算比例。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "水滴点评 · 浙江炽云全部七名股东、董事及核准日期",
+        "url": "https://www.shuididp.cn/yp-a332f7a0ee405329426dc9bd5b281bcc.html"
+      },
+      {
+        "title": "水滴点评 · 宁波梅山小智创投合伙人，核准日 2026-12-08",
+        "url": "https://www.shuididp.cn/yp-0ab93b3e534081696b664cbdc3459c49.html"
+      }
+    ]
+  },
+  {
+    "id": "2010-王云帆",
+    "other": "",
+    "date": "2026-09-29",
+    "a": "惠州市德赛西威汽车电子股份有限公司",
+    "relation": "登记摘要列认缴 110.2232 万元",
+    "b": "浙江炽云科技有限公司",
+    "text": "七名股东之一，按认缴额除以注册资本可复算比例。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "水滴点评 · 浙江炽云全部七名股东、董事及核准日期",
+        "url": "https://www.shuididp.cn/yp-a332f7a0ee405329426dc9bd5b281bcc.html"
+      },
+      {
+        "title": "德赛西威 发行审核问询回复 · 炽云注册资本、投资账面价值及采购，PDF 第 31 页",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN202501131641904459_1.pdf#page=31"
+      }
+    ]
+  },
+  {
+    "id": "2010-王云帆",
+    "other": "",
+    "date": "2026-09-29",
+    "a": "光彩芯辰（浙江）科技有限公司",
+    "relation": "登记摘要列认缴 55.1116 万元",
+    "b": "浙江炽云科技有限公司",
+    "text": "七名股东之一，按认缴额除以注册资本可复算比例。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "水滴点评 · 浙江炽云全部七名股东、董事及核准日期",
+        "url": "https://www.shuididp.cn/yp-a332f7a0ee405329426dc9bd5b281bcc.html"
+      }
+    ]
+  },
+  {
+    "id": "2010-王云帆",
+    "other": "",
+    "date": "2026-09-29",
+    "a": "南京溧水高新技术产业投资有限公司",
+    "relation": "登记摘要列认缴 68.2006 万元",
+    "b": "浙江炽云科技有限公司",
+    "text": "七名股东之一，按认缴额除以注册资本可复算比例。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "水滴点评 · 浙江炽云全部七名股东、董事及核准日期",
+        "url": "https://www.shuididp.cn/yp-a332f7a0ee405329426dc9bd5b281bcc.html"
+      },
+      {
+        "title": "水滴点评 · 南京溧水高新技术产业投资股东，核准日 2026-01-08",
+        "url": "https://www.shuididp.cn/yp-e874a03d83835af4de007acc2197c55b.html"
+      }
+    ]
+  },
+  {
+    "id": "2010-王云帆",
+    "other": "",
+    "date": "2024-07-24",
+    "a": "王云帆",
+    "relation": "认缴占比 100%",
+    "b": "上海炽焰云企业管理有限责任公司",
+    "text": "取上层企业核准栏日期，与经营主体日期不同。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "水滴点评 · 上海炽焰云企业管理有限责任公司股东表，核准日 2024-07-24",
+        "url": "https://www.shuididp.cn/yp-c32526e7e41a0410e2f9db45b165b601.html"
+      }
+    ]
+  },
+  {
+    "id": "2010-王云帆",
+    "other": "",
+    "date": "2024-07-24",
+    "a": "管晋",
+    "relation": "认缴占比 100%",
+    "b": "上海炽晋企业管理有限责任公司",
+    "text": "取上层企业核准栏日期，与经营主体日期不同。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "水滴点评 · 上海炽晋企业管理有限责任公司股东表，核准日 2024-07-24",
+        "url": "https://www.shuididp.cn/yp-5f1c56dbb2e9f1fb60fc740a387d7601.html"
+      }
+    ]
+  },
+  {
+    "id": "2010-王云帆",
+    "other": "",
+    "date": "2021-07-22",
+    "a": "王云帆",
+    "relation": "认缴占比 60%",
+    "b": "宁波炽云企业管理合伙企业（有限合伙）",
+    "text": "取上层企业核准栏日期，与经营主体日期不同。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "水滴点评 · 宁波炽云的两个合伙人，核准日 2021-07-22",
+        "url": "https://www.shuididp.cn/yp-3726557807f5542714cd2dbfa2f92701.html"
+      }
+    ]
+  },
+  {
+    "id": "2010-王云帆",
+    "other": "",
+    "date": "2021-07-22",
+    "a": "管晋",
+    "relation": "认缴占比 40%",
+    "b": "宁波炽云企业管理合伙企业（有限合伙）",
+    "text": "取上层企业核准栏日期，与经营主体日期不同。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "水滴点评 · 宁波炽云的两个合伙人，核准日 2021-07-22",
+        "url": "https://www.shuididp.cn/yp-3726557807f5542714cd2dbfa2f92701.html"
+      }
+    ]
+  },
+  {
+    "id": "2010-易昊翔",
+    "other": "",
+    "date": "2019—2026",
+    "a": "易昊翔",
+    "relation": "同队、共同发明与设计",
+    "b": "童路遥",
+    "text": "2019 年两份比赛名单、2022 年头戴设备发明和 2026 年智能眼镜设计出现两人。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "国家知识产权局 · CN110353668B 授权公告，2022-04-15",
+        "url": "https://patentimages.storage.googleapis.com/75/98/63/a41d7eff4c60d1/CN110353668B.pdf#page=1"
+      },
+      {
+        "title": "Google Patents · CN309832871S 智能眼镜外观设计，2026-03-06",
+        "url": "https://patents.google.com/patent/CN309832871S/zh"
+      },
+      {
+        "title": "国际电子商情 · 回车科技联合创始人及 CTO 童路遥分享产品线",
+        "url": "https://www.esmchina.com/news/14806.html"
+      },
+      {
+        "title": "教育部 · 第五届全国互联网+大赛高教主赛道 · PDF 第 1 页，序号 D2 回车科技",
+        "url": "https://www.moe.gov.cn/srcsite/A08/s5672/202001/W020260304374457774791.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "2010-易昊翔",
+    "other": "",
+    "date": "2025—2026",
+    "a": "Looktech",
+    "relation": "设计与制造合作",
+    "b": "温州市瓯海眼镜有限公司",
+    "text": "按地方报道记录品牌合作，未推定制造方持有回车电子股权。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "温州网 · 瓯海制造与回车科技合作，已向北美发货，2025-11-02",
+        "url": "https://news.66wz.com/system/2025/11/02/105705915.shtml"
+      },
+      {
+        "title": "瓯海新闻网 · 联合制造 Looktech 的两家企业，2026-07-21",
+        "url": "https://www.ohnews.cn/system/2026/07/21/015561095.shtml"
+      }
+    ]
+  },
+  {
+    "id": "2010-徐松杰",
+    "other": "",
+    "date": "2013–2014",
+    "a": "王奎华、王立忠",
+    "relation": "共同指导",
+    "b": "徐松杰的土压力监测项目",
+    "text": "专业答辩和年会展示中重复出现。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙大建工学院 · 全国土木本科生创新实践成果特等奖",
+        "url": "https://www.zju.edu.cn/2013/1025/c33536a63422/pagem.htm"
+      },
+      {
+        "title": "我校参加第七届全国大学生创新创业年会获优秀学术论文奖",
+        "url": "https://ugrs.zju.edu.cn/2014/1022/c28259a1813864/page.htm"
+      }
+    ]
+  },
+  {
+    "id": "2010-徐松杰",
+    "other": "",
+    "date": "2017-04",
+    "a": "徐松杰",
+    "relation": "共同参展",
+    "b": "徐世烺、黄博滔",
+    "text": "日内瓦发明展团队另列李庆华等人。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "日内瓦国际发明展参展人员及银奖团队 · 浙大消息转载",
+        "url": "https://www.acabridge.cn/news/201704/t20170407_1504820.shtml"
+      }
+    ]
+  }
+]

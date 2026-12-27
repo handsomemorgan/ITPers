@@ -6,36 +6,36 @@
 
 | 年级数据 | 主要资料 | 记录 | 名单 | 人物或项目 | 研究与业务 |
 |:--|:--|--:|--:|--:|--:|
-| [1997](../data/cohorts/1997.json) | [校友名册](https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm) | 27 | — | 4 | 3 |
-| [1998](../data/cohorts/1998.json) | [校友名册](https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm) | 46 | — | 7 | 13 |
-| [1999](../data/cohorts/1999.json) | [校友名册](https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm) | 47 | — | 12 | 20 |
-| [2000](../data/cohorts/2000.json) | [校友名册](https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm) | 60 | — | 8 | 2 |
-| [2001](../data/cohorts/2001.json) | [部分实名](https://web.archive.org/web/20050418202849id_/http://ckc.zju.edu.cn:80/qhb/alumni/organization.htm) | 10 | — | 4 | 0 |
-| [2002](../data/cohorts/2002.json) | [录取名单](https://web.archive.org/web/20040623215139id_/http://ckc.zju.edu.cn:80/news/ReadNews.asp?NewsID=1164&BigClassID=22&SmallClassID=18&SpecialID=0) | 70 | 69 | 9 | 6 |
-| [2003](../data/cohorts/2003.json) | [部分实名](https://web.archive.org/web/20050526100802id_/http://ckc.zju.edu.cn:80/news/ReadNews.asp?NewsID=1623&BigClassID=22&SmallClassID=18&SpecialID=0) | 4 | — | 3 | 1 |
-| [2004](../data/cohorts/2004.json) | [部分实名](https://zdzsc.zju.edu.cn/2007/0918/c87256a934924/page.htm) | 5 | — | 4 | 2 |
-| [2005](../data/cohorts/2005.json) | [部分实名](https://m.thepaper.cn/baijiahao_4791525) | 6 | — | 6 | 2 |
-| [2006](../data/cohorts/2006.json) | [部分实名](https://ugrs.zju.edu.cn/_upload/article/files/37/67/5a9d8aea4d9a958e0c1727d38c8c/c54967d5-f165-4170-8746-d8acf0d1d0bf.pdf#page=3) | 1 | — | 0 | 0 |
-| [2007](../data/cohorts/2007.json) | [部分实名](https://edp.zju.edu.cn/news/53) | 3 | — | 3 | 2 |
-| [2008](../data/cohorts/2008.json) | [录取名单](http://office.ckc.zju.edu.cn/2010/0414/c54306a1803334/page.htm) | 41 | 40 | 6 | 2 |
-| [2009](../data/cohorts/2009.json) | [部分实名](http://office.ckc.zju.edu.cn/2011/0411/c54306a1803348/page.htm) | 6 | — | 4 | 9 |
-| [2010](../data/cohorts/2010.json) | [部分实名](https://edp.zju.edu.cn/news/53) | 13 | — | 4 | 2 |
-| [2011](../data/cohorts/2011.json) | [录取名单](http://office.ckc.zju.edu.cn/2012/1121/c54306a1803361/page.htm) | 40 | 40 | 4 | 12 |
-| [2012](../data/cohorts/2012.json) | [部分实名](https://web.archive.org/web/20141011124253id_/http://itper.org/index.php/Index/viewPost/id/26) | 4 | — | 4 | 2 |
-| [2013](../data/cohorts/2013.json) | [录取名单](https://web.archive.org/web/20150215214251id_/http://itper.org/index.php/Index/viewPost/id/39) | 60 | 60 | 9 | 7 |
-| [2014](../data/cohorts/2014.json) | [录取名册](https://web.archive.org/web/20160803131819id_/http://itper.org/index.php/Index/viewPost/id/46) | 61 | 61 | 16 | 33 |
-| [2015](../data/cohorts/2015.json) | [录取名册](https://web.archive.org/web/20170627222314id_/http://itper.org/index.php/Index/viewPost/id/60) | 60 | 60 | 19 | 13 |
-| [2016](../data/cohorts/2016.json) | [录取名单](https://web.archive.org/web/20180830215016id_/http://itper.org/index.php/Index/viewPost/id/66) | 59 | 59 | 14 | 8 |
-| [2017](../data/cohorts/2017.json) | [录取名单](http://office.ckc.zju.edu.cn/2018/1128/c54306a1770784/page.htm) | 59 | 59 | 15 | 9 |
-| [2018](../data/cohorts/2018.json) | [录取名单](http://office.ckc.zju.edu.cn/2019/1226/c54306a1908497/page.htm) | 60 | 60 | 15 | 16 |
-| [2019](../data/cohorts/2019.json) | [录取名单](http://office.ckc.zju.edu.cn/2020/1127/c54306a2221122/page.htm) | 54 | 54 | 7 | 2 |
-| [2020](../data/cohorts/2020.json) | [录取名册（链接为面试公告）](http://office.ckc.zju.edu.cn/2021/1110/c54306a2440463/page.htm) | 60 | 60 | 13 | 16 |
-| [2021](../data/cohorts/2021.json) | [录取名单](http://office.ckc.zju.edu.cn/2022/1214/c54306a2702014/page.htm) | 54 | 54 | 4 | 17 |
-| [2022](../data/cohorts/2022.json) | [录取名单](http://office.ckc.zju.edu.cn/2023/1030/c54306a2819779/page.htm) | 50 | 50 | 11 | 5 |
-| [2023](../data/cohorts/2023.json) | [拟录取公示](http://office.ckc.zju.edu.cn/2024/1030/c54306a2981689/page.htm) | 50 | 50 | 18 | 2 |
-| [2024](../data/cohorts/2024.json) | [拟录取公示](http://office.ckc.zju.edu.cn/2025/1105/c54306a3102614/page.htm) | 50 | 50 | 1 | 0 |
+| [1997](../data/cohorts/1997.json) | [校友名册](https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm) | 27 | — | 5 | 40 |
+| [1998](../data/cohorts/1998.json) | [校友名册](https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm) | 46 | — | 9 | 80 |
+| [1999](../data/cohorts/1999.json) | [校友名册](https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm) | 47 | — | 13 | 97 |
+| [2000](../data/cohorts/2000.json) | [校友名册](https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm) | 60 | — | 12 | 98 |
+| [2001](../data/cohorts/2001.json) | [部分实名](https://web.archive.org/web/20050418202849id_/http://ckc.zju.edu.cn:80/qhb/alumni/organization.htm) | 10 | — | 4 | 36 |
+| [2002](../data/cohorts/2002.json) | [录取名单](https://web.archive.org/web/20040623215139id_/http://ckc.zju.edu.cn:80/news/ReadNews.asp?NewsID=1164&BigClassID=22&SmallClassID=18&SpecialID=0) | 70 | 69 | 11 | 82 |
+| [2003](../data/cohorts/2003.json) | [部分实名](https://web.archive.org/web/20050526100802id_/http://ckc.zju.edu.cn:80/news/ReadNews.asp?NewsID=1623&BigClassID=22&SmallClassID=18&SpecialID=0) | 6 | — | 6 | 41 |
+| [2004](../data/cohorts/2004.json) | [部分实名](https://zdzsc.zju.edu.cn/2007/0918/c87256a934924/page.htm) | 7 | — | 6 | 70 |
+| [2005](../data/cohorts/2005.json) | [部分实名](https://m.thepaper.cn/baijiahao_4791525) | 8 | — | 8 | 36 |
+| [2006](../data/cohorts/2006.json) | [部分实名](https://ugrs.zju.edu.cn/_upload/article/files/37/67/5a9d8aea4d9a958e0c1727d38c8c/c54967d5-f165-4170-8746-d8acf0d1d0bf.pdf#page=3) | 2 | — | 1 | 5 |
+| [2007](../data/cohorts/2007.json) | [部分实名](https://edp.zju.edu.cn/news/53) | 4 | — | 4 | 31 |
+| [2008](../data/cohorts/2008.json) | [录取名单](http://office.ckc.zju.edu.cn/2010/0414/c54306a1803334/page.htm) | 41 | 40 | 10 | 51 |
+| [2009](../data/cohorts/2009.json) | [部分实名](http://office.ckc.zju.edu.cn/2011/0411/c54306a1803348/page.htm) | 7 | — | 6 | 50 |
+| [2010](../data/cohorts/2010.json) | [部分实名](https://edp.zju.edu.cn/news/53) | 14 | — | 7 | 54 |
+| [2011](../data/cohorts/2011.json) | [录取名单](http://office.ckc.zju.edu.cn/2012/1121/c54306a1803361/page.htm) | 40 | 40 | 8 | 41 |
+| [2012](../data/cohorts/2012.json) | [部分实名](https://web.archive.org/web/20141011124253id_/http://itper.org/index.php/Index/viewPost/id/26) | 4 | — | 4 | 12 |
+| [2013](../data/cohorts/2013.json) | [录取名单](https://web.archive.org/web/20150215214251id_/http://itper.org/index.php/Index/viewPost/id/39) | 60 | 60 | 16 | 74 |
+| [2014](../data/cohorts/2014.json) | [录取名册](https://web.archive.org/web/20160803131819id_/http://itper.org/index.php/Index/viewPost/id/46) | 61 | 61 | 20 | 115 |
+| [2015](../data/cohorts/2015.json) | [录取名册](https://web.archive.org/web/20170627222314id_/http://itper.org/index.php/Index/viewPost/id/60) | 60 | 60 | 29 | 115 |
+| [2016](../data/cohorts/2016.json) | [录取名单](https://web.archive.org/web/20180830215016id_/http://itper.org/index.php/Index/viewPost/id/66) | 60 | 59 | 28 | 108 |
+| [2017](../data/cohorts/2017.json) | [录取名单](http://office.ckc.zju.edu.cn/2018/1128/c54306a1770784/page.htm) | 59 | 59 | 25 | 99 |
+| [2018](../data/cohorts/2018.json) | [录取名单](http://office.ckc.zju.edu.cn/2019/1226/c54306a1908497/page.htm) | 60 | 60 | 35 | 161 |
+| [2019](../data/cohorts/2019.json) | [录取名单](http://office.ckc.zju.edu.cn/2020/1127/c54306a2221122/page.htm) | 54 | 54 | 32 | 105 |
+| [2020](../data/cohorts/2020.json) | [录取名册（链接为面试公告）](http://office.ckc.zju.edu.cn/2021/1110/c54306a2440463/page.htm) | 60 | 60 | 33 | 138 |
+| [2021](../data/cohorts/2021.json) | [录取名单](http://office.ckc.zju.edu.cn/2022/1214/c54306a2702014/page.htm) | 54 | 54 | 28 | 109 |
+| [2022](../data/cohorts/2022.json) | [录取名单](http://office.ckc.zju.edu.cn/2023/1030/c54306a2819779/page.htm) | 50 | 50 | 22 | 68 |
+| [2023](../data/cohorts/2023.json) | [拟录取公示](http://office.ckc.zju.edu.cn/2024/1030/c54306a2981689/page.htm) | 50 | 50 | 22 | 38 |
+| [2024](../data/cohorts/2024.json) | [拟录取公示](http://office.ckc.zju.edu.cn/2025/1105/c54306a3102614/page.htm) | 50 | 50 | 4 | 5 |
 | [2025](../data/cohorts/2025.json) | [拟录取公示](http://office.ckc.zju.edu.cn/2026/1106/c54306a3223828/page.htm) | 50 | 50 | 0 | 0 |
-| [待核](../data/cohorts/unknown.json) | 年级未明 | 3 | — | 3 | 1 |
+| [待核](../data/cohorts/unknown.json) | 年级未明 | 14 | — | 13 | 52 |
 
 ## 各级资料说明
 
@@ -58,7 +58,7 @@
 - **2013**　2014年12月正式录取本科生40人、校友12人、研究生8人。已据强化班原站两张名单图核对。
 - **2014**　所提供工作簿共 61 人，本科 40 人、研究生 13 人、校友 8 人。原站公告可查，姓名按工作簿收录。
 - **2015**　所提供整页录取名单共 60 人，本科 40 人、研究生 10 人、校友 10 人。原站公告可查。
-- **2016**　2017年11月10日正式录取，本科40人、研究生10人、校友9人。取自 ITP 原站录取公告及其三张存档图。
+- **2016**　原录取公告为本科 40 人、研究生 10 人、校友 9 人。另据校方访谈补录林新迪，不计入公告人数。
 - **2017**　正式录取，本科 40 人、研究生 9 人、校友 10 人。公告缺失的三个字据原图补全。
 - **2018**　本科 40 人、研究生 9 人、校友 11 人。两处姓名与原图有异，主列按竺院公告，原图写法见名册说明。
 - **2019**　正式录取，本科40人、研究生10人、校友4人。
@@ -68,6 +68,6 @@
 - **2023**　2024年拟录取本科生50人，公示仅列姓名。
 - **2024**　2025年拟录取本科生50人，院系由专家面试表同名匹配。
 - **2025**　2026年11月6日公示拟录取本科生50人。9月招生通知面向25级本科生。
-- **待核**　仅在公开材料中确认 ITP 经历，未查到可靠年级。
+- **待核**　公开材料提及 ITP 经历，未能确定对应年级。请查每条记录的班籍依据。
 
 本页由 npm run index 生成。修改时请编辑对应的年级文件。

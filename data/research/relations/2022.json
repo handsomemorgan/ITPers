@@ -1,0 +1,414 @@
+[
+  {
+    "id": "2022-黄恩浩",
+    "other": "2022-张超然",
+    "date": "2024",
+    "a": "黄恩浩",
+    "relation": "两项赛事同队",
+    "b": "张超然",
+    "text": "DecoupleGuard 与烛龙均有两人及胡凯淳。这里只能确认队伍交集。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙大网安学院 · 第十七届全国大学生信息安全竞赛作品赛",
+        "url": "https://icsr.zju.edu.cn/2025/0605/c84885a3058757/page.htm"
+      },
+      {
+        "title": "计算机学院省赛报道转载 · 负责人年级及 2024 年名单",
+        "url": "https://www.sohu.com/a/795833179_121123685"
+      },
+      {
+        "title": "教育部 · 全国大学生创新大赛（2024）高教主赛道 · PDF 第 11 页，序号 93 烛龙科技",
+        "url": "https://www.moe.gov.cn/srcsite/A08/s7056/202504/W020250902544273269100.pdf#page=11"
+      }
+    ]
+  },
+  {
+    "id": "2022-黄恩浩",
+    "other": "",
+    "date": "2025",
+    "a": "黄恩浩",
+    "relation": "再次与胡凯淳合作",
+    "b": "PromptDefender",
+    "text": "两年竞赛均由秦湛指导。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙大网安学院 · 第十七届全国大学生信息安全竞赛作品赛",
+        "url": "https://icsr.zju.edu.cn/2025/0605/c84885a3058757/page.htm"
+      },
+      {
+        "title": "浙江大学区块链与数据安全全国重点实验室 · 人工智能安全竞赛",
+        "url": "https://bcds.zju.edu.cn/2025/0901/c84892a3077098/page.htm"
+      }
+    ]
+  },
+  {
+    "id": "2022-黄恩浩",
+    "other": "",
+    "date": "2026-04-24",
+    "a": "黄恩浩",
+    "relation": "经理",
+    "b": "杭州烛龙智元人工智能科技有限公司",
+    "text": "全资子公司工商条目另列董冬为法定代表人。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "水滴信用 · 烛龙智元人工智能单一股东与主要成员，2026-04-24",
+        "url": "https://www.shuididp.cn/yp-f3a1aa635e8135b343b5e8252ace8901.html"
+      }
+    ]
+  },
+  {
+    "id": "2022-黄恩浩",
+    "other": "",
+    "date": "2026-12-18",
+    "a": "黄恩浩",
+    "relation": "直接认缴 63.1760 万元",
+    "b": "杭州烛龙智元科技有限公司",
+    "text": "母公司名录列其为法定代表人及经理。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "水滴信用 · 烛龙智元股东出资及董监高，页面核准日 2026-12-18",
+        "url": "https://www.shuididp.cn/yp-f4cbf03485ed72a84621fe158e58c701.html"
+      }
+    ]
+  },
+  {
+    "id": "2022-黄恩浩",
+    "other": "",
+    "date": "2026-10-21",
+    "a": "黄恩浩",
+    "relation": "认缴 99%",
+    "b": "杭州烛龙云起企业管理合伙企业（有限合伙）",
+    "text": "合伙企业认缴表合计 10 万元。该比例只适用于合伙企业。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "水滴信用 · 烛龙云起合伙人两笔认缴，2026-10-21",
+        "url": "https://www.shuididp.cn/yp-31cbf75750bf9596b89679e3ab415c01.html"
+      }
+    ]
+  },
+  {
+    "id": "2022-黄恩浩",
+    "other": "",
+    "date": "2026-12-18",
+    "a": "杭州烛龙云起企业管理合伙企业（有限合伙）",
+    "relation": "认缴 21.1767 万元",
+    "b": "杭州烛龙智元科技有限公司",
+    "text": "按母公司注册资本折算约 13.64%。第三方展示的百分比可能截尾。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "水滴信用 · 烛龙智元股东出资及董监高，页面核准日 2026-12-18",
+        "url": "https://www.shuididp.cn/yp-f4cbf03485ed72a84621fe158e58c701.html"
+      },
+      {
+        "title": "水滴信用 · 烛龙云起合伙人两笔认缴，2026-10-21",
+        "url": "https://www.shuididp.cn/yp-31cbf75750bf9596b89679e3ab415c01.html"
+      }
+    ]
+  },
+  {
+    "id": "2022-张超然",
+    "other": "2022-黄恩浩",
+    "date": "2025-05",
+    "a": "张超然",
+    "relation": "负责人和队员",
+    "b": "黄恩浩",
+    "text": "黄恩浩参与张超然负责的陆空交通项目。两人曾与胡凯淳同队参加 DecoupleGuard 和烛龙。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "计算机学院 · 智路先行与百充归序成员及项目介绍，2025-05-23（转载）",
+        "url": "https://www.sohu.com/a/897958416_121123685"
+      },
+      {
+        "title": "董冬本科个人主页 · NESA、研究访问、项目队员与竞赛",
+        "url": "https://dwinnter.github.io/"
+      },
+      {
+        "title": "浙大网安学院 · 第十七届全国大学生信息安全竞赛作品赛",
+        "url": "https://icsr.zju.edu.cn/2025/0605/c84885a3058757/page.htm"
+      }
+    ]
+  },
+  {
+    "id": "2022-熊周智",
+    "other": "2023-徐舒琪",
+    "date": "2025-05",
+    "a": "熊周智",
+    "relation": "“百充归序”同队",
+    "b": "徐舒琪",
+    "text": "学院项目介绍和指导教师个人页均有记录。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "计算机学院 · 智路先行与百充归序成员及项目介绍，2025-05-23（转载）",
+        "url": "https://www.sohu.com/a/897958416_121123685"
+      },
+      {
+        "title": "浙大电气学院耿光超教授 · 教学工作与竞赛指导",
+        "url": "https://www.genggc.org/cn/teaching.html"
+      }
+    ]
+  },
+  {
+    "id": "2022-陈哲纶",
+    "other": "2022-任之初",
+    "date": "2024-11",
+    "a": "陈哲纶",
+    "relation": "信电学院队友",
+    "b": "任之初",
+    "text": "在感存算芯片专项赛作品中共同署名。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "2024 年挑战杯揭榜挂帅专项赛 · 三项擂主、四项特等奖团队名单（转载）",
+        "url": "https://www.sohu.com/a/830968718_121117455"
+      },
+      {
+        "title": "董冬本科个人主页 · NESA、研究访问、项目队员与竞赛",
+        "url": "https://dwinnter.github.io/"
+      },
+      {
+        "title": "教育部 · 全国大学生创新大赛（2024）高教主赛道 · PDF 第 11 页，序号 93 烛龙科技",
+        "url": "https://www.moe.gov.cn/srcsite/A08/s7056/202504/W020250902544273269100.pdf#page=11"
+      }
+    ]
+  },
+  {
+    "id": "2022-熊周智",
+    "other": "2023-徐舒琪",
+    "date": "2025-10",
+    "a": "熊周智",
+    "relation": "共同发明",
+    "b": "徐舒琪",
+    "text": "浙大申请 CN120773605A。两人同列八名发明人，另有三位省赛队员。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "CN120773605A · 浙大电动汽车调度发明申请，发明人名单及日期",
+        "url": "https://patents.google.com/patent/CN120773605A/zh"
+      },
+      {
+        "title": "浙大计算机学院 · 省赛分工、试点与导师（转载）",
+        "url": "https://www.sohu.com/a/897958416_121123685"
+      }
+    ]
+  },
+  {
+    "id": "2022-熊周智",
+    "other": "2023-徐舒琪",
+    "date": "2025—2026",
+    "a": "熊周智",
+    "relation": "两次共同发表",
+    "b": "徐舒琪",
+    "text": "两篇会议论文依次涉及混合电动汽车调度和端侧小目标筛选。",
+    "level": "直载",
+    "sources": [
+      {
+        "url": "https://doi.org/10.1109/cieec64805.2025.11116541",
+        "title": "IEEE CIEEC 2025 · 两类电动汽车协同削峰"
+      },
+      {
+        "url": "https://doi.org/10.1145/3767308.3836001",
+        "title": "ACM Multimedia 2026 · DenseScout"
+      },
+      {
+        "title": "Lab 203 · Zhouzhi Xiong 的协同削峰文献与共同作者",
+        "url": "https://www.powerhpc.net/zh/authors/zhouzhi-xiong/"
+      },
+      {
+        "title": "DenseScout · arXiv 预印本与版本记录",
+        "url": "https://arxiv.org/abs/2604.25300"
+      }
+    ]
+  },
+  {
+    "id": "2022-黄超煜",
+    "other": "2021-卢煜祺",
+    "date": "2024",
+    "a": "黄超煜",
+    "relation": "共同参赛",
+    "b": "卢煜祺",
+    "text": "中科华煜省、国赛均同队。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙江省教育厅 · 2024 年省赛 · PDF 第 2 页，序号 7 中科华煜",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/39a780eaf6d14b24ae23a57c3a1569c6.pdf#page=2"
+      },
+      {
+        "title": "浙大管理学院 · 中科华煜队员、校内推荐与班长自述",
+        "url": "https://m.thepaper.cn/newsDetail_forward_29186981"
+      },
+      {
+        "title": "教育部 · 全国大学生创新大赛（2024）高教主赛道 · PDF 第 11 页，序号 96 中科华煜",
+        "url": "https://www.moe.gov.cn/srcsite/A08/s7056/202504/W020250902544273269100.pdf#page=11"
+      }
+    ]
+  },
+  {
+    "id": "2022-黄超煜",
+    "other": "2021-季嘉珉",
+    "date": "2024",
+    "a": "黄超煜",
+    "relation": "共同参赛",
+    "b": "季嘉珉",
+    "text": "中科华煜省、国赛均同队。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙江省教育厅 · 2024 年省赛 · PDF 第 2 页，序号 7 中科华煜",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/39a780eaf6d14b24ae23a57c3a1569c6.pdf#page=2"
+      },
+      {
+        "title": "浙大管理学院 · 中科华煜队员、校内推荐与班长自述",
+        "url": "https://m.thepaper.cn/newsDetail_forward_29186981"
+      },
+      {
+        "title": "教育部 · 全国大学生创新大赛（2024）高教主赛道 · PDF 第 11 页，序号 96 中科华煜",
+        "url": "https://www.moe.gov.cn/srcsite/A08/s7056/202504/W020250902544273269100.pdf#page=11"
+      }
+    ]
+  },
+  {
+    "id": "2022-黄超煜",
+    "other": "2021-张乐萌",
+    "date": "2024",
+    "a": "黄超煜",
+    "relation": "共同参赛",
+    "b": "张乐萌",
+    "text": "中科华煜省、国赛均同队。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙江省教育厅 · 2024 年省赛 · PDF 第 2 页，序号 7 中科华煜",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/39a780eaf6d14b24ae23a57c3a1569c6.pdf#page=2"
+      },
+      {
+        "title": "浙大管理学院 · 中科华煜队员、校内推荐与班长自述",
+        "url": "https://m.thepaper.cn/newsDetail_forward_29186981"
+      },
+      {
+        "title": "教育部 · 全国大学生创新大赛（2024）高教主赛道 · PDF 第 11 页，序号 96 中科华煜",
+        "url": "https://www.moe.gov.cn/srcsite/A08/s7056/202504/W020250902544273269100.pdf#page=11"
+      }
+    ]
+  },
+  {
+    "id": "2022-黄超煜",
+    "other": "2021-赵诣",
+    "date": "2024",
+    "a": "黄超煜",
+    "relation": "共同参赛",
+    "b": "赵诣",
+    "text": "中科华煜省、国赛均同队。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙江省教育厅 · 2024 年省赛 · PDF 第 2 页，序号 7 中科华煜",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/39a780eaf6d14b24ae23a57c3a1569c6.pdf#page=2"
+      },
+      {
+        "title": "浙大管理学院 · 中科华煜队员、校内推荐与班长自述",
+        "url": "https://m.thepaper.cn/newsDetail_forward_29186981"
+      },
+      {
+        "title": "教育部 · 全国大学生创新大赛（2024）高教主赛道 · PDF 第 11 页，序号 96 中科华煜",
+        "url": "https://www.moe.gov.cn/srcsite/A08/s7056/202504/W020250902544273269100.pdf#page=11"
+      }
+    ]
+  },
+  {
+    "id": "2022-黄超煜",
+    "other": "2021-李广琳",
+    "date": "2024",
+    "a": "黄超煜",
+    "relation": "共同参赛",
+    "b": "李广琳",
+    "text": "中科华煜省赛同队。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙江省教育厅 · 2024 年省赛 · PDF 第 2 页，序号 7 中科华煜",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/39a780eaf6d14b24ae23a57c3a1569c6.pdf#page=2"
+      },
+      {
+        "title": "浙大管理学院 · 中科华煜队员、校内推荐与班长自述",
+        "url": "https://m.thepaper.cn/newsDetail_forward_29186981"
+      }
+    ]
+  },
+  {
+    "id": "2022-向睿",
+    "other": "2022-周玥儿",
+    "date": "2025",
+    "a": "向睿",
+    "relation": "省赛与国赛同队",
+    "b": "周玥儿",
+    "text": "星植幻境跨学院组队，强化班报道与全国赛名录均有署名。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "教育部 · 全国大学生创新大赛（2025）高教主赛道 · PDF 第 14 页，序号 108 星植幻境",
+        "url": "https://www.moe.gov.cn/srcsite/A08/s7056/202602/W020261215618052139487.pdf#page=14"
+      },
+      {
+        "title": "竺可桢学院 · 2025 年省赛十项金奖及 ITP 成员名单",
+        "url": "https://www.sohu.com/a/914486193_121124334"
+      }
+    ]
+  },
+  {
+    "id": "2022-樊铧纬",
+    "other": "",
+    "date": "2026-09",
+    "a": "樊铧纬",
+    "relation": "共同开发 Agentero",
+    "b": "陈启源",
+    "text": "杭州媒体列出三位博士生。项目负责人与共同开发者按不同材料分列。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "都市快报 · 三名博士生共同开发科研工作台，2026-09-19",
+        "url": "https://mdaily.hangzhou.com.cn/dskb/2026/09/19/article_detail_2_20260919B011.html"
+      },
+      {
+        "title": "樊铧纬个人主页 · 研究、项目、竞赛和社区工作（本人自述）",
+        "url": "https://www.philfan.cn/"
+      },
+      {
+        "title": "第四届开放原子大赛 · 2026 获奖项目和负责人",
+        "url": "https://www.oschina.net/oa2026/winners"
+      }
+    ]
+  },
+  {
+    "id": "2022-樊铧纬",
+    "other": "",
+    "date": "2026-09",
+    "a": "樊铧纬",
+    "relation": "共同开发 Agentero",
+    "b": "陈家和",
+    "text": "杭州媒体列出三位博士生。项目负责人与共同开发者按不同材料分列。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "都市快报 · 三名博士生共同开发科研工作台，2026-09-19",
+        "url": "https://mdaily.hangzhou.com.cn/dskb/2026/09/19/article_detail_2_20260919B011.html"
+      },
+      {
+        "title": "樊铧纬个人主页 · 研究、项目、竞赛和社区工作（本人自述）",
+        "url": "https://www.philfan.cn/"
+      },
+      {
+        "title": "第四届开放原子大赛 · 2026 获奖项目和负责人",
+        "url": "https://www.oschina.net/oa2026/winners"
+      }
+    ]
+  }
+]

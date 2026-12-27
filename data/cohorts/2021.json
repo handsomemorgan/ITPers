@@ -14,16 +14,17 @@
       "status": "人物资料",
       "group": "本科生",
       "major": "信息与电子工程学院",
-      "note": "本科生。院系根据同期专家面试名单与录取名单同名匹配。",
-      "summary": "研究具身智能、智能体记忆和推理，早期参与三维芯片和类脑计算研究。",
-      "category": "科研/校园项目",
+      "note": "录取公示及刘毅泽本人主页均提到 ITP。斯坦福资料列浙江大学本科背景。",
+      "summary": "在斯坦福研究机器人如何记住过去的观察、判断操作成败并重新决策。浙大本科时做过低功耗硬件与类脑计算，也负责过无人机安防项目。",
+      "category": "学术研究/机器人",
       "org": "斯坦福大学电气工程系",
       "role": "博士生",
-      "asof": "2026-09",
+      "asof": "2026-12-11",
       "education": "2021—2025 年浙江大学工学本科，自 2022 年起辅修 ITP。2025 年 9 月起在斯坦福大学攻读博士。",
-      "career": "本科期间在浙大集成电路相关研究平台、脑机智能全国重点实验室和麻省理工学院媒体实验室参与研究。2026 年 9 月起在斯坦福自主系统实验室与几何计算组开展博士研究。",
+      "career": "本科在浙江大学与麻省理工学院媒体实验室参与研究。2025 年入读斯坦福，先后在 Brain in Silicon、Robust Systems Group 与视觉学习团队研究。2026 年 9 月起在自主系统实验室和几何计算组工作，个人页列 Marco Pavone 和 Leonidas Guibas 为导师。",
       "life": "本人介绍喜欢历史与考古，爱读科幻和玄幻小说，会唱《贵妃醉酒》等京剧选段，亦在学习毛笔书法。",
-      "rank": 50,
+      "revision": "补充核对",
+      "rank": 23,
       "enroll": [
         {
           "title": "2021 级录取名册（已核对原件，未附原件）",
@@ -36,45 +37,43 @@
         {
           "url": "http://office.ckc.zju.edu.cn/2022/1124/c54306a2690284/page.htm",
           "title": "关于公布竺可桢学院2022年创新与创业管理强化班专家面试名单的通知"
-        }
-      ],
-      "sources": [
-        {
-          "url": "https://profiles.stanford.edu/yize-liu?tab=bio",
-          "title": "斯坦福大学｜Yize Liu"
         },
         {
-          "url": "http://office.ckc.zju.edu.cn/2022/1214/c54306a2702014/page.htm",
-          "title": "关于公布竺可桢学院2022年创新与创业管理强化班录取名单的通知"
+          "title": "刘毅泽个人页 · ITP、实验室轮转、论文、奖项与兴趣",
+          "url": "https://yzliu84.github.io/"
+        },
+        {
+          "title": "斯坦福大学 · Yize Liu，电气工程博士生",
+          "url": "https://profiles.stanford.edu/yize-liu?tab=bio"
         }
       ],
       "updates": [
         {
-          "date": "2026-11",
+          "date": "2026-12-11",
           "kind": "论文",
-          "title": "RoboVerify: A Self-Verification Framework for Agentic Robotics",
-          "text": "并列第一作者，预印本研究机器人执行任务时如何自行检查结果。",
-          "match": "中英文个人主页明确列出浙江大学 2021 年入学、ITP 辅修和斯坦福大学博士生经历，作品见其发表清单。",
+          "title": "RoboVerify · 让机器人检查自己的操作结果",
+          "text": "Yize Liu 和 Jacky Kwok 在个人页上标为共同贡献。研究机器人操作后如何判断动作结果，失败时重新选择动作。11 月 30 日首发，12 月 11 日的 arXiv 第三版题名为 RoboVerify: A Self-Verification Harness for Agentic Robotics。",
+          "match": "arXiv 版本记录有首发和修订日期，主页仍以 Framework 题名列出。两者按同一个编号收录，不重复计算。",
           "sources": [
             {
-              "title": "论文与作者",
+              "title": "RoboVerify，arXiv 2611.40769，2026-12-11 修订为 v3",
               "url": "https://arxiv.org/abs/2611.40769"
             },
             {
-              "url": "https://yzliu84.github.io/",
-              "title": "刘毅泽｜个人主页及研究经历"
+              "title": "刘毅泽个人页 · ITP、实验室轮转、论文、奖项与兴趣",
+              "url": "https://yzliu84.github.io/"
             }
           ]
         },
         {
-          "date": "2026-11",
+          "date": "2026-11-26",
           "kind": "论文",
           "title": "Memryoshka: Adaptive-Fidelity Video Memory for Streaming VLMs",
           "text": "参与流式视频记忆预印本，讨论视觉语言模型能否根据内容重要性保留不同精度的历史画面。",
           "match": "中英文个人主页明确列出浙江大学 2021 年入学、ITP 辅修和斯坦福大学博士生经历，作品见其发表清单。",
           "sources": [
             {
-              "title": "论文与作者",
+              "title": "Memryoshka · 流式视频的动态精度记忆，arXiv 2611.35456",
               "url": "https://arxiv.org/abs/2611.35456"
             },
             {
@@ -84,31 +83,60 @@
           ]
         },
         {
-          "date": "2026-10",
-          "kind": "论文",
-          "title": "ECoMEM: Explicit Concept Memory for Memory-Dependent Robot Control",
-          "text": "第一作者，研究机器人怎样借助显式的概念记忆完成依赖过去观察的任务。",
-          "match": "中英文个人主页明确列出浙江大学 2021 年入学、ITP 辅修和斯坦福大学博士生经历，作品见其发表清单。",
+          "date": "2026-11-12",
+          "kind": "荣誉",
+          "title": "ECoMEM 获 CoRL 机器人记忆研讨会最佳论文",
+          "text": "Memory for Robot Foundation Models 研讨会在奥斯汀举行。ECoMEM 第一署名为刘毅泽，另有 Ke Wang、Mac Schwager、Yiqing Xu 和吴佳俊。",
+          "match": "按研讨会论文页及作者主页记录。奖项限该研讨会。论文当前按预印本列示。",
           "sources": [
             {
-              "title": "论文与作者",
-              "url": "https://arxiv.org/abs/2610.00801"
+              "title": "CoRL 2026 · Memory for Robot Foundation Models 专题研讨会，11 月 12 日",
+              "url": "https://corl2026-memory.github.io/papers.html"
             },
             {
-              "url": "https://yzliu84.github.io/",
-              "title": "刘毅泽｜个人主页及研究经历"
+              "title": "刘毅泽个人页 · ITP、实验室轮转、论文、奖项与兴趣",
+              "url": "https://yzliu84.github.io/"
+            },
+            {
+              "title": "斯坦福 ECoMEM 项目页 · 问题及分工",
+              "url": "https://ecomem.github.io/"
+            },
+            {
+              "title": "ECoMEM · 显式概念记忆，arXiv 2610.00801",
+              "url": "https://arxiv.org/abs/2610.00801"
             }
           ]
         },
         {
-          "date": "2026-09",
+          "date": "2026-09-30",
+          "kind": "论文",
+          "title": "ECoMEM: Explicit Concept Memory for Memory-Dependent Robot Control",
+          "text": "首位作者。研究机器人在不同任务里如何把先前观察整理成可重复利用的概念记录。项目页给出多步任务设计及可视化示例。",
+          "match": "arXiv 首次提交为 9 月 30 日，编号为 2610.00801。本人主页、项目站与预印本作者次序一致。",
+          "sources": [
+            {
+              "title": "斯坦福 ECoMEM 项目页 · 问题及分工",
+              "url": "https://ecomem.github.io/"
+            },
+            {
+              "title": "ECoMEM · 显式概念记忆，arXiv 2610.00801",
+              "url": "https://arxiv.org/abs/2610.00801"
+            },
+            {
+              "title": "刘毅泽个人页 · ITP、实验室轮转、论文、奖项与兴趣",
+              "url": "https://yzliu84.github.io/"
+            }
+          ]
+        },
+        {
+          "date": "2026-09-29",
           "kind": "论文",
           "title": "T²Mem: Learning Test-Time Memory for Robotics",
-          "text": "第一作者，在机器人记忆研究预印本中讨论系统怎样在执行任务时积累并使用经验。",
+          "text": "第一署名作者，与 Huang Huang、Yining Hong、李飞飞、吴佳俊等共同署名。论文讨论机器人执行任务时如何形成和使用记忆。",
           "match": "中英文个人主页明确列出浙江大学 2021 年入学、ITP 辅修和斯坦福大学博士生经历，作品见其发表清单。",
           "sources": [
             {
-              "title": "论文与作者",
+              "title": "T²Mem · 执行机器人任务时的记忆，arXiv 2609.36720",
               "url": "https://arxiv.org/abs/2609.36720"
             },
             {
@@ -118,14 +146,31 @@
           ]
         },
         {
-          "date": "2025",
+          "date": "2026-09",
+          "kind": "研究经历",
+          "title": "在斯坦福从芯片研究转向机器人和视觉",
+          "text": "就读博士第一年先后在 Brain in Silicon、Robust Systems Group 与视觉学习实验室研究。9 月起加入自主系统实验室与几何计算组，研究主题转向记忆、推理与机器人。",
+          "match": "时间线由本人维护。博士就读身份可与校方资料核对，不把组间研究经历写成多个学位。",
+          "sources": [
+            {
+              "title": "刘毅泽个人页 · ITP、实验室轮转、论文、奖项与兴趣",
+              "url": "https://yzliu84.github.io/"
+            },
+            {
+              "title": "斯坦福大学 · Yize Liu，电气工程博士生",
+              "url": "https://profiles.stanford.edu/yize-liu?tab=bio"
+            }
+          ]
+        },
+        {
+          "date": "2025-02",
           "kind": "论文",
           "title": "Bio-plausible reconfigurable spiking neuron for neuromorphic computing",
           "text": "共同第一作者，在 Science Advances 发表可重构脉冲神经元研究，探索类脑芯片模拟不同神经活动的能力。",
           "match": "中英文个人主页明确列出浙江大学 2021 年入学、ITP 辅修和斯坦福大学博士生经历，作品见其发表清单。",
           "sources": [
             {
-              "title": "论文与作者",
+              "title": "Science Advances · 类脑计算，DOI 10.1126/sciadv.adr6733",
               "url": "https://www.science.org/doi/10.1126/sciadv.adr6733"
             },
             {
@@ -152,38 +197,135 @@
           ]
         },
         {
-          "date": "2024",
+          "date": "2025",
+          "kind": "创赛",
+          "title": "卫穹灵瞳 · 浙江省金奖、全国金奖",
+          "text": "中国国际大学生创新大赛（2025） · 高教主赛道、浙江省赛，刘毅泽列为参赛队员。低空无人机监测项目。国赛由钱飞扬负责。史治国、周成伟、陈积明亦指导过 2023 年羿彀科技。",
+          "match": "与 2023 年项目有相同学校、同名参赛者、相同无人机方向及三位相同指导教师。仅按教育部队员名单连接。",
+          "sources": [
+            {
+              "title": "教育部 · 全国大学生创新大赛（2025）高教主赛道 · PDF 第 17 页，序号 131 卫穹灵瞳",
+              "url": "https://www.moe.gov.cn/srcsite/A08/s7056/202602/W020261215618052139487.pdf#page=17"
+            },
+            {
+              "title": "强化班 2025 省赛十项金奖回顾 · 年级与队内分工（转载）",
+              "url": "https://www.sohu.com/a/914486193_121124334"
+            },
+            {
+              "title": "教育部 · 全国大学生创新大赛（2023）高教主赛道 · PDF 第 306 页，序号 2401 羿彀科技",
+              "url": "https://hudong.moe.gov.cn/srcsite/A08/s5672/202404/W020240429313050982117.pdf#page=306"
+            }
+          ]
+        },
+        {
+          "date": "2025",
+          "kind": "创赛",
+          "title": "MagFlex · 浙江省金奖、全国银奖",
+          "text": "中国国际大学生创新大赛（2025） · 高教主赛道、浙江省赛，刘毅泽列为参赛队员。倪学彬负责的柔性触觉传感器项目。与卫穹灵瞳的国赛名单都列有陈琪瑶、刘毅泽。",
+          "match": "同校同届国赛名单中，姓名和队友陈琪瑶与另一支队伍重合。机器人感知与研究方向亦相近。",
+          "sources": [
+            {
+              "title": "教育部 · 全国大学生创新大赛（2025）高教主赛道 · PDF 第 58 页，序号 456 MagFlex",
+              "url": "https://www.moe.gov.cn/srcsite/A08/s7056/202602/W020261215618052139487.pdf#page=58"
+            },
+            {
+              "title": "强化班 2025 省赛十项金奖回顾 · 年级与队内分工（转载）",
+              "url": "https://www.sohu.com/a/914486193_121124334"
+            },
+            {
+              "title": "教育部 · 全国大学生创新大赛（2025）高教主赛道 · PDF 第 17 页，序号 131 卫穹灵瞳",
+              "url": "https://www.moe.gov.cn/srcsite/A08/s7056/202602/W020261215618052139487.pdf#page=17"
+            }
+          ]
+        },
+        {
+          "date": "2024-10",
           "kind": "科研",
           "title": "ReALSM: ReRAM-Assisted Liquid State Machine Architecture for Large-Scale and Low-Power Edge Computing",
-          "text": "以第一署名人参加 ICCAD 学生研究竞赛，项目使用新型存储架构探索低功耗边缘计算，获 ACM 学生研究竞赛第一名。",
+          "text": "在赵亮指导下探索面向低功耗边缘计算的存储与计算架构。获 ACM ICCAD 学生研究竞赛本科组第一名。",
           "match": "中英文个人主页明确列出浙江大学 2021 年入学、ITP 辅修和斯坦福大学博士生经历，作品见其发表清单。",
           "sources": [
             {
-              "url": "https://yzliu84.github.io/",
-              "title": "刘毅泽｜个人主页及研究经历"
+              "title": "电子工程专辑 · 2024 年 ICCAD 本科生组竞赛回顾",
+              "url": "https://www.eet-china.com/mp/a358970.html"
+            },
+            {
+              "title": "刘毅泽个人页 · ITP、实验室轮转、论文、奖项与兴趣",
+              "url": "https://yzliu84.github.io/"
             }
           ]
         },
         {
           "date": "2023",
           "kind": "创赛",
-          "title": "羿彀科技",
-          "text": "全国高教主赛道名单列为城市无人机智能安防项目负责人，获中国国际大学生创新大赛（2023）铜奖。省赛同项目获金奖。",
-          "match": "国赛和省赛项目、姓名、学校一致。两份队员表均有多位同级ITP成员，个人主页确认加入ITP。",
+          "title": "羿彀科技 · 省赛 · 浙江省金奖",
+          "text": "第九届浙江省国际“互联网+”大学生创新创业大赛 · 高教主赛道，刘毅泽列为参赛队员。本科生创意组。名单列刘毅泽等 12 人，指导教师为史治国、周成伟、陈积明。与国赛名单比较，可以看到队伍在两场比赛之间有变化。",
+          "match": "本人主页记载当年省金。国赛另列同名负责人和多位共同成员。",
           "sources": [
             {
-              "title": "中国国际大学生创新大赛（2023）高教主赛道获奖名单，第306页",
-              "url": "https://www.moe.gov.cn/srcsite/A08/s5672/202404/W020240429313050982117.pdf#page=306"
-            },
-            {
-              "title": "浙江省教育厅 · 第九届浙江省国际“互联网+”大学生创新创业大赛获奖名单，第1页",
+              "title": "浙江省教育厅 · 2023 年第九届省赛 · PDF 第 1 页，序号 1 羿彀科技",
               "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/b3eb0892477045789f80db524e3b5a7d.pdf#page=1"
             },
             {
-              "url": "https://yzliu84.github.io/",
-              "title": "刘毅泽｜个人主页及研究经历"
+              "title": "刘毅泽个人页 · ITP、实验室轮转、论文、奖项与兴趣",
+              "url": "https://yzliu84.github.io/"
+            },
+            {
+              "title": "浙大第十七届节能减排竞赛成绩及参赛院系列表（转载）· 第 2 项",
+              "url": "https://www.yuejiaxmz.com/news/view/295337"
+            },
+            {
+              "title": "管理学院 · 中科华煜等五项国赛团队成员，澎湃政务转载",
+              "url": "https://m.thepaper.cn/newsDetail_forward_29186981"
+            },
+            {
+              "title": "浙江省教育厅 · 2021 年第七届省赛 · PDF 第 18 页，序号 1 汇能科技",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/ed6b039b780f4bb28a891ce5880e8fd2.pdf#page=18"
             }
           ]
+        },
+        {
+          "date": "2023",
+          "kind": "创赛",
+          "title": "羿彀科技 · 国赛 · 全国铜奖",
+          "text": "中国国际大学生创新大赛（2023） · 高教主赛道，刘毅泽列为项目负责人。国赛表第 2401 项列刘毅泽为负责人。队员中保留了程飞、徐子骏、杨天卓、张云轩等省赛成员，并列出董冬、钱成铭。",
+          "match": "姓名和单位与本人资料、两级赛表对应，负责人身份按教育部专栏确认。",
+          "sources": [
+            {
+              "title": "教育部 · 全国大学生创新大赛（2023）高教主赛道 · PDF 第 306 页，序号 2401 羿彀科技",
+              "url": "https://hudong.moe.gov.cn/srcsite/A08/s5672/202404/W020240429313050982117.pdf#page=306"
+            },
+            {
+              "title": "刘毅泽个人页 · ITP、实验室轮转、论文、奖项与兴趣",
+              "url": "https://yzliu84.github.io/"
+            },
+            {
+              "title": "竺可桢学院十佳学子介绍（转载）· 第 2 位朱雯、第 7 位钱成铭",
+              "url": "https://www.sohu.com/a/922727558_121124334"
+            },
+            {
+              "title": "董冬本科个人主页 · NESA、研究访问、项目队员与竞赛",
+              "url": "https://dwinnter.github.io/"
+            },
+            {
+              "title": "浙江大学 · 文琴民乐团演出与琵琶演奏员陈雅琪访谈，2022-07-05",
+              "url": "https://www.zju.edu.cn/2022/0705/c69291a2600933/pagem.htm"
+            },
+            {
+              "title": "浙江省教育厅 · 2023 年第九届省赛 · PDF 第 28 页，序号 118 Swarm",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/b3eb0892477045789f80db524e3b5a7d.pdf#page=28"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "http://office.ckc.zju.edu.cn/2022/1214/c54306a2702014/page.htm",
+          "title": "关于公布竺可桢学院2022年创新与创业管理强化班录取名单的通知"
+        },
+        {
+          "title": "中国国际大学生创新大赛（2023）高教主赛道获奖名单，第306页",
+          "url": "https://www.moe.gov.cn/srcsite/A08/s5672/202404/W020240429313050982117.pdf#page=306"
         }
       ]
     },
@@ -193,15 +335,18 @@
       "status": "人物资料",
       "group": "本科生",
       "major": "竺可桢学院",
-      "note": "本科生。院系根据同期专家面试名单与录取名单同名匹配。",
-      "summary": "主修工程力学，辅修创新与创业管理强化班。求学期间参与学生创新实践和公共议题访谈。",
-      "category": "校园项目",
-      "org": "浙江大学竺可桢学院",
-      "role": "混合班学生、两会观察员（报道时）",
-      "asof": "2025",
-      "education": "浙江大学竺可桢学院混合班 2021 级，主修工程力学。",
+      "note": "2021 级竺院混合班、工程力学，辅修 ITP。竺院十佳学子回顾与校内推荐公示互证。",
+      "summary": "从工程力学走向金融，先后参加车载节能、无人机安防和生成内容识别项目。还曾主持省两会访谈，与同学一起采访浙大航院院长陈伟球。",
+      "category": "金融/创新创业竞赛",
+      "org": "北京大学光华管理学院（2025 年公示）",
+      "role": "金融硕士项目，曾任浙大创营主席",
+      "asof": "2025-11-05",
+      "education": "浙大混合班 2021 级，工程力学、ITP。北京大学光华管理学院 2025 年推免名单列浙大为生源校，北大名单列专业为金融。",
+      "career": "曾任学生新能源协会、浙大创营主席。2025 年毕业季后，北大研究生院公示中，光华管理学院再度出现其姓名。",
       "life": "以浙江日报青年观察员身份在演播室连线省两会代表、委员，关注就业等话题。",
-      "rank": 60,
+      "caution": "北大录取和奖项按公示阶段注明，不写作已毕业或已获奖。两项同名传感器专利另列待核。",
+      "revision": "补充核对",
+      "rank": 39,
       "enroll": [
         {
           "title": "2021 级录取名册（已核对原件，未附原件）",
@@ -214,9 +359,42 @@
         {
           "url": "http://office.ckc.zju.edu.cn/2022/1124/c54306a2690284/page.htm",
           "title": "关于公布竺可桢学院2022年创新与创业管理强化班专家面试名单的通知"
+        },
+        {
+          "title": "竺可桢学院十佳学子介绍（转载）· 第 2 位朱雯、第 7 位钱成铭",
+          "url": "https://www.sohu.com/a/922727558_121124334"
+        },
+        {
+          "title": "浙大本科生院 · 2025 新加坡全球青年科学家峰会校内推荐名单，2024-07-03",
+          "url": "https://ugrs.zju.edu.cn/dwjlfwpt/2024/0703/c42992a2942035/page.htm"
         }
       ],
       "updates": [
+        {
+          "date": "2025-11-05",
+          "kind": "升学",
+          "title": "从工程力学到北大光华金融",
+          "text": "北大推免硕士公示列明拟录取专业，光华学院名单同时列出浙大生源。随后他又出现在北大 2025 至 2026 学年研究生科学实践创新奖拟获奖公示。",
+          "match": "按本科生源校、毕业年、院系以及后续公示对应，不将拟奖写为获奖。",
+          "sources": [
+            {
+              "title": "北京大学光华管理学院 · 推免硕士公示及本科生源校",
+              "url": "https://www.gsm.pku.edu.cn/__local/8/D0/06/3833B23101F542ECB3FC38BE90B_32F94943_19941.pdf#page=1"
+            },
+            {
+              "title": "北京大学 · 2025 年推免硕士拟录取公示，PDF 第 23 页",
+              "url": "https://admission.pku.edu.cn/docs/20241022162249400973.pdf#page=23"
+            },
+            {
+              "title": "北京大学研究生院 · 2025 至 2026 学年科学实践创新奖拟获奖名单，序号 106",
+              "url": "https://grs.pku.edu.cn/tzgg/50118yjsy391736.htm"
+            },
+            {
+              "title": "竺可桢学院十佳学子介绍（转载）· 第 2 位朱雯、第 7 位钱成铭",
+              "url": "https://www.sohu.com/a/922727558_121124334"
+            }
+          ]
+        },
         {
           "date": "2025",
           "kind": "创赛",
@@ -231,19 +409,105 @@
           ]
         },
         {
-          "date": "2024",
-          "kind": "创赛",
-          "title": "烛龙科技",
-          "text": "参加全模态生成式人工智能内容审核项目，获中国国际大学生创新大赛（2024）高教主赛道金奖。",
-          "match": "竺院人物介绍确认其为ITP学生、国赛金奖得主。全国名单在浙大同名队员中列明项目，队友多人同为ITP。",
+          "date": "2024-07-03",
+          "kind": "校际交流",
+          "title": "获学校推荐参加新加坡全球青年科学家峰会",
+          "text": "浙大本科生院公示将钱成铭列为 2025 年峰会的校内推荐人选，另列工程力学专业和年级。",
+          "match": "该公示明确由对方决定最终录取，只记推荐，不推断赴会。",
           "sources": [
             {
-              "title": "中国国际大学生创新大赛（2024）高教主赛道获奖名单，第11页",
-              "url": "https://www.shedu.net.cn/shedu_new/editer/uploadfile/20250418/6388059447429694904664978.pdf#page=11"
+              "title": "浙大本科生院 · 2025 新加坡全球青年科学家峰会校内推荐名单，2024-07-03",
+              "url": "https://ugrs.zju.edu.cn/dwjlfwpt/2024/0703/c42992a2942035/page.htm"
+            }
+          ]
+        },
+        {
+          "date": "2024-02",
+          "kind": "署名文章",
+          "title": "与杨志诚合写《捡一瓣玫瑰做军旗》",
+          "text": "《拔尖通讯》第十四期收录二人对陈伟球的访谈，从学生节的拜访写起，谈拔尖人才培养和青年学生如何选择科研道路。",
+          "match": "联合署名列浙江大学，采访对象及工作与其工程力学、学生访谈实践相符。刊物内页为 18 至 19 页。",
+          "sources": [
+            {
+              "title": "《拔尖通讯》第十四期 · 杨志诚、钱成铭《捡一瓣玫瑰做军旗》，PDF 第 20 至 21 页",
+              "url": "https://resfile.enetedu.com/uploadFile/23/202404/2fa4cb7deed149b28c4bbbbed504e386/13f56b843ea14e5f83517d9bdddfde83.pdf#page=20"
             },
             {
-              "title": "2025迎新 | 十佳学子树榜样，青春之光耀征程",
-              "url": "https://m.sohu.com/a/922727558_121124334/"
+              "title": "浙大本科生院 · 2025 新加坡全球青年科学家峰会校内推荐名单，2024-07-03",
+              "url": "https://ugrs.zju.edu.cn/dwjlfwpt/2024/0703/c42992a2942035/page.htm"
+            },
+            {
+              "title": "浙江大学｜钱成铭在省两会的访谈实践",
+              "url": "https://www.zju.edu.cn/2023/0303/c74882a2723500/page.htm"
+            }
+          ]
+        },
+        {
+          "date": "2024",
+          "kind": "创赛",
+          "title": "烛龙科技 · 国赛 · 全国金奖",
+          "text": "中国国际大学生创新大赛（2024） · 高教主赛道，钱成铭列为参赛队员。国赛第 93 项，项目从实验室研究发展出内容检测系统。省赛与国赛更换了部分队员。",
+          "match": "竺院回顾列相应奖项，项目个人页列 Chengming Qian。2023 年曾与董冬同队。",
+          "sources": [
+            {
+              "title": "教育部 · 全国大学生创新大赛（2024）高教主赛道 · PDF 第 11 页，序号 93 烛龙科技",
+              "url": "https://www.moe.gov.cn/srcsite/A08/s7056/202504/W020250902544273269100.pdf#page=11"
+            },
+            {
+              "title": "董冬本科个人主页 · NESA、研究访问、项目队员与竞赛",
+              "url": "https://dwinnter.github.io/"
+            },
+            {
+              "title": "张盖伦《在大赛中增本领长才干》 · 董冬采访、ITP 及实验室工作",
+              "url": "https://finance.sina.cn/tech/2024-11-06/detail-incvachu2357335.d.html?wm=3049_0015"
+            },
+            {
+              "title": "计算机学院省赛报道转载 · 负责人年级及 2024 年名单",
+              "url": "https://www.sohu.com/a/795833179_121123685"
+            },
+            {
+              "title": "浙江理工大学创业学院 · 烛龙项目与技术分工，2025-04-18",
+              "url": "https://cy.zstu.edu.cn/info/1124/2113.htm"
+            },
+            {
+              "title": "强化班 2025 省赛十项金奖回顾 · 年级与队内分工（转载）",
+              "url": "https://www.sohu.com/a/914486193_121124334"
+            },
+            {
+              "title": "浙大计算机学院 2025 年省赛团队名单与项目介绍（转载）",
+              "url": "https://www.sohu.com/a/913501034_121123685"
+            },
+            {
+              "title": "浙大网安学院 · 第十七届全国大学生信息安全竞赛作品赛",
+              "url": "https://icsr.zju.edu.cn/2025/0605/c84885a3058757/page.htm"
+            },
+            {
+              "title": "计算机学院 · 智路先行与百充归序成员及项目介绍，2025-05-23（转载）",
+              "url": "https://www.sohu.com/a/897958416_121123685"
+            },
+            {
+              "title": "2024 年挑战杯揭榜挂帅专项赛 · 三项擂主、四项特等奖团队名单（转载）",
+              "url": "https://www.sohu.com/a/830968718_121117455"
+            },
+            {
+              "title": "2025迎新 | 十佳学子树榜样，青春之光耀征程_管理_科研_子项目",
+              "url": "https://www.sohu.com/a/922727558_121124334"
+            },
+            {
+              "title": "浙江大学 · 时任竺院团委副书记任帅参加教师组比赛，2018-11-30",
+              "url": "https://www.zju.edu.cn/2018/1129/c32861a911606/pagem.htm"
+            },
+            {
+              "title": "2021 年课题名单 · 浙大任帅及创新创业教育研究，KT2021053",
+              "url": "https://rwskc.zjnu.edu.cn/_upload/article/files/5c/6b/feec9bca40e28c2269d7cb7c3c84/fe352a86-973d-4090-9ed4-50227a412e04.pdf#page=6"
+            },
+            {
+              "title": "浙江大学团委实践锻炼学生见面交流会顺利举行",
+              "url": "https://www.sohu.com/a/947545451_121117455"
+            },
+            {
+              "title": "第二届中国青年绿色发展创新大赛｜浙江大学宣讲活动圆满举行",
+              "url": "https://www.sohu.com/a/1037993461_121119270"
             }
           ]
         },
@@ -267,19 +531,91 @@
         {
           "date": "2023",
           "kind": "创赛",
-          "title": "羿彀科技",
-          "text": "作为队员参加城市无人机智能安防项目，获中国国际大学生创新大赛（2023）高教主赛道铜奖。",
-          "match": "竺院人物介绍确认ITP身份及国赛铜奖，国赛表同名队员与多名同级ITP同学同队。",
+          "title": "羿彀科技 · 国赛 · 全国铜奖",
+          "text": "中国国际大学生创新大赛（2023） · 高教主赛道，钱成铭列为参赛队员。国赛表第 2401 项列刘毅泽为负责人。队员中保留了程飞、徐子骏、杨天卓、张云轩等省赛成员，并列出董冬、钱成铭。",
+          "match": "校方回顾列出国赛铜奖，同年级董冬次年再与其同队。",
           "sources": [
             {
-              "title": "中国国际大学生创新大赛（2023）高教主赛道获奖名单，第306页",
-              "url": "https://www.moe.gov.cn/srcsite/A08/s5672/202404/W020240429313050982117.pdf#page=306"
+              "title": "教育部 · 全国大学生创新大赛（2023）高教主赛道 · PDF 第 306 页，序号 2401 羿彀科技",
+              "url": "https://hudong.moe.gov.cn/srcsite/A08/s5672/202404/W020240429313050982117.pdf#page=306"
             },
             {
-              "title": "2025迎新 | 十佳学子树榜样，青春之光耀征程",
-              "url": "https://m.sohu.com/a/922727558_121124334/"
+              "title": "刘毅泽个人页 · ITP、实验室轮转、论文、奖项与兴趣",
+              "url": "https://yzliu84.github.io/"
+            },
+            {
+              "title": "竺可桢学院十佳学子介绍（转载）· 第 2 位朱雯、第 7 位钱成铭",
+              "url": "https://www.sohu.com/a/922727558_121124334"
+            },
+            {
+              "title": "董冬本科个人主页 · NESA、研究访问、项目队员与竞赛",
+              "url": "https://dwinnter.github.io/"
+            },
+            {
+              "title": "浙江大学 · 文琴民乐团演出与琵琶演奏员陈雅琪访谈，2022-07-05",
+              "url": "https://www.zju.edu.cn/2022/0705/c69291a2600933/pagem.htm"
+            },
+            {
+              "title": "浙江省教育厅 · 2023 年第九届省赛 · PDF 第 28 页，序号 118 Swarm",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/b3eb0892477045789f80db524e3b5a7d.pdf#page=28"
             }
           ]
+        },
+        {
+          "date": "2022",
+          "kind": "创赛",
+          "title": "碳索未来 · 全国铜奖",
+          "text": "第八届中国国际“互联网+”大学生创新创业大赛 · 高教主赛道，钱成铭列为参赛队员。团队关注车载碳化硅变流器的节能问题，由刘博负责。",
+          "match": "国赛第 1026 项、同年卓感省赛共同出现钱成铭和许新炜。竺院回顾明确记载其国赛铜奖及新能源协会经历，参赛专业与活动相符。",
+          "sources": [
+            {
+              "title": "教育部 · 2022 年第八届全国赛高教主赛道 · PDF 第 123 页，序号 1026 碳索未来",
+              "url": "https://jyt.shaanxi.gov.cn/gk/zc/gfxwj_20255/gfxwj_20254/202305/P020250122006955786220.pdf#page=123"
+            },
+            {
+              "title": "竺可桢学院十佳学子介绍（转载）· 第 2 位朱雯、第 7 位钱成铭",
+              "url": "https://www.sohu.com/a/922727558_121124334"
+            },
+            {
+              "title": "浙江省教育厅 · 第八届省赛第 15 项卓感科技，PDF 第 2 页（检索摘录）",
+              "url": "https://jyt.zj.gov.cn/module/download/downfile.jsp?classid=0&filename=a846ed847f7f4fcd8aeed6077ecc3fb5.pdf#page=2"
+            }
+          ]
+        },
+        {
+          "date": "2022",
+          "kind": "创赛",
+          "title": "卓感科技 · 浙江省金奖",
+          "text": "第八届浙江省国际“互联网+”大学生创新创业大赛，钱成铭列为参赛队员。该校项目研究触觉传感，列研究生创意组。浙大科技园的介绍还提到同一项目曾参加省挑战杯。 原件访问不稳定。仅使用可见行与既有名录的奖项记录，未把同名外地企业归到队员。",
+          "match": "教育厅名单索引的第 15 项与另一份国赛表同时出现钱成铭、许新炜。竺院对竞赛及专业的回顾可交叉核验。",
+          "sources": [
+            {
+              "title": "浙江省教育厅 · 第八届省赛第 15 项卓感科技，PDF 第 2 页（检索摘录）",
+              "url": "https://jyt.zj.gov.cn/module/download/downfile.jsp?classid=0&filename=a846ed847f7f4fcd8aeed6077ecc3fb5.pdf#page=2"
+            },
+            {
+              "title": "浙江在线 · 浙大科技园介绍卓感科技和谓尔，2022-09-27",
+              "url": "https://guoqi.zjol.com.cn/gdxw/202209/t20220927_24853373.shtml"
+            },
+            {
+              "title": "竺可桢学院十佳学子介绍（转载）· 第 2 位朱雯、第 7 位钱成铭",
+              "url": "https://www.sohu.com/a/922727558_121124334"
+            },
+            {
+              "title": "教育部 · 2022 年第八届全国赛高教主赛道 · PDF 第 123 页，序号 1026 碳索未来",
+              "url": "https://jyt.shaanxi.gov.cn/gk/zc/gfxwj_20255/gfxwj_20254/202305/P020250122006955786220.pdf#page=123"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "中国国际大学生创新大赛（2024）高教主赛道获奖名单，第11页",
+          "url": "https://www.shedu.net.cn/shedu_new/editer/uploadfile/20250418/6388059447429694904664978.pdf#page=11"
+        },
+        {
+          "title": "中国国际大学生创新大赛（2023）高教主赛道获奖名单，第306页",
+          "url": "https://www.moe.gov.cn/srcsite/A08/s5672/202404/W020240429313050982117.pdf#page=306"
         }
       ]
     },
@@ -290,57 +626,18 @@
       "group": "研究生",
       "major": "电子信息",
       "note": "研究生。院系根据同期专家面试名单与录取名单同名匹配。",
-      "summary": "把天文摄影爱好带进硬件创业，带队开发配合手机使用的 Vizta 智能望远镜。",
-      "category": "创业/科技",
-      "org": "星识（宁波）科技有限公司",
-      "role": "创始人、CEO",
-      "asof": "2026-09-24",
-      "education": "浙江大学控制学院硕士。录取时为电子信息方向研究生，奇绩创坛团队资料明确列出 ITP 经历。",
-      "career": "星识科技成立于 2022 年 12 月，投资界企业资料列其为法定代表人。2026 年 5 月，DoNews 报道公司完成两轮天使融资。投资界记录 9 月获 SmallRig 斯莫格与机器时代数百万美元 Pre-A 轮投资。",
+      "summary": "曾拍摄超过 162 个深空天体。他带队把望远镜做成能与手机协同工作的设备，从天文摄影走向观鸟和日常远摄。QIVIKA 的 2026 年众筹有 1,888 名支持者。",
+      "category": "创业/智能硬件/影像",
+      "org": "星识科技／VIZTA、QIVIKA",
+      "role": "创始人兼 CEO",
+      "asof": "2026-11-13 蓝驰创投对谈",
+      "education": "浙大控制学院硕士，ITP 2021 级研究生组。奇绩的 F23 档案明确记载其 ITP 经历。",
+      "career": "早年参加光电设计竞赛。2022 年成立星识科技，带队开发 VIZTA，后有 QIVIKA 手机远摄产品。2026 年获得早期及战略投资，并在投资机构对谈中解释如何调整团队和产品开发。",
       "life": "据奇绩创坛团队介绍，他曾拍摄包括梅西耶天体在内的 162 个以上天体，获全国光电设计竞赛金奖。",
-      "rank": 60,
-      "enroll": [
-        {
-          "title": "2021 级录取名册（已核对原件，未附原件）",
-          "archival": true
-        },
-        {
-          "url": "http://office.ckc.zju.edu.cn/2022/1214/c54306a2702014/page.htm",
-          "title": "关于公布竺可桢学院2022年创新与创业管理强化班录取名单的通知"
-        },
-        {
-          "url": "http://office.ckc.zju.edu.cn/2022/1124/c54306a2690284/page.htm",
-          "title": "关于公布竺可桢学院2022年创新与创业管理强化班专家面试名单的通知"
-        }
-      ],
-      "sources": [
-        {
-          "url": "https://apply.miracleplus.com/high_quality_content/10700",
-          "title": "奇绩创坛｜星识团队与 ITP 经历"
-        },
-        {
-          "url": "https://www.donews.com/news/detail/8/6551298.html",
-          "title": "DoNews｜团队与天使轮"
-        },
-        {
-          "url": "https://m.pedaily.cn/vc/company/698105.html",
-          "title": "投资界｜星识科技工商及融资记录"
-        }
-      ]
-    },
-    {
-      "name": "董冬",
-      "kind": "录取公示",
-      "status": "人物资料",
-      "group": "本科生",
-      "major": "计算机科学与技术学院",
-      "note": "本科生。院系根据同期专家面试名单与录取名单同名匹配。",
-      "summary": "在浙大负责烛龙科技项目，团队研发生成式内容审核与反诈工具，获国赛金奖。企业资料还列明其在烛龙智元母子公司的任职。",
-      "category": "创业/企业管理/校园项目",
-      "org": "杭州烛龙智元人工智能科技有限公司",
-      "role": "法定代表人、董事，烛龙科技项目负责人",
-      "asof": "2026-04-24",
-      "rank": 64,
+      "caution": "Kickstarter 金额为平台记录的承诺支持额。品牌与公司关系由采访和产品报道支持，众筹页没有披露最终收款和交付主体的完整股权。",
+      "tag": "国际业务",
+      "revision": "补充核对",
+      "rank": 36,
       "enroll": [
         {
           "title": "2021 级录取名册（已核对原件，未附原件）",
@@ -356,6 +653,253 @@
         }
       ],
       "updates": [
+        {
+          "date": "2026-11-13",
+          "kind": "访谈",
+          "title": "影像终端还在试验，如何选人和选技术",
+          "text": "在蓝驰创投的对谈里，他谈到招聘从重资历转为考察 AI 应用能力及产出。即便现成软件工具尚不完善，团队也更愿意尝试新的产品实现方式。",
+          "match": "投资方原文单独列谢智鑫发言及星识的轮次，未将同场其他公司的众筹数据计入。",
+          "sources": [
+            {
+              "title": "蓝驰创投 · 谢智鑫谈选人和技术路线，2026-11-13",
+              "url": "https://www.lanchivc.com/8957/"
+            }
+          ]
+        },
+        {
+          "date": "2026-10-30",
+          "kind": "海外产品",
+          "title": "QIVIKA · 45 天，1,888 位支持者",
+          "text": "9 月 15 日至 10 月 30 日，Kickstarter 记录 7,886,717 港元支持额，目标 39,227 港元。产品与手机配合，应用扩展到观鸟、月球、户外远摄等。",
+          "match": "众筹页以 QIVIKA 名义发布。RFID 世界网把项目与星识、VIZTA 连接起来。金额按原项目页，未用首日新闻代替结项。",
+          "sources": [
+            {
+              "url": "https://www.kickstarter.com/projects/qivika/turn-your-phone-into-a-smart-scope/description",
+              "title": "Kickstarter · QIVIKA，2026-09-15 至 10-30"
+            },
+            {
+              "title": "RFID 世界网 · QIVIKA 与星识科技、VIZTA 的关系，2026-09-17",
+              "url": "https://www.rfidworld.com.cn/news/2609_6EC8CEF56FF3A1AB.html"
+            },
+            {
+              "title": "QIVIKA · 手机镜头和观鸟记录场景",
+              "url": "https://www.global-qivika.com/index"
+            }
+          ]
+        },
+        {
+          "date": "2026-09-24",
+          "kind": "融资",
+          "title": "从财务投资人到影像器材产业方",
+          "text": "SmallRig 斯莫格与机器时代共同投资，规模报道为数百万美元。投资界列 Pre-A 轮，新闻稿称战略融资。",
+          "match": "投资人组合、标的及披露时间重合，作为同一事件保留两种表述。",
+          "sources": [
+            {
+              "title": "金融界 · SmallRig 斯莫格、机器时代战略投资，2026-09-25",
+              "url": "https://finance.jrj.com.cn/2026/09/25010658533354.shtml"
+            },
+            {
+              "title": "投资界 · 星识（宁波）科技有限公司及融资时间表",
+              "url": "https://m.pedaily.cn/vc/company/698105.html"
+            }
+          ]
+        },
+        {
+          "date": "2026-05",
+          "kind": "融资",
+          "title": "两轮天使投资对应哪些机构",
+          "text": "硬氪报道天使+和天使++两轮合计数千万元人民币。高秉强旗下高锋耐心资本、蓝驰分别领投，松禾等参与，老股东清水湾二期、奇绩创坛继续投资。蓝驰在 11 月对谈中确认自身领投天使++。",
+          "match": "报道为合并披露，项目库另列两个日期，不能把两轮合计当作每一轮的金额。",
+          "sources": [
+            {
+              "title": "硬氪 · 远景观测、早期产品与两轮融资",
+              "url": "https://eu.36kr.com/zh/p/3797202414820359"
+            },
+            {
+              "title": "蓝驰创投 · 谢智鑫谈选人和技术路线，2026-11-13",
+              "url": "https://www.lanchivc.com/8957/"
+            },
+            {
+              "title": "投资界 · 星识（宁波）科技有限公司及融资时间表",
+              "url": "https://m.pedaily.cn/vc/company/698105.html"
+            }
+          ]
+        },
+        {
+          "date": "2025-09-30",
+          "kind": "专利",
+          "title": "望远光学系统及望远镜 · CN119738941B",
+          "text": "2024 年 12 月 11 日提交，2025 年 4 月 1 日公开，同年 9 月获发明授权。公开记录列谢智鑫为发明人，星识（宁波）科技有限公司为申请主体。",
+          "match": "发明人、企业和产品方向相符。没有据此认定每一款众筹产品都采用该项发明。",
+          "sources": [
+            {
+              "title": "CN119738941B · 望远光学系统及望远镜，2025-09-30",
+              "url": "https://patents.google.com/patent/CN119738941B/zh"
+            }
+          ]
+        },
+        {
+          "date": "2024",
+          "kind": "创赛",
+          "title": "星识科技 · 智能天文影像机器人 · 浙江省金奖",
+          "text": "浙江省第十四届“挑战杯”浙商银行大学生创业计划竞赛，谢智鑫列为参赛队员。由控制科学与工程学院推荐，谢智鑫在八名队员中列首位。郑刚、任帅、林恬逸指导。",
+          "match": "公司名称、所在学院与姓名、产品均与奇绩创业团队资料相符。",
+          "sources": [
+            {
+              "title": "浙江大学挑战杯金奖团队介绍转载 · 第 14 项，2024-05-20",
+              "url": "https://www.sohu.com/a/780121562_121117455"
+            },
+            {
+              "title": "奇绩创坛 F23 · 星识科技团队与 ITP 经历",
+              "url": "https://apply.miracleplus.com/high_quality_content/10700"
+            }
+          ]
+        },
+        {
+          "date": "2024",
+          "kind": "海外产品",
+          "title": "VIZTA · 第一代手机望远镜的预售规模",
+          "text": "VIZTALAB 以手机为显示和拍摄终端。Kickstarter 记录 646 名支持者、1,780,771 港元承诺支持额。",
+          "match": "以项目页原币计算，仅计该平台。其他平台及媒体合计金额未叠加。",
+          "sources": [
+            {
+              "title": "Kickstarter · VIZTALAB 便携智能望远镜项目",
+              "url": "https://www.kickstarter.com/projects/viztalab/vizta-i-portable-telescope-smartphone-vision-booster/"
+            },
+            {
+              "title": "VIZTALAB · 2024 年 10 月产品发布视频",
+              "url": "https://www.youtube.com/watch?v=U4f5Z_bfV48"
+            },
+            {
+              "title": "VIZTALAB · 望远镜产品与手机拍摄场景",
+              "url": "https://viztalab.com/products/vizta-telescope"
+            },
+            {
+              "title": "硬氪 · 远景观测、早期产品与两轮融资",
+              "url": "https://eu.36kr.com/zh/p/3797202414820359"
+            }
+          ]
+        },
+        {
+          "date": "2022-12-20",
+          "kind": "创业",
+          "title": "从天文拍摄爱好进入智能硬件",
+          "text": "投资界记录公司的成立时间及法定代表人。奇绩 F23 档案记载谢智鑫长期拍摄深空天体，团队还包括具备量产和天文台经验的 Dranson Zhang、浙大工业设计背景的 Realee Zhang。",
+          "match": "奇绩列谢智鑫的 ITP 经历、职务、产品及两名联合创始人，未将英文名倒推至其他姓名。",
+          "sources": [
+            {
+              "title": "奇绩创坛 F23 · 星识科技团队与 ITP 经历",
+              "url": "https://apply.miracleplus.com/high_quality_content/10700"
+            },
+            {
+              "title": "投资界 · 星识（宁波）科技有限公司及融资时间表",
+              "url": "https://m.pedaily.cn/vc/company/698105.html"
+            }
+          ]
+        },
+        {
+          "date": "2022",
+          "kind": "创赛",
+          "title": "才炬科技 · 浙江省银奖",
+          "text": "第八届浙江省国际“互联网+”大学生创新创业大赛，谢智鑫列为参赛队员。工业 AI 与三维视觉算法平台，列在研究生初创组。",
+          "match": "同校、同一在读时间和研究生组相合。光电设计与后续影像研究提供辅助核对。只确认赛表同名队员，没有据此认定他创办才炬企业。",
+          "sources": [
+            {
+              "title": "浙江省教育厅第八届省赛 · 才炬科技，银奖表第 10 项",
+              "url": "https://jyt.zj.gov.cn/module/download/downfile.jsp?classid=0&filename=a846ed847f7f4fcd8aeed6077ecc3fb5.pdf#page=8"
+            },
+            {
+              "title": "奇绩创坛 F23 · 星识科技团队与 ITP 经历",
+              "url": "https://apply.miracleplus.com/high_quality_content/10700"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.donews.com/news/detail/8/6551298.html",
+          "title": "DoNews｜团队与天使轮"
+        }
+      ]
+    },
+    {
+      "name": "董冬",
+      "kind": "录取公示",
+      "status": "人物资料",
+      "group": "本科生",
+      "major": "计算机科学与技术学院",
+      "note": "2021 级计算机学院本科生。录取资料、学院报道及采访所载 ITP 经历可互证。",
+      "summary": "从浙大实验室的生成内容识别研究出发，带队拿到 2024 年国赛金奖。企业资料显示，他与黄恩浩共同持有烛龙智元，也同时出现在烛龙云起的合伙人名单中。",
+      "category": "创业/人工智能",
+      "org": "杭州烛龙智元科技有限公司／烛龙科技",
+      "role": "项目负责人，母公司董事、股东，子公司法定代表人",
+      "asof": "2026-12-18",
+      "education": "浙大计算机学院 2021 级，辅修 ITP。本科主页记录了在宾夕法尼亚大学的访问研究，未把访问列成学位。",
+      "career": "2023 年负责可信 AI 项目，随后转向识别合成音视频。2024 年创赛项目获奖。2026 年 4 月企业资料列其为子公司法定代表人，12 月母公司条目列其为董事、财务负责人。",
+      "caution": "投资界企业简介与工商概览对法人代表记载不一。这里分开母子公司，采用核准日期较晚、含出资明细的水滴信用记录。个人控制权仍需章程、合伙协议及正式登记档案核实。",
+      "revision": "补充核对",
+      "rank": 29,
+      "enroll": [
+        {
+          "title": "2021 级录取名册（已核对原件，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2022/1214/c54306a2702014/page.htm",
+          "title": "关于公布竺可桢学院2022年创新与创业管理强化班录取名单的通知"
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2022/1124/c54306a2690284/page.htm",
+          "title": "关于公布竺可桢学院2022年创新与创业管理强化班专家面试名单的通知"
+        },
+        {
+          "title": "张盖伦《在大赛中增本领长才干》 · 董冬采访、ITP 及实验室工作",
+          "url": "https://finance.sina.cn/tech/2024-11-06/detail-incvachu2357335.d.html?wm=3049_0015"
+        },
+        {
+          "title": "计算机学院省赛报道转载 · 负责人年级及 2024 年名单",
+          "url": "https://www.sohu.com/a/795833179_121123685"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-18",
+          "kind": "股权与职务",
+          "title": "按两层出资复核烛龙智元持股",
+          "text": "母公司注册资本为 155.2744 万元。董冬在该页列为董事、财务负责人，个人直接认缴 63.1579 万元。另外，烛龙云起认缴 21.1767 万元，可继续核对两人的合伙份额。",
+          "match": "日期采用水滴信用的核准日期，不代表每一项职务和金额均在当天变动。投资界档案对人名及资本的记载存在差异。",
+          "sources": [
+            {
+              "title": "水滴信用 · 烛龙智元股东出资及董监高，页面核准日 2026-12-18",
+              "url": "https://www.shuididp.cn/yp-f4cbf03485ed72a84621fe158e58c701.html"
+            },
+            {
+              "title": "水滴信用 · 烛龙云起合伙人两笔认缴，2026-10-21",
+              "url": "https://www.shuididp.cn/yp-31cbf75750bf9596b89679e3ab415c01.html"
+            },
+            {
+              "title": "投资界 · 烛龙智元天使融资，工商栏与正文人名有出入",
+              "url": "https://m.pedaily.cn/vc/company/822247.html"
+            }
+          ]
+        },
+        {
+          "date": "2026-10-21",
+          "kind": "合伙企业",
+          "title": "烛龙云起设立，出资人是烛龙项目的两位负责人",
+          "text": "合伙企业的公开资料列董冬认缴 0.1 万元，黄恩浩认缴 9.9 万元。12 月母公司的股东表出现这一合伙企业。",
+          "match": "两个人名、品牌、股东全称与母公司工商表吻合。尚未取得合伙协议。",
+          "sources": [
+            {
+              "title": "水滴信用 · 烛龙云起合伙人两笔认缴，2026-10-21",
+              "url": "https://www.shuididp.cn/yp-31cbf75750bf9596b89679e3ab415c01.html"
+            },
+            {
+              "title": "水滴信用 · 烛龙智元股东出资及董监高，页面核准日 2026-12-18",
+              "url": "https://www.shuididp.cn/yp-f4cbf03485ed72a84621fe158e58c701.html"
+            }
+          ]
+        },
         {
           "date": "2026-04-24",
           "kind": "企业",
@@ -378,15 +922,40 @@
           ]
         },
         {
-          "date": "2025-07",
-          "kind": "企业",
-          "title": "杭州烛龙智元科技有限公司",
-          "text": "投资界企业资料列其为法定代表人。公司于2024年7月17日成立，提供人工智能软件开发服务。投资界记载2025年7月完成天使轮融资，投资方为新进创投，金额未披露。",
-          "match": "同一项目的董冬、黄恩浩在工商资料中共同出现。企业股东名称、项目名称与浙大国赛团队相符。",
+          "date": "2026-04-16",
+          "kind": "商标",
+          "title": "烛龙智元第 9 类商标申请的进度",
+          "text": "申请号 89535576，申请日为 1 月 5 日。阿里云商标索引所列最近一步为 4 月 16 日发出驳回通知书。",
+          "match": "申请人全称匹配母公司。这里只描述该件申请的公开流程，尚无复审结果或注册证明。",
           "sources": [
             {
-              "title": "投资界 · 烛龙智元企业与融资资料",
+              "title": "阿里云商标 · 烛龙智元第 9 类申请与流程，89535576",
+              "url": "https://tm.aliyun.com/detail/cc5c_89535576_9"
+            },
+            {
+              "title": "水滴信用 · 烛龙智元股东出资及董监高，页面核准日 2026-12-18",
+              "url": "https://www.shuididp.cn/yp-f4cbf03485ed72a84621fe158e58c701.html"
+            }
+          ]
+        },
+        {
+          "date": "2025-07-14",
+          "kind": "企业",
+          "title": "杭州烛龙智元科技有限公司",
+          "text": "投资界记载 2024 年 7 月 17 日设立、2025 年 7 月 14 日获新进创投天使轮投资，金额未披露。后期股东表出现上海国颂新进。",
+          "match": "投资品牌与持股载体分列，母公司名称、注册时间和投资管理人交叉对应。该页面工商概览与正文对法定代表人的记载冲突。",
+          "sources": [
+            {
+              "title": "投资界 · 烛龙智元天使融资，工商栏与正文人名有出入",
               "url": "https://m.pedaily.cn/vc/company/822247.html"
+            },
+            {
+              "title": "水滴信用 · 烛龙智元股东出资及董监高，页面核准日 2026-12-18",
+              "url": "https://www.shuididp.cn/yp-f4cbf03485ed72a84621fe158e58c701.html"
+            },
+            {
+              "title": "水滴信用 · 上海国颂新进创业投资中心（有限合伙）",
+              "url": "https://www.shuididp.cn/yp-ed701006026769315b299c9957f5c993.html"
             },
             {
               "title": "水滴信用 · 杭州烛龙智元人工智能科技有限公司企业信息",
@@ -399,40 +968,199 @@
           ]
         },
         {
-          "date": "2024",
+          "date": "2025",
           "kind": "创赛",
-          "title": "烛龙科技",
-          "text": "任项目负责人，团队开发全模态生成式人工智能内容检测工具，获2024年浙江省国际大学生创新大赛金奖及季军，并在全国高教主赛道获金奖。",
-          "match": "国赛获奖表列为负责人，人物采访同时写明浙大计算机学院大四学生及项目方向。",
+          "title": "文烁科技 · 浙江省金奖",
+          "text": "浙江省国际大学生创新大赛（2025），董冬列为参赛队员。大模型在跨语言内容和文化传播中的应用。学院列蒋涵为负责人，强化班回顾另列刘雪融为第二负责人。",
+          "match": "两名指导教师纪守领、陈建海以及队员职巳杰均与此前烛龙相符，姓名和学院相合。",
           "sources": [
             {
-              "title": "中国国际大学生创新大赛（2024）高教主赛道获奖名单，第11页",
-              "url": "https://www.shedu.net.cn/shedu_new/editer/uploadfile/20250418/6388059447429694904664978.pdf#page=11"
+              "title": "浙大计算机学院 2025 年省赛团队名单与项目介绍（转载）",
+              "url": "https://www.sohu.com/a/913501034_121123685"
             },
             {
-              "title": "浙江省教育厅 · 浙江省国际大学生创新大赛（2024）获奖名单，第1页",
-              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/39a780eaf6d14b24ae23a57c3a1569c6.pdf#page=1"
+              "title": "强化班 2025 省赛十项金奖回顾 · 年级与队内分工（转载）",
+              "url": "https://www.sohu.com/a/914486193_121124334"
             },
             {
-              "title": "浙江省教育厅 · 浙江省国际大学生创新大赛（2024）获奖名单，第3页",
-              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/39a780eaf6d14b24ae23a57c3a1569c6.pdf#page=3"
-            },
+              "title": "董冬本科个人主页 · NESA、研究访问、项目队员与竞赛",
+              "url": "https://dwinnter.github.io/"
+            }
+          ]
+        },
+        {
+          "date": "2024-10-21",
+          "kind": "采访",
+          "title": "为何把实验室成果做成音视频识别工具",
+          "text": "董冬回忆，2023 年生成式 AI 普及后，他开始关注合成内容引发的信任问题。团队把识别工具用于终端提醒和平台审核，参赛推动了从实验结果到产品的转换。",
+          "match": "采访当日为 10 月 21 日，报道明确提及 ITP。技术表现出自项目介绍，未视作独立测试。",
+          "sources": [
             {
-              "title": "在大赛中增本领长才干|浙江大学|中国国际大学生创新大赛|上海市|赛道|科技",
+              "title": "张盖伦《在大赛中增本领长才干》 · 董冬采访、ITP 及实验室工作",
               "url": "https://finance.sina.cn/tech/2024-11-06/detail-incvachu2357335.d.html?wm=3049_0015"
+            },
+            {
+              "title": "浙江理工大学创业学院 · 烛龙项目与技术分工，2025-04-18",
+              "url": "https://cy.zstu.edu.cn/info/1124/2113.htm"
             }
           ]
         },
         {
           "date": "2024",
           "kind": "创赛",
-          "title": "烛龙科技 · 浙江省挑战杯",
-          "text": "担任烛龙科技负责人，团队获浙江省第十四届“挑战杯”大学生创业计划竞赛金奖。项目开发了实时识别生成式内容、提醒用户防范诈骗的终端工具。",
-          "match": "学院获奖报道列明2021级计算机学院本科生及负责人身份。",
+          "title": "烛龙科技 · 省赛 · 浙江省金奖、季军",
+          "text": "浙江省国际大学生创新大赛（2024） · 高教主赛道，董冬列为项目负责人。参赛方向为识别生成的图片、声音和视频。省赛将季军和金奖分别列在第 1、3 页。",
+          "match": "学院明确列为 2021 级计算机本科生和负责人，省赛同队两份表一致。",
           "sources": [
             {
-              "title": "浙江大学计算机学院 · 省第十四届挑战杯创业计划竞赛获奖项目",
+              "title": "浙江省教育厅 · 2024 年省赛 · PDF 第 1 页，序号 2 烛龙科技",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/39a780eaf6d14b24ae23a57c3a1569c6.pdf#page=1"
+            },
+            {
+              "title": "浙江省教育厅 · 2024 年省赛 · PDF 第 3 页，序号 9 烛龙科技",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/39a780eaf6d14b24ae23a57c3a1569c6.pdf#page=3"
+            },
+            {
+              "title": "计算机学院省赛报道转载 · 负责人年级及 2024 年名单",
+              "url": "https://www.sohu.com/a/795833179_121123685"
+            },
+            {
+              "title": "浙江理工大学创业学院 · 烛龙项目与技术分工，2025-04-18",
+              "url": "https://cy.zstu.edu.cn/info/1124/2113.htm"
+            },
+            {
+              "title": "董冬本科个人主页 · NESA、研究访问、项目队员与竞赛",
+              "url": "https://dwinnter.github.io/"
+            },
+            {
+              "title": "强化班 2025 省赛十项金奖回顾 · 年级与队内分工（转载）",
+              "url": "https://www.sohu.com/a/914486193_121124334"
+            },
+            {
+              "title": "浙大计算机学院 2025 年省赛团队名单与项目介绍（转载）",
+              "url": "https://www.sohu.com/a/913501034_121123685"
+            },
+            {
+              "title": "浙江大学 · 时任竺院团委副书记任帅参加教师组比赛，2018-11-30",
+              "url": "https://www.zju.edu.cn/2018/1129/c32861a911606/pagem.htm"
+            },
+            {
+              "title": "2021 年课题名单 · 浙大任帅及创新创业教育研究，KT2021053",
+              "url": "https://rwskc.zjnu.edu.cn/_upload/article/files/5c/6b/feec9bca40e28c2269d7cb7c3c84/fe352a86-973d-4090-9ed4-50227a412e04.pdf#page=6"
+            },
+            {
+              "title": "浙江大学团委实践锻炼学生见面交流会顺利举行",
+              "url": "https://www.sohu.com/a/947545451_121117455"
+            },
+            {
+              "title": "第二届中国青年绿色发展创新大赛｜浙江大学宣讲活动圆满举行",
+              "url": "https://www.sohu.com/a/1037993461_121119270"
+            }
+          ]
+        },
+        {
+          "date": "2024",
+          "kind": "创赛",
+          "title": "烛龙科技 · 国赛 · 全国金奖",
+          "text": "中国国际大学生创新大赛（2024） · 高教主赛道，董冬列为项目负责人。国赛第 93 项，项目从实验室研究发展出内容检测系统。省赛与国赛更换了部分队员。",
+          "match": "教育部名单及本人专访对项目负责人、学院、时间记载一致。",
+          "sources": [
+            {
+              "title": "教育部 · 全国大学生创新大赛（2024）高教主赛道 · PDF 第 11 页，序号 93 烛龙科技",
+              "url": "https://www.moe.gov.cn/srcsite/A08/s7056/202504/W020250902544273269100.pdf#page=11"
+            },
+            {
+              "title": "董冬本科个人主页 · NESA、研究访问、项目队员与竞赛",
+              "url": "https://dwinnter.github.io/"
+            },
+            {
+              "title": "张盖伦《在大赛中增本领长才干》 · 董冬采访、ITP 及实验室工作",
+              "url": "https://finance.sina.cn/tech/2024-11-06/detail-incvachu2357335.d.html?wm=3049_0015"
+            },
+            {
+              "title": "计算机学院省赛报道转载 · 负责人年级及 2024 年名单",
+              "url": "https://www.sohu.com/a/795833179_121123685"
+            },
+            {
+              "title": "浙江理工大学创业学院 · 烛龙项目与技术分工，2025-04-18",
+              "url": "https://cy.zstu.edu.cn/info/1124/2113.htm"
+            },
+            {
+              "title": "强化班 2025 省赛十项金奖回顾 · 年级与队内分工（转载）",
+              "url": "https://www.sohu.com/a/914486193_121124334"
+            },
+            {
+              "title": "浙大计算机学院 2025 年省赛团队名单与项目介绍（转载）",
+              "url": "https://www.sohu.com/a/913501034_121123685"
+            },
+            {
+              "title": "浙大网安学院 · 第十七届全国大学生信息安全竞赛作品赛",
+              "url": "https://icsr.zju.edu.cn/2025/0605/c84885a3058757/page.htm"
+            },
+            {
+              "title": "计算机学院 · 智路先行与百充归序成员及项目介绍，2025-05-23（转载）",
+              "url": "https://www.sohu.com/a/897958416_121123685"
+            },
+            {
+              "title": "2024 年挑战杯揭榜挂帅专项赛 · 三项擂主、四项特等奖团队名单（转载）",
+              "url": "https://www.sohu.com/a/830968718_121117455"
+            },
+            {
+              "title": "2025迎新 | 十佳学子树榜样，青春之光耀征程_管理_科研_子项目",
+              "url": "https://www.sohu.com/a/922727558_121124334"
+            },
+            {
+              "title": "浙江大学 · 时任竺院团委副书记任帅参加教师组比赛，2018-11-30",
+              "url": "https://www.zju.edu.cn/2018/1129/c32861a911606/pagem.htm"
+            },
+            {
+              "title": "2021 年课题名单 · 浙大任帅及创新创业教育研究，KT2021053",
+              "url": "https://rwskc.zjnu.edu.cn/_upload/article/files/5c/6b/feec9bca40e28c2269d7cb7c3c84/fe352a86-973d-4090-9ed4-50227a412e04.pdf#page=6"
+            },
+            {
+              "title": "浙江大学团委实践锻炼学生见面交流会顺利举行",
+              "url": "https://www.sohu.com/a/947545451_121117455"
+            },
+            {
+              "title": "第二届中国青年绿色发展创新大赛｜浙江大学宣讲活动圆满举行",
+              "url": "https://www.sohu.com/a/1037993461_121119270"
+            }
+          ]
+        },
+        {
+          "date": "2024",
+          "kind": "创赛",
+          "title": "烛龙科技 · 省挑战杯 · 浙江省金奖",
+          "text": "浙江省第十四届“挑战杯”大学生创业计划竞赛，董冬列为项目负责人。项目聚焦生成内容识别。该场由董冬负责，与省国际大学生创新大赛分别组队，林瑞潇在本场队员表中。",
+          "match": "学院明列专业、年级和姓名。",
+          "sources": [
+            {
+              "title": "浙大计算机学院 · 第十四届省挑战杯烛龙队伍与指导教师（转载）",
               "url": "https://www.sohu.com/a/780788610_121123685"
+            },
+            {
+              "title": "浙江大学 · 第七届互联网+大赛校方回顾，项目负责人及合作意向",
+              "url": "https://zdpx.zju.edu.cn/news1.aspx?fl=301&id=9270"
+            },
+            {
+              "title": "浙江理工大学创业学院 · 烛龙项目与技术分工，2025-04-18",
+              "url": "https://cy.zstu.edu.cn/info/1124/2113.htm"
+            },
+            {
+              "url": "https://nesa.zju.edu.cn/webpage/crew/lrx2022.html",
+              "title": "浙大 NESA 实验室 · 林瑞潇个人页，教育经历及著作"
+            },
+            {
+              "title": "浙江大学 · 时任竺院团委副书记任帅参加教师组比赛，2018-11-30",
+              "url": "https://www.zju.edu.cn/2018/1129/c32861a911606/pagem.htm"
+            },
+            {
+              "title": "强化班 2025 省赛十项金奖回顾 · 年级与队内分工（转载）",
+              "url": "https://www.sohu.com/a/914486193_121124334"
+            },
+            {
+              "title": "浙江大学 · 计算机学院创新创业教育中心负责人陈璞以教师身份发言",
+              "url": "https://www.zju.edu.cn/2024/0118/c41533a2860295/pagem.htm"
             }
           ]
         },
@@ -448,6 +1176,91 @@
               "url": "https://www.sohu.com/a/713004540_121123685"
             }
           ]
+        },
+        {
+          "date": "2023",
+          "kind": "创赛",
+          "title": "颠覆性技术创新的军民融合 · 浙江省银奖",
+          "text": "第九届浙江省国际“互联网+”大学生创新创业大赛 · 产业命题赛道，董冬列为参赛队员。同校的 2024 年烛龙项目与此表均有董冬和指导教师纪守领，按表中公开项目名称列示。 计算机学院另以“可信 AI 先行者”介绍项目，参赛题目与作品名称先各自保留。",
+          "match": "同校姓名、指导教师与董冬个人页及下一年烛龙项目匹配。该表没有负责人栏。",
+          "sources": [
+            {
+              "title": "浙江省教育厅 · 2023 年第九届省赛 · PDF 第 21 页，序号 215 颠覆性技术创新的军民融合",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/b3eb0892477045789f80db524e3b5a7d.pdf#page=21"
+            },
+            {
+              "title": "董冬本科个人主页 · NESA、研究访问、项目队员与竞赛",
+              "url": "https://dwinnter.github.io/"
+            },
+            {
+              "title": "计算机学院省赛报道转载 · 可信 AI 先行者，2023",
+              "url": "https://www.sohu.com/a/713004540_121123685"
+            },
+            {
+              "title": "浙江大学 · 计算机学院创新创业教育中心负责人陈璞以教师身份发言",
+              "url": "https://www.zju.edu.cn/2024/0118/c41533a2860295/pagem.htm"
+            }
+          ]
+        },
+        {
+          "date": "2023",
+          "kind": "创赛",
+          "title": "羿彀科技 · 国赛 · 全国铜奖",
+          "text": "中国国际大学生创新大赛（2023） · 高教主赛道，董冬列为参赛队员。国赛表第 2401 项列刘毅泽为负责人。队员中保留了程飞、徐子骏、杨天卓、张云轩等省赛成员，并列出董冬、钱成铭。",
+          "match": "同校同名同届，和钱成铭在次年烛龙队再次出现。本人烛龙项目页列有钱成铭英文名，未据此将两人写成企业合伙人。",
+          "sources": [
+            {
+              "title": "教育部 · 全国大学生创新大赛（2023）高教主赛道 · PDF 第 306 页，序号 2401 羿彀科技",
+              "url": "https://hudong.moe.gov.cn/srcsite/A08/s5672/202404/W020240429313050982117.pdf#page=306"
+            },
+            {
+              "title": "刘毅泽个人页 · ITP、实验室轮转、论文、奖项与兴趣",
+              "url": "https://yzliu84.github.io/"
+            },
+            {
+              "title": "竺可桢学院十佳学子介绍（转载）· 第 2 位朱雯、第 7 位钱成铭",
+              "url": "https://www.sohu.com/a/922727558_121124334"
+            },
+            {
+              "title": "董冬本科个人主页 · NESA、研究访问、项目队员与竞赛",
+              "url": "https://dwinnter.github.io/"
+            },
+            {
+              "title": "浙江大学 · 文琴民乐团演出与琵琶演奏员陈雅琪访谈，2022-07-05",
+              "url": "https://www.zju.edu.cn/2022/0705/c69291a2600933/pagem.htm"
+            },
+            {
+              "title": "浙江省教育厅 · 2023 年第九届省赛 · PDF 第 28 页，序号 118 Swarm",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/b3eb0892477045789f80db524e3b5a7d.pdf#page=28"
+            }
+          ]
+        },
+        {
+          "date": "本科期间",
+          "kind": "科研经历",
+          "title": "从人机交互到语言模型分词",
+          "text": "个人主页记载，他曾在宾夕法尼亚大学访问，与 Weijie Su 合作研究语言模型如何切分文本，链接了题为 Length-Maximization Tokenization for Language Models 的研究稿。",
+          "match": "本科年段、纪守领和陈建海两位指导教师、2024 竞赛及队员顺序匹配。链接的文稿没有署名，不据此计为正式发表。",
+          "sources": [
+            {
+              "title": "董冬本科个人主页 · NESA、研究访问、项目队员与竞赛",
+              "url": "https://dwinnter.github.io/"
+            },
+            {
+              "title": "董冬个人页所链接的分词研究手稿 · 匿名版本，未确认发表",
+              "url": "https://dwinnter.github.io/_pages/2080_Length_Maximization_Token.pdf#page=1"
+            },
+            {
+              "title": "计算机学院省赛报道转载 · 负责人年级及 2024 年名单",
+              "url": "https://www.sohu.com/a/795833179_121123685"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "中国国际大学生创新大赛（2024）高教主赛道获奖名单，第11页",
+          "url": "https://www.shedu.net.cn/shedu_new/editer/uploadfile/20250418/6388059447429694904664978.pdf#page=11"
         }
       ]
     },
@@ -478,11 +1291,19 @@
     {
       "name": "宋金舰",
       "kind": "录取公示",
-      "status": "名单记录",
+      "status": "人物资料",
       "group": "本科生",
       "major": "传媒与国际文化学院",
       "note": "本科生。院系根据同期专家面试名单与录取名单同名匹配。",
-      "summary": "名册所列院系或专业为传媒与国际文化学院。见竺院录取名单，未核实后续经历。",
+      "summary": "参与浙江大学 2023 年新生报到现场报道，另在杭州亚运志愿者报道中出镜。同年与傅心童、陈芊瑜等参加烛龙智造省赛项目。",
+      "category": "新闻传播/校园",
+      "org": "浙江大学融媒体中心学生记者团",
+      "role": "报道署名记者、亚运志愿者",
+      "asof": "2023-10",
+      "education": "浙江大学传媒与国际文化学院 2021 级。",
+      "career": "浙大发布的迎新视频将宋金舰列为记者，摄剪另列。只登记其署名范围。",
+      "revision": "补充核对",
+      "rank": 65,
       "enroll": [
         {
           "title": "2021 级录取名册（已核对原件，未附原件）",
@@ -495,17 +1316,81 @@
         {
           "url": "http://office.ckc.zju.edu.cn/2022/1124/c54306a2690284/page.htm",
           "title": "关于公布竺可桢学院2022年创新与创业管理强化班专家面试名单的通知"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2023-10-04",
+          "kind": "志愿服务",
+          "title": "杭州亚运会志愿者专题",
+          "text": "专题在文末逐一感谢出镜的浙大志愿者，其中有宋金舰。",
+          "match": "按出镜名单和同期校内记者记录核对，不推定具体场馆或岗位。",
+          "sources": [
+            {
+              "title": "亚运志愿者报道转载 · 2023-10-04 出镜名单",
+              "url": "https://www.sohu.com/a/725901759_121117455"
+            },
+            {
+              "title": "浙大融媒体中心 · 2023 年新生报到视频制作名单",
+              "url": "https://www.thepaper.cn/newsDetail_forward_24374374"
+            }
+          ]
+        },
+        {
+          "date": "2023-08-25",
+          "kind": "作品",
+          "title": "新生报到现场报道",
+          "text": "《终于等到你！多图直击新生报到现场》列出视频摄制人员，宋金舰在记者名单中。",
+          "match": "校方发布页注明浙江大学融媒体中心学生记者团，姓名与院系、时间相合。",
+          "sources": [
+            {
+              "title": "浙大融媒体中心 · 2023 年新生报到视频制作名单",
+              "url": "https://www.thepaper.cn/newsDetail_forward_24374374"
+            }
+          ]
+        },
+        {
+          "date": "2023",
+          "kind": "创赛",
+          "title": "烛龙智造 · 浙江省铜奖",
+          "text": "第九届浙江省国际“互联网+”大学生创新创业大赛 · 高教主赛道，宋金舰列为参赛队员。液压系统方向的本科生创意组项目，张军辉、徐兵、朱燕建指导。只记录参赛，不归属队内技术或商业成果。",
+          "match": "校内记者记录、传媒学院背景和参赛时间相合，另有同院成员陈芊瑜。",
+          "sources": [
+            {
+              "title": "浙江省教育厅 · 2023 年第九届省赛 · PDF 第 22 页，序号 1 烛龙智造",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/b3eb0892477045789f80db524e3b5a7d.pdf#page=22"
+            },
+            {
+              "title": "浙江省教育厅 · 第八届省赛，萝卜机器人，第 3 项",
+              "url": "https://jyt.zj.gov.cn/module/download/downfile.jsp?classid=0&filename=a846ed847f7f4fcd8aeed6077ecc3fb5.pdf#page=16"
+            },
+            {
+              "title": "浙江大学本科生院 · 2023-09-21 香港高校交换项目推荐",
+              "url": "https://ugrs.zju.edu.cn/dwjlfwpt/2023/0921/c42992a2805159/page.htm"
+            },
+            {
+              "title": "浙大融媒体中心 · 2023 年新生报到视频制作名单",
+              "url": "https://www.thepaper.cn/newsDetail_forward_24374374"
+            }
+          ]
         }
       ]
     },
     {
       "name": "赵思璐",
       "kind": "录取公示",
-      "status": "名单记录",
+      "status": "项目报道",
       "group": "本科生",
       "major": "传媒与国际文化学院",
       "note": "本科生。院系根据同期专家面试名单与录取名单同名匹配。",
-      "summary": "名册所列院系或专业为传媒与国际文化学院。见竺院录取名单，未核实后续经历。",
+      "summary": "2023 年参与浙大“Swarm”项目，团队获浙江省铜奖。全自主无人机平台项目。多名来自电气、经院或传媒学院的同学参加，高飞、许超、曹燕军指导。",
+      "category": "创新创业竞赛",
+      "org": "Swarm",
+      "role": "参赛队员",
+      "asof": "2023 年赛事",
+      "caution": "按赛事资料记录，校友匹配依据见项目。未将参赛身份延伸至企业现职或权益。",
+      "revision": "补充核对",
+      "rank": 67,
       "enroll": [
         {
           "title": "2021 级录取名册（已核对原件，未附原件）",
@@ -518,17 +1403,48 @@
         {
           "url": "http://office.ckc.zju.edu.cn/2022/1124/c54306a2690284/page.htm",
           "title": "关于公布竺可桢学院2022年创新与创业管理强化班专家面试名单的通知"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2023",
+          "kind": "创赛",
+          "title": "Swarm · 浙江省铜奖",
+          "text": "第九届浙江省国际“互联网+”大学生创新创业大赛 · 高教主赛道，赵思璐列为参赛队员。全自主无人机平台项目。多名来自电气、经院或传媒学院的同学参加，高飞、许超、曹燕军指导。",
+          "match": "同年参加浙大项目，与同届陈雅琪及两位往届成员一同列名。只记参赛。",
+          "sources": [
+            {
+              "title": "浙江省教育厅 · 2023 年第九届省赛 · PDF 第 28 页，序号 118 Swarm",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/b3eb0892477045789f80db524e3b5a7d.pdf#page=28"
+            },
+            {
+              "title": "第十五届全国节能减排竞赛 · 作品 1517712，第 33 页",
+              "url": "https://www.jienengjianpai.org/Editor/UploadFile/file/20220807/202208071829542665088.pdf#page=33"
+            },
+            {
+              "title": "教育部 · 2022 年第八届全国赛高教主赛道 · PDF 第 44 页，序号 343 DeWiCam",
+              "url": "https://jyt.shaanxi.gov.cn/gk/zc/gfxwj_20255/gfxwj_20254/202305/P020250122006955786220.pdf#page=44"
+            }
+          ]
         }
       ]
     },
     {
       "name": "季嘉珉",
       "kind": "录取公示",
-      "status": "名单记录",
+      "status": "项目报道",
       "group": "本科生",
       "major": "地球科学学院",
       "note": "本科生。院系根据同期专家面试名单与录取名单同名匹配。",
-      "summary": "名册所列院系或专业为地球科学学院。见竺院录取名单，未核实后续经历。",
+      "summary": "2024 年参与浙大“光热炫变”项目，团队获全国一等奖。基于光热利用的全天候自供电电致变色玻璃。设计者由李智、黄钰期、俞小莉指导，目标是减少建筑遮阳玻璃所需的外部供电。 中科华煜在 2024 年获省金及全国金奖。",
+      "category": "创新创业竞赛",
+      "org": "光热炫变",
+      "role": "设计者",
+      "asof": "2024 年赛事",
+      "career": "中科华煜在 2024 年获省金及全国金奖。",
+      "caution": "按赛事资料记录，校友匹配依据见项目。未将参赛身份延伸至企业现职或权益。",
+      "revision": "补充核对",
+      "rank": 67,
       "enroll": [
         {
           "title": "2021 级录取名册（已核对原件，未附原件）",
@@ -541,17 +1457,98 @@
         {
           "url": "http://office.ckc.zju.edu.cn/2022/1124/c54306a2690284/page.htm",
           "title": "关于公布竺可桢学院2022年创新与创业管理强化班专家面试名单的通知"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2024",
+          "kind": "创赛",
+          "title": "光热炫变 · 全国一等奖",
+          "text": "第十七届全国大学生节能减排社会实践与科技竞赛，季嘉珉列为设计者。基于光热利用的全天候自供电电致变色玻璃。设计者由李智、黄钰期、俞小莉指导，目标是减少建筑遮阳玻璃所需的外部供电。",
+          "match": "七名设计者的院系按相同顺序列出。季嘉珉为第 7 位，对应地球科学学院，与 2021 级名册一致。",
+          "sources": [
+            {
+              "title": "全国大学生节能减排竞赛 · 第十七届获奖名单，PDF 第 2 页",
+              "url": "https://www.jienengjianpai.org/Editor/UploadFile/file/20240812/20240812123446856601.pdf#page=2"
+            },
+            {
+              "title": "浙大第十七届节能减排竞赛成绩及参赛院系列表（转载）· 第 2 项",
+              "url": "https://www.yuejiaxmz.com/news/view/295337"
+            }
+          ]
+        },
+        {
+          "date": "2024",
+          "kind": "创赛",
+          "title": "时空智脑 · 浙江省金奖",
+          "text": "浙江省大学生创新大赛第 3 项列浙大参赛队员。项目研究地理信息服务，蒲观涛和冯倍等亦在其中。",
+          "match": "地球科学学院方向与波塞冬团队教师、项目主题吻合。光热炫变的设计者表又独立给出其姓名与学院。",
+          "sources": [
+            {
+              "title": "浙江省教育厅 · 2024 年省赛 · PDF 第 2 页，序号 3 时空智脑",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/39a780eaf6d14b24ae23a57c3a1569c6.pdf#page=2"
+            },
+            {
+              "title": "全国大学生节能减排竞赛 · 第十七届获奖名单，PDF 第 2 页",
+              "url": "https://www.jienengjianpai.org/Editor/UploadFile/file/20240812/20240812123446856601.pdf#page=2"
+            },
+            {
+              "title": "浙大第十七届节能减排竞赛成绩及参赛院系列表（转载）· 第 2 项",
+              "url": "https://www.yuejiaxmz.com/news/view/295337"
+            }
+          ]
+        },
+        {
+          "date": "2024",
+          "kind": "创赛",
+          "title": "中科华煜 · 省赛 · 浙江省金奖",
+          "text": "浙江省国际大学生创新大赛（2024） · 高教主赛道，季嘉珉列为参赛队员。止血材料项目，由管理学院、材料学院与医学院共同推荐。负责人黄超煜将项目追溯至 ITP 课程。 省赛表另列李广琳、邵心怡，国赛团队组成有调整。",
+          "match": "学院资料和两级名单均列名，另有地球科学学院对应的设计者资料、同届队友可比对。",
+          "sources": [
+            {
+              "title": "浙江省教育厅 · 2024 年省赛 · PDF 第 2 页，序号 7 中科华煜",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/39a780eaf6d14b24ae23a57c3a1569c6.pdf#page=2"
+            },
+            {
+              "title": "浙大管理学院 · 中科华煜队员、校内推荐与班长自述",
+              "url": "https://m.thepaper.cn/newsDetail_forward_29186981"
+            }
+          ]
+        },
+        {
+          "date": "2024",
+          "kind": "创赛",
+          "title": "中科华煜 · 国赛 · 全国金奖",
+          "text": "中国国际大学生创新大赛（2024） · 高教主赛道，季嘉珉列为参赛队员。止血材料项目，由管理学院、材料学院与医学院共同推荐。负责人黄超煜将项目追溯至 ITP 课程。 本科生创意组。国赛表列曾安琪，未沿用整份省赛阵容。",
+          "match": "学院资料和两级名单均列名，另有地球科学学院对应的设计者资料、同届队友可比对。",
+          "sources": [
+            {
+              "title": "教育部 · 全国大学生创新大赛（2024）高教主赛道 · PDF 第 11 页，序号 96 中科华煜",
+              "url": "https://www.moe.gov.cn/srcsite/A08/s7056/202504/W020250902544273269100.pdf#page=11"
+            },
+            {
+              "title": "浙大管理学院 · 中科华煜队员、校内推荐与班长自述",
+              "url": "https://m.thepaper.cn/newsDetail_forward_29186981"
+            }
+          ]
         }
       ]
     },
     {
       "name": "陈景致",
       "kind": "录取公示",
-      "status": "名单记录",
+      "status": "项目报道",
       "group": "本科生",
       "major": "动物科学学院",
       "note": "本科生。院系根据同期专家面试名单与录取名单同名匹配。",
-      "summary": "名册所列院系或专业为动物科学学院。见竺院录取名单，未核实后续经历。",
+      "summary": "连续两年参与深镜科技项目，指导教师为周晓巍和章方铭。2023 年项目以虚拟技术辅助教学，获浙江省金奖。",
+      "category": "创新创业竞赛",
+      "org": "深镜科技 · 虚拟建模",
+      "role": "参赛队员",
+      "asof": "2023 年省赛",
+      "caution": "按赛事资料记录，校友匹配依据见项目。未将参赛身份延伸至企业现职或权益。",
+      "revision": "补充核对",
+      "rank": 67,
       "enroll": [
         {
           "title": "2021 级录取名册（已核对原件，未附原件）",
@@ -565,16 +1562,63 @@
           "url": "http://office.ckc.zju.edu.cn/2022/1124/c54306a2690284/page.htm",
           "title": "关于公布竺可桢学院2022年创新与创业管理强化班专家面试名单的通知"
         }
+      ],
+      "updates": [
+        {
+          "date": "2023",
+          "kind": "创赛",
+          "title": "深镜科技 · 虚拟教学 · 浙江省金奖",
+          "text": "第九届浙江省国际“互联网+”大学生创新创业大赛 · 高教主赛道，陈景致列为参赛队员。沈凡琦、陈景致、耿晨继续参赛，指导教师仍为周晓巍、章方铭。同年队员还包括李广琳和赵诣。",
+          "match": "同项目跨届重复参赛，教师和队员均有延续。",
+          "sources": [
+            {
+              "title": "浙江省教育厅 · 2023 年第九届省赛 · PDF 第 1 页，序号 2 深镜科技",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/b3eb0892477045789f80db524e3b5a7d.pdf#page=1"
+            },
+            {
+              "title": "浙江省教育厅 · 2022 年省赛团队表，深镜科技第 7 项，PDF 第 8 页",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/a846ed847f7f4fcd8aeed6077ecc3fb5.pdf#page=8"
+            },
+            {
+              "title": "浙江省教育厅 · 2024 年省赛 · PDF 第 2 页，序号 7 中科华煜",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/39a780eaf6d14b24ae23a57c3a1569c6.pdf#page=2"
+            }
+          ]
+        },
+        {
+          "date": "2022",
+          "kind": "创赛",
+          "title": "深镜科技 · 虚拟建模 · 学院所列银（铜）奖",
+          "text": "第八届浙江省国际“互联网+”大学生创新创业大赛 · 本科生创意组，陈景致列为参赛队员。项目通过虚拟建模辅助教学，负责人李洁。陈景致、沈凡琦和耿晨次年再度出现在同一项目。 学院汇总将两类奖项合写。按原文字样记录。",
+          "match": "相同题目及两位相同指导教师下，连续两年出现三名相同成员。",
+          "sources": [
+            {
+              "title": "浙江省教育厅 · 2022 年省赛团队表，深镜科技第 7 项，PDF 第 8 页",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/a846ed847f7f4fcd8aeed6077ecc3fb5.pdf#page=8"
+            },
+            {
+              "title": "浙大计算机学院省赛团队介绍转载 · 视界、谓尔与 AIsic 三组完整队员，2022",
+              "url": "https://www.sohu.com/a/573402743_121123685"
+            }
+          ]
+        }
       ]
     },
     {
       "name": "曾虹茹",
       "kind": "录取公示",
-      "status": "名单记录",
+      "status": "项目报道",
       "group": "本科生",
       "major": "光电科学与工程学院",
       "note": "本科生。院系根据同期专家面试名单与录取名单同名匹配。",
-      "summary": "名册所列院系或专业为光电科学与工程学院。见竺院录取名单，未核实后续经历。",
+      "summary": "2024 年参与浙大“浮光掠影”项目，团队获浙江省铜奖。研究增强现实的光学模组。曾虹茹和孙昊天在队员表中相邻，吴仍茂、李海峰和刘旭为指导教师。",
+      "category": "创新创业竞赛",
+      "org": "浮光掠影",
+      "role": "参赛队员",
+      "asof": "2024 年赛事",
+      "caution": "按赛事资料记录，校友匹配依据见项目。未将参赛身份延伸至企业现职或权益。",
+      "revision": "补充核对",
+      "rank": 67,
       "enroll": [
         {
           "title": "2021 级录取名册（已核对原件，未附原件）",
@@ -587,6 +1631,37 @@
         {
           "url": "http://office.ckc.zju.edu.cn/2022/1124/c54306a2690284/page.htm",
           "title": "关于公布竺可桢学院2022年创新与创业管理强化班专家面试名单的通知"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2024",
+          "kind": "创赛",
+          "title": "浮光掠影 · 浙江省铜奖",
+          "text": "浙江省国际大学生创新大赛（2024），曾虹茹列为参赛队员。研究增强现实的光学模组。曾虹茹和孙昊天在队员表中相邻，吴仍茂、李海峰和刘旭为指导教师。",
+          "match": "姓名与光电学院、2021 级在校时段相合，同队另有同院名录成员。",
+          "sources": [
+            {
+              "title": "浙江省教育厅 · 2024 年省赛 · PDF 第 72 页，序号 98 浮光掠影-全国领先的AR",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/39a780eaf6d14b24ae23a57c3a1569c6.pdf#page=72"
+            },
+            {
+              "title": "教育部 · 第七届全国互联网+大赛高教主赛道 · 获奖表，序号 77 纤觉智能",
+              "url": "https://www.moe.gov.cn/srcsite/A08/s5672/202202/W020250219525947721979.doc"
+            },
+            {
+              "title": "浙江省教育厅 · 2021 年第七届省赛 · PDF 第 1 页，序号 3 纤觉智能",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/ed6b039b780f4bb28a891ce5880e8fd2.pdf#page=1"
+            },
+            {
+              "title": "浙江省教育厅 · 2021 年第七届省赛 · PDF 第 2 页，序号 7 纤觉智能",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/ed6b039b780f4bb28a891ce5880e8fd2.pdf#page=2"
+            },
+            {
+              "title": "浙大团队赛报转载 · 纤觉智能源自童利民、张磊课题组",
+              "url": "https://m.thepaper.cn/baijiahao_14932370"
+            }
+          ]
         }
       ]
     },
@@ -616,11 +1691,18 @@
     {
       "name": "吴鸿",
       "kind": "录取公示",
-      "status": "名单记录",
+      "status": "项目报道",
       "group": "本科生",
       "major": "环境与资源学院",
       "note": "本科生。院系根据同期专家面试名单与录取名单同名匹配。",
-      "summary": "名册所列院系或专业为环境与资源学院。见竺院录取名单，未核实后续经历。",
+      "summary": "2023 年参与浙大“点桔成金”项目，团队获浙江省铜奖。项目聚焦以数字化方式改善柑桔产业。田生科、卢玲丽、庄戴千一指导。田生科曾参与柑橘营养研究。",
+      "category": "创新创业竞赛",
+      "org": "点桔成金",
+      "role": "参赛队员",
+      "asof": "2023 年赛事",
+      "caution": "按赛事资料记录，校友匹配依据见项目。未将参赛身份延伸至企业现职或权益。",
+      "revision": "补充核对",
+      "rank": 67,
       "enroll": [
         {
           "title": "2021 级录取名册（已核对原件，未附原件）",
@@ -633,17 +1715,64 @@
         {
           "url": "http://office.ckc.zju.edu.cn/2022/1124/c54306a2690284/page.htm",
           "title": "关于公布竺可桢学院2022年创新与创业管理强化班专家面试名单的通知"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2023",
+          "kind": "创赛",
+          "title": "点桔成金 · 浙江省铜奖",
+          "text": "第九届浙江省国际“互联网+”大学生创新创业大赛 · 青年红色筑梦之旅，吴鸿列为参赛队员。项目聚焦以数字化方式改善柑桔产业。田生科、卢玲丽、庄戴千一指导。田生科曾参与柑橘营养研究。 具体的产品开发、田野调查与商业分工未列出。",
+          "match": "虽为两字姓名，但参赛名单与同届同院另两位同学同时吻合，学代会名单又与陈吾昂同组。",
+          "sources": [
+            {
+              "title": "浙江省教育厅 · 2023 年第九届省赛 · PDF 第 31 页，序号 181 点桔成金：柑桔产业数字新",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/b3eb0892477045789f80db524e3b5a7d.pdf#page=31"
+            },
+            {
+              "title": "浙江大学紫云碧峰学园第十三次学代会 · 第八代表团，PDF 第 3 页",
+              "url": "https://yunfeng.zju.edu.cn/_upload/article/files/c3/73/ee2d34c749748c3e69e4523aaa19/c5308db0-a70f-4820-8b2b-bef0e51256ef.pdf#page=3"
+            },
+            {
+              "title": "浙大长三角研究机构 · 指导教师田生科的柑橘研究经历",
+              "url": "https://yrd.zju.edu.cn/2026/0325/c90464a3144215/page.htm"
+            }
+          ]
+        },
+        {
+          "date": "第十三次学代会",
+          "kind": "校园",
+          "title": "紫云碧峰学园学生代表",
+          "text": "浙大求是学院紫云碧峰学园第十三次学代会的第八代表团同时列有吴鸿和陈吾昂。",
+          "match": "两位同届同院同学又在同一省赛项目列名。",
+          "sources": [
+            {
+              "title": "浙江大学紫云碧峰学园第十三次学代会 · 第八代表团，PDF 第 3 页",
+              "url": "https://yunfeng.zju.edu.cn/_upload/article/files/c3/73/ee2d34c749748c3e69e4523aaa19/c5308db0-a70f-4820-8b2b-bef0e51256ef.pdf#page=3"
+            },
+            {
+              "title": "浙江省教育厅 · 2023 年第九届省赛 · PDF 第 31 页，序号 181 点桔成金：柑桔产业数字新",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/b3eb0892477045789f80db524e3b5a7d.pdf#page=31"
+            }
+          ]
         }
       ]
     },
     {
       "name": "王思瑾",
       "kind": "录取公示",
-      "status": "名单记录",
+      "status": "项目报道",
       "group": "本科生",
       "major": "环境与资源学院",
       "note": "本科生。院系根据同期专家面试名单与录取名单同名匹配。",
-      "summary": "名册所列院系或专业为环境与资源学院。见竺院录取名单，未核实后续经历。",
+      "summary": "2023 年参与浙大“点桔成金”项目，团队获浙江省铜奖。项目聚焦以数字化方式改善柑桔产业。田生科、卢玲丽、庄戴千一指导。田生科曾参与柑橘营养研究。",
+      "category": "创新创业竞赛",
+      "org": "点桔成金",
+      "role": "参赛队员",
+      "asof": "2023 年赛事",
+      "caution": "按赛事资料记录，校友匹配依据见项目。未将参赛身份延伸至企业现职或权益。",
+      "revision": "补充核对",
+      "rank": 67,
       "enroll": [
         {
           "title": "2021 级录取名册（已核对原件，未附原件）",
@@ -657,16 +1786,46 @@
           "url": "http://office.ckc.zju.edu.cn/2022/1124/c54306a2690284/page.htm",
           "title": "关于公布竺可桢学院2022年创新与创业管理强化班专家面试名单的通知"
         }
+      ],
+      "updates": [
+        {
+          "date": "2023",
+          "kind": "创赛",
+          "title": "点桔成金 · 浙江省铜奖",
+          "text": "第九届浙江省国际“互联网+”大学生创新创业大赛 · 青年红色筑梦之旅，王思瑾列为参赛队员。项目聚焦以数字化方式改善柑桔产业。田生科、卢玲丽、庄戴千一指导。田生科曾参与柑橘营养研究。 具体的产品开发、田野调查与商业分工未列出。",
+          "match": "同校同届同院三人同队，另两名成员可由学代会记录互证。省教育厅文字表可辨为王思瑾。",
+          "sources": [
+            {
+              "title": "浙江省教育厅 · 2023 年第九届省赛 · PDF 第 31 页，序号 181 点桔成金：柑桔产业数字新",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/b3eb0892477045789f80db524e3b5a7d.pdf#page=31"
+            },
+            {
+              "title": "浙江大学紫云碧峰学园第十三次学代会 · 第八代表团，PDF 第 3 页",
+              "url": "https://yunfeng.zju.edu.cn/_upload/article/files/c3/73/ee2d34c749748c3e69e4523aaa19/c5308db0-a70f-4820-8b2b-bef0e51256ef.pdf#page=3"
+            },
+            {
+              "title": "浙大长三角研究机构 · 指导教师田生科的柑橘研究经历",
+              "url": "https://yrd.zju.edu.cn/2026/0325/c90464a3144215/page.htm"
+            }
+          ]
+        }
       ]
     },
     {
       "name": "陈吾昂",
       "kind": "录取公示",
-      "status": "名单记录",
+      "status": "项目报道",
       "group": "本科生",
       "major": "环境与资源学院",
       "note": "本科生。院系根据同期专家面试名单与录取名单同名匹配。",
-      "summary": "名册所列院系或专业为环境与资源学院。见竺院录取名单，未核实后续经历。",
+      "summary": "2023 年参与浙大“点桔成金”项目，团队获浙江省铜奖。项目聚焦以数字化方式改善柑桔产业。田生科、卢玲丽、庄戴千一指导。田生科曾参与柑橘营养研究。",
+      "category": "创新创业竞赛",
+      "org": "点桔成金",
+      "role": "参赛队员",
+      "asof": "2023 年赛事",
+      "caution": "按赛事资料记录，校友匹配依据见项目。未将参赛身份延伸至企业现职或权益。",
+      "revision": "补充核对",
+      "rank": 67,
       "enroll": [
         {
           "title": "2021 级录取名册（已核对原件，未附原件）",
@@ -679,6 +1838,46 @@
         {
           "url": "http://office.ckc.zju.edu.cn/2022/1124/c54306a2690284/page.htm",
           "title": "关于公布竺可桢学院2022年创新与创业管理强化班专家面试名单的通知"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2023",
+          "kind": "创赛",
+          "title": "点桔成金 · 浙江省铜奖",
+          "text": "第九届浙江省国际“互联网+”大学生创新创业大赛 · 青年红色筑梦之旅，陈吾昂列为参赛队员。项目聚焦以数字化方式改善柑桔产业。田生科、卢玲丽、庄戴千一指导。田生科曾参与柑橘营养研究。 具体的产品开发、田野调查与商业分工未列出。",
+          "match": "同校同届同院三人联名。另与吴鸿同列紫云碧峰学园第八代表团。",
+          "sources": [
+            {
+              "title": "浙江省教育厅 · 2023 年第九届省赛 · PDF 第 31 页，序号 181 点桔成金：柑桔产业数字新",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/b3eb0892477045789f80db524e3b5a7d.pdf#page=31"
+            },
+            {
+              "title": "浙江大学紫云碧峰学园第十三次学代会 · 第八代表团，PDF 第 3 页",
+              "url": "https://yunfeng.zju.edu.cn/_upload/article/files/c3/73/ee2d34c749748c3e69e4523aaa19/c5308db0-a70f-4820-8b2b-bef0e51256ef.pdf#page=3"
+            },
+            {
+              "title": "浙大长三角研究机构 · 指导教师田生科的柑橘研究经历",
+              "url": "https://yrd.zju.edu.cn/2026/0325/c90464a3144215/page.htm"
+            }
+          ]
+        },
+        {
+          "date": "第十三次学代会",
+          "kind": "校园",
+          "title": "紫云碧峰学园学生代表",
+          "text": "浙大求是学院紫云碧峰学园第十三次学代会的第八代表团同时列有吴鸿和陈吾昂。",
+          "match": "两位同届同院同学又在同一省赛项目列名。",
+          "sources": [
+            {
+              "title": "浙江大学紫云碧峰学园第十三次学代会 · 第八代表团，PDF 第 3 页",
+              "url": "https://yunfeng.zju.edu.cn/_upload/article/files/c3/73/ee2d34c749748c3e69e4523aaa19/c5308db0-a70f-4820-8b2b-bef0e51256ef.pdf#page=3"
+            },
+            {
+              "title": "浙江省教育厅 · 2023 年第九届省赛 · PDF 第 31 页，序号 181 点桔成金：柑桔产业数字新",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/b3eb0892477045789f80db524e3b5a7d.pdf#page=31"
+            }
+          ]
         }
       ]
     },
@@ -708,11 +1907,18 @@
     {
       "name": "胡蓓佳",
       "kind": "录取公示",
-      "status": "名单记录",
+      "status": "项目报道",
       "group": "本科生",
       "major": "计算机科学与技术学院",
       "note": "本科生。院系根据同期专家面试名单与录取名单同名匹配。",
-      "summary": "名册所列院系或专业为计算机科学与技术学院。见竺院录取名单，未核实后续经历。",
+      "summary": "2023 年参与浙大“Mars · 智能合约服务”项目，团队获浙江省银奖。陈建海指导的本科生创意项目，聚焦智能合约服务。",
+      "category": "创新创业竞赛",
+      "org": "Mars · 智能合约服务",
+      "role": "参赛队员",
+      "asof": "2023 年赛事",
+      "caution": "按赛事资料记录，校友匹配依据见项目。未将参赛身份延伸至企业现职或权益。",
+      "revision": "补充核对",
+      "rank": 67,
       "enroll": [
         {
           "title": "2021 级录取名册（已核对原件，未附原件）",
@@ -725,6 +1931,21 @@
         {
           "url": "http://office.ckc.zju.edu.cn/2022/1124/c54306a2690284/page.htm",
           "title": "关于公布竺可桢学院2022年创新与创业管理强化班专家面试名单的通知"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2023",
+          "kind": "创赛",
+          "title": "Mars · 智能合约服务 · 浙江省银奖",
+          "text": "第九届浙江省国际“互联网+”大学生创新创业大赛 · 高教主赛道，胡蓓佳列为参赛队员。陈建海指导的本科生创意项目，聚焦智能合约服务。",
+          "match": "计算机学院，身份时间相合，两位同年级录取者同时出现。",
+          "sources": [
+            {
+              "title": "浙江省教育厅 · 2023 年第九届省赛 · PDF 第 10 页，序号 4 Mars-智能合约一站式",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/b3eb0892477045789f80db524e3b5a7d.pdf#page=10"
+            }
+          ]
         }
       ]
     },
@@ -759,6 +1980,7 @@
       "major": "计算机科学与技术学院",
       "note": "本科生。院系根据同期专家面试名单与录取名单同名匹配。",
       "summary": "名册所列院系或专业为计算机科学与技术学院。见竺院录取名单，未核实后续经历。",
+      "revision": "补充核对",
       "enroll": [
         {
           "title": "2021 级录取名册（已核对原件，未附原件）",
@@ -805,6 +2027,7 @@
       "major": "建筑工程学院",
       "note": "本科生。院系根据同期专家面试名单与录取名单同名匹配。",
       "summary": "名册所列院系或专业为建筑工程学院。见竺院录取名单，未核实后续经历。",
+      "revision": "补充核对",
       "enroll": [
         {
           "title": "2021 级录取名册（已核对原件，未附原件）",
@@ -823,11 +2046,18 @@
     {
       "name": "马驰程",
       "kind": "录取公示",
-      "status": "名单记录",
+      "status": "项目报道",
       "group": "本科生",
       "major": "经济学院",
       "note": "本科生。院系根据同期专家面试名单与录取名单同名匹配。",
-      "summary": "名册所列院系或专业为经济学院。见竺院录取名单，未核实后续经历。",
+      "summary": "2024 年参与浙大“光热炫变”项目，团队获全国一等奖。基于光热利用的全天候自供电电致变色玻璃。设计者由李智、黄钰期、俞小莉指导，目标是减少建筑遮阳玻璃所需的外部供电。",
+      "category": "创新创业竞赛",
+      "org": "光热炫变",
+      "role": "设计者",
+      "asof": "2024 年赛事",
+      "caution": "按赛事资料记录，校友匹配依据见项目。未将参赛身份延伸至企业现职或权益。",
+      "revision": "补充核对",
+      "rank": 67,
       "enroll": [
         {
           "title": "2021 级录取名册（已核对原件，未附原件）",
@@ -840,17 +2070,44 @@
         {
           "url": "http://office.ckc.zju.edu.cn/2022/1124/c54306a2690284/page.htm",
           "title": "关于公布竺可桢学院2022年创新与创业管理强化班专家面试名单的通知"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2024",
+          "kind": "创赛",
+          "title": "光热炫变 · 全国一等奖",
+          "text": "第十七届全国大学生节能减排社会实践与科技竞赛，马驰程列为设计者。基于光热利用的全天候自供电电致变色玻璃。设计者由李智、黄钰期、俞小莉指导，目标是减少建筑遮阳玻璃所需的外部供电。",
+          "match": "七名设计者的院系按相同顺序列出。马驰程为第 4 位，对应经济学院，与 2021 级名册一致。",
+          "sources": [
+            {
+              "title": "全国大学生节能减排竞赛 · 第十七届获奖名单，PDF 第 2 页",
+              "url": "https://www.jienengjianpai.org/Editor/UploadFile/file/20240812/20240812123446856601.pdf#page=2"
+            },
+            {
+              "title": "浙大第十七届节能减排竞赛成绩及参赛院系列表（转载）· 第 2 项",
+              "url": "https://www.yuejiaxmz.com/news/view/295337"
+            }
+          ]
         }
       ]
     },
     {
       "name": "李广琳",
       "kind": "录取公示",
-      "status": "名单记录",
+      "status": "项目报道",
       "group": "本科生",
       "major": "经济学院",
       "note": "本科生。院系根据同期专家面试名单与录取名单同名匹配。",
-      "summary": "名册所列院系或专业为经济学院。见竺院录取名单，未核实后续经历。",
+      "summary": "2023 年参与浙大“深镜科技 · 虚拟教学”项目，团队获浙江省金奖。沈凡琦、陈景致、耿晨继续参赛，指导教师仍为周晓巍、章方铭。同年队员还包括李广琳和赵诣。 中科华煜在 2024 年获省金。本人的名字出现在省赛名单中。",
+      "category": "创新创业竞赛",
+      "org": "深镜科技 · 虚拟教学",
+      "role": "参赛队员",
+      "asof": "2024 年赛事",
+      "career": "中科华煜在 2024 年获省金。本人的名字出现在省赛名单中。",
+      "caution": "按赛事资料记录，校友匹配依据见项目。未将参赛身份延伸至企业现职或权益。",
+      "revision": "补充核对",
+      "rank": 67,
       "enroll": [
         {
           "title": "2021 级录取名册（已核对原件，未附原件）",
@@ -864,16 +2121,104 @@
           "url": "http://office.ckc.zju.edu.cn/2022/1124/c54306a2690284/page.htm",
           "title": "关于公布竺可桢学院2022年创新与创业管理强化班专家面试名单的通知"
         }
+      ],
+      "updates": [
+        {
+          "date": "2024",
+          "kind": "创赛",
+          "title": "中科华煜 · 省赛 · 浙江省金奖",
+          "text": "浙江省国际大学生创新大赛（2024） · 高教主赛道，李广琳列为参赛队员。止血材料项目，由管理学院、材料学院与医学院共同推荐。负责人黄超煜将项目追溯至 ITP 课程。 省赛表另列李广琳、邵心怡，国赛团队组成有调整。",
+          "match": "与同届赵诣在两个年度的比赛同队，另与黄超煜、卢煜祺多次共同列在 2024 年省赛队伍。",
+          "sources": [
+            {
+              "title": "浙江省教育厅 · 2024 年省赛 · PDF 第 2 页，序号 7 中科华煜",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/39a780eaf6d14b24ae23a57c3a1569c6.pdf#page=2"
+            },
+            {
+              "title": "浙大管理学院 · 中科华煜队员、校内推荐与班长自述",
+              "url": "https://m.thepaper.cn/newsDetail_forward_29186981"
+            }
+          ]
+        },
+        {
+          "date": "2024",
+          "kind": "创赛",
+          "title": "精材能源 · 浙江省银奖",
+          "text": "浙江省国际大学生创新大赛（2024），李广琳列为参赛队员。面向不同温区的电池电解液项目。 两项分别有独立获奖序号，存在成员重叠。未据此推断有两家注册企业。",
+          "match": "与卢煜祺、黄超煜三次共同出现在省赛团队，和同级 ITP 资料一致。",
+          "sources": [
+            {
+              "title": "浙江省教育厅 · 2024 年省赛 · PDF 第 38 页，序号 136 精材能源",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/39a780eaf6d14b24ae23a57c3a1569c6.pdf#page=38"
+            }
+          ]
+        },
+        {
+          "date": "2024",
+          "kind": "创赛",
+          "title": "低温极端环境下新型汽车动力电池的设计及产业化 · 浙江省银奖",
+          "text": "浙江省国际大学生创新大赛（2024），李广琳列为参赛队员。围绕低温使用的汽车动力电池，由同一批成员再次组队。 两项分别有独立获奖序号，存在成员重叠。未据此推断有两家注册企业。",
+          "match": "与卢煜祺、黄超煜三次共同出现在省赛团队，和同级 ITP 资料一致。",
+          "sources": [
+            {
+              "title": "浙江省教育厅 · 2024 年省赛 · PDF 第 58 页，序号 316 低温极端环境下新型汽车动",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/39a780eaf6d14b24ae23a57c3a1569c6.pdf#page=58"
+            }
+          ]
+        },
+        {
+          "date": "2023",
+          "kind": "创赛",
+          "title": "深镜科技 · 虚拟教学 · 浙江省金奖",
+          "text": "第九届浙江省国际“互联网+”大学生创新创业大赛 · 高教主赛道，李广琳列为参赛队员。沈凡琦、陈景致、耿晨继续参赛，指导教师仍为周晓巍、章方铭。同年队员还包括李广琳和赵诣。",
+          "match": "学校与年份相合，又与同届赵诣在中科华煜项目中同列。",
+          "sources": [
+            {
+              "title": "浙江省教育厅 · 2023 年第九届省赛 · PDF 第 1 页，序号 2 深镜科技",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/b3eb0892477045789f80db524e3b5a7d.pdf#page=1"
+            },
+            {
+              "title": "浙江省教育厅 · 2022 年省赛团队表，深镜科技第 7 项，PDF 第 8 页",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/a846ed847f7f4fcd8aeed6077ecc3fb5.pdf#page=8"
+            },
+            {
+              "title": "浙江省教育厅 · 2024 年省赛 · PDF 第 2 页，序号 7 中科华煜",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/39a780eaf6d14b24ae23a57c3a1569c6.pdf#page=2"
+            }
+          ]
+        },
+        {
+          "date": "2023",
+          "kind": "创赛",
+          "title": "RTSave · 浙江省银奖",
+          "text": "第九届浙江省国际“互联网+”大学生创新创业大赛 · 高教主赛道，李广琳列为参赛队员。动力系统项目。项目名称来自研究生创意组获奖表，组别本身不能作为学籍证明。",
+          "match": "与多名其他届次的成员同队，另有参与动力电池和能源类项目的记录。",
+          "sources": [
+            {
+              "title": "浙江省教育厅 · 2023 年第九届省赛 · PDF 第 14 页，序号 91 RTSave",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/b3eb0892477045789f80db524e3b5a7d.pdf#page=14"
+            }
+          ]
+        }
       ]
     },
     {
       "name": "陈雅琪",
       "kind": "录取公示",
-      "status": "名单记录",
+      "status": "人物资料",
       "group": "本科生",
       "major": "经济学院",
       "note": "本科生。院系根据同期专家面试名单与录取名单同名匹配。",
-      "summary": "名册所列院系或专业为经济学院。见竺院录取名单，未核实后续经历。",
+      "summary": "浙大采访记录了她第一次随团外出比赛的感受。两份不同的无人机项目名单中也能检索到同校同名队员。",
+      "category": "艺术实践/创新创业竞赛",
+      "org": "浙江大学经济学院／文琴民乐团",
+      "role": "学生琵琶演奏员，参与无人机项目竞赛",
+      "asof": "2023",
+      "education": "浙江大学经济学院 2021 级，入选 ITP。",
+      "career": "参加 2021 年浙江省大学生艺术节。2022 年校报发表人物采访，2023 年浙大在省赛和国赛的两支无人机项目队中均出现陈雅琪。",
+      "caution": "琵琶演奏身份由浙大校报明确记载。项目交集按同校同名、在校时间与题材匹配，未把参赛写成校外现职。",
+      "revision": "补充核对",
+      "rank": 62,
       "enroll": [
         {
           "title": "2021 级录取名册（已核对原件，未附原件）",
@@ -886,6 +2231,75 @@
         {
           "url": "http://office.ckc.zju.edu.cn/2022/1124/c54306a2690284/page.htm",
           "title": "关于公布竺可桢学院2022年创新与创业管理强化班专家面试名单的通知"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2023",
+          "kind": "创赛",
+          "title": "羿彀科技 · 国赛 · 全国铜奖",
+          "text": "中国国际大学生创新大赛（2023） · 高教主赛道，陈雅琪列为参赛队员。国赛表第 2401 项列刘毅泽为负责人。队员中保留了程飞、徐子骏、杨天卓、张云轩等省赛成员，并列出董冬、钱成铭。",
+          "match": "经济学院在校期吻合。省级 Swarm 名单亦出现浙大陈雅琪，均为 2023 年无人机主题。",
+          "sources": [
+            {
+              "title": "教育部 · 全国大学生创新大赛（2023）高教主赛道 · PDF 第 306 页，序号 2401 羿彀科技",
+              "url": "https://hudong.moe.gov.cn/srcsite/A08/s5672/202404/W020240429313050982117.pdf#page=306"
+            },
+            {
+              "title": "刘毅泽个人页 · ITP、实验室轮转、论文、奖项与兴趣",
+              "url": "https://yzliu84.github.io/"
+            },
+            {
+              "title": "竺可桢学院十佳学子介绍（转载）· 第 2 位朱雯、第 7 位钱成铭",
+              "url": "https://www.sohu.com/a/922727558_121124334"
+            },
+            {
+              "title": "董冬本科个人主页 · NESA、研究访问、项目队员与竞赛",
+              "url": "https://dwinnter.github.io/"
+            },
+            {
+              "title": "浙江大学 · 文琴民乐团演出与琵琶演奏员陈雅琪访谈，2022-07-05",
+              "url": "https://www.zju.edu.cn/2022/0705/c69291a2600933/pagem.htm"
+            },
+            {
+              "title": "浙江省教育厅 · 2023 年第九届省赛 · PDF 第 28 页，序号 118 Swarm",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/b3eb0892477045789f80db524e3b5a7d.pdf#page=28"
+            }
+          ]
+        },
+        {
+          "date": "2023",
+          "kind": "创赛",
+          "title": "Swarm · 浙江省铜奖",
+          "text": "第九届浙江省国际“互联网+”大学生创新创业大赛 · 高教主赛道，陈雅琪列为参赛队员。全自主无人机平台项目。多名来自电气、经院或传媒学院的同学参加，高飞、许超、曹燕军指导。",
+          "match": "和传媒学院同届赵思璐同列，还有两位在前一年已有同队记录的电气同学。仅录团队署名。",
+          "sources": [
+            {
+              "title": "浙江省教育厅 · 2023 年第九届省赛 · PDF 第 28 页，序号 118 Swarm",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/b3eb0892477045789f80db524e3b5a7d.pdf#page=28"
+            },
+            {
+              "title": "第十五届全国节能减排竞赛 · 作品 1517712，第 33 页",
+              "url": "https://www.jienengjianpai.org/Editor/UploadFile/file/20220807/202208071829542665088.pdf#page=33"
+            },
+            {
+              "title": "教育部 · 2022 年第八届全国赛高教主赛道 · PDF 第 44 页，序号 343 DeWiCam",
+              "url": "https://jyt.shaanxi.gov.cn/gk/zc/gfxwj_20255/gfxwj_20254/202305/P020250122006955786220.pdf#page=44"
+            }
+          ]
+        },
+        {
+          "date": "2022-07-05",
+          "kind": "访谈",
+          "title": "记录首次随团外出比赛",
+          "text": "浙大文琴民乐团在 2021 年浙江省大学生艺术节演奏《我的祖国》，获甲组一等奖。陈雅琪接受采访时谈到舞台之外的排练和团队鼓励。",
+          "match": "校报明确注明经济学院及所演奏的乐器。日期为报道日，所列奖项由团队获得。",
+          "sources": [
+            {
+              "title": "浙江大学 · 文琴民乐团演出与琵琶演奏员陈雅琪访谈，2022-07-05",
+              "url": "https://www.zju.edu.cn/2022/0705/c69291a2600933/pagem.htm"
+            }
+          ]
         }
       ]
     },
@@ -915,11 +2329,19 @@
     {
       "name": "赵诣",
       "kind": "录取公示",
-      "status": "名单记录",
+      "status": "项目报道",
       "group": "本科生",
       "major": "农业与生物技术学院",
       "note": "本科生。院系根据同期专家面试名单与录取名单同名匹配。",
-      "summary": "名册所列院系或专业为农业与生物技术学院。见竺院录取名单，未核实后续经历。",
+      "summary": "2023 年参与浙大“深镜科技 · 虚拟教学”项目，团队获浙江省金奖。沈凡琦、陈景致、耿晨继续参赛，指导教师仍为周晓巍、章方铭。同年队员还包括李广琳和赵诣。 中科华煜在 2024 年获省金及全国金奖。",
+      "category": "创新创业竞赛",
+      "org": "深镜科技 · 虚拟教学",
+      "role": "参赛队员",
+      "asof": "2024 年赛事",
+      "career": "中科华煜在 2024 年获省金及全国金奖。",
+      "caution": "按赛事资料记录，校友匹配依据见项目。未将参赛身份延伸至企业现职或权益。",
+      "revision": "补充核对",
+      "rank": 67,
       "enroll": [
         {
           "title": "2021 级录取名册（已核对原件，未附原件）",
@@ -932,17 +2354,83 @@
         {
           "url": "http://office.ckc.zju.edu.cn/2022/1124/c54306a2690284/page.htm",
           "title": "关于公布竺可桢学院2022年创新与创业管理强化班专家面试名单的通知"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2024",
+          "kind": "创赛",
+          "title": "中科华煜 · 省赛 · 浙江省金奖",
+          "text": "浙江省国际大学生创新大赛（2024） · 高教主赛道，赵诣列为参赛队员。止血材料项目，由管理学院、材料学院与医学院共同推荐。负责人黄超煜将项目追溯至 ITP 课程。 省赛表另列李广琳、邵心怡，国赛团队组成有调整。",
+          "match": "2023 年虚拟教学和 2024 年本项目省赛均与同届李广琳共同列名。本项目国赛与学院名单再次出现，并与多名同届队友重合。",
+          "sources": [
+            {
+              "title": "浙江省教育厅 · 2024 年省赛 · PDF 第 2 页，序号 7 中科华煜",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/39a780eaf6d14b24ae23a57c3a1569c6.pdf#page=2"
+            },
+            {
+              "title": "浙大管理学院 · 中科华煜队员、校内推荐与班长自述",
+              "url": "https://m.thepaper.cn/newsDetail_forward_29186981"
+            }
+          ]
+        },
+        {
+          "date": "2024",
+          "kind": "创赛",
+          "title": "中科华煜 · 国赛 · 全国金奖",
+          "text": "中国国际大学生创新大赛（2024） · 高教主赛道，赵诣列为参赛队员。止血材料项目，由管理学院、材料学院与医学院共同推荐。负责人黄超煜将项目追溯至 ITP 课程。 本科生创意组。国赛表列曾安琪，未沿用整份省赛阵容。",
+          "match": "2023 年虚拟教学和 2024 年本项目省赛均与同届李广琳共同列名。本项目国赛与学院名单再次出现，并与多名同届队友重合。",
+          "sources": [
+            {
+              "title": "教育部 · 全国大学生创新大赛（2024）高教主赛道 · PDF 第 11 页，序号 96 中科华煜",
+              "url": "https://www.moe.gov.cn/srcsite/A08/s7056/202504/W020250902544273269100.pdf#page=11"
+            },
+            {
+              "title": "浙大管理学院 · 中科华煜队员、校内推荐与班长自述",
+              "url": "https://m.thepaper.cn/newsDetail_forward_29186981"
+            }
+          ]
+        },
+        {
+          "date": "2023",
+          "kind": "创赛",
+          "title": "深镜科技 · 虚拟教学 · 浙江省金奖",
+          "text": "第九届浙江省国际“互联网+”大学生创新创业大赛 · 高教主赛道，赵诣列为参赛队员。沈凡琦、陈景致、耿晨继续参赛，指导教师仍为周晓巍、章方铭。同年队员还包括李广琳和赵诣。",
+          "match": "虽为两字姓名，但两届、两项队员表中均和李广琳共同列名，另有同届名册支持。",
+          "sources": [
+            {
+              "title": "浙江省教育厅 · 2023 年第九届省赛 · PDF 第 1 页，序号 2 深镜科技",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/b3eb0892477045789f80db524e3b5a7d.pdf#page=1"
+            },
+            {
+              "title": "浙江省教育厅 · 2022 年省赛团队表，深镜科技第 7 项，PDF 第 8 页",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/a846ed847f7f4fcd8aeed6077ecc3fb5.pdf#page=8"
+            },
+            {
+              "title": "浙江省教育厅 · 2024 年省赛 · PDF 第 2 页，序号 7 中科华煜",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/39a780eaf6d14b24ae23a57c3a1569c6.pdf#page=2"
+            }
+          ]
         }
       ]
     },
     {
       "name": "任怡雯",
       "kind": "录取公示",
-      "status": "名单记录",
+      "status": "人物资料",
       "group": "本科生",
       "major": "农业与生物技术学院",
       "note": "本科生。院系根据同期专家面试名单与录取名单同名匹配。",
-      "summary": "名册所列院系或专业为农业与生物技术学院。见竺院录取名单，未核实后续经历。",
+      "summary": "园林专业，实习于智慧形态实验室。发表过磁性点阵显示、人机协作与绘画跨文化解读等研究。",
+      "category": "科研/设计",
+      "org": "浙江大学智慧形态实验室（实习记录）",
+      "role": "交互设计研究论文作者",
+      "asof": "2025-10 论文",
+      "education": "浙大本科生院公示列农业与生物技术学院园林专业。",
+      "career": "2024 年实验室名单列作实习生。UIST、CHI 扩展摘要及 ACM Multimedia 论文中均可见 Yiwen Ren 署名。",
+      "caution": "名册与本科生院所列姓名、院系、年级相符。实验室列出同校中英文姓名，论文作者标识一致，未推断毕业去向。",
+      "revision": "补充核对",
+      "rank": 52,
       "enroll": [
         {
           "title": "2021 级录取名册（已核对原件，未附原件）",
@@ -956,16 +2444,91 @@
           "url": "http://office.ckc.zju.edu.cn/2022/1124/c54306a2690284/page.htm",
           "title": "关于公布竺可桢学院2022年创新与创业管理强化班专家面试名单的通知"
         }
+      ],
+      "updates": [
+        {
+          "date": "2025-10-27",
+          "kind": "论文",
+          "title": "让观众了解一幅画里的文化背景",
+          "text": "CultiVerse 研究如何借助大语言模型帮助不同文化背景的观众理解绘画。作者表列八人，任怡雯署名第四，单位浙江大学。",
+          "match": "ACM Multimedia 会议论文。与 MagneDot 中的姓名、单位、作者标识一致。",
+          "sources": [
+            {
+              "url": "https://doi.org/10.1145/3746027.3755698",
+              "title": "CultiVerse: Towards Cross-Cultural Understanding for Paintings with Large Language Model"
+            },
+            {
+              "url": "https://doi.org/10.1145/3654777.3676427",
+              "title": "MagneDot: Integrated Fabrication and Actuation Methods of Dot-Based Magnetic Shape Displays"
+            }
+          ]
+        },
+        {
+          "date": "2025-04-25",
+          "kind": "会议扩展摘要",
+          "title": "人和 AI 的注意力如何切换",
+          "text": "Transitioning Focus 把人和人工智能协作看作双方关注重点不断转换的过程。任怡雯是第三位作者，与孙凌云再次共同署名。",
+          "match": "收录于 CHI Extended Abstracts，单列为扩展摘要。",
+          "sources": [
+            {
+              "url": "https://doi.org/10.1145/3706599.3720109",
+              "title": "Transitioning Focus: Viewing Human-AI Collaboration as Mixed-focus Collaboration"
+            }
+          ]
+        },
+        {
+          "date": "2024-10-11",
+          "kind": "论文",
+          "title": "磁力如何改变点阵显示的形态",
+          "text": "智慧形态实验室将任怡雯列为 2024 年实习生。UIST 2024 论文 MagneDot 探索制作、驱动可动磁性点阵的办法，孙凌云署名第一，任怡雯列第六。",
+          "match": "实验室列出中英文姓名。ACM 作者表显示浙江大学、作者标识 0009-0003-3436-7572。",
+          "sources": [
+            {
+              "title": "浙大智慧形态实验室 · 中英文成员名录与身份",
+              "url": "https://design.zju.edu.cn/guanyunlab/members"
+            },
+            {
+              "title": "2. Dynamic Objects & Materials | UIST 2024 | <!-- -->Paper Guilds<!-- --> (ペーパーギルド)",
+              "url": "https://pgl.jp/conferences/uist2024/sessions/670e0a511c967c002a949833"
+            },
+            {
+              "url": "https://doi.org/10.1145/3654777.3676427",
+              "title": "MagneDot: Integrated Fabrication and Actuation Methods of Dot-Based Magnetic Shape Displays"
+            }
+          ]
+        },
+        {
+          "date": "2023",
+          "kind": "交流公示",
+          "title": "获推荐参加新加坡国立大学交换项目",
+          "text": "浙江大学本科生院把任怡雯列入 2023—2024 秋冬学期交换生推荐名单，列明园林专业。",
+          "match": "该页注明由外方决定最终录取，不能据此确认成行。",
+          "sources": [
+            {
+              "title": "浙大本科生院 · 园林专业学生 2023—2024 秋冬交流项目推荐名单",
+              "url": "https://ugrs.zju.edu.cn/dwjlfwpt/2023/0317/c42842a2729781/page.htm"
+            }
+          ]
+        }
       ]
     },
     {
       "name": "甄倩姿",
       "kind": "录取公示",
-      "status": "名单记录",
+      "status": "人物资料",
       "group": "本科生",
       "major": "农业与生物技术学院",
       "note": "本科生。院系根据同期专家面试名单与录取名单同名匹配。",
-      "summary": "名册所列院系或专业为农业与生物技术学院。见竺院录取名单，未核实后续经历。",
+      "summary": "园林专业，曾与阳月、孙凌云等共同研究能随气温和湿度改变形状的木片，论文获得 CHI 2025 荣誉提名。",
+      "category": "科研/设计",
+      "org": "浙江大学智慧形态实验室（实习记录）",
+      "role": "温湿巧木论文作者、创赛队员",
+      "asof": "2025-04 论文",
+      "education": "浙大本科生院交流项目公示所列专业为园林。",
+      "career": "浙大智慧形态实验室名录列为 2024 年实习生。2024 年省赛记录中也有同校同名队员，详见项目。",
+      "caution": "专业和年级由两份校方名单交叉核对。论文作者由实验室成员页和同一团队的成果页匹配。",
+      "revision": "补充核对",
+      "rank": 52,
       "enroll": [
         {
           "title": "2021 级录取名册（已核对原件，未附原件）",
@@ -978,6 +2541,55 @@
         {
           "url": "http://office.ckc.zju.edu.cn/2022/1124/c54306a2690284/page.htm",
           "title": "关于公布竺可桢学院2022年创新与创业管理强化班专家面试名单的通知"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2025-04-25",
+          "kind": "论文与提名",
+          "title": "用温度和湿度共同驱动木片变形",
+          "text": "甄倩姿在 TH-Wood 十二人作者表中列第六。这一设计从植物的开合运动中找灵感，展示可应对室外环境变化的木制结构，并提供形变预览。",
+          "match": "实验室把甄倩姿和 Qianzi Zhen 列在同一栏。成果页及 ACM 元数据均有该署名，获 Best Paper Honorable Mention。",
+          "sources": [
+            {
+              "title": "浙大智慧形态实验室 · 中英文成员名录与身份",
+              "url": "https://design.zju.edu.cn/guanyunlab/members"
+            },
+            {
+              "title": "浙大智慧形态实验室 · 温湿巧木 TH-Wood，CHI 2025 论文荣誉提名",
+              "url": "https://design.zju.edu.cn/guanyunlab/projects/TH-Wood"
+            },
+            {
+              "url": "https://doi.org/10.1145/3706598.3714304",
+              "title": "TH-Wood: Developing Thermo-Hygro-Coordinating Driven Wood Actuators to Enhance Human-Nature Interaction"
+            }
+          ]
+        },
+        {
+          "date": "2024-03-20",
+          "kind": "交流公示",
+          "title": "列入新加坡南洋理工大学暑期项目公示",
+          "text": "浙大本科生院在南洋理工大学 GEM Trailblazer Summer Programme 两周项目栏公示甄倩姿，专业为园林。",
+          "match": "公示标题还包含伯克利课程。按本人所在行登记，未把标题当作留学经历。",
+          "sources": [
+            {
+              "title": "浙大本科生院 · 交流项目公示，南洋理工大学暑期项目，2024-03-20",
+              "url": "https://ugrs.zju.edu.cn/dwjlfwpt/2024/0320/c42992a2892677/page.htm"
+            }
+          ]
+        },
+        {
+          "date": "2024",
+          "kind": "创赛",
+          "title": "液智未来 · 浙江省银奖",
+          "text": "浙江省国际大学生创新大赛（2024） · 高教主赛道研究生创意组，甄倩姿列为参赛队员。项目研究高端电液装备的状态管理。曹张蔚、纵怀志以及指导教师徐兵、张军辉也出现在 2023 年的液压项目中。",
+          "match": "同校姓名完整匹配，时间与园林专业、智慧形态设计实习记录相合。竞赛材料未标明具体分工。",
+          "sources": [
+            {
+              "title": "浙江省教育厅 · 2024 年省赛 · PDF 第 38 页，序号 135 液智未来",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/39a780eaf6d14b24ae23a57c3a1569c6.pdf#page=38"
+            }
+          ]
         }
       ]
     },
@@ -1081,6 +2693,7 @@
       "major": "数学科学学院",
       "note": "本科生。院系根据同期专家面试名单与录取名单同名匹配。",
       "summary": "名册所列院系或专业为数学科学学院。见竺院录取名单，未核实后续经历。",
+      "revision": "补充核对",
       "enroll": [
         {
           "title": "2021 级录取名册（已核对原件，未附原件）",
@@ -1099,11 +2712,18 @@
     {
       "name": "刘俊妤",
       "kind": "录取公示",
-      "status": "名单记录",
+      "status": "项目报道",
       "group": "本科生",
       "major": "外国语学院",
       "note": "本科生。院系根据同期专家面试名单与录取名单同名匹配。",
-      "summary": "名册所列院系或专业为外国语学院。见竺院录取名单，未核实后续经历。",
+      "summary": "2023 年参与浙大“高端液压装备轻量化伺服作动器”项目，团队获浙江省银奖、全国金奖。纵怀志领队。省赛和全国赛出现同一组十四名学生，企业命题方为江苏亚力亚气动液压成套设备有限公司。",
+      "category": "创新创业竞赛",
+      "org": "高端液压装备轻量化伺服作动器",
+      "role": "参赛队员",
+      "asof": "2023 年赛事",
+      "caution": "按赛事资料记录，校友匹配依据见项目。未将参赛身份延伸至企业现职或权益。",
+      "revision": "补充核对",
+      "rank": 67,
       "enroll": [
         {
           "title": "2021 级录取名册（已核对原件，未附原件）",
@@ -1117,16 +2737,56 @@
           "url": "http://office.ckc.zju.edu.cn/2022/1124/c54306a2690284/page.htm",
           "title": "关于公布竺可桢学院2022年创新与创业管理强化班专家面试名单的通知"
         }
+      ],
+      "updates": [
+        {
+          "date": "2023",
+          "kind": "创赛",
+          "title": "高端液压装备轻量化伺服作动器 · 浙江省银奖、全国金奖",
+          "text": "中国国际大学生创新大赛（2023） · 产业命题赛道，刘俊妤列为参赛队员。纵怀志领队。省赛和全国赛出现同一组十四名学生，企业命题方为江苏亚力亚气动液压成套设备有限公司。 国赛表列命题企业。没有依据把队员写为企业雇员。",
+          "match": "三张表均与曹张蔚、宋莹、吕洁同列，姓名较少见、学校与在校时段相符。只登记在表中出现的队员身份。",
+          "sources": [
+            {
+              "title": "浙江省教育厅 · 2023 年第九届省赛 · PDF 第 21 页，序号 213 高端液压装备轻量化伺服作",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/b3eb0892477045789f80db524e3b5a7d.pdf#page=21"
+            },
+            {
+              "title": "教育部 · 全国大学生创新大赛（2023）产业命题赛道 · PDF 第 3 页，序号 25 高端液压装备轻量化伺服作",
+              "url": "https://hudong.moe.gov.cn/srcsite/A08/s5672/202404/W020260514349681307320.pdf#page=3"
+            }
+          ]
+        },
+        {
+          "date": "2023",
+          "kind": "创赛",
+          "title": "液致科技 · 浙江省铜奖",
+          "text": "第九届浙江省国际“互联网+”大学生创新创业大赛 · 高教主赛道研究生创意组，刘俊妤列为参赛队员。项目面向国产高端液压基础件。参赛表与轻量化伺服作动器项目的十四个姓名及次序相同，指导教师中的徐兵、张军辉、王峰也重复出现。 此处只有省赛铜奖。国赛金奖对应另一项企业命题，不为本项目重复计入。",
+          "match": "三张表均与曹张蔚、宋莹、吕洁同列，姓名较少见、学校与在校时段相符。只登记在表中出现的队员身份。",
+          "sources": [
+            {
+              "title": "浙江省教育厅 · 2023 年第九届省赛 · PDF 第 28 页，序号 119 液致科技",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/b3eb0892477045789f80db524e3b5a7d.pdf#page=28"
+            }
+          ]
+        }
       ]
     },
     {
       "name": "张乐萌",
       "kind": "录取公示",
-      "status": "名单记录",
+      "status": "项目报道",
       "group": "本科生",
       "major": "外国语学院",
       "note": "本科生。院系根据同期专家面试名单与录取名单同名匹配。",
-      "summary": "名册所列院系或专业为外国语学院。见竺院录取名单，未核实后续经历。",
+      "summary": "2023 年参与浙大“癫复科技”项目，团队获浙江省金奖。项目关注癫痫相关的健康需求。团队表由金乐颐起列，杨宗银、吴晓波亦在上一届微纳精光教师栏中。 中科华煜在 2024 年获省金及全国金奖。",
+      "category": "创新创业竞赛",
+      "org": "癫复科技",
+      "role": "参赛队员",
+      "asof": "2024 年赛事",
+      "career": "中科华煜在 2024 年获省金及全国金奖。",
+      "caution": "按赛事资料记录，校友匹配依据见项目。未将参赛身份延伸至企业现职或权益。",
+      "revision": "补充核对",
+      "rank": 67,
       "enroll": [
         {
           "title": "2021 级录取名册（已核对原件，未附原件）",
@@ -1139,6 +2799,59 @@
         {
           "url": "http://office.ckc.zju.edu.cn/2022/1124/c54306a2690284/page.htm",
           "title": "关于公布竺可桢学院2022年创新与创业管理强化班专家面试名单的通知"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2024",
+          "kind": "创赛",
+          "title": "中科华煜 · 省赛 · 浙江省金奖",
+          "text": "浙江省国际大学生创新大赛（2024） · 高教主赛道，张乐萌列为参赛队员。止血材料项目，由管理学院、材料学院与医学院共同推荐。负责人黄超煜将项目追溯至 ITP 课程。 省赛表另列李广琳、邵心怡，国赛团队组成有调整。",
+          "match": "省赛和国赛两次列名，与前期项目记录同属浙大本科阶段，并与多名同届 ITP 成员同队。",
+          "sources": [
+            {
+              "title": "浙江省教育厅 · 2024 年省赛 · PDF 第 2 页，序号 7 中科华煜",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/39a780eaf6d14b24ae23a57c3a1569c6.pdf#page=2"
+            },
+            {
+              "title": "浙大管理学院 · 中科华煜队员、校内推荐与班长自述",
+              "url": "https://m.thepaper.cn/newsDetail_forward_29186981"
+            }
+          ]
+        },
+        {
+          "date": "2024",
+          "kind": "创赛",
+          "title": "中科华煜 · 国赛 · 全国金奖",
+          "text": "中国国际大学生创新大赛（2024） · 高教主赛道，张乐萌列为参赛队员。止血材料项目，由管理学院、材料学院与医学院共同推荐。负责人黄超煜将项目追溯至 ITP 课程。 本科生创意组。国赛表列曾安琪，未沿用整份省赛阵容。",
+          "match": "省赛和国赛两次列名，与前期项目记录同属浙大本科阶段，并与多名同届 ITP 成员同队。",
+          "sources": [
+            {
+              "title": "教育部 · 全国大学生创新大赛（2024）高教主赛道 · PDF 第 11 页，序号 96 中科华煜",
+              "url": "https://www.moe.gov.cn/srcsite/A08/s7056/202504/W020250902544273269100.pdf#page=11"
+            },
+            {
+              "title": "浙大管理学院 · 中科华煜队员、校内推荐与班长自述",
+              "url": "https://m.thepaper.cn/newsDetail_forward_29186981"
+            }
+          ]
+        },
+        {
+          "date": "2023",
+          "kind": "创赛",
+          "title": "癫复科技 · 浙江省金奖",
+          "text": "第九届浙江省国际“互联网+”大学生创新创业大赛 · 高教主赛道本科生创意组，张乐萌列为参赛队员。项目关注癫痫相关的健康需求。团队表由金乐颐起列，杨宗银、吴晓波亦在上一届微纳精光教师栏中。",
+          "match": "同一完整姓名在下一年中科华煜项目中出现，又有同届外国语学院名录可供复核。",
+          "sources": [
+            {
+              "title": "浙江省教育厅 · 2023 年第九届省赛 · PDF 第 2 页，序号 3 癫复科技",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/b3eb0892477045789f80db524e3b5a7d.pdf#page=2"
+            },
+            {
+              "title": "浙大本科生招生网 · 2019 级姜雨彤与省赛冠军身份，2023-06-23",
+              "url": "https://zdzsc.zju.edu.cn/_s1200/2023/0623/c87516a2775221/page.psp"
+            }
+          ]
         }
       ]
     },
@@ -1173,6 +2886,7 @@
       "major": "文学院",
       "note": "本科生。院系根据同期专家面试名单与录取名单同名匹配。",
       "summary": "名册所列院系或专业为文学院。见竺院录取名单，未核实后续经历。",
+      "revision": "补充核对",
       "enroll": [
         {
           "title": "2021 级录取名册（已核对原件，未附原件）",
@@ -1191,11 +2905,18 @@
     {
       "name": "周榆钧",
       "kind": "录取公示",
-      "status": "名单记录",
+      "status": "项目报道",
       "group": "本科生",
       "major": "文学院",
       "note": "本科生。院系根据同期专家面试名单与录取名单同名匹配。",
-      "summary": "名册所列院系或专业为文学院。见竺院录取名单，未核实后续经历。",
+      "summary": "2023 年参与浙大“羿彀科技 · 省赛”项目，团队获浙江省金奖。本科生创意组。名单列刘毅泽等 12 人，指导教师为史治国、周成伟、陈积明。与国赛名单比较，可以看到队伍在两场比赛之间有变化。",
+      "category": "创新创业竞赛",
+      "org": "羿彀科技 · 省赛",
+      "role": "参赛队员",
+      "asof": "2023 年赛事",
+      "caution": "按赛事资料记录，校友匹配依据见项目。未将参赛身份延伸至企业现职或权益。",
+      "revision": "补充核对",
+      "rank": 67,
       "enroll": [
         {
           "title": "2021 级录取名册（已核对原件，未附原件）",
@@ -1208,6 +2929,50 @@
         {
           "url": "http://office.ckc.zju.edu.cn/2022/1124/c54306a2690284/page.htm",
           "title": "关于公布竺可桢学院2022年创新与创业管理强化班专家面试名单的通知"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2023",
+          "kind": "创赛",
+          "title": "羿彀科技 · 省赛 · 浙江省金奖",
+          "text": "第九届浙江省国际“互联网+”大学生创新创业大赛 · 高教主赛道，周榆钧列为参赛队员。本科生创意组。名单列刘毅泽等 12 人，指导教师为史治国、周成伟、陈积明。与国赛名单比较，可以看到队伍在两场比赛之间有变化。",
+          "match": "在省赛的汇能科技项目也出现浙大周榆钧，姓名、就读时间与校内名册相合。",
+          "sources": [
+            {
+              "title": "浙江省教育厅 · 2023 年第九届省赛 · PDF 第 1 页，序号 1 羿彀科技",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/b3eb0892477045789f80db524e3b5a7d.pdf#page=1"
+            },
+            {
+              "title": "刘毅泽个人页 · ITP、实验室轮转、论文、奖项与兴趣",
+              "url": "https://yzliu84.github.io/"
+            },
+            {
+              "title": "浙大第十七届节能减排竞赛成绩及参赛院系列表（转载）· 第 2 项",
+              "url": "https://www.yuejiaxmz.com/news/view/295337"
+            },
+            {
+              "title": "管理学院 · 中科华煜等五项国赛团队成员，澎湃政务转载",
+              "url": "https://m.thepaper.cn/newsDetail_forward_29186981"
+            },
+            {
+              "title": "浙江省教育厅 · 2021 年第七届省赛 · PDF 第 18 页，序号 1 汇能科技",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/ed6b039b780f4bb28a891ce5880e8fd2.pdf#page=18"
+            }
+          ]
+        },
+        {
+          "date": "2021",
+          "kind": "创赛",
+          "title": "汇能科技 · 浙江省铜奖",
+          "text": "第七届浙江省国际“互联网+”大学生创新创业大赛，周榆钧列为参赛队员。宣扬帆负责，林时胜指导，主题为物联网设备的无线供能。",
+          "match": "浙大同名、年级相符，在之后的创赛队伍中也有署名。",
+          "sources": [
+            {
+              "title": "浙江省教育厅 · 2021 年第七届省赛 · PDF 第 18 页，序号 1 汇能科技",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/ed6b039b780f4bb28a891ce5880e8fd2.pdf#page=18"
+            }
+          ]
         }
       ]
     },
@@ -1237,11 +3002,20 @@
     {
       "name": "朱雯",
       "kind": "录取公示",
-      "status": "名单记录",
+      "status": "人物资料",
       "group": "本科生",
-      "major": "竺可桢学院",
-      "note": "本科生。院系根据同期专家面试名单与录取名单同名匹配。",
-      "summary": "名册所列院系或专业为竺可桢学院。见竺院录取名单，未核实后续经历。",
+      "major": "竺可桢学院混合班 · 生物医学工程",
+      "note": "竺院混合班 2021 级，辅修 ITP。2025 年人物介绍直接写明年级、主修及辅修，补足录取公示未列的专业。",
+      "summary": "本科在浙大参与脑机智能和磁共振研究。根据竺院毕业去向介绍，后续方向为清华大学生物医学工程直博。",
+      "category": "学术研究/生物医学工程",
+      "org": "浙江大学／清华大学（直博去向）",
+      "role": "生物医学工程，脑影像和神经工程研究",
+      "asof": "2025",
+      "education": "浙江大学竺院混合班，主修生物医学工程，辅修 ITP。大三到康奈尔大学交流半年。",
+      "career": "交流期间参与用磁共振考察人类决策的研究，承担实验设计及实验工作。2024 年一篇会议摘要、2025 年相同合作团队一篇期刊论文的浙大生医作者栏均列 Wen Zhu。",
+      "caution": "直博去向据竺院介绍。没有用其他同名在清华的网页推断其目前实验室。两篇英文署名按作者顺序、院系、研究主题及合作者交叉匹配。",
+      "revision": "补充核对",
+      "rank": 43,
       "enroll": [
         {
           "title": "2021 级录取名册（已核对原件，未附原件）",
@@ -1254,6 +3028,84 @@
         {
           "url": "http://office.ckc.zju.edu.cn/2022/1124/c54306a2690284/page.htm",
           "title": "关于公布竺可桢学院2022年创新与创业管理强化班专家面试名单的通知"
+        },
+        {
+          "title": "竺可桢学院十佳学子介绍（转载）· 第 2 位朱雯、第 7 位钱成铭",
+          "url": "https://www.sohu.com/a/922727558_121124334"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2025-07-02",
+          "kind": "期刊论文",
+          "title": "Depression and Anxiety · 不同受试者组的脑影像比较",
+          "text": "论文 Altered Global Signal Topography in Major Depressive Disorder With and Without Anxiety，Wen Zhu 署名第三。文章编号 3864020。",
+          "match": "期刊作者信息列出浙大生医学院。姓名、作者位置与上一年摘要吻合，Rui Qian、Dan Wu、Zhiyong Zhao 也在两份作者表中。",
+          "sources": [
+            {
+              "title": "Depression and Anxiety · 署名与单位，DOI 10.1155/da/3864020",
+              "url": "https://onlinelibrary.wiley.com/doi/10.1155/da/3864020"
+            },
+            {
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12240666/",
+              "title": "PubMed Central · 文章原文，PMC12240666"
+            },
+            {
+              "title": "ISMRM 2024 第 1114 号摘要 · 作者与院系，DOI 10.58530/2024/1114",
+              "url": "https://archive.ismrm.org/2024/1114.html"
+            },
+            {
+              "title": "竺可桢学院十佳学子介绍（转载）· 第 2 位朱雯、第 7 位钱成铭",
+              "url": "https://www.sohu.com/a/922727558_121124334"
+            }
+          ]
+        },
+        {
+          "date": "2025",
+          "kind": "毕业去向",
+          "title": "竺院介绍列清华大学神经工程方向直博",
+          "text": "原文将后续研究方向描述为脑机接口，校际交流经历与学位去向分别记录。",
+          "match": "只确认校方介绍时的毕业去向，未取得近一年实验室成员页。",
+          "sources": [
+            {
+              "title": "竺可桢学院十佳学子介绍（转载）· 第 2 位朱雯、第 7 位钱成铭",
+              "url": "https://www.sohu.com/a/922727558_121124334"
+            }
+          ]
+        },
+        {
+          "date": "2024",
+          "kind": "会议摘要",
+          "title": "ISMRM 1114 · 复发性抑郁障碍中的全局信号空间分布",
+          "text": "题名为 Decreased global signal topography in recurrent major depressive disorder。Wen Zhu 为六位署名者中的第三位，团队来自浙大生物医学工程系。",
+          "match": "竺院报道明确写到 ISMRM 第三作者、磁共振与相关研究方向。会议官网同时列出院系与作者顺序，未推断其本人上台报告。",
+          "sources": [
+            {
+              "title": "竺可桢学院十佳学子介绍（转载）· 第 2 位朱雯、第 7 位钱成铭",
+              "url": "https://www.sohu.com/a/922727558_121124334"
+            },
+            {
+              "title": "ISMRM 2024 第 1114 号摘要 · 作者与院系，DOI 10.58530/2024/1114",
+              "url": "https://archive.ismrm.org/2024/1114.html"
+            },
+            {
+              "title": "ISMRM 2024 官方日程 · Clinical Connectivity",
+              "url": "https://www.ismrm.org/24/pf/PP-28.htm"
+            }
+          ]
+        },
+        {
+          "date": "本科阶段",
+          "kind": "科研经历",
+          "title": "参与脑机智能研究与磁共振研究",
+          "text": "竺院回顾提到脑机智能全国重点实验室的课题、参与编写女性健康数据管理小程序，以及在康奈尔交流时研究决策过程。",
+          "match": "人物介绍给出中文姓名、入学年、主修及 ITP。未将团队软件著作权写成个人独有。",
+          "sources": [
+            {
+              "title": "竺可桢学院十佳学子介绍（转载）· 第 2 位朱雯、第 7 位钱成铭",
+              "url": "https://www.sohu.com/a/922727558_121124334"
+            }
+          ]
         }
       ]
     },
@@ -1288,6 +3140,7 @@
       "major": "电气工程学院",
       "note": "本科生。院系根据同期专家面试名单与录取名单同名匹配。",
       "summary": "名册所列院系或专业为电气工程学院。见竺院录取名单，未核实后续经历。",
+      "revision": "补充核对",
       "enroll": [
         {
           "title": "2021 级录取名册（已核对原件，未附原件）",
@@ -1306,11 +3159,20 @@
     {
       "name": "袁凌志",
       "kind": "录取公示",
-      "status": "名单记录",
+      "status": "人物资料",
       "group": "本科生",
       "major": "电气工程学院",
-      "note": "本科生。院系根据同期专家面试名单与录取名单同名匹配。",
-      "summary": "名册所列院系或专业为电气工程学院。见竺院录取名单，未核实后续经历。",
+      "note": "2021 级电气工程学院，与 Lingzhi Yuan 简历中的浙大自动化、本科入学年、竺院 ITP 一致。浙大设有自动化（电气）。",
+      "summary": "本科在浙大读自动化，后来研究智能体能否复用过去的工作经验。参与 FlowBank，和团队在 Meta² 中进一步研究多步任务。",
+      "category": "科研/人工智能",
+      "org": "马里兰大学帕克分校计算机系",
+      "role": "博士生、研究助理",
+      "asof": "2026-11",
+      "education": "浙江大学自动化专业 2021 至 2025 年，辅修 ITP。2025 年 8 月起在马里兰大学攻读计算机博士，导师 Furong Huang。",
+      "career": "2024 年在芝加哥大学 Bo Li 团队参与研究，2025 年春在杭州 UNIUBI AI 实习，随后赴马里兰大学。",
+      "caution": "英文简历凭主修、入学年、ITP 与姓名拼音匹配。未把其他专业同名作者的论文或专利并入。",
+      "revision": "补充核对",
+      "rank": 39,
       "enroll": [
         {
           "title": "2021 级录取名册（已核对原件，未附原件）",
@@ -1323,6 +3185,107 @@
         {
           "url": "http://office.ckc.zju.edu.cn/2022/1124/c54306a2690284/page.htm",
           "title": "关于公布竺可桢学院2022年创新与创业管理强化班专家面试名单的通知"
+        },
+        {
+          "url": "https://lingzhiyxp.github.io/assets/pdf/Lingzhi_Yuan_Resume.pdf",
+          "title": "Lingzhi Yuan 个人简历｜浙大自动化、ITP、研究和实习经历"
+        },
+        {
+          "title": "浙江大学本科招生网｜自动化（电气）专业介绍",
+          "url": "https://zdzsc.zju.edu.cn/2023/0623/c87374a2775208/page.htm"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-11",
+          "kind": "预印本",
+          "title": "Meta² · 长任务中的可复用经验",
+          "text": "研究智能体在长流程任务中如何预先积累可重用知识，在执行中更新工作方式。本人主页标 Lingzhi Yuan、Yiguang Cai 为共同贡献者。",
+          "match": "arXiv 与作者主页交叉核对。按预印本记录。",
+          "sources": [
+            {
+              "title": "arXiv 2611.05139｜Meta² 预印本",
+              "url": "https://arxiv.org/abs/2611.05139"
+            },
+            {
+              "title": "Lingzhi Yuan 个人主页｜求学、课题及论文",
+              "url": "https://lingzhiyxp.github.io/"
+            }
+          ]
+        },
+        {
+          "date": "2026-09",
+          "kind": "论文",
+          "title": "FlowBank · 把已经完成的任务流程留给下一个问题",
+          "text": "Lingzhi Yuan 为署名第一作者，与 Chenghao Deng、Fangxu Yu 等合作研究如何根据新请求选用预先计算好的智能体工作流。本人主页记载获 NeurIPS 2026 录用。",
+          "match": "作者次序据预印本，会议状态据作者本人主页与简历。",
+          "sources": [
+            {
+              "title": "arXiv 2606.11290｜FlowBank 团队、问题与评测",
+              "url": "https://arxiv.org/abs/2606.11290"
+            },
+            {
+              "title": "Lingzhi Yuan 个人主页｜求学、课题及论文",
+              "url": "https://lingzhiyxp.github.io/"
+            },
+            {
+              "url": "https://lingzhiyxp.github.io/assets/pdf/Lingzhi_Yuan_Resume.pdf",
+              "title": "Lingzhi Yuan 个人简历｜浙大自动化、ITP、研究和实习经历"
+            }
+          ]
+        },
+        {
+          "date": "2025-03 至 06",
+          "kind": "实习",
+          "title": "参与视觉语言模型的指令理解研究",
+          "text": "在杭州 UNIUBI AI 从事有关指令遵循和数据增强的学生实习，此前在芝加哥大学 Bo Li 团队做研究。",
+          "match": "本人简历明确区分了两段经历。",
+          "sources": [
+            {
+              "url": "https://lingzhiyxp.github.io/assets/pdf/Lingzhi_Yuan_Resume.pdf",
+              "title": "Lingzhi Yuan 个人简历｜浙大自动化、ITP、研究和实习经历"
+            },
+            {
+              "title": "Lingzhi Yuan 个人主页｜求学、课题及论文",
+              "url": "https://lingzhiyxp.github.io/"
+            }
+          ]
+        },
+        {
+          "date": "2023",
+          "kind": "创业竞赛",
+          "title": "Mars 智能合约一站式服务平台",
+          "text": "浙江省第九届国际“互联网+”大学生创新创业大赛银奖，高教主赛道本科生创意组。团队包括胡蓓佳、袁凌志等，陈建海指导。",
+          "match": "省级名单列明中文姓名、学校、组别和队友。未另行分配个人研发职责。",
+          "sources": [
+            {
+              "title": "浙江省教育厅｜第九届省国际“互联网+”大赛获奖名单第 10 页，Mars 团队",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/b3eb0892477045789f80db524e3b5a7d.pdf#page=10"
+            }
+          ]
+        },
+        {
+          "date": "2023",
+          "kind": "创赛",
+          "title": "Mars · 智能合约服务 · 浙江省银奖",
+          "text": "第九届浙江省国际“互联网+”大学生创新创业大赛 · 高教主赛道，袁凌志列为参赛队员。陈建海指导的本科生创意项目，聚焦智能合约服务。",
+          "match": "电气学院同届生，与胡蓓佳同列，另有后续计算机领域背景。只记参赛。",
+          "sources": [
+            {
+              "title": "浙江省教育厅 · 2023 年第九届省赛 · PDF 第 10 页，序号 4 Mars-智能合约一站式",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/b3eb0892477045789f80db524e3b5a7d.pdf#page=10"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "浙江大学本科招生网｜自动化（电气）专业介绍",
+          "url": "https://zdzsc.zju.edu.cn/2023/0623/c87374a2775208/page.htm"
+        },
+        {
+          "title": "马里兰大学计算机系｜Lingzhi Yuan 博士生页",
+          "url": "https://www.cs.umd.edu/people/lingzhiy"
         }
       ]
     },
@@ -1357,6 +3320,7 @@
       "major": "机械工程学院",
       "note": "本科生。院系根据同期专家面试名单与录取名单同名匹配。",
       "summary": "名册所列院系或专业为机械工程学院。见竺院录取名单，未核实后续经历。",
+      "revision": "补充核对",
       "enroll": [
         {
           "title": "2021 级录取名册（已核对原件，未附原件）",
@@ -1375,11 +3339,18 @@
     {
       "name": "王剑男",
       "kind": "录取公示",
-      "status": "名单记录",
+      "status": "项目报道",
       "group": "本科生",
       "major": "能源工程学院",
       "note": "本科生。院系根据同期专家面试名单与录取名单同名匹配。",
-      "summary": "名册所列院系或专业为能源工程学院。见竺院录取名单，未核实后续经历。",
+      "summary": "2024 年参与浙大“光热炫变”项目，团队获全国一等奖。基于光热利用的全天候自供电电致变色玻璃。设计者由李智、黄钰期、俞小莉指导，目标是减少建筑遮阳玻璃所需的外部供电。",
+      "category": "创新创业竞赛",
+      "org": "光热炫变",
+      "role": "设计者",
+      "asof": "2024 年赛事",
+      "caution": "按赛事资料记录，校友匹配依据见项目。未将参赛身份延伸至企业现职或权益。",
+      "revision": "补充核对",
+      "rank": 67,
       "enroll": [
         {
           "title": "2021 级录取名册（已核对原件，未附原件）",
@@ -1392,6 +3363,54 @@
         {
           "url": "http://office.ckc.zju.edu.cn/2022/1124/c54306a2690284/page.htm",
           "title": "关于公布竺可桢学院2022年创新与创业管理强化班专家面试名单的通知"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2024",
+          "kind": "创赛",
+          "title": "光热炫变 · 全国一等奖",
+          "text": "第十七届全国大学生节能减排社会实践与科技竞赛，王剑男列为设计者。基于光热利用的全天候自供电电致变色玻璃。设计者由李智、黄钰期、俞小莉指导，目标是减少建筑遮阳玻璃所需的外部供电。",
+          "match": "七名设计者的院系按相同顺序列出。王剑男为第 2 位，对应能源工程学院，与 2021 级名册一致。",
+          "sources": [
+            {
+              "title": "全国大学生节能减排竞赛 · 第十七届获奖名单，PDF 第 2 页",
+              "url": "https://www.jienengjianpai.org/Editor/UploadFile/file/20240812/20240812123446856601.pdf#page=2"
+            },
+            {
+              "title": "浙大第十七届节能减排竞赛成绩及参赛院系列表（转载）· 第 2 项",
+              "url": "https://www.yuejiaxmz.com/news/view/295337"
+            }
+          ]
+        },
+        {
+          "date": "2023",
+          "kind": "创赛",
+          "title": "羿彀科技 · 省赛 · 浙江省金奖",
+          "text": "第九届浙江省国际“互联网+”大学生创新创业大赛 · 高教主赛道，王剑男列为参赛队员。本科生创意组。名单列刘毅泽等 12 人，指导教师为史治国、周成伟、陈积明。与国赛名单比较，可以看到队伍在两场比赛之间有变化。",
+          "match": "同校、同年级、同一参赛时期。节能减排竞赛另有能源工程学院对应记录。",
+          "sources": [
+            {
+              "title": "浙江省教育厅 · 2023 年第九届省赛 · PDF 第 1 页，序号 1 羿彀科技",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/b3eb0892477045789f80db524e3b5a7d.pdf#page=1"
+            },
+            {
+              "title": "刘毅泽个人页 · ITP、实验室轮转、论文、奖项与兴趣",
+              "url": "https://yzliu84.github.io/"
+            },
+            {
+              "title": "浙大第十七届节能减排竞赛成绩及参赛院系列表（转载）· 第 2 项",
+              "url": "https://www.yuejiaxmz.com/news/view/295337"
+            },
+            {
+              "title": "管理学院 · 中科华煜等五项国赛团队成员，澎湃政务转载",
+              "url": "https://m.thepaper.cn/newsDetail_forward_29186981"
+            },
+            {
+              "title": "浙江省教育厅 · 2021 年第七届省赛 · PDF 第 18 页，序号 1 汇能科技",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/ed6b039b780f4bb28a891ce5880e8fd2.pdf#page=18"
+            }
+          ]
         }
       ]
     },
@@ -1467,11 +3486,19 @@
     {
       "name": "卢煜祺",
       "kind": "录取公示",
-      "status": "名单记录",
+      "status": "项目报道",
       "group": "本科生",
       "major": "医学院",
       "note": "本科生。院系根据同期专家面试名单与录取名单同名匹配。",
-      "summary": "名册所列院系或专业为医学院。见竺院录取名单，未核实后续经历。",
+      "summary": "2023 年参与浙大“羿彀科技 · 省赛”项目，团队获浙江省金奖。本科生创意组。名单列刘毅泽等 12 人，指导教师为史治国、周成伟、陈积明。与国赛名单比较，可以看到队伍在两场比赛之间有变化。 中科华煜在 2024 年获省金及全国金奖。",
+      "category": "创新创业竞赛",
+      "org": "羿彀科技 · 省赛",
+      "role": "参赛队员",
+      "asof": "2024 年赛事",
+      "career": "中科华煜在 2024 年获省金及全国金奖。",
+      "caution": "按赛事资料记录，校友匹配依据见项目。未将参赛身份延伸至企业现职或权益。",
+      "revision": "补充核对",
+      "rank": 67,
       "enroll": [
         {
           "title": "2021 级录取名册（已核对原件，未附原件）",
@@ -1485,16 +3512,114 @@
           "url": "http://office.ckc.zju.edu.cn/2022/1124/c54306a2690284/page.htm",
           "title": "关于公布竺可桢学院2022年创新与创业管理强化班专家面试名单的通知"
         }
+      ],
+      "updates": [
+        {
+          "date": "2024",
+          "kind": "创赛",
+          "title": "中科华煜 · 省赛 · 浙江省金奖",
+          "text": "浙江省国际大学生创新大赛（2024） · 高教主赛道，卢煜祺列为参赛队员。止血材料项目，由管理学院、材料学院与医学院共同推荐。负责人黄超煜将项目追溯至 ITP 课程。 省赛表另列李广琳、邵心怡，国赛团队组成有调整。",
+          "match": "高教组省赛、国赛和学院报道均列名，医学院、参赛期和跨项目队友吻合。",
+          "sources": [
+            {
+              "title": "浙江省教育厅 · 2024 年省赛 · PDF 第 2 页，序号 7 中科华煜",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/39a780eaf6d14b24ae23a57c3a1569c6.pdf#page=2"
+            },
+            {
+              "title": "浙大管理学院 · 中科华煜队员、校内推荐与班长自述",
+              "url": "https://m.thepaper.cn/newsDetail_forward_29186981"
+            }
+          ]
+        },
+        {
+          "date": "2024",
+          "kind": "创赛",
+          "title": "中科华煜 · 国赛 · 全国金奖",
+          "text": "中国国际大学生创新大赛（2024） · 高教主赛道，卢煜祺列为参赛队员。止血材料项目，由管理学院、材料学院与医学院共同推荐。负责人黄超煜将项目追溯至 ITP 课程。 本科生创意组。国赛表列曾安琪，未沿用整份省赛阵容。",
+          "match": "高教组省赛、国赛和学院报道均列名，医学院、参赛期和跨项目队友吻合。",
+          "sources": [
+            {
+              "title": "教育部 · 全国大学生创新大赛（2024）高教主赛道 · PDF 第 11 页，序号 96 中科华煜",
+              "url": "https://www.moe.gov.cn/srcsite/A08/s7056/202504/W020250902544273269100.pdf#page=11"
+            },
+            {
+              "title": "浙大管理学院 · 中科华煜队员、校内推荐与班长自述",
+              "url": "https://m.thepaper.cn/newsDetail_forward_29186981"
+            }
+          ]
+        },
+        {
+          "date": "2024",
+          "kind": "创赛",
+          "title": "精材能源 · 浙江省银奖",
+          "text": "浙江省国际大学生创新大赛（2024），卢煜祺列为参赛队员。面向不同温区的电池电解液项目。 两项分别有独立获奖序号，存在成员重叠。未据此推断有两家注册企业。",
+          "match": "与黄超煜、李广琳在中科华煜省赛以及两项动力电池比赛中均列名。",
+          "sources": [
+            {
+              "title": "浙江省教育厅 · 2024 年省赛 · PDF 第 38 页，序号 136 精材能源",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/39a780eaf6d14b24ae23a57c3a1569c6.pdf#page=38"
+            }
+          ]
+        },
+        {
+          "date": "2024",
+          "kind": "创赛",
+          "title": "低温极端环境下新型汽车动力电池的设计及产业化 · 浙江省银奖",
+          "text": "浙江省国际大学生创新大赛（2024），卢煜祺列为参赛队员。围绕低温使用的汽车动力电池，由同一批成员再次组队。 两项分别有独立获奖序号，存在成员重叠。未据此推断有两家注册企业。",
+          "match": "与黄超煜、李广琳在中科华煜省赛以及两项动力电池比赛中均列名。",
+          "sources": [
+            {
+              "title": "浙江省教育厅 · 2024 年省赛 · PDF 第 58 页，序号 316 低温极端环境下新型汽车动",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/39a780eaf6d14b24ae23a57c3a1569c6.pdf#page=58"
+            }
+          ]
+        },
+        {
+          "date": "2023",
+          "kind": "创赛",
+          "title": "羿彀科技 · 省赛 · 浙江省金奖",
+          "text": "第九届浙江省国际“互联网+”大学生创新创业大赛 · 高教主赛道，卢煜祺列为参赛队员。本科生创意组。名单列刘毅泽等 12 人，指导教师为史治国、周成伟、陈积明。与国赛名单比较，可以看到队伍在两场比赛之间有变化。",
+          "match": "与同级队员共同出现，另有多项校方报道涉及同名医学院团队，参赛期吻合。",
+          "sources": [
+            {
+              "title": "浙江省教育厅 · 2023 年第九届省赛 · PDF 第 1 页，序号 1 羿彀科技",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/b3eb0892477045789f80db524e3b5a7d.pdf#page=1"
+            },
+            {
+              "title": "刘毅泽个人页 · ITP、实验室轮转、论文、奖项与兴趣",
+              "url": "https://yzliu84.github.io/"
+            },
+            {
+              "title": "浙大第十七届节能减排竞赛成绩及参赛院系列表（转载）· 第 2 项",
+              "url": "https://www.yuejiaxmz.com/news/view/295337"
+            },
+            {
+              "title": "管理学院 · 中科华煜等五项国赛团队成员，澎湃政务转载",
+              "url": "https://m.thepaper.cn/newsDetail_forward_29186981"
+            },
+            {
+              "title": "浙江省教育厅 · 2021 年第七届省赛 · PDF 第 18 页，序号 1 汇能科技",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/ed6b039b780f4bb28a891ce5880e8fd2.pdf#page=18"
+            }
+          ]
+        }
       ]
     },
     {
       "name": "包佳仪",
       "kind": "录取公示",
-      "status": "名单记录",
+      "status": "项目报道",
       "group": "本科生",
       "major": "化学工程与生物工程学院",
       "note": "本科生。院系根据同期专家面试名单与录取名单同名匹配。",
-      "summary": "名册所列院系或专业为化学工程与生物工程学院。见竺院录取名单，未核实后续经历。",
+      "summary": "2023 年参加浙大个性化音乐助眠项目“心乐神怡”和“羿彀科技”团队。两份名单分别为省赛铜奖、国赛铜奖。",
+      "category": "创新创业竞赛",
+      "org": "心乐神怡／羿彀科技",
+      "role": "参赛队员",
+      "asof": "2023 年赛事",
+      "caution": "按赛事资料记录，校友匹配依据见项目。未将参赛身份延伸至企业现职或权益。",
+      "revision": "补充核对",
+      "rank": 67,
       "enroll": [
         {
           "title": "2021 级录取名册（已核对原件，未附原件）",
@@ -1507,6 +3632,74 @@
         {
           "url": "http://office.ckc.zju.edu.cn/2022/1124/c54306a2690284/page.htm",
           "title": "关于公布竺可桢学院2022年创新与创业管理强化班专家面试名单的通知"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2023",
+          "kind": "创赛",
+          "title": "羿彀科技 · 国赛 · 全国铜奖",
+          "text": "中国国际大学生创新大赛（2023） · 高教主赛道，包佳仪列为参赛队员。国赛表第 2401 项列刘毅泽为负责人。队员中保留了程飞、徐子骏、杨天卓、张云轩等省赛成员，并列出董冬、钱成铭。",
+          "match": "同校同名，另一项目心乐神怡的浙大 2023 年省级队员表亦出现该名。未取得其具体分工。",
+          "sources": [
+            {
+              "title": "教育部 · 全国大学生创新大赛（2023）高教主赛道 · PDF 第 306 页，序号 2401 羿彀科技",
+              "url": "https://hudong.moe.gov.cn/srcsite/A08/s5672/202404/W020240429313050982117.pdf#page=306"
+            },
+            {
+              "title": "刘毅泽个人页 · ITP、实验室轮转、论文、奖项与兴趣",
+              "url": "https://yzliu84.github.io/"
+            },
+            {
+              "title": "竺可桢学院十佳学子介绍（转载）· 第 2 位朱雯、第 7 位钱成铭",
+              "url": "https://www.sohu.com/a/922727558_121124334"
+            },
+            {
+              "title": "董冬本科个人主页 · NESA、研究访问、项目队员与竞赛",
+              "url": "https://dwinnter.github.io/"
+            },
+            {
+              "title": "浙江大学 · 文琴民乐团演出与琵琶演奏员陈雅琪访谈，2022-07-05",
+              "url": "https://www.zju.edu.cn/2022/0705/c69291a2600933/pagem.htm"
+            },
+            {
+              "title": "浙江省教育厅 · 2023 年第九届省赛 · PDF 第 28 页，序号 118 Swarm",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/b3eb0892477045789f80db524e3b5a7d.pdf#page=28"
+            }
+          ]
+        },
+        {
+          "date": "2023",
+          "kind": "创赛",
+          "title": "心乐神怡 · 浙江省铜奖",
+          "text": "第九届浙江省国际“互联网+”大学生创新创业大赛 · 高教主赛道，包佳仪列为参赛队员。个性化音乐助眠项目。省赛表由马玏起列，张克俊、孙凌云指导。后来马玏、王子豪和张克俊有另一篇 IJCAI 合作论文。 成员栏未拆分项目负责人，不按先后顺序指定职务。",
+          "match": "包佳仪同年亦见于羿彀科技浙大队，学校、在校时间与名册吻合，未注明具体分工。",
+          "sources": [
+            {
+              "title": "浙江省教育厅 · 2023 年第九届省赛 · PDF 第 28 页，序号 122 心乐神怡—AI赋能的多方",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/b3eb0892477045789f80db524e3b5a7d.pdf#page=28"
+            },
+            {
+              "title": "IJCAI 2025 · 王子豪与马玏等合作，浙大及卡内基梅隆大学署名",
+              "url": "https://ijcai.org/proceedings/2025/1135.pdf#page=1"
+            },
+            {
+              "title": "浙江大学 NEXT Lab · 王子豪，音乐组、张克俊、联合培养与创业",
+              "url": "https://next.zju.edu.cn/team/wang-zihao"
+            },
+            {
+              "title": "浙江大学 NEXT Lab · 马玏，音乐组及设计学博士",
+              "url": "https://next.zju.edu.cn/team/ma-le"
+            },
+            {
+              "title": "颜邦毅｜个人研究与教育经历",
+              "url": "https://bangyi.me/"
+            },
+            {
+              "title": "教育部 · 全国大学生创新大赛（2023）高教主赛道 · PDF 第 306 页，序号 2401 羿彀科技",
+              "url": "https://hudong.moe.gov.cn/srcsite/A08/s5672/202404/W020240429313050982117.pdf#page=306"
+            }
+          ]
         }
       ]
     },
@@ -1559,11 +3752,20 @@
     {
       "name": "李硕",
       "kind": "录取公示",
-      "status": "名单记录",
+      "status": "人物资料",
       "group": "研究生",
       "major": "光学工程",
       "note": "研究生。院系根据同期专家面试名单与录取名单同名匹配。",
-      "summary": "名册所列院系或专业为光学工程。见竺院录取名单，未核实后续经历。",
+      "summary": "比赛表上，李硕负责用光谱技术检测食品安全的 SEG 项目。同一位导师何赛灵和队员徐展鹏，还和他合写过海洋光学与成像测量论文。",
+      "category": "光学成像/仪器",
+      "org": "浙江大学光电科学与工程学院",
+      "role": "光谱成像研究、SEG 光谱科技项目负责人",
+      "asof": "2024-01 专利事件，个人署名至 2023-03",
+      "education": "浙大 2019 级光电学院直博生，导师何赛灵。ITP 名录按 2021 级研究生组收录。",
+      "career": "2020 和 2021 年参与高光谱仪、激光雷达标定和形貌测量研究。2021 年以项目负责人身份参加浙江省赛。2023 年与导师共同署名一项成像申请。",
+      "caution": "未确认同名企业或毕业去向。申请号与授权分列。",
+      "revision": "补充核对",
+      "rank": 44,
       "enroll": [
         {
           "title": "2021 级录取名册（已核对原件，未附原件）",
@@ -1576,6 +3778,81 @@
         {
           "url": "http://office.ckc.zju.edu.cn/2022/1124/c54306a2690284/page.htm",
           "title": "关于公布竺可桢学院2022年创新与创业管理强化班专家面试名单的通知"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2024-01-05",
+          "kind": "申请状态",
+          "title": "和导师共同署名的快照式高光谱成像系统",
+          "text": "2023 年 2 月 9 日申请，3 月 14 日公开 CN115790850A。发明人为何赛灵、李硕，申请人为浙大。2024 年 1 月 5 日记录 WD01，申请公布后被视为撤回。",
+          "match": "仅作为研究经历，不计为已授权发明。",
+          "sources": [
+            {
+              "title": "CN115790850A · 高光谱成像系统与 2024 年法律事件",
+              "url": "https://patents.google.com/patent/CN115790850A/zh"
+            },
+            {
+              "title": "浙江大学 · 李硕，2019 级直博生，主导师何赛灵",
+              "url": "https://ocac.zju.edu.cn/jcrc/2020/0526/c51317a2123342/page.htm"
+            }
+          ]
+        },
+        {
+          "date": "2021-02-08",
+          "kind": "作者贡献",
+          "title": "论文写清楚谁动手做了实验",
+          "text": "Scientific Reports 的旋转式高光谱扫描研究列罗龙强、李硕、姚辛励、何赛灵为作者。贡献栏明确，前三名参与光学实验，分析和写作则列何赛灵与罗龙强。",
+          "match": "将贡献栏缩写与四人作者页逐一核对。中文名另据同组论文比对。",
+          "sources": [
+            {
+              "title": "Scientific Reports · 旋转式高光谱扫描研究及作者分工",
+              "url": "https://www.nature.com/articles/s41598-021-82819-8"
+            },
+            {
+              "title": "《红外与激光工程》49(2) · 何赛灵等五人，含李硕和徐展鹏",
+              "url": "https://www.researching.cn/ArticlePdf/m00018/2020/49/2/0203001.pdf#page=1"
+            },
+            {
+              "title": "《红外与激光工程》50(6) · 李硕列第二位，徐展鹏列第四位",
+              "url": "https://www.researching.cn/ArticlePdf/m00018/2021/50/6/20211033.pdf#page=1"
+            }
+          ]
+        },
+        {
+          "date": "2021",
+          "kind": "创赛",
+          "title": "SEG 光谱科技 · 浙江省铜奖",
+          "text": "第七届浙江省国际“互联网+”大学生创新创业大赛 · 国际赛道，李硕列为项目负责人。项目使用光谱技术探索食品安全检测。何赛灵指导，徐展鹏、白玄薇、陶陈凝和王畅在参赛队员栏。",
+          "match": "同名较多，按主导师何赛灵、同一学院以及共同作者徐展鹏三项核对。",
+          "sources": [
+            {
+              "title": "浙江省教育厅 · 2021 年第七届省赛 · PDF 第 19 页，序号 9 SEG光谱科技开启全民食",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/ed6b039b780f4bb28a891ce5880e8fd2.pdf#page=19"
+            },
+            {
+              "title": "浙江大学 · 李硕，2019 级直博生，主导师何赛灵",
+              "url": "https://ocac.zju.edu.cn/jcrc/2020/0526/c51317a2123342/page.htm"
+            },
+            {
+              "title": "《红外与激光工程》49(2) · 何赛灵等五人，含李硕和徐展鹏",
+              "url": "https://www.researching.cn/ArticlePdf/m00018/2020/49/2/0203001.pdf#page=1"
+            },
+            {
+              "title": "《红外与激光工程》50(6) · 李硕列第二位，徐展鹏列第四位",
+              "url": "https://www.researching.cn/ArticlePdf/m00018/2021/50/6/20211033.pdf#page=1"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "PIER 169 · Li、Xu、He 等六人的署名与 DOI",
+          "url": "https://www.jpier.org/issues/volume.html?paper=20120701"
+        },
+        {
+          "title": "PubMed · Optics Express 形貌测量论文题录",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33985049/"
         }
       ]
     },

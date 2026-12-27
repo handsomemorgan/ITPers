@@ -1,0 +1,1146 @@
+[
+  {
+    "id": "2020-郑淳远",
+    "date": "2026-04-13",
+    "online": "2026-04-13",
+    "print": "2026-04-13",
+    "doi": "10.1145/3772318.3791950",
+    "url": "https://doi.org/10.1145/3772318.3791950",
+    "orcid": "0009-0006-2025-2338",
+    "title": "Sci-Fi Spark: A Human-AI Co-Creation System for Science Fiction Ideation",
+    "author": "Chunyuan Zheng",
+    "position": 5,
+    "total": 6,
+    "journal": "Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems",
+    "type": "会议论文",
+    "why": "实验室中英文作者表、2025 级成员页、ACM 署名和识别码相符。",
+    "sources": [
+      {
+        "title": "浙大智慧形态实验室 · X-Hair，UIST 2024，中英双语作者表",
+        "url": "https://design.zju.edu.cn/guanyunlab/projects/X-Hair"
+      },
+      {
+        "title": "浙大 ICILab · 郑淳远，2025 级硕士生与三项研究",
+        "url": "https://icilab.cn/author/%E9%83%91%E6%B7%B3%E8%BF%9C/"
+      }
+    ]
+  },
+  {
+    "id": "2020-郑淳远",
+    "date": "2026-04-13",
+    "online": "2026-04-13",
+    "print": "2026-04-13",
+    "doi": "10.1145/3772318.3790714",
+    "url": "https://doi.org/10.1145/3772318.3790714",
+    "orcid": "0009-0006-2025-2338",
+    "title": "RECALLbot: Designing Agentic Memory and Reciprocal Disclosure for Human–Chatbot Relationships",
+    "author": "Chunyuan Zheng",
+    "position": 2,
+    "total": 4,
+    "journal": "Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems",
+    "type": "会议论文",
+    "why": "实验室中英文作者表、2025 级成员页、ACM 署名和识别码相符。",
+    "sources": [
+      {
+        "title": "浙大智慧形态实验室 · X-Hair，UIST 2024，中英双语作者表",
+        "url": "https://design.zju.edu.cn/guanyunlab/projects/X-Hair"
+      },
+      {
+        "title": "浙大 ICILab · 郑淳远，2025 级硕士生与三项研究",
+        "url": "https://icilab.cn/author/%E9%83%91%E6%B7%B3%E8%BF%9C/"
+      }
+    ]
+  },
+  {
+    "id": "2020-郑淳远",
+    "date": "2024-10-11",
+    "online": "2024-10-11",
+    "print": "2024-10-13",
+    "doi": "10.1145/3654777.3676360",
+    "url": "https://doi.org/10.1145/3654777.3676360",
+    "orcid": "0009-0006-2025-2338",
+    "title": "X-Hair: 3D Printing Hair-like Structures with Multi-form, Multi-property and Multi-function",
+    "author": "Chunyuan Zheng",
+    "position": 6,
+    "total": 12,
+    "journal": "Proceedings of the 37th Annual ACM Symposium on User Interface Software and Technology",
+    "type": "会议论文",
+    "why": "实验室中英文作者表、2025 级成员页、ACM 署名和识别码相符。",
+    "sources": [
+      {
+        "title": "浙大智慧形态实验室 · X-Hair，UIST 2024，中英双语作者表",
+        "url": "https://design.zju.edu.cn/guanyunlab/projects/X-Hair"
+      },
+      {
+        "title": "浙大 ICILab · 郑淳远，2025 级硕士生与三项研究",
+        "url": "https://icilab.cn/author/%E9%83%91%E6%B7%B3%E8%BF%9C/"
+      }
+    ]
+  },
+  {
+    "id": "2020-汪芷淇",
+    "date": "2025-12",
+    "online": "",
+    "print": "2025-12",
+    "doi": "10.1016/j.daai.2025.100051",
+    "url": "https://doi.org/10.1016/j.daai.2025.100051",
+    "orcid": "0000-0002-3464-3958",
+    "title": "XpendFab: 3D printing expendable mechanisms for functional breakage, splitting, and disassembly",
+    "author": "Zhiqi Wang",
+    "position": 4,
+    "total": 7,
+    "journal": "Design and Artificial Intelligence",
+    "type": "期刊论文",
+    "why": "浙大实验室两个项目的中英文作者表对应同一作者标识。",
+    "sources": [
+      {
+        "title": "浙大智慧形态实验室 · 实体叙事 TangibleTale，2024-12",
+        "url": "https://design.zju.edu.cn/guanyunlab/projects/TangibleTale"
+      },
+      {
+        "title": "浙大智慧形态实验室 · 4D 涂鸦，CHI 2023，中英双语作者表",
+        "url": "https://design.zju.edu.cn/guanyunlab/projects/4Doodle"
+      }
+    ]
+  },
+  {
+    "id": "2020-汪芷淇",
+    "date": "2025-09-27",
+    "online": "2025-09-27",
+    "print": "2025-09-28",
+    "doi": "10.1145/3746059.3747763",
+    "url": "https://doi.org/10.1145/3746059.3747763",
+    "orcid": "0000-0002-3464-3958",
+    "title": "EmbroChet: A Hybrid Textile Fabrication Approach for 3D Personalized Handicraft via Heat-Shrinking",
+    "author": "Zhiqi Wang",
+    "position": 2,
+    "total": 11,
+    "journal": "Proceedings of the 38th Annual ACM Symposium on User Interface Software and Technology",
+    "type": "会议论文",
+    "why": "浙大实验室两个项目的中英文作者表对应同一作者标识。",
+    "sources": [
+      {
+        "title": "浙大智慧形态实验室 · 实体叙事 TangibleTale，2024-12",
+        "url": "https://design.zju.edu.cn/guanyunlab/projects/TangibleTale"
+      },
+      {
+        "title": "浙大智慧形态实验室 · 4D 涂鸦，CHI 2023，中英双语作者表",
+        "url": "https://design.zju.edu.cn/guanyunlab/projects/4Doodle"
+      }
+    ]
+  },
+  {
+    "id": "2020-汪芷淇",
+    "date": "2025-09-27",
+    "online": "2025-09-27",
+    "print": "2025-09-28",
+    "doi": "10.1145/3746058.3758367",
+    "url": "https://doi.org/10.1145/3746058.3758367",
+    "orcid": "0000-0002-3464-3958",
+    "title": "FlexiSense: A Toolkit for Battery-Free Gesture Recognition via Garment Modification",
+    "author": "Zhiqi Wang",
+    "position": 1,
+    "total": 4,
+    "journal": "Adjunct Proceedings of the 38th Annual ACM Symposium on User Interface Software and Technology",
+    "type": "会议扩展摘要／附刊",
+    "why": "浙大实验室两个项目的中英文作者表对应同一作者标识。",
+    "sources": [
+      {
+        "title": "浙大智慧形态实验室 · 实体叙事 TangibleTale，2024-12",
+        "url": "https://design.zju.edu.cn/guanyunlab/projects/TangibleTale"
+      },
+      {
+        "title": "浙大智慧形态实验室 · 4D 涂鸦，CHI 2023，中英双语作者表",
+        "url": "https://design.zju.edu.cn/guanyunlab/projects/4Doodle"
+      }
+    ]
+  },
+  {
+    "id": "2020-汪芷淇",
+    "date": "2024-12-11",
+    "online": "2024-12-11",
+    "print": "2025-08-18",
+    "doi": "10.1080/10447318.2024.2433299",
+    "url": "https://doi.org/10.1080/10447318.2024.2433299",
+    "orcid": "0000-0002-3464-3958",
+    "title": "TangibleTale: Designing Tangible Child–Parent Interactive Storytelling for Promoting Eating Behaviors",
+    "author": "Zhiqi Wang",
+    "position": 1,
+    "total": 10,
+    "journal": "International Journal of Human–Computer Interaction",
+    "type": "期刊论文",
+    "why": "浙大实验室两个项目的中英文作者表对应同一作者标识。",
+    "sources": [
+      {
+        "title": "浙大智慧形态实验室 · 实体叙事 TangibleTale，2024-12",
+        "url": "https://design.zju.edu.cn/guanyunlab/projects/TangibleTale"
+      },
+      {
+        "title": "浙大智慧形态实验室 · 4D 涂鸦，CHI 2023，中英双语作者表",
+        "url": "https://design.zju.edu.cn/guanyunlab/projects/4Doodle"
+      }
+    ]
+  },
+  {
+    "id": "2020-汪芷淇",
+    "date": "2023-04-19",
+    "online": "2023-04-19",
+    "print": "2023-04-19",
+    "doi": "10.1145/3544548.3581321",
+    "url": "https://doi.org/10.1145/3544548.3581321",
+    "orcid": "0000-0002-3464-3958",
+    "title": "4Doodle: 4D Printing Artifacts Without 3D Printers",
+    "author": "Zhiqi Wang",
+    "position": 6,
+    "total": 13,
+    "journal": "Proceedings of the 2023 CHI Conference on Human Factors in Computing Systems",
+    "type": "会议论文",
+    "why": "浙大实验室两个项目的中英文作者表对应同一作者标识。",
+    "sources": [
+      {
+        "title": "浙大智慧形态实验室 · 实体叙事 TangibleTale，2024-12",
+        "url": "https://design.zju.edu.cn/guanyunlab/projects/TangibleTale"
+      },
+      {
+        "title": "浙大智慧形态实验室 · 4D 涂鸦，CHI 2023，中英双语作者表",
+        "url": "https://design.zju.edu.cn/guanyunlab/projects/4Doodle"
+      }
+    ]
+  },
+  {
+    "id": "2020-汪芷淇",
+    "date": "2023-04-19",
+    "online": "2023-04-19",
+    "print": "2023-04-19",
+    "doi": "10.1145/3544549.3585831",
+    "url": "https://doi.org/10.1145/3544549.3585831",
+    "orcid": "0000-0002-3464-3958",
+    "title": "4DCurve: A Shape-Changing Fabrication Method Based on Curved Paths with a 3D Printing Pen",
+    "author": "Zhiqi Wang",
+    "position": 1,
+    "total": 8,
+    "journal": "Extended Abstracts of the 2023 CHI Conference on Human Factors in Computing Systems",
+    "type": "会议扩展摘要／附刊",
+    "why": "浙大实验室两个项目的中英文作者表对应同一作者标识。",
+    "sources": [
+      {
+        "title": "浙大智慧形态实验室 · 实体叙事 TangibleTale，2024-12",
+        "url": "https://design.zju.edu.cn/guanyunlab/projects/TangibleTale"
+      },
+      {
+        "title": "浙大智慧形态实验室 · 4D 涂鸦，CHI 2023，中英双语作者表",
+        "url": "https://design.zju.edu.cn/guanyunlab/projects/4Doodle"
+      }
+    ]
+  },
+  {
+    "id": "2020-王子豪",
+    "date": "2022-10-10",
+    "online": "2022-10-10",
+    "print": "2022-10-10",
+    "doi": "10.1145/3503161.3548368",
+    "url": "https://doi.org/10.1145/3503161.3548368",
+    "orcid": "",
+    "title": "SongDriver: Real-time Music Accompaniment Generation without Logical Latency nor Exposure Bias",
+    "author": "Zihao Wang",
+    "position": 1,
+    "total": 11,
+    "journal": "Proceedings of the 30th ACM International Conference on Multimedia",
+    "type": "会议论文",
+    "why": "浙大实验室在个人页列为第一作者成果。",
+    "sources": [
+      {
+        "title": "浙江大学 NEXT Lab · 王子豪，音乐组、张克俊、联合培养与创业",
+        "url": "https://next.zju.edu.cn/team/wang-zihao"
+      },
+      {
+        "title": "ACM Multimedia 2022 · 会议日程与作者单位",
+        "url": "https://2022.acmmm.org/wp-content/uploads/2022/09/ACM-Multimedia-2022-Program-Detailed-Sep29.pdf#page=8"
+      },
+      {
+        "title": "浙大 NEXT Lab · SongDriver 团队和会议",
+        "url": "https://next.zju.edu.cn/publications/songdriver"
+      }
+    ]
+  },
+  {
+    "id": "2020-王子豪",
+    "date": "2026-06-24",
+    "online": "2026-06-24",
+    "print": "2026-10-31",
+    "doi": "10.1145/3816020",
+    "url": "https://doi.org/10.1145/3816020",
+    "orcid": "0000-0002-5613-3262",
+    "title": "A Comprehensive Survey on Generative AI for Video-to-Music Generation",
+    "author": "Zihao Wang",
+    "position": 3,
+    "total": 5,
+    "journal": "ACM Computing Surveys",
+    "type": "期刊论文",
+    "why": "两篇 ACM Computing Surveys 论文均出现张克俊、Shulei Ji、Songruoyao Wu 和浙大作者单位，研究主题与实验室名录相符。",
+    "sources": [
+      {
+        "title": "浙江大学 NEXT Lab · 王子豪，音乐组、张克俊、联合培养与创业",
+        "url": "https://next.zju.edu.cn/team/wang-zihao"
+      },
+      {
+        "title": "山东大学 · 王子豪副教授，2026 年 7 月入职，履历与研究方向",
+        "url": "https://faculty.sdu.edu.cn/wangzihao1212/zh_CN/index.htm"
+      }
+    ]
+  },
+  {
+    "id": "2020-王子豪",
+    "date": "2026-04-17",
+    "online": "2026-04-17",
+    "print": "2026-08-30",
+    "doi": "10.1145/3800682",
+    "url": "https://doi.org/10.1145/3800682",
+    "orcid": "0000-0002-5613-3262",
+    "title": "A Survey on Music Generation from Single-Modal, Cross-Modal, and Multi-Modal Perspectives",
+    "author": "Zihao Wang",
+    "position": 3,
+    "total": 6,
+    "journal": "ACM Computing Surveys",
+    "type": "期刊论文",
+    "why": "两篇 ACM Computing Surveys 论文均出现张克俊、Shulei Ji、Songruoyao Wu 和浙大作者单位，研究主题与实验室名录相符。",
+    "sources": [
+      {
+        "title": "浙江大学 NEXT Lab · 王子豪，音乐组、张克俊、联合培养与创业",
+        "url": "https://next.zju.edu.cn/team/wang-zihao"
+      },
+      {
+        "title": "山东大学 · 王子豪副教授，2026 年 7 月入职，履历与研究方向",
+        "url": "https://faculty.sdu.edu.cn/wangzihao1212/zh_CN/index.htm"
+      }
+    ]
+  },
+  {
+    "id": "2020-王子豪",
+    "date": "2025-12",
+    "online": "",
+    "print": "2025-12",
+    "doi": "10.1109/iscid68789.2025.00069",
+    "url": "https://doi.org/10.1109/iscid68789.2025.00069",
+    "orcid": "",
+    "title": "MetaBGM: Dynamic Soundtrack Transformation For Continuous Multi-Scene Experiences With Ambient Awareness And Personalization",
+    "author": "Zihao Wang",
+    "position": 2,
+    "total": 7,
+    "journal": "2025 18th International Symposium on Computational Intelligence and Design (ISCID)",
+    "type": "会议论文",
+    "why": "浙大署名、音乐组的张克俊与 Jiaxing Yu 重复合作，课题为智能配乐。",
+    "sources": [
+      {
+        "title": "浙江大学 NEXT Lab · 王子豪，音乐组、张克俊、联合培养与创业",
+        "url": "https://next.zju.edu.cn/team/wang-zihao"
+      },
+      {
+        "title": "浙江大学 NEXT Lab · MelodyGLM 研究团队和单位",
+        "url": "https://nextlab-zju.github.io/melodyglm/"
+      }
+    ]
+  },
+  {
+    "id": "2020-王子豪",
+    "date": "2025-09",
+    "online": "",
+    "print": "2025-09",
+    "doi": "10.24963/ijcai.2025/1135",
+    "url": "https://doi.org/10.24963/ijcai.2025/1135",
+    "orcid": "",
+    "title": "AI-Assisted Human-Pet Artistic Musical Co-Creation for Wellness Therapy",
+    "author": "Zihao Wang",
+    "position": 1,
+    "total": 7,
+    "journal": "Proceedings of the Thirty-Fourth International Joint Conference on Artificial Intelligence",
+    "type": "会议论文",
+    "why": "浙大个人页列作第一作者成果，会议出版页与团队信息一致。",
+    "sources": [
+      {
+        "title": "浙江大学 NEXT Lab · 王子豪，音乐组、张克俊、联合培养与创业",
+        "url": "https://next.zju.edu.cn/team/wang-zihao"
+      },
+      {
+        "title": "IJCAI 2025 论文集 · 王子豪与马玏等人的合作",
+        "url": "https://ijcai.org/proceedings/2025/1135"
+      },
+      {
+        "title": "IJCAI 2024 · MuChin 首页，浙大与对牛弹琴双署名",
+        "url": "https://www.ijcai.org/proceedings/2024/0860.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "2020-王子豪",
+    "date": "2025-10-27",
+    "online": "2025-10-27",
+    "print": "2025-10-27",
+    "doi": "10.1145/3746027.3758210",
+    "url": "https://doi.org/10.1145/3746027.3758210",
+    "orcid": "0000-0002-5613-3262",
+    "title": "Multi-Accent Mandarin Dry-Vocal Singing Dataset: Benchmark for Singing Accent Recognition",
+    "author": "Zihao Wang",
+    "position": 1,
+    "total": 9,
+    "journal": "Proceedings of the 33rd ACM International Conference on Multimedia",
+    "type": "会议论文",
+    "why": "浙大个人页列作第一作者成果，会议出版页与团队信息一致。",
+    "sources": [
+      {
+        "title": "浙江大学 NEXT Lab · 王子豪，音乐组、张克俊、联合培养与创业",
+        "url": "https://next.zju.edu.cn/team/wang-zihao"
+      },
+      {
+        "title": "IJCAI 2025 论文集 · 王子豪与马玏等人的合作",
+        "url": "https://ijcai.org/proceedings/2025/1135"
+      },
+      {
+        "title": "IJCAI 2024 · MuChin 首页，浙大与对牛弹琴双署名",
+        "url": "https://www.ijcai.org/proceedings/2024/0860.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "2020-王子豪",
+    "date": "2024-08",
+    "online": "",
+    "print": "2024-08",
+    "doi": "10.24963/ijcai.2024/860",
+    "url": "https://doi.org/10.24963/ijcai.2024/860",
+    "orcid": "",
+    "title": "MuChin: A Chinese Colloquial Description Benchmark for Evaluating Language Models in the Field of Music",
+    "author": "Zihao Wang",
+    "position": 1,
+    "total": 9,
+    "journal": "Proceedings of the Thirty-ThirdInternational Joint Conference on Artificial Intelligence",
+    "type": "会议论文",
+    "why": "浙大个人页列作第一作者成果，会议出版页与团队信息一致。",
+    "sources": [
+      {
+        "title": "浙江大学 NEXT Lab · 王子豪，音乐组、张克俊、联合培养与创业",
+        "url": "https://next.zju.edu.cn/team/wang-zihao"
+      },
+      {
+        "title": "IJCAI 2025 论文集 · 王子豪与马玏等人的合作",
+        "url": "https://ijcai.org/proceedings/2025/1135"
+      },
+      {
+        "title": "IJCAI 2024 · MuChin 首页，浙大与对牛弹琴双署名",
+        "url": "https://www.ijcai.org/proceedings/2024/0860.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "2020-王子豪",
+    "date": "2025-04",
+    "online": "",
+    "print": "2025-04",
+    "doi": "10.1109/taffc.2024.3486224",
+    "url": "https://doi.org/10.1109/taffc.2024.3486224",
+    "orcid": "0000-0002-5613-3262",
+    "title": "REMAST: Real-Time Emotion-Based Music Arrangement With Soft Transition",
+    "author": "Zihao Wang",
+    "position": 1,
+    "total": 11,
+    "journal": "IEEE Transactions on Affective Computing",
+    "type": "期刊论文",
+    "why": "浙大个人页列明该项目与第一作者，年份按期刊的出版记录。",
+    "sources": [
+      {
+        "title": "浙江大学 NEXT Lab · 王子豪，音乐组、张克俊、联合培养与创业",
+        "url": "https://next.zju.edu.cn/team/wang-zihao"
+      }
+    ]
+  },
+  {
+    "id": "2020-王子豪",
+    "date": "2026",
+    "online": "",
+    "print": "2026",
+    "doi": "10.1109/taslpro.2026.3667433",
+    "url": "https://doi.org/10.1109/taslpro.2026.3667433",
+    "orcid": "",
+    "title": "MelodyGLM: Multi-Task Pre-Training for Structured Symbolic Melody Generation",
+    "author": "Zihao Wang",
+    "position": 8,
+    "total": 9,
+    "journal": "IEEE Transactions on Audio, Speech and Language Processing",
+    "type": "期刊论文",
+    "why": "项目页面直接列 Zihao Wang 的浙江大学单位，合作者张克俊等与实验室记录一致。",
+    "sources": [
+      {
+        "title": "浙江大学 NEXT Lab · MelodyGLM 研究团队和单位",
+        "url": "https://nextlab-zju.github.io/melodyglm/"
+      },
+      {
+        "title": "浙江大学 NEXT Lab · 王子豪，音乐组、张克俊、联合培养与创业",
+        "url": "https://next.zju.edu.cn/team/wang-zihao"
+      }
+    ]
+  },
+  {
+    "id": "2020-王子豪",
+    "date": "2025",
+    "online": "",
+    "print": "2025",
+    "doi": "10.18653/v1/2025.findings-acl.360",
+    "url": "https://doi.org/10.18653/v1/2025.findings-acl.360",
+    "orcid": "",
+    "title": "Generative Music Models’ Alignment with Professional and Amateur Users’ Expectations",
+    "author": "Zihao Wang",
+    "position": 1,
+    "total": 8,
+    "journal": "Findings of the Association for Computational Linguistics: ACL 2025",
+    "type": "会议论文",
+    "why": "个人主页列作第一作者成果，题名和会议相符。",
+    "sources": [
+      {
+        "title": "浙江大学 NEXT Lab · 王子豪，音乐组、张克俊、联合培养与创业",
+        "url": "https://next.zju.edu.cn/team/wang-zihao"
+      },
+      {
+        "title": "ACL Anthology · 音乐生成与用户预期，2025",
+        "url": "https://aclanthology.org/2025.findings-acl.360/"
+      }
+    ]
+  },
+  {
+    "id": "2020-王子豪",
+    "date": "2025-10-27",
+    "online": "2025-10-27",
+    "print": "2025-10-27",
+    "doi": "10.1145/3746027.3758148",
+    "url": "https://doi.org/10.1145/3746027.3758148",
+    "orcid": "0000-0002-5613-3262",
+    "title": "Singing Timbre Popularity Assessment Based on Multimodal Large Foundation Model",
+    "author": "Zihao Wang",
+    "position": 1,
+    "total": 10,
+    "journal": "Proceedings of the 33rd ACM International Conference on Multimedia",
+    "type": "会议论文",
+    "why": "个人主页列作第一作者成果，题名和会议相符。",
+    "sources": [
+      {
+        "title": "浙江大学 NEXT Lab · 王子豪，音乐组、张克俊、联合培养与创业",
+        "url": "https://next.zju.edu.cn/team/wang-zihao"
+      },
+      {
+        "title": "QwenFeat-Vocal-Score/README.md at master · CarlWangChina/QwenFeat-Vocal-Score · GitHub",
+        "url": "https://github.com/CarlWangChina/QwenFeat-Vocal-Score/blob/master/README.md"
+      }
+    ]
+  },
+  {
+    "id": "2020-潘嘉蔚",
+    "date": "2023-09-08",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://journal.psych.ac.cn/xlkxjz/CN/abstract/abstract6868.shtml",
+    "orcid": "",
+    "title": "利用连续报告任务检验感觉记忆和工作记忆中的唤起-偏向竞争",
+    "author": "潘嘉蔚",
+    "position": 1,
+    "total": 6,
+    "journal": "心理科学进展 31（增刊），87",
+    "type": "增刊摘要",
+    "why": "作者单位、院系与项目登记相符。CSTR 32111.14.2023.00087。",
+    "sources": [
+      {
+        "title": "高校项目库 · 睿思尔的登记主体、成员专业及产品计划",
+        "url": "https://www.heecshop.cn/school/startup-project/2299.html"
+      }
+    ]
+  },
+  {
+    "id": "2020-沈骏一",
+    "date": "2026-05-18",
+    "online": "2026-05-18",
+    "print": "2026-05-18",
+    "doi": "10.1145/3802046",
+    "url": "https://doi.org/10.1145/3802046",
+    "orcid": "0009-0007-0917-6095",
+    "title": "Efficient LLM Serving for Agentic Workflows: A Data Systems Perspective",
+    "author": "Junyi Shen",
+    "position": 2,
+    "total": 3,
+    "journal": "Proceedings of the ACM on Management of Data",
+    "type": "学术期刊／会议论文",
+    "why": "作者单位为新加坡国立大学计算机学院，个人履历逐字列出同一题名及合作者。",
+    "sources": [
+      {
+        "title": "Junyi Shen · 个人简历、研究、奖学金与教学",
+        "url": "https://j1shen.github.io/files/Junyi_Shen_CV.pdf#page=1"
+      },
+      {
+        "title": "沈骏一｜个人科研主页",
+        "url": "https://j1shen.github.io/"
+      }
+    ]
+  },
+  {
+    "id": "2020-沈骏一",
+    "date": "2026-11-17",
+    "online": "2026-11-17",
+    "print": "",
+    "doi": "10.48550/arxiv.2611.22967",
+    "url": "https://arxiv.org/abs/2611.22967",
+    "orcid": "",
+    "title": "CodeReel: Accelerating Code-to-Video Agents with Exact Frame Reuse and Blocking-Aware Scheduling",
+    "author": "Junyi Shen",
+    "position": 1,
+    "total": 2,
+    "journal": "arXiv 2611.22967",
+    "type": "预印本",
+    "why": "项目主页与 arXiv 作者表、导师和研究领域一致。",
+    "sources": [
+      {
+        "title": "沈骏一｜个人科研主页",
+        "url": "https://j1shen.github.io/"
+      }
+    ]
+  },
+  {
+    "id": "2020-沈骏一",
+    "date": "2026-09-25",
+    "online": "2026-09-25",
+    "print": "",
+    "doi": "10.48550/arxiv.2609.31047",
+    "url": "https://arxiv.org/abs/2609.31047",
+    "orcid": "",
+    "title": "DynBranch: Speculative Subgraph Reuse for Dynamic Agentic LLM Serving",
+    "author": "Junyi Shen",
+    "position": 1,
+    "total": 4,
+    "journal": "arXiv 2609.31047",
+    "type": "预印本",
+    "why": "项目主页与 arXiv 作者表、导师和研究领域一致。",
+    "sources": [
+      {
+        "title": "沈骏一｜个人科研主页",
+        "url": "https://j1shen.github.io/"
+      }
+    ]
+  },
+  {
+    "id": "2020-沈骏一",
+    "date": "2026",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://openreview.net/forum?id=GprgpHa3KK",
+    "orcid": "",
+    "title": "Lumilake: An Agentic Analytics Engine for AI4Science",
+    "author": "Junyi Shen",
+    "position": 3,
+    "total": 10,
+    "journal": "CAIS 2026 SAO Workshop",
+    "type": "研讨会接收",
+    "why": "本人简历列为研讨会接收。后续投稿不计作发表。",
+    "sources": [
+      {
+        "title": "Junyi Shen · 个人简历、研究、奖学金与教学",
+        "url": "https://j1shen.github.io/files/Junyi_Shen_CV.pdf#page=1"
+      },
+      {
+        "title": "沈骏一｜个人科研主页",
+        "url": "https://j1shen.github.io/"
+      }
+    ]
+  },
+  {
+    "id": "2020-沈骏一",
+    "date": "2026",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/67089958e98b243d5cc1881ad60418b8-Abstract-Conference.html",
+    "orcid": "",
+    "title": "SpecBranch: Speculative Decoding via Hybrid Drafting and Rollback-Aware Branch Parallelism",
+    "author": "Junyi Shen",
+    "position": 2,
+    "total": 6,
+    "journal": "ICLR 2026",
+    "type": "会议论文",
+    "why": "本人简历注明共同第一，按正式论文的实际次序列第二。",
+    "sources": [
+      {
+        "title": "Junyi Shen · 个人简历、研究、奖学金与教学",
+        "url": "https://j1shen.github.io/files/Junyi_Shen_CV.pdf#page=1"
+      },
+      {
+        "title": "沈骏一｜个人科研主页",
+        "url": "https://j1shen.github.io/"
+      }
+    ]
+  },
+  {
+    "id": "2020-沈骏一",
+    "date": "2026-07",
+    "online": "",
+    "print": "",
+    "doi": "10.18653/v1/2026.acl-long.879",
+    "url": "https://aclanthology.org/2026.acl-long.879/",
+    "orcid": "",
+    "title": "Double: Breaking the Acceleration Limit via Double Retrieval Speculative Parallelism",
+    "author": "Junyi Shen",
+    "position": 3,
+    "total": 7,
+    "journal": "ACL 2026 长文集",
+    "type": "会议论文",
+    "why": "会议论文集与个人主页共同确认署名和题名。",
+    "sources": [
+      {
+        "title": "Junyi Shen · 个人简历、研究、奖学金与教学",
+        "url": "https://j1shen.github.io/files/Junyi_Shen_CV.pdf#page=1"
+      },
+      {
+        "title": "沈骏一｜个人科研主页",
+        "url": "https://j1shen.github.io/"
+      }
+    ]
+  },
+  {
+    "id": "2020-沈骏一",
+    "date": "2025-10-30",
+    "online": "2025-10-30",
+    "print": "",
+    "doi": "10.48550/arxiv.2510.26913",
+    "url": "https://arxiv.org/abs/2510.26913",
+    "orcid": "",
+    "title": "FlowMesh: A Service Fabric for Composable LLM Workflows",
+    "author": "Junyi Shen",
+    "position": 1,
+    "total": 7,
+    "journal": "arXiv 2510.26913",
+    "type": "预印本",
+    "why": "第一作者，研究主页链接到该预印本，合作者与简历相符。",
+    "sources": [
+      {
+        "title": "Junyi Shen · 个人简历、研究、奖学金与教学",
+        "url": "https://j1shen.github.io/files/Junyi_Shen_CV.pdf#page=1"
+      },
+      {
+        "title": "沈骏一｜个人科研主页",
+        "url": "https://j1shen.github.io/"
+      }
+    ]
+  },
+  {
+    "id": "2020-沈骏一",
+    "date": "2025-09-02",
+    "online": "2025-09-02",
+    "print": "",
+    "doi": "10.48550/arxiv.2509.02121",
+    "url": "https://arxiv.org/abs/2509.02121",
+    "orcid": "",
+    "title": "Batch Query Processing and Optimization for Agentic Workflows",
+    "author": "Junyi Shen",
+    "position": 1,
+    "total": 3,
+    "journal": "arXiv 2509.02121",
+    "type": "预印本",
+    "why": "第一作者，研究主页链接到该预印本，合作者与简历相符。",
+    "sources": [
+      {
+        "title": "Junyi Shen · 个人简历、研究、奖学金与教学",
+        "url": "https://j1shen.github.io/files/Junyi_Shen_CV.pdf#page=1"
+      },
+      {
+        "title": "沈骏一｜个人科研主页",
+        "url": "https://j1shen.github.io/"
+      }
+    ]
+  },
+  {
+    "id": "2020-方成睿",
+    "date": "2024-12-02",
+    "online": "2024-12-09",
+    "print": "2024-12-02",
+    "doi": "10.1145/3658644.3670367",
+    "url": "https://doi.org/10.1145/3658644.3670367",
+    "orcid": "0009-0005-3328-5406",
+    "title": "Data Independent Order Policy Enforcement: Limitations and Solutions",
+    "author": "Chengrui Fang",
+    "position": 5,
+    "total": 7,
+    "journal": "Proceedings of the 2024 on ACM SIGSAC Conference on Computer and Communications Security",
+    "type": "会议论文",
+    "why": "ACM 著录的 Chengrui Fang 署浙江大学，姓名、院校、信息安全专业与毕业年份对应。按跨语言匹配收录。",
+    "sources": [
+      {
+        "title": "TEDxMacauUST · 2024 年度讲者方成睿与 Ryan 身份",
+        "url": "https://cn.linkedin.com/posts/tedxmacauust_%E6%96%B9%E6%88%90%E7%9D%BF2024tedxmacauust%E5%B9%B4%E5%BA%A6%E5%A4%A7%E4%BC%9A%E8%AE%B2%E5%B8%88%E4%BB%8B%E7%BB%8D-activity-7245371600122830850-73b9"
+      },
+      {
+        "title": "十字路口 · Ryan 讲述在校创业与毕业选择，2025-08-17",
+        "url": "https://elsewhere.news/zh/crossing/4-z-ai"
+      },
+      {
+        "title": "开启浙大人的大胆瞬间!",
+        "url": "https://m.thepaper.cn/newsDetail_forward_26151981"
+      }
+    ]
+  },
+  {
+    "id": "2020-赵宇骐",
+    "date": "2023-09-18",
+    "online": "2023-09-18",
+    "print": "2023-10-01",
+    "doi": "10.1364/ol.501554",
+    "url": "https://doi.org/10.1364/ol.501554",
+    "orcid": "",
+    "title": "High-performance and compact integrated photonic dichroic filters and triplexer realized by an efficient inverse design",
+    "author": "Yuqi Zhao",
+    "position": 1,
+    "total": 9,
+    "journal": "Optics Letters",
+    "type": "期刊论文",
+    "why": "本人学术简历逐篇给出 DOI，期刊及会议元数据核对署名顺序。",
+    "sources": [
+      {
+        "title": "赵宇骐学术简历 · 教育、访学与五篇论文，第 1 页",
+        "url": "https://www.yuqiweb.com/author/Resume_Yuqi_ZHAO.pdf#page=1"
+      },
+      {
+        "title": "赵宇骐个人主页 · 中英文名、博士研究、瑞士及浙大阶段",
+        "url": "https://www.yuqiweb.com/"
+      }
+    ]
+  },
+  {
+    "id": "2020-赵宇骐",
+    "date": "2023-07-02",
+    "online": "",
+    "print": "2023-07-02",
+    "doi": "10.1109/oecc56963.2023.10209791",
+    "url": "https://doi.org/10.1109/oecc56963.2023.10209791",
+    "orcid": "",
+    "title": "Compact and Low Loss silicon-integrated polarization beam splitter developed by efficient semi-inverse design approach",
+    "author": "Yuqi Zhao",
+    "position": 1,
+    "total": 7,
+    "journal": "2023 Opto-Electronics and Communications Conference (OECC)",
+    "type": "会议论文",
+    "why": "本人学术简历逐篇给出 DOI，期刊及会议元数据核对署名顺序。",
+    "sources": [
+      {
+        "title": "赵宇骐学术简历 · 教育、访学与五篇论文，第 1 页",
+        "url": "https://www.yuqiweb.com/author/Resume_Yuqi_ZHAO.pdf#page=1"
+      },
+      {
+        "title": "赵宇骐个人主页 · 中英文名、博士研究、瑞士及浙大阶段",
+        "url": "https://www.yuqiweb.com/"
+      }
+    ]
+  },
+  {
+    "id": "2020-赵宇骐",
+    "date": "2023-02-24",
+    "online": "",
+    "print": "2023-02-24",
+    "doi": "10.1117/1.apn.2.2.026005",
+    "url": "https://doi.org/10.1117/1.apn.2.2.026005",
+    "orcid": "",
+    "title": "Realization of advanced passive silicon photonic devices with subwavelength grating structures developed by efficient inverse design",
+    "author": "Yuqi Zhao",
+    "position": 4,
+    "total": 6,
+    "journal": "Advanced Photonics Nexus",
+    "type": "期刊论文",
+    "why": "本人学术简历逐篇给出 DOI，期刊及会议元数据核对署名顺序。",
+    "sources": [
+      {
+        "title": "赵宇骐学术简历 · 教育、访学与五篇论文，第 1 页",
+        "url": "https://www.yuqiweb.com/author/Resume_Yuqi_ZHAO.pdf#page=1"
+      },
+      {
+        "title": "赵宇骐个人主页 · 中英文名、博士研究、瑞士及浙大阶段",
+        "url": "https://www.yuqiweb.com/"
+      }
+    ]
+  },
+  {
+    "id": "2020-赵宇骐",
+    "date": "2024-01-15",
+    "online": "",
+    "print": "2024-01-15",
+    "doi": "10.1109/jlt.2023.3315214",
+    "url": "https://doi.org/10.1109/jlt.2023.3315214",
+    "orcid": "0009-0001-5513-7026",
+    "title": "High-Performance 2 × 2 Bent Directional Couplers Designed With an Efficient Semi-Inverse Design Method",
+    "author": "Yuqi Zhao",
+    "position": 5,
+    "total": 6,
+    "journal": "Journal of Lightwave Technology",
+    "type": "期刊论文",
+    "why": "本人学术简历逐篇给出 DOI，期刊及会议元数据核对署名顺序。",
+    "sources": [
+      {
+        "title": "赵宇骐学术简历 · 教育、访学与五篇论文，第 1 页",
+        "url": "https://www.yuqiweb.com/author/Resume_Yuqi_ZHAO.pdf#page=1"
+      },
+      {
+        "title": "赵宇骐个人主页 · 中英文名、博士研究、瑞士及浙大阶段",
+        "url": "https://www.yuqiweb.com/"
+      }
+    ]
+  },
+  {
+    "id": "2020-赵宇骐",
+    "date": "2024-02-20",
+    "online": "2024-02-20",
+    "print": "2024-02-26",
+    "doi": "10.1364/oe.509936",
+    "url": "https://doi.org/10.1364/oe.509936",
+    "orcid": "",
+    "title": "Ultra-compact and high-performance four-channel coarse wavelength-division (de)multiplexing filters based on cascaded Mach-Zehnder interferometers with Bezier-shape directional couplers",
+    "author": "Yuqi Zhao",
+    "position": 5,
+    "total": 7,
+    "journal": "Optics Express",
+    "type": "期刊论文",
+    "why": "本人学术简历逐篇给出 DOI，期刊及会议元数据核对署名顺序。",
+    "sources": [
+      {
+        "title": "赵宇骐学术简历 · 教育、访学与五篇论文，第 1 页",
+        "url": "https://www.yuqiweb.com/author/Resume_Yuqi_ZHAO.pdf#page=1"
+      },
+      {
+        "title": "赵宇骐个人主页 · 中英文名、博士研究、瑞士及浙大阶段",
+        "url": "https://www.yuqiweb.com/"
+      }
+    ]
+  },
+  {
+    "id": "2020-袁泽清",
+    "date": "2022-01",
+    "online": "",
+    "print": "2022-01",
+    "doi": "10.1109/tvcg.2021.3114861",
+    "url": "https://doi.org/10.1109/tvcg.2021.3114861",
+    "orcid": "",
+    "title": "TIVEE: Visual Exploration and Explanation of Badminton Tactics in Immersive Visualizations",
+    "author": "Zeqing Yuan",
+    "position": 6,
+    "total": 9,
+    "journal": "IEEE Transactions on Visualization and Computer Graphics",
+    "type": "期刊论文",
+    "why": "个人主页收录该文，作者及团队与正式出版或收录记录吻合。",
+    "sources": [
+      {
+        "title": "Zeqing Yuan · 个人研究主页与发表目录",
+        "url": "https://zqyuan.com/"
+      },
+      {
+        "title": "PubMed｜论文与作者",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34596547/"
+      },
+      {
+        "title": "浙大英文网｜袁泽清访谈",
+        "url": "https://www.zju.edu.cn/english/_t874/2024/0318/c19573a2891858/page.htm"
+      }
+    ]
+  },
+  {
+    "id": "2020-袁泽清",
+    "date": "2024-03-24",
+    "online": "2024-03-24",
+    "print": "",
+    "doi": "10.1609/aaai.v38i8.28692",
+    "url": "https://doi.org/10.1609/aaai.v38i8.28692",
+    "orcid": "",
+    "title": "ViSTec: Video Modeling for Sports Technique Recognition and Tactical Analysis",
+    "author": "Zeqing Yuan",
+    "position": 2,
+    "total": 6,
+    "journal": "Proceedings of the AAAI Conference on Artificial Intelligence",
+    "type": "会议论文 · 共同第一作者",
+    "why": "个人主页收录该文，作者及团队与正式出版或收录记录吻合。",
+    "sources": [
+      {
+        "title": "Zeqing Yuan · 个人研究主页与发表目录",
+        "url": "https://zqyuan.com/"
+      },
+      {
+        "title": "ViSTec: Video Modeling for Sports Technique Recognition and Tactical Analysis",
+        "url": "https://ojs.aaai.org/index.php/AAAI/article/download/28692/29341#page=1"
+      }
+    ]
+  },
+  {
+    "id": "2020-袁泽清",
+    "date": "2024-11-22",
+    "online": "2024-11-22",
+    "print": "2025",
+    "doi": "10.1007/978-3-031-72643-9_5",
+    "url": "https://doi.org/10.1007/978-3-031-72643-9_5",
+    "orcid": "",
+    "title": "FreeCompose: Generic Zero-Shot Image Composition with Diffusion Prior",
+    "author": "Zeqing Yuan",
+    "position": 4,
+    "total": 6,
+    "journal": "Lecture Notes in Computer Science Computer Vision – ECCV 2024",
+    "type": "会议论文 · ECCV 2024",
+    "why": "个人主页收录该文，作者及团队与正式出版或收录记录吻合。",
+    "sources": [
+      {
+        "title": "Zeqing Yuan · 个人研究主页与发表目录",
+        "url": "https://zqyuan.com/"
+      }
+    ]
+  },
+  {
+    "id": "2020-袁泽清",
+    "date": "2026",
+    "online": "",
+    "print": "2026",
+    "doi": "10.1109/tpami.2026.3752581",
+    "url": "https://doi.org/10.1109/tpami.2026.3752581",
+    "orcid": "",
+    "title": "Revealing Subtle Heat Flows All Around Us Using Microbolometric Videos",
+    "author": "Zeqing Yuan",
+    "position": 4,
+    "total": 5,
+    "journal": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+    "type": "期刊论文",
+    "why": "个人主页收录该文，作者及团队与正式出版或收录记录吻合。",
+    "sources": [
+      {
+        "title": "Zeqing Yuan · 个人研究主页与发表目录",
+        "url": "https://zqyuan.com/"
+      },
+      {
+        "title": "Revealing Subtle Heat Flows All Around Us Using Microbolometric Videos | IEEE Journals",
+        "url": "https://ieeexplore.ieee.org/abstract/document/11793287"
+      }
+    ]
+  },
+  {
+    "id": "2020-袁泽清",
+    "date": "2024-01-12",
+    "online": "2024-01-12",
+    "print": "",
+    "doi": "10.48550/arxiv.2401.06437",
+    "url": "https://arxiv.org/abs/2401.06437",
+    "orcid": "",
+    "title": "3D-PreMise: Can Large Language Models Generate 3D Shapes with Sharp Features and Parametric Control?",
+    "author": "Zeqing Yuan",
+    "position": 1,
+    "total": 4,
+    "journal": "arXiv 2401.06437",
+    "type": "预印本",
+    "why": "个人主页将技术报告标为 2023，预印本按平台首次提交日登记。",
+    "sources": [
+      {
+        "title": "Zeqing Yuan · 个人研究主页与发表目录",
+        "url": "https://zqyuan.com/"
+      }
+    ]
+  },
+  {
+    "id": "2020-袁泽清",
+    "date": "2024",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://sinlayout.github.io/",
+    "orcid": "",
+    "title": "Learning Generative 3D Scene Layouts from a Single Image",
+    "author": "Zeqing Yuan",
+    "position": 2,
+    "total": 5,
+    "journal": "AI for 3D Generation Workshop @ CVPR 2024",
+    "type": "研讨会 · 共同第一作者",
+    "why": "以项目引用格式排序，前两人等贡献。个人主页称该项目为 SinLayout。",
+    "sources": [
+      {
+        "title": "Zeqing Yuan · 个人研究主页与发表目录",
+        "url": "https://zqyuan.com/"
+      }
+    ]
+  },
+  {
+    "id": "2020-袁泽清",
+    "date": "2026-06",
+    "online": "",
+    "print": "2026-06",
+    "doi": "10.1109/cvpr54509.2026.03892",
+    "url": "https://doi.org/10.1109/cvpr54509.2026.03892",
+    "orcid": "",
+    "title": "VT-Intrinsic: Physics-Based Decomposition of Reflectance and Shading using a Single Visible-Thermal Image Pair",
+    "author": "Zeqing Yuan",
+    "position": 1,
+    "total": 4,
+    "journal": "2026 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+    "type": "会议论文",
+    "why": "个人主页收录该文，作者及团队与正式出版或收录记录吻合。",
+    "sources": [
+      {
+        "title": "Zeqing Yuan · 个人研究主页与发表目录",
+        "url": "https://zqyuan.com/"
+      },
+      {
+        "title": "VT-Intrinsic | CVPR 2026",
+        "url": "https://vt-intrinsic.github.io/"
+      }
+    ]
+  },
+  {
+    "id": "2020-袁泽清",
+    "date": "2026-07",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://publications.ri.cmu.edu/understanding-image-intrinsics-through-light-and-heat",
+    "orcid": "",
+    "title": "Understanding Image Intrinsics Through Light and Heat",
+    "author": "Zeqing Yuan",
+    "position": 1,
+    "total": 1,
+    "journal": "Carnegie Mellon University · Robotics Institute",
+    "type": "硕士论文",
+    "why": "研究所论文库、作者页及个人主页均可核对。",
+    "sources": [
+      {
+        "title": "Robotics Institute Carnegie Mellon University",
+        "url": "https://www.ri.cmu.edu/directory/zeqing-yuan"
+      },
+      {
+        "title": "Zeqing Yuan · 个人研究主页与发表目录",
+        "url": "https://zqyuan.com/"
+      }
+    ]
+  },
+  {
+    "id": "2020-燕天润",
+    "date": "2023-05-23",
+    "online": "2023-05-23",
+    "print": "2023-06-05",
+    "doi": "10.1021/acssuschemeng.2c07462",
+    "url": "https://doi.org/10.1021/acssuschemeng.2c07462",
+    "orcid": "",
+    "title": "Emerging Technologies for Waste Plastic Treatment",
+    "author": "Tianrun Yan",
+    "position": 6,
+    "total": 7,
+    "journal": "ACS Sustainable Chemistry & Engineering",
+    "type": "期刊综述",
+    "why": "英文名、浙大能源实验室、院系及在校时间多项吻合。",
+    "sources": [
+      {
+        "title": "for Waste Plastic Treatment",
+        "url": "https://pubs.acs.org/doi/abs/10.1021/acssuschemeng.2c07462"
+      },
+      {
+        "title": "浙江大学 2022—2023 学年国家奖学金学生名单转载 · 能源工程学院",
+        "url": "https://app.gaokaozhitongche.com/news/h/pzMmaEBz"
+      },
+      {
+        "title": "Tianrun Yan · 公开职业页，中文姓名与 TikTok",
+        "url": "https://www.linkedin.com/in/tianrunyan/zh-cn"
+      }
+    ]
+  }
+]

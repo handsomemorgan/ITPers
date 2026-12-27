@@ -1,0 +1,1662 @@
+[
+  {
+    "id": "2014-武祥吉",
+    "date": "2020-06",
+    "online": "",
+    "print": "2020-06",
+    "doi": "10.1109/cvprw50498.2020.00086",
+    "url": "https://doi.org/10.1109/cvprw50498.2020.00086",
+    "orcid": "",
+    "title": "End-to-end Optimized Video Compression with MV-Residual Prediction",
+    "author": "XiangJi Wu",
+    "position": 1,
+    "total": 5,
+    "journal": "2020 IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)",
+    "type": "专题研讨会论文",
+    "why": "CVF 原文列图鸭团队，南京大学项目表有三位同名成员。",
+    "sources": [
+      {
+        "title": "CVF · 图鸭团队 CVPR Workshops 2020 原文",
+        "url": "https://openaccess.thecvf.com/content_CVPRW_2020/papers/w7/Wu_End-to-End_Optimized_Video_Compression_With_MV-Residual_Prediction_CVPRW_2020_paper.pdf#page=1"
+      },
+      {
+        "title": "南京大学 · 省赛冠军团队与图鸭项目详情",
+        "url": "https://www.thepaper.cn/newsDetail_forward_2284266"
+      }
+    ]
+  },
+  {
+    "id": "2014-武祥吉",
+    "date": "2026-09",
+    "online": "",
+    "print": "2026-09",
+    "doi": "10.1109/icip61757.2026.11630042",
+    "url": "https://doi.org/10.1109/icip61757.2026.11630042",
+    "orcid": "",
+    "title": "Raw Image Compression with ISP Priors and Side Information",
+    "author": "Xiangji Wu",
+    "position": 4,
+    "total": 5,
+    "journal": "2026 IEEE International Conference on Image Processing (ICIP)",
+    "type": "会议论文",
+    "why": "ICIP 日程与论文登记均列双深，中文名另经校企专利核对。",
+    "sources": [
+      {
+        "title": "IEEE ICIP 2026 会议日程 · 双深与中国科大合作论文",
+        "url": "https://2026.ieeeicip.org/ieee-icip-2026-daily-program/"
+      },
+      {
+        "title": "CN117793349A · 中科大先研院与双深共同申请",
+        "url": "https://patentimages.storage.googleapis.com/70/57/e1/535c54e76db172/CN117793349A.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "2014-吴昊潜",
+    "date": "2023-06",
+    "online": "",
+    "print": "2023-06",
+    "doi": "10.1109/cvpr52729.2023.00418",
+    "url": "https://doi.org/10.1109/cvpr52729.2023.00418",
+    "orcid": "",
+    "title": "NeFII: Inverse Rendering for Reflectance Decomposition with Near-Field Indirect Illumination",
+    "author": "Haoqian Wu",
+    "position": 1,
+    "total": 6,
+    "journal": "2023 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+    "type": "会议论文",
+    "why": "机器之心的中文报告题目和机构与 NeFII 对上。四篇中作者署名网易伏羲，均有 Zhipeng Hu、Lincheng Li 同列。",
+    "sources": [
+      {
+        "title": "机器之心 · 网易伏羲吴昊潜讲解近场间接光照和逆向渲染",
+        "url": "https://www.bilibili.com/video/BV1ps4y1v7vz/"
+      },
+      {
+        "title": "奇绩创坛 · 2024 年春季营，查找心芯相栖及同调引擎",
+        "url": "https://apply.miracleplus.com/high_quality_content/10765"
+      }
+    ]
+  },
+  {
+    "id": "2014-吴昊潜",
+    "date": "2023-06",
+    "online": "",
+    "print": "2023-06",
+    "doi": "10.1109/cvpr52729.2023.00424",
+    "url": "https://doi.org/10.1109/cvpr52729.2023.00424",
+    "orcid": "",
+    "title": "Towards Unbiased Volume Rendering of Neural Implicit Surfaces with Geometry Priors",
+    "author": "Haoqian Wu",
+    "position": 3,
+    "total": 7,
+    "journal": "2023 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+    "type": "会议论文",
+    "why": "机器之心的中文报告题目和机构与 NeFII 对上。四篇中作者署名网易伏羲，均有 Zhipeng Hu、Lincheng Li 同列。",
+    "sources": [
+      {
+        "title": "机器之心 · 网易伏羲吴昊潜讲解近场间接光照和逆向渲染",
+        "url": "https://www.bilibili.com/video/BV1ps4y1v7vz/"
+      },
+      {
+        "title": "奇绩创坛 · 2024 年春季营，查找心芯相栖及同调引擎",
+        "url": "https://apply.miracleplus.com/high_quality_content/10765"
+      },
+      {
+        "url": "https://doi.org/10.1109/cvpr52729.2023.00418",
+        "title": "CVPR 2023 · NeFII，近场间接光照下的逆向渲染"
+      }
+    ]
+  },
+  {
+    "id": "2014-吴昊潜",
+    "date": "2024-06-16",
+    "online": "",
+    "print": "2024-06-16",
+    "doi": "10.1109/cvpr52733.2024.00126",
+    "url": "https://doi.org/10.1109/cvpr52733.2024.00126",
+    "orcid": "",
+    "title": "Text-Guided 3D Face Synthesis - From Generation to Editing",
+    "author": "Haoqian Wu",
+    "position": 5,
+    "total": 8,
+    "journal": "2024 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+    "type": "会议论文",
+    "why": "机器之心的中文报告题目和机构与 NeFII 对上。四篇中作者署名网易伏羲，均有 Zhipeng Hu、Lincheng Li 同列。",
+    "sources": [
+      {
+        "title": "机器之心 · 网易伏羲吴昊潜讲解近场间接光照和逆向渲染",
+        "url": "https://www.bilibili.com/video/BV1ps4y1v7vz/"
+      },
+      {
+        "title": "奇绩创坛 · 2024 年春季营，查找心芯相栖及同调引擎",
+        "url": "https://apply.miracleplus.com/high_quality_content/10765"
+      },
+      {
+        "url": "https://doi.org/10.1109/cvpr52729.2023.00418",
+        "title": "CVPR 2023 · NeFII，近场间接光照下的逆向渲染"
+      }
+    ]
+  },
+  {
+    "id": "2014-吴昊潜",
+    "date": "2025",
+    "online": "",
+    "print": "2025",
+    "doi": "10.1109/tmm.2025.3557611",
+    "url": "https://doi.org/10.1109/tmm.2025.3557611",
+    "orcid": "",
+    "title": "ICE: Interactive 3D Game Character Facial Editing via Dialogue",
+    "author": "Haoqian Wu",
+    "position": 1,
+    "total": 8,
+    "journal": "IEEE Transactions on Multimedia",
+    "type": "期刊论文",
+    "why": "机器之心的中文报告题目和机构与 NeFII 对上。四篇中作者署名网易伏羲，均有 Zhipeng Hu、Lincheng Li 同列。",
+    "sources": [
+      {
+        "title": "机器之心 · 网易伏羲吴昊潜讲解近场间接光照和逆向渲染",
+        "url": "https://www.bilibili.com/video/BV1ps4y1v7vz/"
+      },
+      {
+        "title": "奇绩创坛 · 2024 年春季营，查找心芯相栖及同调引擎",
+        "url": "https://apply.miracleplus.com/high_quality_content/10765"
+      },
+      {
+        "url": "https://doi.org/10.1109/cvpr52729.2023.00418",
+        "title": "CVPR 2023 · NeFII，近场间接光照下的逆向渲染"
+      }
+    ]
+  },
+  {
+    "id": "2014-吴驰域",
+    "date": "2021",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://proceedings.mlr.press/v139/liang21a.html",
+    "orcid": "",
+    "title": "Towards Understanding and Mitigating Social Biases in Language Models",
+    "author": "Chiyu Wu",
+    "position": 2,
+    "total": 4,
+    "journal": "ICML · Proceedings of Machine Learning Research 139",
+    "type": "会议论文",
+    "why": "团队官网给出英文姓名，奇绩资料给出卡内基梅隆大学及导师全名。两者与论文的姓名和合作者相合。",
+    "sources": [
+      {
+        "title": "DICA · 团队与用户研究方向，Jin Shang 和 Chiyu Wu",
+        "url": "https://www.dica.cc/zh/about"
+      },
+      {
+        "title": "奇绩创坛 · 2024 年春季营，查找心芯相栖及同调引擎",
+        "url": "https://apply.miracleplus.com/high_quality_content/10765"
+      }
+    ]
+  },
+  {
+    "id": "2014-黄春喜",
+    "date": "2026-11",
+    "online": "",
+    "print": "2026-11",
+    "doi": "10.1016/j.ergon.2026.104099",
+    "url": "https://doi.org/10.1016/j.ergon.2026.104099",
+    "orcid": "0000-0001-8508-7165",
+    "title": "The hidden role of gaming mouse geometry: how waist and tail width shape hand loading and comfort",
+    "author": "Chunxi Huang",
+    "position": 5,
+    "total": 6,
+    "journal": "International Journal of Industrial Ergonomics",
+    "type": "期刊论文",
+    "why": "湖南大学教师页、既有合作者及论文作者标识一致。核对交通人因和交互设计主题。",
+    "sources": [
+      {
+        "title": "黄春喜-湖南大学设计艺术学院 - School of Design, Hunan University",
+        "url": "https://design.hnu.edu.cn/info/1025/8568.htm"
+      },
+      {
+        "title": "港科大（广州）课题组 · 重卡防御性驾驶研究作者稿",
+        "url": "https://personal.hkust-gz.edu.cn/hedengbo/assets/publicationPDFs/Huang-IJHCI_2025a.pdf#page=1"
+      },
+      {
+        "url": "https://doi.org/10.1080/10447318.2025.2505775",
+        "title": "The Effect of Advanced Driver Assistance Systems on Truck Drivers’ Defensive Driving Behaviors: Insights from a Preliminary On-Road Study"
+      }
+    ]
+  },
+  {
+    "id": "2014-黄春喜",
+    "date": "2026-09-02",
+    "online": "2026-09-02",
+    "print": "",
+    "doi": "10.1080/10447318.2026.2721890",
+    "url": "https://doi.org/10.1080/10447318.2026.2721890",
+    "orcid": "0000-0001-8508-7165",
+    "title": "A Taxonomy and Systematic Review of Driving Automation Failure Scenarios",
+    "author": "Chunxi Huang",
+    "position": 4,
+    "total": 5,
+    "journal": "International Journal of Human–Computer Interaction",
+    "type": "期刊论文",
+    "why": "湖南大学教师页、既有合作者及论文作者标识一致。核对交通人因和交互设计主题。",
+    "sources": [
+      {
+        "title": "黄春喜-湖南大学设计艺术学院 - School of Design, Hunan University",
+        "url": "https://design.hnu.edu.cn/info/1025/8568.htm"
+      },
+      {
+        "title": "港科大（广州）课题组 · 重卡防御性驾驶研究作者稿",
+        "url": "https://personal.hkust-gz.edu.cn/hedengbo/assets/publicationPDFs/Huang-IJHCI_2025a.pdf#page=1"
+      },
+      {
+        "url": "https://doi.org/10.1080/10447318.2025.2505775",
+        "title": "The Effect of Advanced Driver Assistance Systems on Truck Drivers’ Defensive Driving Behaviors: Insights from a Preliminary On-Road Study"
+      }
+    ]
+  },
+  {
+    "id": "2014-黄春喜",
+    "date": "2026-07-27",
+    "online": "2026-07-27",
+    "print": "",
+    "doi": "10.1080/10447318.2026.2702728",
+    "url": "https://doi.org/10.1080/10447318.2026.2702728",
+    "orcid": "0000-0001-8508-7165",
+    "title": "A Bibliometric and Topic Modeling Analysis of Human Factors in Automated Driving: Emerging Trends, Challenges, and Future Research",
+    "author": "Chunxi Huang",
+    "position": 5,
+    "total": 5,
+    "journal": "International Journal of Human–Computer Interaction",
+    "type": "期刊论文",
+    "why": "湖南大学教师页、既有合作者及论文作者标识一致。核对交通人因和交互设计主题。",
+    "sources": [
+      {
+        "title": "黄春喜-湖南大学设计艺术学院 - School of Design, Hunan University",
+        "url": "https://design.hnu.edu.cn/info/1025/8568.htm"
+      },
+      {
+        "title": "港科大（广州）课题组 · 重卡防御性驾驶研究作者稿",
+        "url": "https://personal.hkust-gz.edu.cn/hedengbo/assets/publicationPDFs/Huang-IJHCI_2025a.pdf#page=1"
+      },
+      {
+        "url": "https://doi.org/10.1080/10447318.2025.2505775",
+        "title": "The Effect of Advanced Driver Assistance Systems on Truck Drivers’ Defensive Driving Behaviors: Insights from a Preliminary On-Road Study"
+      }
+    ]
+  },
+  {
+    "id": "2014-黄春喜",
+    "date": "2026-05-08",
+    "online": "2026-05-08",
+    "print": "",
+    "doi": "10.1080/10447318.2026.2666662",
+    "url": "https://doi.org/10.1080/10447318.2026.2666662",
+    "orcid": "0000-0001-8508-7165",
+    "title": "The Influence of In-Vehicle Display Locations on Motion Sickness",
+    "author": "Chunxi Huang",
+    "position": 4,
+    "total": 6,
+    "journal": "International Journal of Human–Computer Interaction",
+    "type": "期刊论文",
+    "why": "湖南大学教师页、既有合作者及论文作者标识一致。核对交通人因和交互设计主题。",
+    "sources": [
+      {
+        "title": "黄春喜-湖南大学设计艺术学院 - School of Design, Hunan University",
+        "url": "https://design.hnu.edu.cn/info/1025/8568.htm"
+      },
+      {
+        "title": "港科大（广州）课题组 · 重卡防御性驾驶研究作者稿",
+        "url": "https://personal.hkust-gz.edu.cn/hedengbo/assets/publicationPDFs/Huang-IJHCI_2025a.pdf#page=1"
+      },
+      {
+        "url": "https://doi.org/10.1080/10447318.2025.2505775",
+        "title": "The Effect of Advanced Driver Assistance Systems on Truck Drivers’ Defensive Driving Behaviors: Insights from a Preliminary On-Road Study"
+      }
+    ]
+  },
+  {
+    "id": "2014-黄春喜",
+    "date": "2025-11-11",
+    "online": "2025-11-11",
+    "print": "2026-06-18",
+    "doi": "10.1080/10447318.2025.2578399",
+    "url": "https://doi.org/10.1080/10447318.2025.2578399",
+    "orcid": "0000-0001-8508-7165",
+    "title": "The Effects of Pronoun Usage and Context on Human Psychological Consequences When Interacting With Conversational Agents",
+    "author": "Chunxi Huang",
+    "position": 2,
+    "total": 3,
+    "journal": "International Journal of Human–Computer Interaction",
+    "type": "期刊论文",
+    "why": "湖南大学教师页、既有合作者及论文作者标识一致。核对交通人因和交互设计主题。",
+    "sources": [
+      {
+        "title": "黄春喜-湖南大学设计艺术学院 - School of Design, Hunan University",
+        "url": "https://design.hnu.edu.cn/info/1025/8568.htm"
+      },
+      {
+        "title": "港科大（广州）课题组 · 重卡防御性驾驶研究作者稿",
+        "url": "https://personal.hkust-gz.edu.cn/hedengbo/assets/publicationPDFs/Huang-IJHCI_2025a.pdf#page=1"
+      },
+      {
+        "url": "https://doi.org/10.1080/10447318.2025.2505775",
+        "title": "The Effect of Advanced Driver Assistance Systems on Truck Drivers’ Defensive Driving Behaviors: Insights from a Preliminary On-Road Study"
+      }
+    ]
+  },
+  {
+    "id": "2014-黄春喜",
+    "date": "2025-05-21",
+    "online": "2025-05-21",
+    "print": "2026-01-02",
+    "doi": "10.1080/10447318.2025.2505775",
+    "url": "https://doi.org/10.1080/10447318.2025.2505775",
+    "orcid": "0000-0001-8508-7165",
+    "title": "The Effect of Advanced Driver Assistance Systems on Truck Drivers’ Defensive Driving Behaviors: Insights from a Preliminary On-Road Study",
+    "author": "Chunxi Huang",
+    "position": 1,
+    "total": 5,
+    "journal": "International Journal of Human–Computer Interaction",
+    "type": "期刊论文",
+    "why": "湖南大学教师页、既有合作者及论文作者标识一致。核对交通人因和交互设计主题。",
+    "sources": [
+      {
+        "title": "黄春喜-湖南大学设计艺术学院 - School of Design, Hunan University",
+        "url": "https://design.hnu.edu.cn/info/1025/8568.htm"
+      },
+      {
+        "title": "港科大（广州）课题组 · 重卡防御性驾驶研究作者稿",
+        "url": "https://personal.hkust-gz.edu.cn/hedengbo/assets/publicationPDFs/Huang-IJHCI_2025a.pdf#page=1"
+      },
+      {
+        "url": "https://doi.org/10.1080/10447318.2025.2505775",
+        "title": "The Effect of Advanced Driver Assistance Systems on Truck Drivers’ Defensive Driving Behaviors: Insights from a Preliminary On-Road Study"
+      }
+    ]
+  },
+  {
+    "id": "2014-黄春喜",
+    "date": "2025-05-14",
+    "online": "2025-05-14",
+    "print": "2025-12-17",
+    "doi": "10.1080/10447318.2025.2499155",
+    "url": "https://doi.org/10.1080/10447318.2025.2499155",
+    "orcid": "0000-0001-8508-7165",
+    "title": "Exploring the Effects of Regenerative Braking and the Auditory Cues for Alleviating Motion Sickness in Electric Vehicles",
+    "author": "Chunxi Huang",
+    "position": 4,
+    "total": 6,
+    "journal": "International Journal of Human–Computer Interaction",
+    "type": "期刊论文",
+    "why": "湖南大学教师页、既有合作者及论文作者标识一致。核对交通人因和交互设计主题。",
+    "sources": [
+      {
+        "title": "黄春喜-湖南大学设计艺术学院 - School of Design, Hunan University",
+        "url": "https://design.hnu.edu.cn/info/1025/8568.htm"
+      },
+      {
+        "title": "港科大（广州）课题组 · 重卡防御性驾驶研究作者稿",
+        "url": "https://personal.hkust-gz.edu.cn/hedengbo/assets/publicationPDFs/Huang-IJHCI_2025a.pdf#page=1"
+      },
+      {
+        "url": "https://doi.org/10.1080/10447318.2025.2505775",
+        "title": "The Effect of Advanced Driver Assistance Systems on Truck Drivers’ Defensive Driving Behaviors: Insights from a Preliminary On-Road Study"
+      }
+    ]
+  },
+  {
+    "id": "2014-黄春喜",
+    "date": "2025-01-31",
+    "online": "",
+    "print": "2025-01-31",
+    "doi": "10.1201/9781032674667-5",
+    "url": "https://doi.org/10.1201/9781032674667-5",
+    "orcid": "0000-0001-8508-7165",
+    "title": "Safety of Mixed Traffic",
+    "author": "Chunxi Huang",
+    "position": 1,
+    "total": 3,
+    "journal": "Sharing the Road",
+    "type": "书籍章节",
+    "why": "湖南大学教师页、既有合作者及论文作者标识一致。核对交通人因和交互设计主题。",
+    "sources": [
+      {
+        "title": "黄春喜-湖南大学设计艺术学院 - School of Design, Hunan University",
+        "url": "https://design.hnu.edu.cn/info/1025/8568.htm"
+      },
+      {
+        "title": "港科大（广州）课题组 · 重卡防御性驾驶研究作者稿",
+        "url": "https://personal.hkust-gz.edu.cn/hedengbo/assets/publicationPDFs/Huang-IJHCI_2025a.pdf#page=1"
+      },
+      {
+        "url": "https://doi.org/10.1080/10447318.2025.2505775",
+        "title": "The Effect of Advanced Driver Assistance Systems on Truck Drivers’ Defensive Driving Behaviors: Insights from a Preliminary On-Road Study"
+      }
+    ]
+  },
+  {
+    "id": "2014-黄春喜",
+    "date": "2025",
+    "online": "2025-10-01",
+    "print": "2025",
+    "doi": "10.1007/978-981-95-0289-9_19",
+    "url": "https://doi.org/10.1007/978-981-95-0289-9_19",
+    "orcid": "0000-0001-8508-7165",
+    "title": "The Influence of Advanced Driver Assistance Systems on Fatigue Development Among Long-Haul Truck Drivers",
+    "author": "Chunxi Huang",
+    "position": 1,
+    "total": 3,
+    "journal": "Springer Series in Design and Innovation Proceedings of the 22nd Congress of the International Ergonomics Association, Volume 4",
+    "type": "书籍章节",
+    "why": "湖南大学教师页、既有合作者及论文作者标识一致。核对交通人因和交互设计主题。",
+    "sources": [
+      {
+        "title": "黄春喜-湖南大学设计艺术学院 - School of Design, Hunan University",
+        "url": "https://design.hnu.edu.cn/info/1025/8568.htm"
+      },
+      {
+        "title": "港科大（广州）课题组 · 重卡防御性驾驶研究作者稿",
+        "url": "https://personal.hkust-gz.edu.cn/hedengbo/assets/publicationPDFs/Huang-IJHCI_2025a.pdf#page=1"
+      },
+      {
+        "url": "https://doi.org/10.1080/10447318.2025.2505775",
+        "title": "The Effect of Advanced Driver Assistance Systems on Truck Drivers’ Defensive Driving Behaviors: Insights from a Preliminary On-Road Study"
+      }
+    ]
+  },
+  {
+    "id": "2014-黄春喜",
+    "date": "2024-12",
+    "online": "",
+    "print": "2024-12",
+    "doi": "10.1109/thms.2024.3436876",
+    "url": "https://doi.org/10.1109/thms.2024.3436876",
+    "orcid": "0000-0001-8508-7165",
+    "title": "Exploring Factors Related to Drivers’ Mental Model of and Trust in Advanced Driver Assistance Systems Using an ABN-Based Mixed Approach",
+    "author": "Chunxi Huang",
+    "position": 1,
+    "total": 4,
+    "journal": "IEEE Transactions on Human-Machine Systems",
+    "type": "期刊论文",
+    "why": "湖南大学教师页、既有合作者及论文作者标识一致。核对交通人因和交互设计主题。",
+    "sources": [
+      {
+        "title": "黄春喜-湖南大学设计艺术学院 - School of Design, Hunan University",
+        "url": "https://design.hnu.edu.cn/info/1025/8568.htm"
+      },
+      {
+        "title": "港科大（广州）课题组 · 重卡防御性驾驶研究作者稿",
+        "url": "https://personal.hkust-gz.edu.cn/hedengbo/assets/publicationPDFs/Huang-IJHCI_2025a.pdf#page=1"
+      },
+      {
+        "url": "https://doi.org/10.1080/10447318.2025.2505775",
+        "title": "The Effect of Advanced Driver Assistance Systems on Truck Drivers’ Defensive Driving Behaviors: Insights from a Preliminary On-Road Study"
+      }
+    ]
+  },
+  {
+    "id": "2014-黄春喜",
+    "date": "2024-09-16",
+    "online": "2024-09-16",
+    "print": "2025-02",
+    "doi": "10.1177/03611981241274152",
+    "url": "https://doi.org/10.1177/03611981241274152",
+    "orcid": "0000-0001-8508-7165",
+    "title": "Investigating the Interrelationships among Factors Associated with Automated Vehicle Crashes Using Additive Bayesian Network",
+    "author": "Chunxi Huang",
+    "position": 1,
+    "total": 4,
+    "journal": "Transportation Research Record: Journal of the Transportation Research Board",
+    "type": "期刊论文",
+    "why": "湖南大学教师页、既有合作者及论文作者标识一致。核对交通人因和交互设计主题。",
+    "sources": [
+      {
+        "title": "黄春喜-湖南大学设计艺术学院 - School of Design, Hunan University",
+        "url": "https://design.hnu.edu.cn/info/1025/8568.htm"
+      },
+      {
+        "title": "港科大（广州）课题组 · 重卡防御性驾驶研究作者稿",
+        "url": "https://personal.hkust-gz.edu.cn/hedengbo/assets/publicationPDFs/Huang-IJHCI_2025a.pdf#page=1"
+      },
+      {
+        "url": "https://doi.org/10.1080/10447318.2025.2505775",
+        "title": "The Effect of Advanced Driver Assistance Systems on Truck Drivers’ Defensive Driving Behaviors: Insights from a Preliminary On-Road Study"
+      }
+    ]
+  },
+  {
+    "id": "2014-黄春喜",
+    "date": "2024-04-25",
+    "online": "2024-04-25",
+    "print": "2024-11",
+    "doi": "10.1177/03611981241240771",
+    "url": "https://doi.org/10.1177/03611981241240771",
+    "orcid": "0000-0001-8508-7165",
+    "title": "When Do Users Prefer Voice Control Systems in Vehicles? A Survey of Chinese Drivers",
+    "author": "Chunxi Huang",
+    "position": 1,
+    "total": 4,
+    "journal": "Transportation Research Record: Journal of the Transportation Research Board",
+    "type": "期刊论文",
+    "why": "湖南大学教师页、既有合作者及论文作者标识一致。核对交通人因和交互设计主题。",
+    "sources": [
+      {
+        "title": "黄春喜-湖南大学设计艺术学院 - School of Design, Hunan University",
+        "url": "https://design.hnu.edu.cn/info/1025/8568.htm"
+      },
+      {
+        "title": "港科大（广州）课题组 · 重卡防御性驾驶研究作者稿",
+        "url": "https://personal.hkust-gz.edu.cn/hedengbo/assets/publicationPDFs/Huang-IJHCI_2025a.pdf#page=1"
+      },
+      {
+        "url": "https://doi.org/10.1080/10447318.2025.2505775",
+        "title": "The Effect of Advanced Driver Assistance Systems on Truck Drivers’ Defensive Driving Behaviors: Insights from a Preliminary On-Road Study"
+      }
+    ]
+  },
+  {
+    "id": "2014-黄春喜",
+    "date": "2023-12-03",
+    "online": "2023-12-03",
+    "print": "2024-07",
+    "doi": "10.1177/03611981231209319",
+    "url": "https://doi.org/10.1177/03611981231209319",
+    "orcid": "0000-0001-8508-7165",
+    "title": "Characteristics of Rear-End Collisions: A Comparison between Automated Driving System-Involved Crashes and Advanced Driving Assistance System-Involved Crashes",
+    "author": "Chunxi Huang",
+    "position": 1,
+    "total": 3,
+    "journal": "Transportation Research Record: Journal of the Transportation Research Board",
+    "type": "期刊论文",
+    "why": "湖南大学教师页、既有合作者及论文作者标识一致。核对交通人因和交互设计主题。",
+    "sources": [
+      {
+        "title": "黄春喜-湖南大学设计艺术学院 - School of Design, Hunan University",
+        "url": "https://design.hnu.edu.cn/info/1025/8568.htm"
+      },
+      {
+        "title": "港科大（广州）课题组 · 重卡防御性驾驶研究作者稿",
+        "url": "https://personal.hkust-gz.edu.cn/hedengbo/assets/publicationPDFs/Huang-IJHCI_2025a.pdf#page=1"
+      },
+      {
+        "url": "https://doi.org/10.1080/10447318.2025.2505775",
+        "title": "The Effect of Advanced Driver Assistance Systems on Truck Drivers’ Defensive Driving Behaviors: Insights from a Preliminary On-Road Study"
+      }
+    ]
+  },
+  {
+    "id": "2014-黄春喜",
+    "date": "2023-09-18",
+    "online": "2023-09-18",
+    "print": "2023-09-18",
+    "doi": "10.1145/3581961.3609896",
+    "url": "https://doi.org/10.1145/3581961.3609896",
+    "orcid": "0000-0001-8508-7165",
+    "title": "The Influence of Display Location on Motion Sickness: An Analysis Based on 6-DoF SVC Model",
+    "author": "Chunxi Huang",
+    "position": 3,
+    "total": 4,
+    "journal": "Adjunct Proceedings of the 15th International Conference on Automotive User Interfaces and Interactive Vehicular Applications",
+    "type": "会议扩展摘要／附刊",
+    "why": "湖南大学教师页、既有合作者及论文作者标识一致。核对交通人因和交互设计主题。",
+    "sources": [
+      {
+        "title": "黄春喜-湖南大学设计艺术学院 - School of Design, Hunan University",
+        "url": "https://design.hnu.edu.cn/info/1025/8568.htm"
+      },
+      {
+        "title": "港科大（广州）课题组 · 重卡防御性驾驶研究作者稿",
+        "url": "https://personal.hkust-gz.edu.cn/hedengbo/assets/publicationPDFs/Huang-IJHCI_2025a.pdf#page=1"
+      },
+      {
+        "url": "https://doi.org/10.1080/10447318.2025.2505775",
+        "title": "The Effect of Advanced Driver Assistance Systems on Truck Drivers’ Defensive Driving Behaviors: Insights from a Preliminary On-Road Study"
+      }
+    ]
+  },
+  {
+    "id": "2014-黄春喜",
+    "date": "2023-09-18",
+    "online": "2023-09-18",
+    "print": "2023-09-18",
+    "doi": "10.1145/3581961.3609899",
+    "url": "https://doi.org/10.1145/3581961.3609899",
+    "orcid": "0000-0001-8508-7165",
+    "title": "HMI Design for Chain-Braking Event Based on V2V Communication",
+    "author": "Chunxi Huang",
+    "position": 2,
+    "total": 4,
+    "journal": "Adjunct Proceedings of the 15th International Conference on Automotive User Interfaces and Interactive Vehicular Applications",
+    "type": "会议扩展摘要／附刊",
+    "why": "湖南大学教师页、既有合作者及论文作者标识一致。核对交通人因和交互设计主题。",
+    "sources": [
+      {
+        "title": "黄春喜-湖南大学设计艺术学院 - School of Design, Hunan University",
+        "url": "https://design.hnu.edu.cn/info/1025/8568.htm"
+      },
+      {
+        "title": "港科大（广州）课题组 · 重卡防御性驾驶研究作者稿",
+        "url": "https://personal.hkust-gz.edu.cn/hedengbo/assets/publicationPDFs/Huang-IJHCI_2025a.pdf#page=1"
+      },
+      {
+        "url": "https://doi.org/10.1080/10447318.2025.2505775",
+        "title": "The Effect of Advanced Driver Assistance Systems on Truck Drivers’ Defensive Driving Behaviors: Insights from a Preliminary On-Road Study"
+      }
+    ]
+  },
+  {
+    "id": "2014-黄春喜",
+    "date": "2023-08-07",
+    "online": "2023-08-07",
+    "print": "2024-05",
+    "doi": "10.1177/03611981231188371",
+    "url": "https://doi.org/10.1177/03611981231188371",
+    "orcid": "0000-0001-8508-7165",
+    "title": "Exploration of Social-Psychological Factors Leading to Distracted e-Bike Riding Among Delivery Workers in China",
+    "author": "Chunxi Huang",
+    "position": 2,
+    "total": 3,
+    "journal": "Transportation Research Record: Journal of the Transportation Research Board",
+    "type": "期刊论文",
+    "why": "湖南大学教师页、既有合作者及论文作者标识一致。核对交通人因和交互设计主题。",
+    "sources": [
+      {
+        "title": "黄春喜-湖南大学设计艺术学院 - School of Design, Hunan University",
+        "url": "https://design.hnu.edu.cn/info/1025/8568.htm"
+      },
+      {
+        "title": "港科大（广州）课题组 · 重卡防御性驾驶研究作者稿",
+        "url": "https://personal.hkust-gz.edu.cn/hedengbo/assets/publicationPDFs/Huang-IJHCI_2025a.pdf#page=1"
+      },
+      {
+        "url": "https://doi.org/10.1080/10447318.2025.2505775",
+        "title": "The Effect of Advanced Driver Assistance Systems on Truck Drivers’ Defensive Driving Behaviors: Insights from a Preliminary On-Road Study"
+      }
+    ]
+  },
+  {
+    "id": "2014-黄春喜",
+    "date": "2026-06-08",
+    "online": "2026-06-08",
+    "print": "",
+    "doi": "10.21606/drs.2026.1701",
+    "url": "https://doi.org/10.21606/drs.2026.1701",
+    "orcid": "",
+    "title": "Design considerations for effective in-vehicle interaction: The effects of icon type and individual heterogeneity",
+    "author": "Chunxi Huang",
+    "position": 3,
+    "total": 3,
+    "journal": "Proceedings of DRS DRS 2026: Edinburgh",
+    "type": "会议论文",
+    "why": "会议论文列湖南大学或设计艺术学院、英文姓名与设计研究方向一致。",
+    "sources": [
+      {
+        "title": "黄春喜-湖南大学设计艺术学院 - School of Design, Hunan University",
+        "url": "https://design.hnu.edu.cn/info/1025/8568.htm"
+      }
+    ]
+  },
+  {
+    "id": "2014-黄春喜",
+    "date": "2025-12-02",
+    "online": "2025-12-02",
+    "print": "",
+    "doi": "10.21606/iasdr.2025.895",
+    "url": "https://doi.org/10.21606/iasdr.2025.895",
+    "orcid": "",
+    "title": "Exploring the Factors Associated with the Effectiveness of Airline Safety Briefings: An information design-based perspective",
+    "author": "Chunxi Huang",
+    "position": 2,
+    "total": 3,
+    "journal": "IASDR 2025: Design Next",
+    "type": "会议论文",
+    "why": "会议论文列湖南大学或设计艺术学院、英文姓名与设计研究方向一致。",
+    "sources": [
+      {
+        "title": "黄春喜-湖南大学设计艺术学院 - School of Design, Hunan University",
+        "url": "https://design.hnu.edu.cn/info/1025/8568.htm"
+      }
+    ]
+  },
+  {
+    "id": "2014-黄春喜",
+    "date": "2025-12-02",
+    "online": "2025-12-02",
+    "print": "",
+    "doi": "10.21606/iasdr.2025.1111",
+    "url": "https://doi.org/10.21606/iasdr.2025.1111",
+    "orcid": "",
+    "title": "Design Considerations for Redefining Vehicle Cabin Comfort: A User-centered Perspective Based on Large-scale Text Mining",
+    "author": "Chunxi Huang",
+    "position": 5,
+    "total": 5,
+    "journal": "IASDR 2025: Design Next",
+    "type": "会议论文",
+    "why": "会议论文列湖南大学或设计艺术学院、英文姓名与设计研究方向一致。",
+    "sources": [
+      {
+        "title": "黄春喜-湖南大学设计艺术学院 - School of Design, Hunan University",
+        "url": "https://design.hnu.edu.cn/info/1025/8568.htm"
+      }
+    ]
+  },
+  {
+    "id": "2014-黄春喜",
+    "date": "2026-06-08",
+    "online": "2026-06-08",
+    "print": "",
+    "doi": "10.21606/drs.2026.1693",
+    "url": "https://doi.org/10.21606/drs.2026.1693",
+    "orcid": "",
+    "title": "Information hierarchies for better health communication: Mapping expert-user differences for drug instruction design",
+    "author": "Chunxi Huang",
+    "position": 4,
+    "total": 4,
+    "journal": "Proceedings of DRS DRS 2026: Edinburgh",
+    "type": "会议论文",
+    "why": "会议论文列湖南大学或设计艺术学院、英文姓名与设计研究方向一致。",
+    "sources": [
+      {
+        "title": "黄春喜-湖南大学设计艺术学院 - School of Design, Hunan University",
+        "url": "https://design.hnu.edu.cn/info/1025/8568.htm"
+      }
+    ]
+  },
+  {
+    "id": "2014-黄春喜",
+    "date": "2024-05-15",
+    "online": "",
+    "print": "2024-05-15",
+    "doi": "10.1109/ichms59971.2024.10555751",
+    "url": "https://doi.org/10.1109/ichms59971.2024.10555751",
+    "orcid": "",
+    "title": "Characterizing Heterogeneous Car-Following Behaviors of Human Drivers in Mixed Traffic",
+    "author": "Chunxi Huang",
+    "position": 2,
+    "total": 3,
+    "journal": "2024 IEEE 4th International Conference on Human-Machine Systems (ICHMS)",
+    "type": "会议论文",
+    "why": "作者单位为香港科技大学，在读年份及共同作者 Dengbo He 与驾驶研究对应。",
+    "sources": [
+      {
+        "title": "黄春喜-湖南大学设计艺术学院 - School of Design, Hunan University",
+        "url": "https://design.hnu.edu.cn/info/1025/8568.htm"
+      },
+      {
+        "title": "同济大学学报 · 辅助驾驶系统与重卡长途疲劳，2024 年第 6 期",
+        "url": "https://tjxb.ijournals.cn/jtuns/article/abstract/202406003"
+      }
+    ]
+  },
+  {
+    "id": "2014-黄春喜",
+    "date": "2024-05-15",
+    "online": "",
+    "print": "2024-05-15",
+    "doi": "10.1109/ichms59971.2024.10555744",
+    "url": "https://doi.org/10.1109/ichms59971.2024.10555744",
+    "orcid": "",
+    "title": "CH-LSTTM: A Taxonomy of Traffic Hazards",
+    "author": "Chunxi Huang",
+    "position": 2,
+    "total": 3,
+    "journal": "2024 IEEE 4th International Conference on Human-Machine Systems (ICHMS)",
+    "type": "会议论文",
+    "why": "作者单位为香港科技大学，在读年份及共同作者 Dengbo He 与驾驶研究对应。",
+    "sources": [
+      {
+        "title": "黄春喜-湖南大学设计艺术学院 - School of Design, Hunan University",
+        "url": "https://design.hnu.edu.cn/info/1025/8568.htm"
+      },
+      {
+        "title": "同济大学学报 · 辅助驾驶系统与重卡长途疲劳，2024 年第 6 期",
+        "url": "https://tjxb.ijournals.cn/jtuns/article/abstract/202406003"
+      }
+    ]
+  },
+  {
+    "id": "2014-黄奇浩",
+    "date": "2025-05-21",
+    "online": "2025-05-21",
+    "print": "2026-01-02",
+    "doi": "10.1080/10447318.2025.2505775",
+    "url": "https://doi.org/10.1080/10447318.2025.2505775",
+    "orcid": "",
+    "title": "The Effect of Advanced Driver Assistance Systems on Truck Drivers’ Defensive Driving Behaviors: Insights from a Preliminary On-Road Study",
+    "author": "Qihao Huang",
+    "position": 4,
+    "total": 5,
+    "journal": "International Journal of Human–Computer Interaction",
+    "type": "期刊论文",
+    "why": "Qihao Huang 署蔚来。项目主页指明该篇，中文前作与本篇有多位共同作者。",
+    "sources": [
+      {
+        "title": "黄奇浩 · 团队项目、专利索引和研究回顾",
+        "url": "https://qihao-huang.github.io/"
+      },
+      {
+        "title": "港科大（广州）课题组 · 重卡防御性驾驶研究作者稿",
+        "url": "https://personal.hkust-gz.edu.cn/hedengbo/assets/publicationPDFs/Huang-IJHCI_2025a.pdf#page=1"
+      },
+      {
+        "title": "同济大学学报 · 辅助驾驶系统与重卡长途疲劳，2024 年第 6 期",
+        "url": "https://tjxb.ijournals.cn/jtuns/article/abstract/202406003"
+      }
+    ]
+  },
+  {
+    "id": "2014-黄奇浩",
+    "date": "2024-06-28",
+    "online": "",
+    "print": "",
+    "doi": "10.11908/j.issn.0253-374x.24140",
+    "url": "https://tjxb.ijournals.cn/jtuns/article/abstract/202406003",
+    "orcid": "",
+    "title": "辅助驾驶系统对重型卡车驾驶员长途驾驶中疲劳程度的影响",
+    "author": "黄奇浩",
+    "position": 3,
+    "total": 6,
+    "journal": "同济大学学报（自然科学版）",
+    "type": "期刊论文",
+    "why": "中文引文给出六位作者的完整姓名和顺序。",
+    "sources": [
+      {
+        "title": "黄奇浩 · 团队项目、专利索引和研究回顾",
+        "url": "https://qihao-huang.github.io/"
+      },
+      {
+        "title": "黄春喜-湖南大学设计艺术学院 - School of Design, Hunan University",
+        "url": "https://design.hnu.edu.cn/info/1025/8568.htm"
+      }
+    ]
+  },
+  {
+    "id": "2014-黄春喜",
+    "date": "2024-06-28",
+    "online": "",
+    "print": "",
+    "doi": "10.11908/j.issn.0253-374x.24140",
+    "url": "https://tjxb.ijournals.cn/jtuns/article/abstract/202406003",
+    "orcid": "",
+    "title": "辅助驾驶系统对重型卡车驾驶员长途驾驶中疲劳程度的影响",
+    "author": "黄春喜",
+    "position": 1,
+    "total": 6,
+    "journal": "同济大学学报（自然科学版）",
+    "type": "期刊论文",
+    "why": "中文引文给出六位作者的完整姓名和顺序。",
+    "sources": [
+      {
+        "title": "黄奇浩 · 团队项目、专利索引和研究回顾",
+        "url": "https://qihao-huang.github.io/"
+      },
+      {
+        "title": "黄春喜-湖南大学设计艺术学院 - School of Design, Hunan University",
+        "url": "https://design.hnu.edu.cn/info/1025/8568.htm"
+      }
+    ]
+  },
+  {
+    "id": "2014-黄奇浩",
+    "date": "2026-04-09",
+    "online": "2026-04-09",
+    "print": "",
+    "doi": "10.48550/arxiv.2604.07980",
+    "url": "https://arxiv.org/abs/2604.07980",
+    "orcid": "",
+    "title": "Object-Centric Stereo Ranging for Autonomous Driving: From Dense Disparit",
+    "author": "Qihao Huang",
+    "position": 1,
+    "total": 1,
+    "journal": "arXiv 2604.07980",
+    "type": "预印本",
+    "why": "本人项目页直接链接，作者表与研究阶段相符。",
+    "sources": [
+      {
+        "title": "黄奇浩 · 团队项目、专利索引和研究回顾",
+        "url": "https://qihao-huang.github.io/"
+      }
+    ]
+  },
+  {
+    "id": "2014-黄奇浩",
+    "date": "2024-03-09",
+    "online": "2024-03-09",
+    "print": "",
+    "doi": "10.48550/arxiv.2403.05895",
+    "url": "https://arxiv.org/abs/2403.05895",
+    "orcid": "",
+    "title": "DO3D: Self-supervised Learning of Decomposed Object-aware 3D Motion and D",
+    "author": "Qihao Huang",
+    "position": 3,
+    "total": 7,
+    "journal": "arXiv 2403.05895",
+    "type": "预印本",
+    "why": "本人项目页直接链接，作者表与研究阶段相符。",
+    "sources": [
+      {
+        "title": "黄奇浩 · 团队项目、专利索引和研究回顾",
+        "url": "https://qihao-huang.github.io/"
+      }
+    ]
+  },
+  {
+    "id": "2014-黄奇浩",
+    "date": "2024",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/11238_ECCV_2024_paper.php",
+    "orcid": "",
+    "title": "DualBEV: Unifying Dual View Transformation with Probabilistic Correspondences",
+    "author": "Qihao Huang",
+    "position": 3,
+    "total": 4,
+    "journal": "ECCV 2024",
+    "type": "会议论文",
+    "why": "会议论文库列第三作者，本人项目页列在智加时期。",
+    "sources": [
+      {
+        "title": "黄奇浩 · 团队项目、专利索引和研究回顾",
+        "url": "https://qihao-huang.github.io/"
+      }
+    ]
+  },
+  {
+    "id": "2014-张登攀",
+    "date": "2025-05-23",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://tidenews.com.cn/news.html?cnl=SOHU&id=3132418&source=000038",
+    "orcid": "",
+    "title": "求是科创沙龙暨《2025浙江大学校友经济蓝皮书》发布会在杭州举行",
+    "author": "张登攀",
+    "position": 1,
+    "total": 2,
+    "journal": "潮新闻",
+    "type": "通讯员署名",
+    "why": "署名为通讯员，按新闻页面署名排列。不是研究报告的作者顺序。",
+    "sources": [
+      {
+        "title": "浙江股权服务集团 · 一月一链、创业创投数据库及蓝皮书作者",
+        "url": "https://www.zjex.com.cn/web/home/newsDetail?by=1&cid=3002&id=44367&top=5"
+      }
+    ]
+  },
+  {
+    "id": "2014-张登攀",
+    "date": "2026-12-08",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://tidenews.com.cn/news.html?id=3636372",
+    "orcid": "",
+    "title": "浙大系AI创业版图出炉：533家企业、606位创始人，资本加速下注",
+    "author": "张登攀",
+    "position": 1,
+    "total": 1,
+    "journal": "潮新闻",
+    "type": "通讯员署名",
+    "why": "署名为通讯员，按新闻页面署名排列。不是研究报告的作者顺序。",
+    "sources": [
+      {
+        "title": "浙江股权服务集团 · 一月一链、创业创投数据库及蓝皮书作者",
+        "url": "https://www.zjex.com.cn/web/home/newsDetail?by=1&cid=3002&id=44367&top=5"
+      }
+    ]
+  },
+  {
+    "id": "2014-刘步展",
+    "date": "2016-01",
+    "online": "",
+    "print": "",
+    "doi": "10.3969/j.issn.1674-8530.15.0206",
+    "url": "https://zzs.ujs.edu.cn/pgjxgcxb/CN/10.3969/j.issn.1674-8530.15.0206",
+    "orcid": "",
+    "title": "垂直管线型先导式截止阀的阀芯运动过程数值分析",
+    "author": "刘步展",
+    "position": 3,
+    "total": 5,
+    "journal": "排灌机械工程学报 34(1)",
+    "type": "期刊论文",
+    "why": "对照 2016 年中文作者记录、课题组硕士论文、金志江及钱锦远的同期合作。",
+    "sources": [
+      {
+        "title": "垂直管线型先导式截止阀的阀芯运动过程数值分析",
+        "url": "https://zzs.ujs.edu.cn/pgjxgcxb/CN/10.3969/j.issn.1674-8530.15.0206"
+      },
+      {
+        "title": "2017届 刘步展硕士论文《先导式截止阀的阀芯几何参数对流动特性影响的研究》 - 浙江大学特种控制阀研究团队",
+        "url": "https://www.zjuvalve.com/nd.jsp?id=544"
+      },
+      {
+        "title": "Numerical analysis of flow and cavitation characteristics in a pilot-control globe val",
+        "url": "https://portal.research.lu.se/en/publications/numerical-analysis-of-flow-and-cavitation-characteristics-in-a-pi/"
+      },
+      {
+        "title": "CN104896111B · 浙江大学先导活塞式截止阀",
+        "url": "https://patents.google.com/patent/CN104896111B/zh"
+      }
+    ]
+  },
+  {
+    "id": "2014-刘步展",
+    "date": "2016-01",
+    "online": "",
+    "print": "",
+    "doi": "10.1631/jzus.A1500228",
+    "url": "https://jzus.zju.edu.cn/issue.php?issueid=440",
+    "orcid": "",
+    "title": "Numerical analysis of flow and cavitation characteristics in a pilot-control globe valve with different valve core displacements",
+    "author": "Bu-zhan Liu",
+    "position": 2,
+    "total": 6,
+    "journal": "Journal of Zhejiang University-SCIENCE A 17(1)",
+    "type": "期刊论文",
+    "why": "对照 2016 年中文作者记录、课题组硕士论文、金志江及钱锦远的同期合作。",
+    "sources": [
+      {
+        "title": "垂直管线型先导式截止阀的阀芯运动过程数值分析",
+        "url": "https://zzs.ujs.edu.cn/pgjxgcxb/CN/10.3969/j.issn.1674-8530.15.0206"
+      },
+      {
+        "title": "2017届 刘步展硕士论文《先导式截止阀的阀芯几何参数对流动特性影响的研究》 - 浙江大学特种控制阀研究团队",
+        "url": "https://www.zjuvalve.com/nd.jsp?id=544"
+      },
+      {
+        "title": "Numerical analysis of flow and cavitation characteristics in a pilot-control globe val",
+        "url": "https://portal.research.lu.se/en/publications/numerical-analysis-of-flow-and-cavitation-characteristics-in-a-pi/"
+      },
+      {
+        "title": "CN104896111B · 浙江大学先导活塞式截止阀",
+        "url": "https://patents.google.com/patent/CN104896111B/zh"
+      }
+    ]
+  },
+  {
+    "id": "2014-刘步展",
+    "date": "2016",
+    "online": "",
+    "print": "",
+    "doi": "10.1088/1742-6596/745/3/032046",
+    "url": "https://iopscience.iop.org/article/10.1088/1742-6596/745/3/032046",
+    "orcid": "",
+    "title": "Dynamic response analysis of pilot control globe valve focusing on opening and closing time of pilot valve",
+    "author": "Bu-zhan Liu",
+    "position": 1,
+    "total": 5,
+    "journal": "Journal of Physics: Conference Series 745, 032046",
+    "type": "会议论文",
+    "why": "对照 2016 年中文作者记录、课题组硕士论文、金志江及钱锦远的同期合作。",
+    "sources": [
+      {
+        "title": "垂直管线型先导式截止阀的阀芯运动过程数值分析",
+        "url": "https://zzs.ujs.edu.cn/pgjxgcxb/CN/10.3969/j.issn.1674-8530.15.0206"
+      },
+      {
+        "title": "2017届 刘步展硕士论文《先导式截止阀的阀芯几何参数对流动特性影响的研究》 - 浙江大学特种控制阀研究团队",
+        "url": "https://www.zjuvalve.com/nd.jsp?id=544"
+      },
+      {
+        "title": "Numerical analysis of flow and cavitation characteristics in a pilot-control globe val",
+        "url": "https://portal.research.lu.se/en/publications/numerical-analysis-of-flow-and-cavitation-characteristics-in-a-pi/"
+      },
+      {
+        "title": "CN104896111B · 浙江大学先导活塞式截止阀",
+        "url": "https://patents.google.com/patent/CN104896111B/zh"
+      }
+    ]
+  },
+  {
+    "id": "2014-刘步展",
+    "date": "2016-10",
+    "online": "",
+    "print": "",
+    "doi": "10.1088/1742-6596/745/3/032070",
+    "url": "https://portal.research.lu.se/en/publications/field-synergy-analysis-of-six-starts-spiral-corrugated-tube-under/",
+    "orcid": "",
+    "title": "Field synergy analysis of six starts spiral corrugated tube under high Reynolds number",
+    "author": "Bu Zhan Liu",
+    "position": 2,
+    "total": 5,
+    "journal": "Journal of Physics: Conference Series 745, 032070",
+    "type": "会议论文",
+    "why": "对照 2016 年中文作者记录、课题组硕士论文、金志江及钱锦远的同期合作。",
+    "sources": [
+      {
+        "title": "垂直管线型先导式截止阀的阀芯运动过程数值分析",
+        "url": "https://zzs.ujs.edu.cn/pgjxgcxb/CN/10.3969/j.issn.1674-8530.15.0206"
+      },
+      {
+        "title": "2017届 刘步展硕士论文《先导式截止阀的阀芯几何参数对流动特性影响的研究》 - 浙江大学特种控制阀研究团队",
+        "url": "https://www.zjuvalve.com/nd.jsp?id=544"
+      },
+      {
+        "title": "Numerical analysis of flow and cavitation characteristics in a pilot-control globe val",
+        "url": "https://portal.research.lu.se/en/publications/numerical-analysis-of-flow-and-cavitation-characteristics-in-a-pi/"
+      },
+      {
+        "title": "CN104896111B · 浙江大学先导活塞式截止阀",
+        "url": "https://patents.google.com/patent/CN104896111B/zh"
+      }
+    ]
+  },
+  {
+    "id": "2014-刘步展",
+    "date": "2016-11",
+    "online": "",
+    "print": "",
+    "doi": "10.1016/j.ijhydene.2016.08.070",
+    "url": "https://portal.research.lu.se/en/publications/effects-of-orifice-on-pressure-difference-in-pilot-control-globe-/",
+    "orcid": "",
+    "title": "Effects of orifice on pressure difference in pilot-control globe valve by experimental and numerical methods",
+    "author": "Bu-zhan Liu",
+    "position": 2,
+    "total": 7,
+    "journal": "International Journal of Hydrogen Energy 41(41), 18562–18570",
+    "type": "期刊论文",
+    "why": "对照 2016 年中文作者记录、课题组硕士论文、金志江及钱锦远的同期合作。",
+    "sources": [
+      {
+        "title": "垂直管线型先导式截止阀的阀芯运动过程数值分析",
+        "url": "https://zzs.ujs.edu.cn/pgjxgcxb/CN/10.3969/j.issn.1674-8530.15.0206"
+      },
+      {
+        "title": "2017届 刘步展硕士论文《先导式截止阀的阀芯几何参数对流动特性影响的研究》 - 浙江大学特种控制阀研究团队",
+        "url": "https://www.zjuvalve.com/nd.jsp?id=544"
+      },
+      {
+        "title": "Numerical analysis of flow and cavitation characteristics in a pilot-control globe val",
+        "url": "https://portal.research.lu.se/en/publications/numerical-analysis-of-flow-and-cavitation-characteristics-in-a-pi/"
+      },
+      {
+        "title": "CN104896111B · 浙江大学先导活塞式截止阀",
+        "url": "https://patents.google.com/patent/CN104896111B/zh"
+      },
+      {
+        "title": "日本科学技术振兴机构 J-GLOBAL · 2016 年论文七位作者单位",
+        "url": "https://jglobal.jst.go.jp/detail?JGLOBAL_ID=201602279151816243"
+      },
+      {
+        "title": "浙大特种控制阀研究团队 · 七位共同作者",
+        "url": "https://zjuvalve.com/sys-nd/338.html"
+      }
+    ]
+  },
+  {
+    "id": "2014-刘步展",
+    "date": "2017",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://www.zjuvalve.com/nd.jsp?id=544",
+    "orcid": "",
+    "title": "先导式截止阀的阀芯几何参数对流动特性影响的研究",
+    "author": "刘步展",
+    "position": 1,
+    "total": 1,
+    "journal": "浙江大学",
+    "type": "硕士论文",
+    "why": "团队名录和论文页相合。",
+    "sources": [
+      {
+        "title": "浙江大学特种控制阀研究团队",
+        "url": "https://www.valvezju.cn/h-col-117.html"
+      },
+      {
+        "title": "浙江大学 · 2014 级刘步展硕士论文与课题介绍",
+        "url": "https://zjuvalve.com/sys-nd/500.html"
+      }
+    ]
+  },
+  {
+    "id": "2014-刘步展",
+    "date": "2015-12-02",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://patents.google.com/patent/CN204833443U/zh",
+    "orcid": "",
+    "title": "一种智能饮料瓶回收机的传送称量识别系统",
+    "author": "刘步展",
+    "position": 2,
+    "total": 2,
+    "journal": "杭州步展科技有限公司 · CN204833443U",
+    "type": "实用新型",
+    "why": "省级项目表把负责人刘步展与导师金志江并列。授权公告中刘步展与钱锦远共同署名，两人也与金志江合作发表阀门论文。",
+    "sources": [
+      {
+        "title": "CN205247499U · 授权公告首页列杭州步展科技有限公司",
+        "url": "https://patentimages.storage.googleapis.com/8a/0a/0e/2bbb24f3524e77/CN205247499U.pdf"
+      },
+      {
+        "title": "CN205247499U · 钱锦远、刘步展及申请时间",
+        "url": "https://patents.google.com/patent/CN205247499U/zh"
+      },
+      {
+        "title": "CN105354919B · 2024 年二手图书智能回收机授权公告",
+        "url": "https://patentimages.storage.googleapis.com/3e/cf/3a/84aa82194d114a/CN105354919B.pdf"
+      },
+      {
+        "title": "2015 年浙江省新苗计划 · 第 8 页，2015R401230",
+        "url": "https://bksy.zju.edu.cn/_upload/article/files/76/8d/72bb33dc4758bd80d77c7a07fe59/b5247913-937d-45b7-ad90-edc7acac5123.pdf#page=8"
+      },
+      {
+        "title": "垂直管线型先导式截止阀的阀芯运动过程数值分析",
+        "url": "https://zzs.ujs.edu.cn/pgjxgcxb/CN/10.3969/j.issn.1674-8530.15.0206"
+      }
+    ]
+  },
+  {
+    "id": "2014-刘步展",
+    "date": "2016-05-18",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://patentimages.storage.googleapis.com/8a/0a/0e/2bbb24f3524e77/CN205247499U.pdf",
+    "orcid": "",
+    "title": "一种智能饮料瓶回收机",
+    "author": "刘步展",
+    "position": 2,
+    "total": 2,
+    "journal": "杭州步展科技有限公司 · CN205247499U",
+    "type": "实用新型",
+    "why": "省级项目表把负责人刘步展与导师金志江并列。授权公告中刘步展与钱锦远共同署名，两人也与金志江合作发表阀门论文。",
+    "sources": [
+      {
+        "title": "CN205247499U · 授权公告首页列杭州步展科技有限公司",
+        "url": "https://patentimages.storage.googleapis.com/8a/0a/0e/2bbb24f3524e77/CN205247499U.pdf"
+      },
+      {
+        "title": "CN205247499U · 钱锦远、刘步展及申请时间",
+        "url": "https://patents.google.com/patent/CN205247499U/zh"
+      },
+      {
+        "title": "CN105354919B · 2024 年二手图书智能回收机授权公告",
+        "url": "https://patentimages.storage.googleapis.com/3e/cf/3a/84aa82194d114a/CN105354919B.pdf"
+      },
+      {
+        "title": "2015 年浙江省新苗计划 · 第 8 页，2015R401230",
+        "url": "https://bksy.zju.edu.cn/_upload/article/files/76/8d/72bb33dc4758bd80d77c7a07fe59/b5247913-937d-45b7-ad90-edc7acac5123.pdf#page=8"
+      },
+      {
+        "title": "垂直管线型先导式截止阀的阀芯运动过程数值分析",
+        "url": "https://zzs.ujs.edu.cn/pgjxgcxb/CN/10.3969/j.issn.1674-8530.15.0206"
+      }
+    ]
+  },
+  {
+    "id": "2014-刘步展",
+    "date": "2024-02-23",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://patentimages.storage.googleapis.com/3e/cf/3a/84aa82194d114a/CN105354919B.pdf",
+    "orcid": "",
+    "title": "一种二手图书智能回收机",
+    "author": "刘步展",
+    "position": 2,
+    "total": 2,
+    "journal": "杭州步展科技有限公司 · CN105354919B",
+    "type": "发明专利",
+    "why": "省级项目表把负责人刘步展与导师金志江并列。授权公告中刘步展与钱锦远共同署名，两人也与金志江合作发表阀门论文。",
+    "sources": [
+      {
+        "title": "CN205247499U · 授权公告首页列杭州步展科技有限公司",
+        "url": "https://patentimages.storage.googleapis.com/8a/0a/0e/2bbb24f3524e77/CN205247499U.pdf"
+      },
+      {
+        "title": "CN205247499U · 钱锦远、刘步展及申请时间",
+        "url": "https://patents.google.com/patent/CN205247499U/zh"
+      },
+      {
+        "title": "CN105354919B · 2024 年二手图书智能回收机授权公告",
+        "url": "https://patentimages.storage.googleapis.com/3e/cf/3a/84aa82194d114a/CN105354919B.pdf"
+      },
+      {
+        "title": "2015 年浙江省新苗计划 · 第 8 页，2015R401230",
+        "url": "https://bksy.zju.edu.cn/_upload/article/files/76/8d/72bb33dc4758bd80d77c7a07fe59/b5247913-937d-45b7-ad90-edc7acac5123.pdf#page=8"
+      },
+      {
+        "title": "垂直管线型先导式截止阀的阀芯运动过程数值分析",
+        "url": "https://zzs.ujs.edu.cn/pgjxgcxb/CN/10.3969/j.issn.1674-8530.15.0206"
+      }
+    ]
+  },
+  {
+    "id": "2014-刘步展",
+    "date": "2018-01-30",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://patents.google.com/patent/CN104896111B/zh",
+    "orcid": "",
+    "title": "一种适应垂直管路的先导活塞式截止阀",
+    "author": "刘步展",
+    "position": 3,
+    "total": 5,
+    "journal": "浙江大学 · CN104896111B",
+    "type": "发明专利",
+    "why": "对照 2016 年中文作者记录、课题组硕士论文、金志江及钱锦远的同期合作。",
+    "sources": [
+      {
+        "title": "垂直管线型先导式截止阀的阀芯运动过程数值分析",
+        "url": "https://zzs.ujs.edu.cn/pgjxgcxb/CN/10.3969/j.issn.1674-8530.15.0206"
+      },
+      {
+        "title": "2017届 刘步展硕士论文《先导式截止阀的阀芯几何参数对流动特性影响的研究》 - 浙江大学特种控制阀研究团队",
+        "url": "https://www.zjuvalve.com/nd.jsp?id=544"
+      },
+      {
+        "title": "CN204784742U · 垂直管路先导活塞式截止阀",
+        "url": "https://patents.google.com/patent/CN204784742U/en"
+      }
+    ]
+  },
+  {
+    "id": "2014-刘步展",
+    "date": "2016-04-13",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://patents.google.com/patent/CN205155212U/zh",
+    "orcid": "",
+    "title": "一种带多孔阀芯的高参数多级减压阀",
+    "author": "刘步展",
+    "position": 3,
+    "total": 6,
+    "journal": "浙江大学 · CN205155212U",
+    "type": "实用新型",
+    "why": "对照 2016 年中文作者记录、课题组硕士论文、金志江及钱锦远的同期合作。",
+    "sources": [
+      {
+        "title": "垂直管线型先导式截止阀的阀芯运动过程数值分析",
+        "url": "https://zzs.ujs.edu.cn/pgjxgcxb/CN/10.3969/j.issn.1674-8530.15.0206"
+      },
+      {
+        "title": "2017届 刘步展硕士论文《先导式截止阀的阀芯几何参数对流动特性影响的研究》 - 浙江大学特种控制阀研究团队",
+        "url": "https://www.zjuvalve.com/nd.jsp?id=544"
+      },
+      {
+        "title": "CN204784742U · 垂直管路先导活塞式截止阀",
+        "url": "https://patents.google.com/patent/CN204784742U/en"
+      }
+    ]
+  },
+  {
+    "id": "2014-刘步展",
+    "date": "2016-05-18",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://patents.google.com/patent/CN205244593U/zh",
+    "orcid": "",
+    "title": "一种降低极端工况下减温减压过程能量损失装置",
+    "author": "刘步展",
+    "position": 3,
+    "total": 5,
+    "journal": "浙江大学 · CN205244593U",
+    "type": "实用新型",
+    "why": "对照 2016 年中文作者记录、课题组硕士论文、金志江及钱锦远的同期合作。",
+    "sources": [
+      {
+        "title": "垂直管线型先导式截止阀的阀芯运动过程数值分析",
+        "url": "https://zzs.ujs.edu.cn/pgjxgcxb/CN/10.3969/j.issn.1674-8530.15.0206"
+      },
+      {
+        "title": "2017届 刘步展硕士论文《先导式截止阀的阀芯几何参数对流动特性影响的研究》 - 浙江大学特种控制阀研究团队",
+        "url": "https://www.zjuvalve.com/nd.jsp?id=544"
+      },
+      {
+        "title": "CN204784742U · 垂直管路先导活塞式截止阀",
+        "url": "https://patents.google.com/patent/CN204784742U/en"
+      }
+    ]
+  },
+  {
+    "id": "2014-肖忠湘",
+    "date": "2017-08-28",
+    "online": "2017-08-28",
+    "print": "2017-09-13",
+    "doi": "10.1021/acs.jafc.7b01581",
+    "url": "https://doi.org/10.1021/acs.jafc.7b01581",
+    "orcid": "",
+    "title": "Vertical Leaching of Allelochemicals Affecting Their Bioactivity and the Microbial Community of Soil",
+    "author": "Zhongxiang Xiao",
+    "position": 1,
+    "total": 6,
+    "journal": "Journal of Agricultural and Food Chemistry",
+    "type": "期刊论文",
+    "why": "英文姓名、浙江大学环资单位与共同署名 Zhenghao Xu 相互印证，研究时间与土水所研究经历一致。",
+    "sources": [
+      {
+        "title": "期刊作者资料 · Zhongxiang Xiao、Zhenghao Xu 等，浙大环资署名",
+        "url": "https://pubs.acs.org/doi/abs/10.1021/acs.jafc.7b01581"
+      },
+      {
+        "title": "PubMed｜作者及研究单位",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32256166/"
+      },
+      {
+        "title": "深圳职业技术大学 · 2024 年 1 月 12 日碳中和论坛",
+        "url": "https://kyc.szpu.edu.cn/info/1099/1598.htm"
+      }
+    ]
+  },
+  {
+    "id": "2014-肖忠湘",
+    "date": "2020-04",
+    "online": "",
+    "print": "2020-04",
+    "doi": "10.1016/j.sjbs.2020.01.013",
+    "url": "https://doi.org/10.1016/j.sjbs.2020.01.013",
+    "orcid": "",
+    "title": "Soil microorganisms interacting with residue-derived allelochemicals effects on seed germination",
+    "author": "Zhongxiang Xiao",
+    "position": 1,
+    "total": 4,
+    "journal": "Saudi Journal of Biological Sciences",
+    "type": "期刊论文",
+    "why": "英文姓名、浙江大学环资单位与共同署名 Zhenghao Xu 相互印证，研究时间与土水所研究经历一致。",
+    "sources": [
+      {
+        "title": "期刊作者资料 · Zhongxiang Xiao、Zhenghao Xu 等，浙大环资署名",
+        "url": "https://pubs.acs.org/doi/abs/10.1021/acs.jafc.7b01581"
+      },
+      {
+        "title": "PubMed｜作者及研究单位",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32256166/"
+      },
+      {
+        "title": "深圳职业技术大学 · 2024 年 1 月 12 日碳中和论坛",
+        "url": "https://kyc.szpu.edu.cn/info/1099/1598.htm"
+      }
+    ]
+  },
+  {
+    "id": "2014-肖忠湘",
+    "date": "2020",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://www.sciengine.com/doi/pdf/4796B3478F0A45DF962F3F2F6C158A9D#page=11",
+    "orcid": "",
+    "title": "水稻化感物质在土壤中的迁移及其与微生物的互作",
+    "author": "肖忠湘",
+    "position": 1,
+    "total": 1,
+    "journal": "浙江大学",
+    "type": "学位论文 · 引文核对",
+    "why": "两处学术引文中题录相同，讲座资料补充博士教育信息。",
+    "sources": [
+      {
+        "title": "《环境工程学报》｜参考文献",
+        "url": "https://www.sciengine.com/cfs/files/pdfs/view/1673-9108/21141A21288B458893EEC307A1816372.pdf#page=10"
+      },
+      {
+        "title": "深圳职业技术大学 · 2024 年 1 月 12 日碳中和论坛",
+        "url": "https://kyc.szpu.edu.cn/info/1099/1598.htm"
+      }
+    ]
+  },
+  {
+    "id": "2014-肖忠湘",
+    "date": "2021",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://crep.njau.edu.cn/__local/8/AD/03/F193B88A6AFDCB52B13DDE8E427_5BD73B25_6C188.pdf#page=4",
+    "orcid": "",
+    "title": "关于应对全球绿色贸易壁垒为“双碳”战略赋能的建议",
+    "author": "肖忠湘",
+    "position": 2,
+    "total": 3,
+    "journal": "决策参阅 2021 年第 24 期（总第 447 期）",
+    "type": "决策咨询报告",
+    "why": "按正式名单或书目登记作者及出版时间，另有机构履历可核对。",
+    "sources": [
+      {
+        "title": "苏州科技大学 · 2021 年决策参阅与咨询研究课题",
+        "url": "https://ttud.usts.edu.cn/info/1004/1299.htm"
+      },
+      {
+        "title": "江苏省社科联 2022 年第 9 号文件 · 一等成果第 12 项，作者三人",
+        "url": "https://crep.njau.edu.cn/__local/8/AD/03/F193B88A6AFDCB52B13DDE8E427_5BD73B25_6C188.pdf#page=4"
+      }
+    ]
+  },
+  {
+    "id": "2014-肖忠湘",
+    "date": "2022-05",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://read.douban.com/ebook/396025255/",
+    "orcid": "",
+    "title": "迈向碳中和 · 中国未来转型路径与产业机遇",
+    "author": "肖忠湘",
+    "position": 1,
+    "total": 2,
+    "journal": "浙江大学出版社 · ISBN 9787308224185",
+    "type": "合著",
+    "why": "按正式名单或书目登记作者及出版时间，另有机构履历可核对。",
+    "sources": [
+      {
+        "title": "2026 美丽中国青年说 · 顾问导师简介，肖忠湘",
+        "url": "https://www.cncarbonneutral.com/Activity/Advisor"
+      },
+      {
+        "title": "<table id=\"e1\">",
+        "url": "https://lib.whxy.edu.cn/newbook/202209-09.pdf#page=2"
+      }
+    ]
+  },
+  {
+    "id": "2014-肖忠湘",
+    "date": "2022",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://opac.ouc.edu.cn/mspace/searchDetailLocal/mc10f2e7c0ff162f50c693b20490368b7",
+    "orcid": "",
+    "title": "一本书读懂碳交易",
+    "author": "肖忠湘",
+    "position": 1,
+    "total": 1,
+    "journal": "浙江大学出版社 · ISBN 9787308229760",
+    "type": "专著",
+    "why": "按正式名单或书目登记作者及出版时间，另有机构履历可核对。",
+    "sources": [
+      {
+        "title": "2026 美丽中国青年说 · 顾问导师简介，肖忠湘",
+        "url": "https://www.cncarbonneutral.com/Activity/Advisor"
+      },
+      {
+        "title": "图书馆书目检索系统",
+        "url": "https://opac.ouc.edu.cn/mspace/searchDetailLocal/mc10f2e7c0ff162f50c693b20490368b7"
+      }
+    ]
+  },
+  {
+    "id": "2014-肖忠湘",
+    "date": "2023-01",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://www.dedao.cn/ebook/detail?id=bxEYR1zAbZMmVzK4p1oxl67XeNaB83Or5PW92GJERgryYQdDnqjkPLvO5eOZ8Nqr",
+    "orcid": "",
+    "title": "迈向碳中和 · 能源转型中国方案",
+    "author": "肖忠湘",
+    "position": 1,
+    "total": 1,
+    "journal": "电子工业出版社",
+    "type": "专著",
+    "why": "按正式名单或书目登记作者及出版时间，另有机构履历可核对。",
+    "sources": [
+      {
+        "title": "2026 美丽中国青年说 · 顾问导师简介，肖忠湘",
+        "url": "https://www.cncarbonneutral.com/Activity/Advisor"
+      },
+      {
+        "title": "浙江大学图书馆 · 2023 年入藏财经类书目，电子工业出版社",
+        "url": "https://libdb.zju.edu.cn/s/libai/book/catype/F/315/20/2023/ING1NDVI83DQ6XRVSU82UUV78D8KMVM6FSRSTYBF4P6CYGFIER-29422"
+      }
+    ]
+  },
+  {
+    "id": "2014-任佳炜",
+    "date": "2019",
+    "online": "",
+    "print": "",
+    "doi": "10.11834/jrs.20197535",
+    "url": "https://www.ygxb.ac.cn/en/article/doi/10.11834/jrs.20197535",
+    "orcid": "",
+    "title": "偏振激光雷达探测大气—水体光学参数廓线",
+    "author": "任佳炜",
+    "position": 11,
+    "total": 12,
+    "journal": "遥感学报 23(1), 108–115",
+    "type": "期刊论文",
+    "why": "出版社的中英文作者表均列 12 人。数据库的空白条目不计入作者人数。",
+    "sources": [
+      {
+        "title": "遥感学报｜2019 年第 1 期论文及作者",
+        "url": "https://www.ygxb.ac.cn/rc-pub/front/front-article/download/7410332/lowqualitypdf/Detecting%20atmospheric-water%20optical%20property%20profiles%20with%20a%20polarized%20lidar.pdf#page=2"
+      },
+      {
+        "title": "遥感学报镜像 · 中文作者表及英文题名",
+        "url": "https://html.rhhz.net/ygxb/ygxb-23-1-zhouyudi.htm"
+      }
+    ]
+  },
+  {
+    "id": "2014-梁昊",
+    "date": "2021-04",
+    "online": "",
+    "print": "2021-04",
+    "doi": "10.1016/j.cjche.2020.10.038",
+    "url": "https://doi.org/10.1016/j.cjche.2020.10.038",
+    "orcid": "",
+    "title": "Pore plugging effects on the performance of ZSM-5 catalyst in MTP reaction using a discrete model",
+    "author": "Hao Liang",
+    "position": 2,
+    "total": 9,
+    "journal": "Chinese Journal of Chemical Engineering",
+    "type": "期刊论文",
+    "why": "论文列浙大化工学院，主题与会议报告相符，与 2017 年中文论文重复出现廖祖维。",
+    "sources": [
+      {
+        "title": "《中国粉体技术》· 参考文献第 7 条，梁昊、王林、廖祖维等",
+        "url": "https://ftjs.ujn.edu.cn/info/1054/1698.htm"
+      },
+      {
+        "title": "Chinese Journal of Chemical Engineering · 浙江大学作者单位与署名",
+        "url": "https://cjche.cip.com.cn/CN/10.1016/j.cjche.2020.10.038"
+      },
+      {
+        "title": "浙江大学化学工程与烯烃聚合课题组｜年会纪要",
+        "url": "https://www.cregroup.zju.edu.cn/index.php?a=lists&c=index&catid=15&m=content&page=12"
+      }
+    ]
+  }
+]

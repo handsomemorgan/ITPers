@@ -1,0 +1,58 @@
+[
+  {
+    "id": "2002-蒋雪冬",
+    "date": "2021-10-23",
+    "online": "2022-03-14",
+    "print": "2021-10-23",
+    "doi": "10.1145/3495018.3495052",
+    "url": "https://doi.org/10.1145/3495018.3495052",
+    "orcid": "",
+    "title": "Energy Storage Backup Power Control Strategy Based on Improved Deep Reinforcement Learning Algorithm",
+    "author": "Xuedong Jiang",
+    "position": 2,
+    "total": 5,
+    "journal": "2021 3rd International Conference on Artificial Intelligence and Advanced Manufacture",
+    "type": "会议论文",
+    "why": "署名浙大，合著者 Liqin Shi 与同年浙达能源专利的史立勤对应，研究领域与电力储能相合。",
+    "sources": [
+      {
+        "title": "浙达能源官网 · 两位创始人及历年进展",
+        "url": "https://zdpower.com/about"
+      },
+      {
+        "title": "CN113595086A · 输电网拓扑优化，申请公开",
+        "url": "https://patentimages.storage.googleapis.com/1f/09/09/232682e927e0b4/CN113595086A.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "2002-蒋雪冬",
+    "date": "2024-08-09",
+    "online": "",
+    "print": "2024-08-09",
+    "doi": "10.1109/iccepe62686.2024.10931654",
+    "url": "https://doi.org/10.1109/iccepe62686.2024.10931654",
+    "orcid": "",
+    "title": "A Multi-objective Optimization Method of Time-of-Use Charging Price for Electric Vehicle Considering Tie-line Security",
+    "author": "Xuedong Jiang",
+    "position": 7,
+    "total": 7,
+    "journal": "2024 5th International Conference on Clean Energy and Electric Power Engineering (ICCEPE)",
+    "type": "会议论文",
+    "why": "浙大电气学院全称、充电调节方向、姓名与同一时期任职相符。",
+    "sources": [
+      {
+        "title": "浙达能源官网 · 两位创始人及历年进展",
+        "url": "https://zdpower.com/about"
+      },
+      {
+        "title": "杭州日报专访 · 从电力系统到虚拟电厂，2025-10-15",
+        "url": "https://mdaily.hangzhou.com.cn/hzrb/2025/10/15/article_detail_1_20251015A075.html"
+      },
+      {
+        "title": "浙商杂志 · 专访董事长蒋雪冬，2024-03-26",
+        "url": "https://www.qxzh.zj.cn/art/2024/3/26/art_1228998548_58928335.html"
+      }
+    ]
+  }
+]

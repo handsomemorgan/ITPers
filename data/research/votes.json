@@ -1,0 +1,27 @@
+[
+  {
+    "id": "2009-余腾",
+    "firm": "Zhangmen Education Inc.",
+    "date": "2023-02-28",
+    "holder": "余腾（受益所有权）",
+    "classA": 1245504866,
+    "classB": 194878011,
+    "ownA": 84518827,
+    "ownB": 0,
+    "voteA": 1,
+    "voteB": 30,
+    "economic": 0.058678028147650635,
+    "voting": 0.01191774843698943,
+    "note": "年报第 6 项的历史受益持股表。Smart Fish II 登记持有同一笔 A 类普通股。",
+    "sources": [
+      {
+        "title": "掌门教育 2021 年 20-F · 第 4、6 项，架构、简历与受益持有",
+        "url": "https://www.sec.gov/Archives/edgar/data/1838937/000156459022017202/zme-20f_20211231.htm"
+      },
+      {
+        "title": "掌门教育 2022 年 20-F · 第 6 项与财务报表附注 3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1838937/000121390023033455/f20f2022_zhangmen.htm"
+      }
+    ]
+  }
+]

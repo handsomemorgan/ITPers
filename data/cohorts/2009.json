@@ -10,21 +10,217 @@
       "name": "余腾",
       "kind": "校友报道",
       "status": "人物资料",
-      "summary": "从在线教育转向 AI 写作产品。曾负责掌门教育的营销，后参与波形智能的产品商业化。",
+      "note": "二十周年校友企业榜报道在 ITP 名单中明确写出 2009 级余腾与掌门。SEC 双语签署页、英文履历与大学经历再作交叉核验。",
+      "summary": "先负责掌门教育的销售与营销，后参与创办波形智能，产品从中文长文生成走向小说、剧本和视频创作。OPPO 入股后仍见于当时的波形股东名单。",
       "category": "创业/科技",
       "org": "掌门教育／波形智能",
-      "role": "联合创始人（历史）",
-      "asof": "2024-10",
-      "education": "浙江大学竺可桢学院。",
-      "career": "联合创办掌门 1 对 1，曾任掌门教育营销高级副总裁。2023 年参与创办波形智能，任 COO。该团队开发 Weaver 和蛙蛙写作。",
-      "caution": "2024 年媒体报道团队与 OPPO 的交易，个人最新任职未确认。",
+      "role": "掌门教育联合创始人、波形智能 COO（2024 年报道）",
+      "asof": "2024-12-19 变更报道",
+      "education": "2009 级 ITP。掌门教育 20-F 在 Teng Yu 个人履历中列出浙江大学电气工程及其自动化学士。",
+      "career": "曾在 Guangzhou Longfei Software Technology 市场部门任职。联合创办掌门教育并负责销售营销，2017 年 11 月任董事。2022 年 5 月转到创新业务。2023 年参与创办波形智能，出任 COO。2024 年 12 月工商变更报道同时记录他退出主要人员名单、继续持股。",
+      "caution": "最新可核身份为 2024 年 12 月报道中列明的波形智能股东。尚无个人任职公告可证其转入 OPPO。",
       "tag": "国内代表",
+      "revision": "补充核对",
       "rank": 21,
-      "sources": [
+      "enroll": [
         {
-          "url": "https://m.thepaper.cn/newsDetail_forward_4823065",
-          "title": "钱江晚报｜ITP 二十周年校友企业家榜单"
+          "title": "钱江晚报｜ITP 二十周年校友企业家榜单",
+          "url": "https://m.thepaper.cn/newsDetail_forward_4823065"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2024-12-18",
+          "kind": "工商变更",
+          "title": "退出主要人员名单后，为什么股东里仍有他",
+          "text": "南财快讯和蓝鲸报道，OPPO 广东移动通信成为新股东，杭州无量、姜昱辰和余腾也仍在股东名单中。南财另指出，主要人员变更里余腾、朱天宇退出。",
+          "match": "主要人员变更与股份退出需要分别查证。这次变更不能推定余腾的离职日、对价或是否入职 OPPO。",
+          "sources": [
+            {
+              "title": "南财快讯 · OPPO 入股后仍在股东表上的人",
+              "url": "https://m.21jingji.com/article/20241219/herald/fae515d84104ba9d8cc23a906c77c532.html"
+            },
+            {
+              "title": "OPPO正式入股波形智能，回应称“此方式为不拘一格引进人才”_新浪科技_新浪网",
+              "url": "https://finance.sina.com.cn/tech/roll/2024-12-19/doc-inczzpzf3552029.shtml"
+            },
+            {
+              "title": "OPPO入股波形智能|界面新闻 · 快讯",
+              "url": "https://www.jiemian.com/article/12141680.html"
+            }
+          ]
         },
+        {
+          "date": "2024-01-31",
+          "kind": "新一轮创业",
+          "title": "从课堂转到长篇写作",
+          "text": "波形智能完成千万元级 Pre-A 轮融资的报道将余腾列为联合创始人兼 COO。姜昱辰任 CEO，周王春澍任 CTO，万磊任 CPO。团队先用 Weaver 支持小说写作，再将蛙蛙写作扩展到剧本和视频。",
+          "match": "核心成员分工见融资报道。团队产品不等于所有创始人均为技术论文作者。",
+          "sources": [
+            {
+              "title": "乐居财经 · 波形智能 2024 年 1 月融资与股东结构",
+              "url": "https://m.lejucaijing.com/news-7158277200218355009.html?originflag=commonshare"
+            },
+            {
+              "title": "36氪项目库 · 波形智能股东及产品",
+              "url": "https://pitchhub.36kr.com/project/2277546443203713"
+            },
+            {
+              "title": "大模型初创搭上手机硬件商，OPPO收购波形智能尚无正面回应",
+              "url": "https://www.yicai.com/news/102324245.html"
+            },
+            {
+              "title": "AI应用“大乱斗” 浙大团队杀入多模态",
+              "url": "https://www.cls.cn/detail/1747546"
+            },
+            {
+              "title": "新浪科技｜波形智能团队并购报道",
+              "url": "https://finance.sina.com.cn/tech/roll/2024-10-29/doc-incufcxx8741198.shtml"
+            }
+          ]
+        },
+        {
+          "date": "2023-02-28",
+          "kind": "股权复核",
+          "title": "离开董事会之后，持股附注仍可追踪",
+          "text": "掌门教育次年提交的年度报告列 Smart Fish II Holdings 为 84,518,827 股 A 类普通股的登记持有人。附注第 2 条把这笔股份的受益所有权归至 Teng Yu，比例与上一年表中相同。",
+          "match": "仅按申报规则披露的历史数量，不假定今日仍持有。",
+          "sources": [
+            {
+              "title": "掌门教育 2021 年 20-F · 第 4、6 项，架构、简历与受益持有",
+              "url": "https://www.sec.gov/Archives/edgar/data/1838937/000156459022017202/zme-20f_20211231.htm"
+            },
+            {
+              "title": "掌门教育 2022 年 20-F · 第 6 项与财务报表附注 3",
+              "url": "https://www.sec.gov/Archives/edgar/data/1838937/000121390023033455/f20f2022_zhangmen.htm"
+            }
+          ]
+        },
+        {
+          "date": "2022-09-16",
+          "kind": "公司交易",
+          "title": "名义对价 1 美元的交割涉及哪些资产",
+          "text": "掌门教育 6 月 2 日在纽交所暂停交易，交易所于 6 月 17 日提交 Form 25。9 月，公司与 Eternal Zenith 达成协议，通过转让 GOE HK 剥离 K–12 业务。买方承接相应资产及义务，非 K–12 业务转入 Shanghai Zhangda，9 月 16 日交割。",
+          "match": "金额仅为该次交易的名义对价。摘牌通知提交日依交易所 Form 25，未按文件内部不一致的说法推定具体生效日。",
+          "sources": [
+            {
+              "title": "美国 SEC · 纽约证券交易所 2022 年 6 月 17 日摘牌通知",
+              "url": "https://www.sec.gov/Archives/edgar/data/1838937/000087666122000498/0000876661-22-000498-index.htm"
+            },
+            {
+              "title": "掌门教育 2022 年 20-F · 第 6 项与财务报表附注 3",
+              "url": "https://www.sec.gov/Archives/edgar/data/1838937/000121390023033455/f20f2022_zhangmen.htm"
+            }
+          ]
+        },
+        {
+          "date": "2022-05-06",
+          "kind": "职务变化",
+          "title": "由管理销售转向创新业务",
+          "text": "市场资讯及管理层履历记录，余腾转任创新业务副总裁，同日辞去高级副总裁及董事职务。",
+          "match": "这是当时的管理层变化。2022 年度报告中，他随后出现在持股附注。",
+          "sources": [
+            {
+              "title": "MarketScreener · 2022 年 5 月 6 日管理职务变化",
+              "url": "https://de.marketscreener.com/kurs/aktie/ZHANGMEN-EDUCATION-INC-123529046/news/Zhangmen-Education-Inc-gibt-den-Rucktritt-von-Teng-Yu-als-Senior-Vice-President-und-Director-bekan-40330688/"
+            },
+            {
+              "title": "同花顺 · 掌门教育管理层历史职务",
+              "url": "https://basic.10jqka.com.cn/184/ZME/manager.html"
+            },
+            {
+              "title": "掌门教育 2022 年 20-F · 第 6 项与财务报表附注 3",
+              "url": "https://www.sec.gov/Archives/edgar/data/1838937/000121390023033455/f20f2022_zhangmen.htm"
+            }
+          ]
+        },
+        {
+          "date": "2022-03-31",
+          "kind": "双层股权",
+          "title": "为什么同一位创始人有三种比例",
+          "text": "掌门教育报表披露，深圳掌门人股东中余腾占 16.7212%。另在开曼上市公司受益持股表中，他对应 84,518,827 股 A 类普通股，约占全部普通股 5.9%。A 类每股一票，B 类每股三十票，因此表内投票权约 1.2%。",
+          "match": "深圳掌门人属于历史协议控制架构。股比、境外受益所有权和表决权分属不同问题。",
+          "sources": [
+            {
+              "title": "SEC 发行附件 4.4 · YU Teng 与余腾的双语签署页",
+              "url": "https://www.sec.gov/Archives/edgar/data/1838937/000119312521166460/d145427dex44.htm"
+            },
+            {
+              "title": "美国 SEC · 掌门教育 F-1 修订稿，境内股东及任职",
+              "url": "https://www.sec.gov/Archives/edgar/data/1838937/000119312521180914/d145427df1a.htm"
+            },
+            {
+              "title": "掌门教育 2021 年 20-F · 第 4、6 项，架构、简历与受益持有",
+              "url": "https://www.sec.gov/Archives/edgar/data/1838937/000156459022017202/zme-20f_20211231.htm"
+            }
+          ]
+        },
+        {
+          "date": "2022 年度",
+          "kind": "持续经营",
+          "title": "为什么公司报出盈利，保留的业务仍亏损",
+          "text": "2022 年度报表净利润 7.2495 亿元。其中终止经营相关净收益约 8.2279 亿元，包含处置收益约 3.5528 亿元。持续经营业务净收入 9,736.6 万元，净亏损 9,783.8 万元。",
+          "match": "按 2022 年报合并损益表及附注 3 重述。比较不同年份时单取持续经营业务。",
+          "sources": [
+            {
+              "title": "掌门教育 2022 年 20-F · 第 6 项与财务报表附注 3",
+              "url": "https://www.sec.gov/Archives/edgar/data/1838937/000121390023033455/f20f2022_zhangmen.htm"
+            }
+          ]
+        },
+        {
+          "date": "2020-11",
+          "kind": "行业记录",
+          "title": "教育创业者榜单",
+          "text": "中新网报道余腾于当年入选福布斯中国 30 岁以下精英和胡润 Under30s 创业领袖。",
+          "match": "按当年媒体报道记录。",
+          "sources": [
+            {
+              "title": "掌门教育联合创始人余腾：福布斯中国U30精英、胡润Under30s创业领袖双料得主-中国新闻网",
+              "url": "https://www.chinanews.com/m/business/2020/11-09/9334301.shtml"
+            }
+          ]
+        },
+        {
+          "date": "2018-11",
+          "kind": "公开演讲",
+          "title": "一道题到底该让多少学生再练一次",
+          "text": "在深圳高交会上，余腾用课堂练习举例。掌握同一知识点，有人需要十道题，有人三道就够。他提出利用学习记录、题目标签和课堂反馈调整练习与师生匹配。",
+          "match": "据论坛演讲实录整理个人观点。效果未作独立验证。",
+          "sources": [
+            {
+              "title": "余腾：AI引领教育升级 提升学生元认知能力是着力点_手机新浪网",
+              "url": "https://finance.sina.cn/2018-11-15/detail-ihnvukff4078398.d.html?wm=3049_0015"
+            }
+          ]
+        },
+        {
+          "date": "2017-11",
+          "kind": "任职",
+          "title": "谁负责一对一教育公司的销售和市场",
+          "text": "美国年度报告把联合创始人 Teng Yu 的范围写为销售和营销，自公司创办起任高级副总裁，2017 年 11 月起任董事。早期雇主是 Global Market Group 旗下的广州软件企业。",
+          "match": "中文名由 SEC 发行附件的双语签名页核对。专业、学校与周年报道一并比对。",
+          "sources": [
+            {
+              "title": "SEC 发行附件 4.4 · YU Teng 与余腾的双语签署页",
+              "url": "https://www.sec.gov/Archives/edgar/data/1838937/000119312521166460/d145427dex44.htm"
+            },
+            {
+              "title": "美国 SEC · 掌门教育 F-1 修订稿，境内股东及任职",
+              "url": "https://www.sec.gov/Archives/edgar/data/1838937/000119312521180914/d145427df1a.htm"
+            },
+            {
+              "title": "掌门教育 2021 年 20-F · 第 4、6 项，架构、简历与受益持有",
+              "url": "https://www.sec.gov/Archives/edgar/data/1838937/000156459022017202/zme-20f_20211231.htm"
+            },
+            {
+              "title": "钱江晚报｜ITP 二十周年校友企业家榜单",
+              "url": "https://m.thepaper.cn/newsDetail_forward_4823065"
+            }
+          ]
+        }
+      ],
+      "sources": [
         {
           "url": "https://pitchhub.36kr.com/project/1678459967845380",
           "title": "掌门教育 | 项目信息-36氪"
@@ -32,10 +228,6 @@
         {
           "url": "https://m.lejucaijing.com/news-7158277200218355009.html",
           "title": "AI企业波形智能完成千万元Pre-A轮融资，创始人姜昱辰毕业于浙大竺可桢学院 - 乐居财经"
-        },
-        {
-          "url": "https://finance.sina.com.cn/tech/roll/2024-10-29/doc-incufcxx8741198.shtml",
-          "title": "新浪科技｜波形智能团队并购报道"
         }
       ]
     },
@@ -43,35 +235,118 @@
       "name": "唐资仪",
       "kind": "校友活动",
       "status": "人物资料",
-      "note": "强化班官网录音纪实标为09级。参加班歌杭州录音。",
-      "summary": "曾在万科教育集团工作，后来参与运营国际家庭亲子俱乐部，创办亲子娱乐品牌南多森林。",
+      "note": "中欧国际工商学院与 36氪 人物介绍均明确写出浙大创新与创业管理强化班，年级沿用班歌校友活动记录。",
+      "summary": "从万科教育转向亲子服务。唐资仪在 IBOBI 尝试用会员制组织多类教育体验，之后又筹划把演艺、户外探索与亲子消费放进同一座乐园。",
       "category": "创业/教育",
       "org": "IBOBI、南多森林 NANDO",
       "role": "教育及亲子消费创业者",
-      "asof": "2024-06",
+      "asof": "2024-06 本人回应，2025-06 企业公告",
       "education": "中欧国际工商学院访谈确认其毕业于浙江大学竺可桢学院创新与创业管理强化班。",
-      "career": "曾任杭州万科教育集团总经理、IBOBI 国际家庭亲子俱乐部总裁，2022 年以南多森林创始人身份接受采访。",
-      "caution": "2024 年报道披露深圳 IBOBI 部分门店停业、退费问题及其回应，未核实后续处理结果。",
+      "career": "曾任杭州万科教育集团总经理。中欧访谈记载其 2017 年到深圳做幼教投资，后来收购 IBOBI。2019 年以总裁身份接受采访，2020 年入选福布斯中国 30 岁以下精英榜教育类别。2022 年以南多森林创始人身份介绍新项目。2024 年 6 月就深圳 IBOBI 部分校区停课及退款公开回应。",
+      "life": "在中欧国际工商学院的父亲节访谈中谈及创业与陪伴孩子之间的时间安排。",
+      "caution": "深圳中院 2025 年公告的对象是深圳允信教育投资有限公司，内容为破产清算申请通知。未查到本案后续裁定或完整退款结果。未确认唐资仪现时持股、任职或个人承担债务的依据。",
       "tag": "国内代表",
+      "revision": "补充核对",
       "rank": 60,
       "enroll": [
         {
           "url": "https://web.archive.org/web/20200109022254id_/http://itper.org/index.php/Index/viewPost/id/51",
           "title": "ITP 原站存档｜班歌，18年ITP师生共赴的约"
+        },
+        {
+          "title": "中欧国际工商学院 · 唐资仪谈离开万科、参与幼教投资和收购品牌",
+          "url": "https://cn.ceibs.edu/ecamp/alumni-stories/21510"
+        },
+        {
+          "title": "36氪 · 南多森林的筹备、内容设计及团队履历",
+          "url": "https://www.sohu.com/a/585421354_114778"
         }
       ],
-      "sources": [
+      "updates": [
         {
-          "url": "https://cn.ceibs.edu/ecamp/alumni-stories/21510",
-          "title": "中欧国际工商学院｜唐资仪创业访谈"
+          "date": "2025-06-19",
+          "kind": "企业程序",
+          "title": "深圳中院向深圳允信教育投资有限公司公告通知",
+          "text": "澎湃新闻将深圳允信列为 IBOBI 相关企业。深圳中院在（2025）粤 03 破申 1016 号公告中说明，有申请人申请该公司破产清算，法院就异议期限作了通知。",
+          "match": "公告只证明申请及通知这一步。缺后续受理、宣告破产或终结程序的裁定，不能外推到其他公司或个人。",
+          "sources": [
+            {
+              "title": "澎湃新闻 · 6 月 21 日后续声明与经营主体核查",
+              "url": "https://www.thepaper.cn/newsDetail_forward_27913223"
+            },
+            {
+              "title": "深圳中院 · （2025）粤 03 破申 1016 号申请通知公告",
+              "url": "https://pccz.court.gov.cn/filedownloads/2025/2025-06-19/%EF%BC%882025%EF%BC%89%E7%B2%A403%E7%A0%B4%E7%94%B31016%E5%8F%B7%E5%85%AC%E5%91%8A1750296508153.pdf?fn=%EF%BC%882025%EF%BC%89%E7%B2%A403%E7%A0%B4%E7%94%B31016%E5%8F%B7%E5%85%AC%E5%91%8A.pdf#page=1"
+            }
+          ]
         },
         {
-          "url": "https://www.sohu.com/a/585421354_114778",
-          "title": "瞄准亲子娱乐消费新需求，「南多森林NANDO」沉浸式城市户外亲子乐园想打造下一代新物种"
+          "date": "2024-06-19—21",
+          "kind": "经营变化",
+          "title": "停课后两次声明分别谈了什么",
+          "text": "据报道，唐资仪在 6 月 19 日解释暂停退费，并提出资金缓解后再退。澎湃新闻梳理的后续机构声明称当时已不具备退款能力，并提出转课等安排。",
+          "match": "负责人回应、机构后续声明与实际履行需要分别核验。未取得全体学员的最终处理数据。",
+          "sources": [
+            {
+              "title": "每日经济新闻 · 2024 年 6 月 19 日负责人回应",
+              "url": "https://www.nbd.com.cn/articles/2024-06-21/3436997.html"
+            },
+            {
+              "title": "澎湃新闻 · 6 月 21 日后续声明与经营主体核查",
+              "url": "https://www.thepaper.cn/newsDetail_forward_27913223"
+            }
+          ]
         },
         {
-          "url": "https://www.nbd.com.cn/articles/2024-06-21/3436997.html",
-          "title": "太突然！深圳知名教育机构宣布：闭店，暂时关闭退费通道！有家长4月才充值10万元，总裁回应：个人已输血上千万，不会躺平 | 每经网"
+          "date": "2022-09-16",
+          "kind": "新项目",
+          "title": "南多森林的首店计划如何检验复购",
+          "text": "唐资仪希望在深圳欢乐海岸开出约 6,000 平方米的首店，结合演出、户外内容与会员奖励，观察家庭是否愿意多次到访。这是当时的筹备方案。",
+          "match": "原采访使用未来时态，没有把预计开业日记作实际开业或经营成果。",
+          "sources": [
+            {
+              "title": "36氪 · 南多森林的筹备、内容设计及团队履历",
+              "url": "https://www.sohu.com/a/585421354_114778"
+            }
+          ]
+        },
+        {
+          "date": "2017—2021",
+          "kind": "业务模式",
+          "title": "从教育地产转向家庭会员服务",
+          "text": "据中欧访谈，唐资仪到深圳从事幼教投资，随后收购 IBOBI。2019 年他谈到家庭对教育个性化的要求，2021 年进一步提出用统一会员卡连接多类亲子服务。",
+          "match": "中欧人物稿交代转型经过，后两次专访记录业务设想。收购叙述没有列明交易主体和比例。",
+          "sources": [
+            {
+              "title": "中欧国际工商学院 · 唐资仪谈离开万科、参与幼教投资和收购品牌",
+              "url": "https://cn.ceibs.edu/ecamp/alumni-stories/21510"
+            },
+            {
+              "title": "新浪育儿 · 2019 年 IBOBI 总裁专访",
+              "url": "https://baby.sina.com.cn/news/2019-12-27/doc-iihnzahk0392469.shtml"
+            },
+            {
+              "title": "福布斯中国 · 2020 年教育类别名单",
+              "url": "https://www.forbeschina.com/lists/1752"
+            },
+            {
+              "title": "胡润百富 · 2021 年 11 月亲子教育业务专访",
+              "url": "https://cj.sina.com.cn/articles/view/2380399342/v8de202ee01900xbyq?cre=tianyi&loc=6&mod=pctech&r=0&rfunc=85&tj=cxvertical_pc_tech&tr=12"
+            }
+          ]
+        },
+        {
+          "date": "8 月 8 日（原文未标年）",
+          "kind": "班级记忆",
+          "title": "参与《梦与追求》录制",
+          "text": "杭州录音，晚间会议结束后赶来。三地共有 18 届同学参与。",
+          "match": "强化班班歌录制实录逐人标注年级。",
+          "sources": [
+            {
+              "title": "ITP 原站存档｜班歌，18年ITP师生共赴的约",
+              "url": "https://web.archive.org/web/20200109022254id_/http://itper.org/index.php/Index/viewPost/id/51"
+            }
+          ]
         }
       ]
     },
@@ -79,24 +354,119 @@
       "name": "邹霖",
       "kind": "校友报道",
       "status": "人物资料",
-      "summary": "为硬件创业团队提供海外市场调研、产品定义和众筹营销服务。",
+      "note": "Z Talk 嘉宾介绍明确写明浙大 09 级信电、ITPer。年级据访谈，未取得当年完整录取名单。",
+      "summary": "做过咨询和产品经理，也尝试过自己做音频硬件。青蓝图团队在 PLAUD NOTE 上市前参与用户研究、命名、工业设计和海外众筹，后来把这些经验用到智能割草机等品类。",
       "category": "创业/大厂",
-      "org": "青蓝图",
-      "role": "创始人、前大疆产品经理",
-      "asof": "2026-04",
-      "education": "浙江大学 2009 级信电专业。",
-      "career": "曾在大疆从事产品工作，离开后多次创业。Z Talk 介绍其团队曾服务 Plaud AI 等项目。",
+      "org": "青蓝图 BeneBlue",
+      "role": "创始人、硬件产品与出海顾问",
+      "asof": "2026-05-18",
+      "education": "浙江大学 2009 级信电专业。浙大创业者系列播客介绍为 ITPer。",
+      "career": "曾任 IBM 顾问、大疆产品经理，在优必选参与产品、营销与品牌工作。出版《硬战》，后创办青蓝图。2021 年起，团队先后参与开放式耳机、录音工具与割草机的产品策划和营销。2026 年受访复盘创办硬件公司和担任产品顾问的不同经验。",
       "life": "在播客中讨论从众筹数据判断需求以及从大疆离职创业的经验。",
+      "caution": "团队案例来自青蓝图官网。支持者认捐额不能代表客户收入、青蓝图服务费或个人收益。未确认品牌对应的完整登记主体与股东明细。",
       "tag": "国际业务",
+      "revision": "补充核对",
       "rank": 60,
+      "enroll": [
+        {
+          "title": "Z Talk · 浙大创业者访谈，嘉宾介绍列 09 级信电与 ITPer",
+          "url": "https://www.xiaoyuzhoufm.com/episode/67fbe0a759699d74dc77e3dc"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-05-18",
+          "kind": "创业复盘",
+          "title": "为什么后来把工作重心放在帮其他团队定义硬件",
+          "text": "《出海两面谈》在约 7 分 44 秒谈到他在优必选兼顾产品、营销与品牌的经历，16 分 15 秒转向自己做音频产品的挫折，27 分 51 秒开始讨论如何判断客户的新想法是否值得投入。",
+          "match": "访谈节目说明提供逐段索引。此前的活动资料也列出 IBM 和大疆经历。",
+          "sources": [
+            {
+              "title": "出海两面谈 · 2026 年 5 月 18 日邹霖专访与时间索引",
+              "url": "https://podcasts.apple.com/cn/podcast/%E5%AF%B9%E8%AF%9D%E9%9D%92%E8%93%9D%E5%9B%BE%E5%88%9B%E5%A7%8B%E4%BA%BA%E9%82%B9%E9%9C%96-%E4%BB%8E%E4%BA%A7%E5%93%81%E5%AE%9A%E4%B9%89%E5%88%B0%E6%B5%B7%E5%A4%96%E4%BC%97%E7%AD%B9-%E6%8B%86%E8%A7%A3ai%E6%99%BA%E8%83%BD%E7%A1%AC%E4%BB%B6%E7%9A%84%E5%87%BA%E6%B5%B7%E9%97%AD%E7%8E%AF/id1888060076?i=1000768310716"
+            },
+            {
+              "title": "深圳湾 · 2023 年硬件出海分享及职业介绍",
+              "url": "https://www.shenzhenware.com/events/1047030665?from=eventIndexBanner"
+            },
+            {
+              "title": "嘉程资本 · 2026 年 4 月深圳硬件活动的嘉宾身份",
+              "url": "https://www.jiachengcap.com/blog/20260418_c476"
+            },
+            {
+              "title": "产品讨论 · 从细分需求出发，邹霖发言摘录",
+              "url": "https://eu.36kr.com/zh/p/3589821171220999"
+            }
+          ]
+        },
+        {
+          "date": "2022-11—2024-04",
+          "kind": "市场调研",
+          "title": "跟着割草机团队去看真实草坪",
+          "text": "青蓝图称其在项目早期与品牌方一起调研美、德用户的草坪使用需求，后来参与 AIRSEEKERS TRON 的产品策划和众筹营销。与耳机、录音笔不同，案例页没有列出工业设计服务。",
+          "match": "保留分项目列出的服务范围，不把咨询公司写成制造商。",
+          "sources": [
+            {
+              "title": "青蓝图官网 · 邹霖介绍及三个产品的里程碑",
+              "url": "https://beneblue.co/zh/pages/about-us"
+            },
+            {
+              "title": "青蓝图官网 · 三个产品的分工与项目数字",
+              "url": "https://beneblue.co/zh"
+            }
+          ]
+        },
+        {
+          "date": "2022-10—2023-06",
+          "kind": "产品设计",
+          "title": "PLAUD NOTE 上线前的八个月",
+          "text": "青蓝图与 iZYREC 在 2022 年 10 月接触，参与了新品牌名、视觉识别和超薄机身外观的设计。2023 年 6 月众筹上线。项目页列发起方为 iZYREC，显示 7,564 名支持者认捐 1,108,181 美元。",
+          "match": "服务商官网和众筹平台给出相同金额。邹霖在 2026 年访谈约 24 分 37 秒起回顾了原型和用户调研。",
+          "sources": [
+            {
+              "title": "青蓝图官网 · 邹霖介绍及三个产品的里程碑",
+              "url": "https://beneblue.co/zh/pages/about-us"
+            },
+            {
+              "title": "青蓝图官网 · 三个产品的分工与项目数字",
+              "url": "https://beneblue.co/zh"
+            },
+            {
+              "title": "Kickstarter · iZYREC 发起的 PLAUD NOTE 项目",
+              "url": "https://www.kickstarter.com/projects/izyrec/plaud-note-chatgpt-empowered-ai-voice-recorder?lang=zh"
+            },
+            {
+              "title": "Kickstarter · 项目问答页的支持人数与认捐额",
+              "url": "https://www.kickstarter.com/projects/izyrec/plaud-note-chatgpt-empowered-ai-voice-recorder/faqs?comment=Q29tbWVudC00MzczNzE1NA%3D%3D&reply=Q29tbWVudC00MzgwMzU3Ng%3D%3D"
+            },
+            {
+              "title": "出海两面谈 · 2026 年 5 月 18 日邹霖专访与时间索引",
+              "url": "https://podcasts.apple.com/cn/podcast/%E5%AF%B9%E8%AF%9D%E9%9D%92%E8%93%9D%E5%9B%BE%E5%88%9B%E5%A7%8B%E4%BA%BA%E9%82%B9%E9%9C%96-%E4%BB%8E%E4%BA%A7%E5%93%81%E5%AE%9A%E4%B9%89%E5%88%B0%E6%B5%B7%E5%A4%96%E4%BC%97%E7%AD%B9-%E6%8B%86%E8%A7%A3ai%E6%99%BA%E8%83%BD%E7%A1%AC%E4%BB%B6%E7%9A%84%E5%87%BA%E6%B5%B7%E9%97%AD%E7%8E%AF/id1888060076?i=1000768310716"
+            }
+          ]
+        },
+        {
+          "date": "2021-07—2022-08",
+          "kind": "团队起步",
+          "title": "五个人组队，从一副开放式耳机开始",
+          "text": "青蓝图自述团队在 2021 年 7 月聚到一起，12 月开始做 OLEAP 项目，工作从品牌命名、包装一直延伸到工业设计。次年 8 月耳机上线众筹。",
+          "match": "公司沿革给出了人员规模、时间和分工。官网自述的组队月份不等于公司登记日期。",
+          "sources": [
+            {
+              "title": "青蓝图官网 · 邹霖介绍及三个产品的里程碑",
+              "url": "https://beneblue.co/zh/pages/about-us"
+            },
+            {
+              "title": "青蓝图官网 · 三个产品的分工与项目数字",
+              "url": "https://beneblue.co/zh"
+            }
+          ]
+        }
+      ],
       "sources": [
         {
           "url": "https://www.xiaoyuzhoufm.com/episode/67fbe0a759699d74dc77e3dc",
           "title": "EP5. 青蓝图邹霖：从大疆离职创业，到AI硬件出海操盘手 - Z Talk | 小宇宙 - 听播客，上小宇宙"
-        },
-        {
-          "url": "https://www.jiachengcap.com/blog/20260418_c476",
-          "title": "4月29日深圳，嘉程X元璟的AI原生硬件创新局！全球巿场落地/软件交互定义/场景落地｜嘉程创业流水席第297期"
         }
       ]
     },
@@ -104,15 +474,19 @@
       "name": "毛文峥",
       "kind": "校友报道",
       "status": "人物资料",
-      "summary": "研究供应链管理、实证运营管理、产业组织和法律经济学，关注企业如何应对产品召回。",
+      "note": "香港大学所载简历同时写明浙大金融本科、入学时间以及 ITP 辅修。",
+      "summary": "同济大学管理高等研究院副教授。研究一份外卖的派单和到达时间如何影响顾客复购，以及高温怎样改变骑手的劳动。主持 2026–2029 年智能配送与多渠道协同研究。",
       "category": "科研",
       "org": "同济大学经济与管理学院",
       "role": "副教授、全球管理硕士项目学术主任",
-      "asof": "2024 年起任职，另核教师主页",
+      "asof": "2026-11-19 论文上线，另核教师页",
       "education": "2009—2013 年在浙江大学读金融学本科，辅修竺可桢学院 ITP。2015 年获香港中文大学经济学研究型硕士，2020 年获香港大学管理与战略博士。",
-      "career": "在同济大学管理高等研究院任教，2024 年起任副教授、全球管理硕士项目学术主任。曾主持国家自然科学基金青年项目，分析复杂供应链中企业的产品召回与供应布局策略。",
-      "rank": 60,
-      "sources": [
+      "career": "2020 年进入同济任助理教授，2024 年起任副教授兼全球管理硕士项目学术主任。早期从行政征收判决和产品召回研究规则与企业行为，后来用外卖运营数据研究配送决策。为本科生和研究生教授运营管理、决策分析和可持续发展运营管理等课程。",
+      "caution": "同济教师页另列工作论文。已发表作品、管理评论、在研课题与模拟研究的结论分别标明。",
+      "tag": "国际学术",
+      "revision": "补充核对",
+      "rank": 20,
+      "enroll": [
         {
           "url": "https://phd.hkubs.hku.hk/f/page/252097/252687/MAO%20Wenzheng%20CV.pdf#page=1",
           "title": "香港大学｜毛文峥简历，含 ITP 辅修"
@@ -120,15 +494,104 @@
       ],
       "updates": [
         {
-          "date": "2025",
+          "date": "2026-11-19",
+          "kind": "论文",
+          "title": "极端高温怎样改变外卖骑手的工作",
+          "text": "与 Run Ge、Susan Feng Lu 合作，从即时外卖平台数据研究高温暴露与零工劳动。同济个人页将其标为通讯作者，正式论文中为第三署名。",
+          "match": "香港大学存档简历列明 ITP。同济教师页逐条列出对应论文，并与期刊单位、作者和标题交叉核对。",
+          "sources": [
+            {
+              "url": "https://doi.org/10.1287/msom.2025.0410",
+              "title": "The Impact of Heat Hazard on Gig Economy Workers: Evidence from An On-demand Food Delivery Platform"
+            },
+            {
+              "title": "同济大学经管学院 · 现任岗位、项目、工作论文与教学",
+              "url": "https://sem.tongji.edu.cn/semch/41582.html"
+            },
+            {
+              "title": "同济管理高等研究院 · 高温与骑手的研究解读",
+              "url": "https://aib.tongji.edu.cn/3c/63/c17210a343139/page.htm"
+            }
+          ]
+        },
+        {
+          "date": "2026–2029",
+          "kind": "在研项目",
+          "title": "数据驱动的 O2O 多渠道协同与智能配送策略研究",
+          "text": "同济教师主页列毛文峥为国家自然科学基金面上项目主持人，项目期延续至 2029 年。",
+          "match": "校方在基金项目栏明确主持身份与期限。",
+          "sources": [
+            {
+              "title": "同济大学经管学院 · 现任岗位、项目、工作论文与教学",
+              "url": "https://sem.tongji.edu.cn/semch/41582.html"
+            }
+          ]
+        },
+        {
+          "date": "2026",
+          "kind": "在研方向",
+          "title": "门店发货、平台竞争与骑手时间压力",
+          "text": "同济工作论文栏列出与 Zhanyu Dong 等人的门店发货研究、与 Ying-ju Chen 及 Ye Qiu 的特许服务和网络竞争研究，以及与 Quanmeng Wang、Tianyang Liu 的时间压力与派单研究。",
+          "match": "按查阅时工作论文栏整理，未算入期刊发表数。",
+          "sources": [
+            {
+              "title": "同济大学经管学院 · 现任岗位、项目、工作论文与教学",
+              "url": "https://sem.tongji.edu.cn/semch/41582.html"
+            }
+          ]
+        },
+        {
+          "date": "2026",
+          "kind": "人才项目",
+          "title": "同济大学列入青年人才项目",
+          "text": "教师页荣誉栏记载 2026 年入选国家高层次人才计划（青年人才），另列 2022 年上海市海外高层次青年人才。",
+          "match": "直接按学校荣誉栏登记。",
+          "sources": [
+            {
+              "title": "同济大学经管学院 · 现任岗位、项目、工作论文与教学",
+              "url": "https://sem.tongji.edu.cn/semch/41582.html"
+            }
+          ]
+        },
+        {
+          "date": "2025-02-20",
           "kind": "论文",
           "title": "Faster Deliveries and Smarter Order Assignments for an On-Demand Meal Delivery Platform",
-          "text": "第一作者，在 Journal of Operations Management 分析即时餐饮配送平台的订单分派和配送时效。",
+          "text": "第一作者。研究发现，在所观察的平台，迟到给复购带来的损失比早到的增益更突出。团队模拟了把未来订单量纳入派单目标的效果，尚不代表平台已部署。",
           "match": "同济大学经管学院个人页明确注记 2009 年入读浙大金融学，公开课题与作品均出自校方履历。",
           "sources": [
             {
+              "title": "同济管理高等研究院 · 订单时效和重复购买",
+              "url": "https://aib.tongji.edu.cn/4a/33/c17211a346675/page.htm"
+            },
+            {
+              "url": "https://doi.org/10.1002/joom.1354",
+              "title": "Faster Deliveries and Smarter Order Assignments for an On‐Demand Meal Delivery Platform"
+            },
+            {
               "url": "https://sem.tongji.edu.cn/semch/41582.html",
               "title": "同济经管｜毛文峥"
+            }
+          ]
+        },
+        {
+          "date": "2024-11-27",
+          "kind": "管理评论",
+          "title": "高温天多出的订单由谁承担",
+          "text": "与 Susan F. Lu 和 Run Ge 在《哈佛商业评论》讨论高温时平台需求、骑手劳动和平台派单之间的张力。",
+          "match": "原刊作者与同济研究院中文介绍逐一相符。",
+          "sources": [
+            {
+              "url": "https://hbr.org/2024/11/when-gig-work-meets-extreme-weather",
+              "title": "Harvard Business Review · When Gig Work Meets Extreme Weather"
+            },
+            {
+              "title": "同济管理高等研究院 · 高温与骑手的研究解读",
+              "url": "https://aib.tongji.edu.cn/3c/63/c17210a343139/page.htm"
+            },
+            {
+              "title": "同济大学经管学院 · 现任岗位、项目、工作论文与教学",
+              "url": "https://sem.tongji.edu.cn/semch/41582.html"
             }
           ]
         },
@@ -192,6 +655,10 @@
           "match": "同济大学经管学院个人页明确注记 2009 年入读浙大金融学，公开课题与作品均出自校方履历。",
           "sources": [
             {
+              "url": "https://doi.org/10.1287/msom.2022.1112",
+              "title": "On-Demand Meal Delivery Platforms: Operational Level Data and Research Opportunities"
+            },
+            {
               "url": "https://sem.tongji.edu.cn/semch/41582.html",
               "title": "同济经管｜毛文峥"
             }
@@ -205,21 +672,58 @@
           "match": "同济大学经管学院个人页明确注记 2009 年入读浙大金融学，公开课题与作品均出自校方履历。",
           "sources": [
             {
+              "url": "https://doi.org/10.1287/msom.2021.1042",
+              "title": "Before It’s Too Late: Product Recall Delays and Policy Design"
+            },
+            {
               "url": "https://sem.tongji.edu.cn/semch/41582.html",
               "title": "同济经管｜毛文峥"
             }
           ]
         },
         {
-          "date": "2021",
+          "date": "2021-02-22",
           "kind": "论文",
           "title": "Legal Doctrine and Judicial Review of Eminent Domain in China",
-          "text": "第一作者，与乔仕彤研究中国征收制度的司法审查，发表于 Law & Social Inquiry。",
+          "text": "剑桥出版社目录列 Wenzheng Mao、Shitong Qiao。两人研究中国征收制度中的司法审查。杜克书目页的作者顺序相反，采用原刊顺序。",
           "match": "同济大学经管学院个人页明确注记 2009 年入读浙大金融学，公开课题与作品均出自校方履历。",
           "sources": [
             {
+              "title": "剑桥大学出版社 · 2021 年作者署名及上线时间",
+              "url": "https://www.cambridge.org/core/journals/law-and-social-inquiry/article/abs/legal-doctrine-and-judicial-review-of-eminent-domain-in-china/8C856448F6FE807277DAEE813DC94FB6"
+            },
+            {
+              "title": "Law & Social Inquiry 第 46 卷第 3 期目录",
+              "url": "https://resolve.cambridge.org/core/services/aop-cambridge-core/content/view/B4A440B62483D8774CAA8586E26AFB9C/S0897654621000459a.pdf/lsi_volume_46_issue_3_cover_and_front_matter.pdf#page=5"
+            },
+            {
+              "title": "杜克大学 · 2021 年文章的索引记录",
+              "url": "https://scholars.duke.edu/publication/1490281"
+            },
+            {
               "url": "https://sem.tongji.edu.cn/semch/41582.html",
               "title": "同济经管｜毛文峥"
+            }
+          ]
+        },
+        {
+          "date": "2020",
+          "kind": "学位论文",
+          "title": "Two essays on quality management",
+          "text": "香港大学学术库以中英文姓名收录其博士论文，主题为质量管理。",
+          "match": "学术库同时给出作者中英文名，对照同济教育履历。",
+          "sources": [
+            {
+              "title": "香港大学学术库 · 毛文峥博士论文，2020",
+              "url": "https://hub.hku.hk/handle/10722/286780"
+            },
+            {
+              "title": "同济大学经管学院 · 现任岗位、项目、工作论文与教学",
+              "url": "https://sem.tongji.edu.cn/semch/41582.html"
+            },
+            {
+              "title": "香港大学 · 求职简历列 2009 年本科和 ITP",
+              "url": "https://phd.hkubs.hku.hk/f/page/252097/252687/MAO%20Wenzheng%20CV.pdf#page=1"
             }
           ]
         },
@@ -231,6 +735,10 @@
           "match": "同济大学经管学院个人页明确注记 2009 年入读浙大金融学，公开课题与作品均出自校方履历。",
           "sources": [
             {
+              "title": "清华法学 · 2018 年第 4 期文章转载",
+              "url": "https://www.sohu.com/a/508627882_121123752"
+            },
+            {
               "url": "https://sem.tongji.edu.cn/semch/41582.html",
               "title": "同济经管｜毛文峥"
             }
@@ -241,14 +749,48 @@
     {
       "name": "任璐",
       "kind": "校友活动",
-      "status": "校友记录",
+      "status": "项目报道",
       "major": "英语",
       "note": "2017年集体演唱浙大120周年校庆主打歌《最美青春遇见你》。按报道中所列本科年级归档。",
-      "summary": "2017年集体演唱浙大120周年校庆主打歌《最美青春遇见你》。按报道中所列本科年级归档。",
+      "summary": "2017 年参与演唱浙大 120 周年校庆主打歌《最美青春遇见你》。主创名单标注其为2009级英语专业 ITP 学员。",
+      "category": "校园文化",
+      "org": "浙大 120 周年校庆",
+      "role": "集体演唱者",
+      "asof": "2017-05",
+      "revision": "补充核对",
+      "rank": 79,
       "enroll": [
         {
           "url": "https://www.sohu.com/a/140445884_329003",
           "title": "浙江大学120周年校庆主打歌首发｜集体演唱者名单"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2017-05",
+          "kind": "校庆作品",
+          "title": "浙大 120 周年主打歌集体演唱",
+          "text": "与王润宇等校友参加《最美青春遇见你》的集体演唱。该作品收录于浙大校庆纪念专辑。",
+          "match": "演唱名单明列姓名、专业、年级和 ITP。年级按该报道所列本科入学年。",
+          "sources": [
+            {
+              "title": "浙江大学 120 周年校庆主打歌 · 主创回忆、专业和集体演唱名单",
+              "url": "https://www.sohu.com/a/140445884_329003"
+            }
+          ]
+        },
+        {
+          "date": "8 月 20 日（原文未标年）",
+          "kind": "班级记忆",
+          "title": "参与《梦与追求》录制",
+          "text": "上海合声组。五位同学在录音棚里合作七小时，完成了 90 轨合声。",
+          "match": "强化班班歌录制实录逐人标注年级。",
+          "sources": [
+            {
+              "title": "ITP 原站存档｜班歌，18年ITP师生共赴的约",
+              "url": "https://web.archive.org/web/20200109022254id_/http://itper.org/index.php/Index/viewPost/id/51"
+            }
+          ]
         }
       ]
     },
@@ -258,10 +800,303 @@
       "status": "校友记录",
       "note": "强化班官网录音纪实标为09级。上海录音团队成员，参与班歌和声录制。",
       "summary": "强化班官网录音纪实标为09级。上海录音团队成员，参与班歌和声录制。",
+      "revision": "补充核对",
       "enroll": [
         {
           "url": "https://web.archive.org/web/20200109022254id_/http://itper.org/index.php/Index/viewPost/id/51",
           "title": "ITP 原站存档｜班歌，18年ITP师生共赴的约"
+        }
+      ],
+      "updates": [
+        {
+          "date": "8 月 20 日（原文未标年）",
+          "kind": "班级记忆",
+          "title": "参与《梦与追求》录制",
+          "text": "上海合声组。五位同学在录音棚里合作七小时，完成了 90 轨合声。",
+          "match": "强化班班歌录制实录逐人标注年级。",
+          "sources": [
+            {
+              "title": "ITP 原站存档｜班歌，18年ITP师生共赴的约",
+              "url": "https://web.archive.org/web/20200109022254id_/http://itper.org/index.php/Index/viewPost/id/51"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "雷李楠",
+      "kind": "校友报道",
+      "status": "人物资料",
+      "major": "电气工程",
+      "note": "浙大校方报道同时提及 2009 级、混合班和 ITP。学院教师履历列 2013 年竺可桢学院电气工程本科，与校友届别相合。",
+      "summary": "早年担任浙大学生节能减排协会第三任主席。后来研究制造业企业怎样在细分市场取得优势，主持国家重点研发计划青年科学家项目，把企业实地研究转化为商学院教学案例。",
+      "category": "高校/科研",
+      "org": "浙江大学国际联合商学院（ZIBS）",
+      "role": "长聘轨助理教授、研究员、博士生导师",
+      "asof": "2026-10-15",
+      "education": "2013 年浙江大学电气工程本科。2016 年获英国利兹大学国际商务研究型硕士，2018 年获浙大市场营销方向博士。",
+      "career": "2018—2020 年在浙大做博士后，2020 年 7 月起任教。学院履历列 2021 年 3 月起担任隐形冠军国际研究中心副主任，曾任 iMBA 项目学术主任。另主持撰写企业案例，组织学生讨论双环传动、亨通光电的实践。与吴晓波合著中国隐形冠军的英文书籍章节。",
+      "caution": "校友报道支持其参与 ITP，尚未取得整届录取表。网络首发、正式刊期和不同版本分别列示。案例企业未列为个人任职或投资。",
+      "tag": "国内代表",
+      "revision": "新增名录",
+      "rank": 40,
+      "enroll": [
+        {
+          "title": "浙大校友报道｜2007 级钱锦远、2009 级雷李楠的 ITP 与协会记录，2017-05-27",
+          "url": "https://www.zju.edu.cn/2017/0527/c33279a1516393/pagem.htm"
+        },
+        {
+          "title": "ZIBS 英文教师履历｜学历、项目、论文与书目",
+          "url": "https://zibs.zju.edu.cn/enzibs/2024/0626/c82466a2946191/page.htm"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-10-15",
+          "kind": "学术交流",
+          "title": "主持隐形冠军国际研讨会部分环节",
+          "text": "大会围绕新兴经济体的细分领域企业，讨论 AI 应用、数据和传统企业组织变革等议题。雷李楠与其他教师分别主持不同环节。",
+          "match": "ZIBS 会后报道于 10 月 19 日刊发，活动为 10 月 15 日。未把其他嘉宾观点归为其个人观点。",
+          "sources": [
+            {
+              "title": "ZIBS｜2026 年隐形冠军国际研讨会，2026-10-19",
+              "url": "https://zibs.zju.edu.cn/2026/1019/c81690a3216282/page.htm"
+            }
+          ]
+        },
+        {
+          "date": "2026-01-29",
+          "kind": "书籍章节",
+          "title": "再访中国隐形冠军的数字化",
+          "text": "与吴晓波合写的中国案例见 Springer 的 Hidden Champions in Rising Economies。另有 2021 年案例集中的同名章节，两者各有 DOI。",
+          "match": "同一研究者组合、书名和章节记录，保留版本说明。",
+          "sources": [
+            {
+              "title": "Springer · 新兴经济体隐形冠军案例新书",
+              "url": "https://link.springer.com/book/10.1007/978-3-032-08263-3"
+            },
+            {
+              "title": "Hidden Champions of China: Digitalization of Hidden Champions in China",
+              "url": "https://eurekamag.com/research/103/512/103512061.php"
+            },
+            {
+              "title": "ZIBS 英文教师页 · 逐篇列出论文、著作及会议",
+              "url": "https://zibs.zju.edu.cn/enzibs/2024/0626/c82466a2946191/page.htm"
+            }
+          ]
+        },
+        {
+          "date": "2026",
+          "kind": "论文",
+          "title": "企业说要做的事，与后来真的做了多少",
+          "text": "论文 Discrepancy is not always evil 分析 2012—2021 年的 1222 家中国专精特新上市公司。样本中，战略认知和行动的差异与企业业绩呈倒 U 形关系。",
+          "match": "按正式卷期与 DOI 去重，早期工作题名与最终发表题名有差别。统计关联不能直接当成个别公司决策的因果依据。",
+          "sources": [
+            {
+              "title": "EconPapers｜Asia Pacific Journal of Management，2026 年第 43 卷第 2 期",
+              "url": "https://econpapers.repec.org/article/kapasiapa/v_3a43_3ay_3a2026_3ai_3a2_3ad_3a10.1007_5fs10490-024-10003-3.htm"
+            },
+            {
+              "url": "https://doi.org/10.1007/s10490-024-10003-3",
+              "title": "论文原文｜Discrepancy is not always evil，DOI 10.1007/s10490-024-10003-3"
+            },
+            {
+              "title": "ZIBS 英文教师履历｜学历、项目、论文与书目",
+              "url": "https://zibs.zju.edu.cn/enzibs/2024/0626/c82466a2946191/page.htm"
+            }
+          ]
+        },
+        {
+          "date": "2026",
+          "kind": "教学案例",
+          "title": "双环传动与亨通光电如何进入课堂",
+          "text": "雷李楠主持撰写的三篇案例取材于两家企业的实践。课程请学生讨论，专注一个行业积累起来的能力如何用于新场景，制造经验如何通过数字工具共享。",
+          "match": "中心活动报道写明作者与案例企业。年份是报道时间，未指代企业工作经历。",
+          "sources": [
+            {
+              "title": "潮新闻 · 双环传动、亨通光电等教学案例",
+              "url": "https://tidenews.com.cn/news.html?id=3565785"
+            },
+            {
+              "title": "国际校区｜雷李楠的校企案例与人才培养",
+              "url": "https://www.intl.zju.edu.cn/pod/zh-hans/node/851"
+            }
+          ]
+        },
+        {
+          "date": "2024-04-26",
+          "kind": "教学案例",
+          "title": "从价值链到价值网络",
+          "text": "学院公布，雷李楠牵头的单项冠军成长研究获“全国百篇优秀管理案例”重点项目立项。",
+          "match": "按立项表述，不另写作结项获奖。",
+          "sources": [
+            {
+              "title": "浙大国际联合商学院 · 2024 年全国重点案例项目立项",
+              "url": "https://zibs.zju.edu.cn/2024/0426/c81949a2947704/page.htm"
+            }
+          ]
+        },
+        {
+          "date": "2023",
+          "kind": "翻译",
+          "title": "把赫尔曼·西蒙的新作译成中文",
+          "text": "参与《隐形冠军 2：新时代、新趋势、新策略》的翻译工作，机械工业出版社出版。",
+          "match": "浙大英文教师简历和中文图书馆书目均明确译者。",
+          "sources": [
+            {
+              "title": "图书馆目录 · 隐形冠军 2 著者与译者",
+              "url": "https://jp.tfswufe.edu.cn/opac/book/0f85979ecc9f16df6f1b386714de2841"
+            },
+            {
+              "title": "ZIBS 英文教师页 · 逐篇列出论文、著作及会议",
+              "url": "https://zibs.zju.edu.cn/enzibs/2024/0626/c82466a2946191/page.htm"
+            }
+          ]
+        },
+        {
+          "date": "2022-12-15",
+          "kind": "科研项目",
+          "title": "主持现代服务业发展水平评价课题",
+          "text": "获批国家重点研发计划青年科学家项目“现代服务业发展水平评价理论与方法研究”。计划把服务质量、价值与科技创新效能转成评价指标，并开发支持动态决策的原型系统。",
+          "match": "学院公布主持人、协作团队、研究目标。立项说明没有被当成结题验收结果。",
+          "sources": [
+            {
+              "title": "浙大国际联合商学院｜现代服务业评价课题获批，2022-12-15",
+              "url": "https://zibs.zju.edu.cn/2022/1215/c81949a2947339/page.htm"
+            }
+          ]
+        },
+        {
+          "date": "2022",
+          "kind": "论文",
+          "title": "企业家如何理解自己的细分市场",
+          "text": "与 Yanan Fu、Xiaobo Wu、Jian Du在 Management and Organization Review 发表研究，考察管理者认知的结构与内容怎样组合，解释企业在细分市场中的表现。刊载于第 18 卷第 2 期，第 395 至 423 页。",
+          "match": "英文教师页的 Linan Lei、Yanan Fu、Xiaobo Wu、Jian Du 与期刊页对应。",
+          "sources": [
+            {
+              "title": "Cambridge University Press｜Management and Organization Review，第 18 卷第 2 期",
+              "url": "https://www.cambridge.org/core/journals/management-and-organization-review/article/abs/match-between-structural-attributes-and-contentbased-orientation-of-managerial-cognition-an-exploratory-fsqca-study-of-hidden-champions/D9C16B1DF32E51CC4BD9D0500F1482D3"
+            },
+            {
+              "title": "ZIBS 英文教师履历｜学历、项目、论文与书目",
+              "url": "https://zibs.zju.edu.cn/enzibs/2024/0626/c82466a2946191/page.htm"
+            }
+          ]
+        },
+        {
+          "date": "2021",
+          "kind": "著作",
+          "title": "把中国的隐形冠军放进国际比较",
+          "text": "与吴晓波合写 Hidden Champions in China，收入 Springer 出版的多国案例书。同年两人还就中国包容性创新体系合写 Oxford Handbook of China Innovation 章节。",
+          "match": "教师书目逐项列出作者与出版社。",
+          "sources": [
+            {
+              "title": "ZIBS 英文教师履历｜学历、项目、论文与书目",
+              "url": "https://zibs.zju.edu.cn/enzibs/2024/0626/c82466a2946191/page.htm"
+            },
+            {
+              "title": "Hidden Champions in Dynamically Changing Societies",
+              "url": "https://link.springer.com/book/10.1007/978-3-030-65451-1"
+            }
+          ]
+        },
+        {
+          "date": "2019",
+          "kind": "专著",
+          "title": "用管理者的决策理解制造企业如何成长",
+          "text": "浙江大学出版社出版《中国制造业隐形冠军：从管理认知到企业成长》。图书是她把管理者认知与企业成长放在一起讨论的早期成果之一。",
+          "match": "ZIBS 教师页按标题和合作者列出。日期分别按出版书目和期刊卷期整理。",
+          "sources": [
+            {
+              "title": "浙大社科院 · 拟报送成果名单第 129 项书目",
+              "url": "https://rwsk.zju.edu.cn/_upload/article/files/9d/10/75b421074e04b84280b644c26427/c12f18b6-237a-4193-a67f-3c5e3a2b6695.pdf#page=6"
+            },
+            {
+              "title": "ZIBS 英文教师页 · 逐篇列出论文、著作及会议",
+              "url": "https://zibs.zju.edu.cn/enzibs/2024/0626/c82466a2946191/page.htm"
+            }
+          ]
+        },
+        {
+          "date": "2016-11",
+          "kind": "合作论文",
+          "title": "三届校友在同一篇阀门论文上署名",
+          "text": "钱锦远、刘步展、雷李楠分别为第一、第二和第三署名者。研究发表在 International Journal of Hydrogen Energy 第 41 卷，讨论节流孔对先导式截止阀压差的影响。",
+          "match": "隆德大学列七位作者。J-GLOBAL 分列浙大过程设备研究所及管理学院。姓名、院系、重叠在校经历和相邻年份合作者相合。",
+          "sources": [
+            {
+              "title": "隆德大学研究门户 · 不同节流孔与阀门压差",
+              "url": "https://portal.research.lu.se/en/publications/effects-of-orifice-on-pressure-difference-in-pilot-control-globe-/"
+            },
+            {
+              "title": "日本科学技术振兴机构 J-GLOBAL · 2016 年论文七位作者单位",
+              "url": "https://jglobal.jst.go.jp/detail?JGLOBAL_ID=201602279151816243"
+            },
+            {
+              "title": "浙大校友报道｜2007 级钱锦远、2009 级雷李楠的 ITP 与协会记录，2017-05-27",
+              "url": "https://www.zju.edu.cn/2017/0527/c33279a1516393/pagem.htm"
+            },
+            {
+              "title": "ZIBS 英文教师履历｜学历、项目、论文与书目",
+              "url": "https://zibs.zju.edu.cn/enzibs/2024/0626/c82466a2946191/page.htm"
+            },
+            {
+              "title": "垂直管线型先导式截止阀的阀芯运动过程数值分析",
+              "url": "https://zzs.ujs.edu.cn/pgjxgcxb/CN/10.3969/j.issn.1674-8530.15.0206"
+            },
+            {
+              "title": "隆德大学 · 2015 年 ASME 大学校舍能耗会议论文",
+              "url": "https://www.lunduniversity.lu.se/publication/284dd2ee-0632-492f-829e-50c3e33d0cbc"
+            },
+            {
+              "title": "隆德大学 · 高压减压阀流动分析，2016 年 7 月",
+              "url": "https://portal.research.lu.se/sv/publications/mach-number-analysis-on-multi-stage-perforated-plates-in-high-pre/"
+            },
+            {
+              "title": "浙大特种控制阀研究团队 · 七位共同作者",
+              "url": "https://zjuvalve.com/sys-nd/338.html"
+            }
+          ]
+        },
+        {
+          "date": "2013-06",
+          "kind": "求学",
+          "title": "电气工程背景与节能减排协会",
+          "text": "从竺可桢学院电气工程专业毕业。校方回顾其本科阶段，列出节能减排协会第三任主席经历、蒲公英创业大赛和节能减排竞赛。",
+          "match": "校方报道和院系英文简历相互印证。日期为本科毕业月，未指定竞赛年份与名次。",
+          "sources": [
+            {
+              "title": "浙大校友报道｜2007 级钱锦远、2009 级雷李楠的 ITP 与协会记录，2017-05-27",
+              "url": "https://www.zju.edu.cn/2017/0527/c33279a1516393/pagem.htm"
+            },
+            {
+              "title": "ZIBS 英文教师履历｜学历、项目、论文与书目",
+              "url": "https://zibs.zju.edu.cn/enzibs/2024/0626/c82466a2946191/page.htm"
+            }
+          ]
+        },
+        {
+          "date": "2011",
+          "kind": "创赛",
+          "title": "节能电视插座 · 校级二等奖",
+          "text": "浙江大学第四届大学生节能减排社会实践与科技竞赛，雷李楠列为参赛队员。作品关注电视插座用电，指导教师王维东。浙大成绩表第 9 项同时列出了各位同学的院系。",
+          "match": "姓名、竺院经历、就学时间及节能减排协会经历吻合。表内第六名队员对应竺院。",
+          "sources": [
+            {
+              "title": "浙大本科生院 · 第四届节能减排赛第 9、26 项，2011-05-31",
+              "url": "https://ugrs.zju.edu.cn/2011/0531/c1299a156549/page.htm"
+            },
+            {
+              "title": "浙大校友报道｜2007 级钱锦远、2009 级雷李楠的 ITP 与协会记录，2017-05-27",
+              "url": "https://www.zju.edu.cn/2017/0527/c33279a1516393/pagem.htm"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "浙大教师主页｜雷李楠，更新于 2026-08-03",
+          "url": "https://person.zju.edu.cn/leiln"
         }
       ]
     }

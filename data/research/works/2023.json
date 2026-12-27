@@ -1,0 +1,58 @@
+[
+  {
+    "id": "2023-徐舒琪",
+    "date": "2025-05-16",
+    "online": "",
+    "print": "2025-05-16",
+    "doi": "10.1109/cieec64805.2025.11116541",
+    "url": "https://doi.org/10.1109/cieec64805.2025.11116541",
+    "orcid": "",
+    "title": "Coordinated Peak Shaving Strategy Using Mixed V1G and V2G Electric Vehicles",
+    "author": "Shuqi Xu",
+    "position": 5,
+    "total": 6,
+    "journal": "2025 IEEE 8th International Electrical and Energy Conference (CIEEC)",
+    "type": "会议论文",
+    "why": "熊周智与徐舒琪同列浙大参赛表和发明人栏。论文还可对应褚玘铖、金谦豪、郭宸旭及耿光超。",
+    "sources": [
+      {
+        "title": "Lab 203 · Zhouzhi Xiong 的协同削峰文献与共同作者",
+        "url": "https://www.powerhpc.net/zh/authors/zhouzhi-xiong/"
+      },
+      {
+        "title": "CN120773605A · 浙大电动汽车调度发明申请，发明人名单及日期",
+        "url": "https://patents.google.com/patent/CN120773605A/zh"
+      },
+      {
+        "title": "浙大计算机学院 · 省赛分工、试点与导师（转载）",
+        "url": "https://www.sohu.com/a/897958416_121123685"
+      }
+    ]
+  },
+  {
+    "id": "2023-徐舒琪",
+    "date": "2026-11-09",
+    "online": "2026-11-09",
+    "print": "2026-11-10",
+    "doi": "10.1145/3767308.3836001",
+    "url": "https://doi.org/10.1145/3767308.3836001",
+    "orcid": "0009-0008-6942-3606",
+    "title": "DenseScout: Algorithm-System Co-design for Budgeted Tiny Object Selection on Edge Platforms",
+    "author": "Shuqi Xu",
+    "position": 4,
+    "total": 6,
+    "journal": "Proceedings of the 34th ACM International Conference on Multimedia",
+    "type": "会议论文",
+    "why": "两名作者、浙江大学署名和合作时间与先前充电调度论文相符。跨领域匹配以组合署名为据。",
+    "sources": [
+      {
+        "title": "DenseScout · arXiv 预印本与版本记录",
+        "url": "https://arxiv.org/abs/2604.25300"
+      },
+      {
+        "url": "https://doi.org/10.1109/cieec64805.2025.11116541",
+        "title": "IEEE CIEEC 2025 · 两类电动汽车协同削峰"
+      }
+    ]
+  }
+]

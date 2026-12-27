@@ -3,6 +3,11 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="referrer" content="no-referrer" />
+    <meta
+      name="description"
+      content="按年级、公司和项目查阅浙大创新与创业管理强化班校友的创业、投资、工作和科研经历。附原始来源与核对依据。"
+    />
     <title>浙大 ITP 人物志 · @@SPAN@@ 级</title>
     <link rel="icon" href="@@ICON@@" />
     <style>
@@ -24,8 +29,8 @@
         ><a
           class="download btn"
           href="https://github.com/handsomemorgan/ITPers/issues/new/choose"
-          target="_blank"
           rel="noreferrer"
+          target="_blank"
           >参与共创 ↗</a
         >
       </div>
@@ -53,13 +58,18 @@
             ><input
               type="search"
               id="query"
-              placeholder="搜索姓名、公司、课题或项目"
-              aria-label="搜索姓名、公司、课题或项目"
+              placeholder="搜索姓名、公司、项目或作品"
+              aria-label="搜索姓名、公司、项目或作品"
               autocomplete="off"
             /><kbd>/</kbd></label
           >
         </div>
         <div class="meta" id="meta"></div>
+        <div class="browse" id="browse">
+          <button id="stories">人物专题</button><button id="network">合作与交集</button
+          ><button id="companies">股权与财务</button><button id="library">论文与作品</button
+          ><button id="newcomers">本版补录</button>
+        </div>
         <div id="tabs" aria-label="按领域或代表人物筛选"></div>
         <div class="controls spaced">
           <label class="pick" id="mobile"
@@ -73,6 +83,12 @@
             <label class="pick"
               ><select id="mode" aria-label="资料类型">
                 <option value="0">全部资料</option>
+                <option value="13">人物专题</option>
+                <option value="14">股权与财务</option>
+                <option value="15">合作与交集</option>
+                <option value="18">论文与作品</option>
+                <option value="16">专利文件</option>
+                <option value="17">本版补录</option>
                 <option value="9">研究与业务</option>
                 <option value="10">企业与投资</option>
                 <option value="11">创赛与项目</option>
@@ -108,28 +124,37 @@
         <section id="cards" aria-label="人物目录"></section>
         <button id="more" class="more btn" hidden>查看更多</button>
         <footer class="spaced">
-          <button id="csv" class="btn">导出筛选结果 CSV ↓</button
-          ><span
+          <span
             ><a href="https://itpers.morganouyang.cn/" target="_blank" rel="noreferrer"
               >线上完整版与 Excel ↗</a
             ></span
+          ><button id="csv" class="btn">导出筛选结果 CSV ↓</button
+          ><a
+            class="btn"
+            href="https://github.com/handsomemorgan/ITPers"
+            rel="noreferrer"
+            target="_blank"
+            >GitHub 共创 ↗</a
           ><button class="btn" id="coverage">查看年级覆盖与来源 ↗</button>
         </footer>
       </main>
     </div>
     <dialog id="modal" aria-labelledby="mtitle">
       <div class="dtop spaced">
-        <span id="mtitle">人物档案</span
+        <button id="goBack" hidden title="回到上一份档案">← 返回</button
+        ><span id="mtitle">人物档案</span><button id="copy" hidden>复制链接</button
         ><button id="close" aria-label="关闭" autofocus>
           <svg viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18" /></svg>
         </button>
       </div>
-      <div id="inside"></div>
+      <div id="sections" aria-label="档案章节" hidden></div>
+      <div id="inside" tabindex="-1"></div>
       <div class="dbtm spaced">
         <button id="prev">← 上一位</button><span id="position"></span
         ><button id="next">下一位 →</button>
       </div>
     </dialog>
+    <noscript>请开启 JavaScript 以浏览名录。</noscript>
     <script id="directory" type="application/json">
       @@DATA@@
     </script>

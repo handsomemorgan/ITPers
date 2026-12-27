@@ -1,0 +1,478 @@
+[
+  {
+    "id": "2014-武祥吉",
+    "title": "从江苏赛场追到双深，谁是发明人，哪位股东也是客户",
+    "key": "项目表和论文连起图鸭旧团队，增资表和专利又揭示了新搭档。",
+    "story": "2018 年江苏省冠军项目里有武祥吉、周雷和武俊敏。两年后图鸭的一篇视频压缩论文再次出现三人。进入双深后，合作名单换了。2026 年一项发明授权中的前三名发明人张子文、武祥吉和陈也达，在 2024 年的股东表里都有直接出资。",
+    "now": "同一张表还列了富瀚微和瀚联智芯。穿过基金可以看到富瀚微早已参与。它直接入股后又成为客户，2026 年上半年采购额超过前两个完整年度之和。",
+    "question": "关联采购额度后来提高到 2,000 万元，远大于已披露发生额。判断业务规模仍需更多客户的收入、验收及回款数据。",
+    "sources": [
+      {
+        "title": "南京大学 · 省赛冠军团队与图鸭项目详情",
+        "url": "https://www.thepaper.cn/newsDetail_forward_2284266"
+      },
+      {
+        "title": "CVF · 图鸭团队 CVPR Workshops 2020 原文",
+        "url": "https://openaccess.thecvf.com/content_CVPRW_2020/papers/w7/Wu_End-to-End_Optimized_Video_Compression_With_MV-Residual_Prediction_CVPRW_2020_paper.pdf#page=1"
+      },
+      {
+        "title": "富瀚微 2024 年对外投资公告 · 收入、损益及增资前后九名原股东",
+        "url": "https://static.cninfo.com.cn/finalpage/2024-10-29/1221542518.PDF#page=3"
+      },
+      {
+        "title": "富瀚微 2024 年对外投资公告 · 新增股东与协议拟定条款",
+        "url": "https://static.cninfo.com.cn/finalpage/2024-10-29/1221542518.PDF#page=4"
+      },
+      {
+        "title": "CN116055727B · 双深图像编解码发明授权",
+        "url": "https://patents.google.com/patent/CN116055727B/en"
+      },
+      {
+        "title": "富瀚微 2024 年 6 月产业基金公告 · 七名合伙人变更前后认缴额",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN202406281637025768_1.pdf#page=4"
+      },
+      {
+        "title": "季丰电子 2026 年招股申报稿 · 江阴瀚联上层合伙人",
+        "url": "https://reportdocs.static.szse.cn/UpFiles/rasinfodisc1/202606/RAS_202606_1019050D264266C603470FA4D00B2974157343.pdf#page=102"
+      },
+      {
+        "title": "富瀚微 2025 年财报附注 · 连续两年向双深采购技术服务",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-04-03/1225077665.PDF#page=115"
+      },
+      {
+        "title": "富瀚微 2026 年半年报 · 向双深采购金额",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-08-28/c3dd3c5a-d9bc-429b-9172-9751fd957632.PDF#page=142"
+      },
+      {
+        "title": "富瀚微 2026 年 10 月公告 · 增加关联交易额度",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-10-09/1225599082.PDF#page=1"
+      },
+      {
+        "title": "富瀚微 2026 年 10 月公告 · 新名称、股权及已发生额",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-10-09/1225599082.PDF#page=2"
+      }
+    ]
+  },
+  {
+    "id": "2014-吴昊潜",
+    "title": "做三维角色的研究者，为什么后来做了一只会记事的猫",
+    "key": "研究论文里，用户通过文字改变角色的样子。到了创业项目，团队关心的是角色怎样参与第二天的生活。",
+    "story": "吴昊潜的技术经历从校企图像处理到网易伏羲的渲染与角色编辑。他和黄思铭在创业营演示的 MotiCat，把互动放到了手机上。实际产品逐步加入能延续多次对话的备忘、提醒与记忆功能。",
+    "now": "按公司全称核对开发者声明和应用提供者，找到了“小喵希拉”的连续版本记录。另一条交集来自创业前的授权专利，同列发明人的还有董霖和方毅。",
+    "question": "没有资料表明这件早期专利授权给新公司。产品页也不足以核实用户规模、收入和投资人权益。",
+    "sources": [
+      {
+        "title": "CN112733704B · 浙大与每日互动联合申请，图像处理发明",
+        "url": "https://patents.google.com/patent/CN112733704B/en"
+      },
+      {
+        "title": "机器之心 · 网易伏羲吴昊潜讲解近场间接光照和逆向渲染",
+        "url": "https://www.bilibili.com/video/BV1ps4y1v7vz/"
+      },
+      {
+        "url": "https://doi.org/10.1109/cvpr52729.2023.00418",
+        "title": "CVPR 2023 · NeFII，近场间接光照下的逆向渲染"
+      },
+      {
+        "url": "https://doi.org/10.1109/tmm.2025.3557611",
+        "title": "IEEE TMM 2025 · ICE，对话式三维游戏角色面部编辑"
+      },
+      {
+        "title": "奇绩创坛 · 2024 年春季营，查找心芯相栖及同调引擎",
+        "url": "https://apply.miracleplus.com/high_quality_content/10765"
+      },
+      {
+        "title": "Apple 中国 · 小喵希拉，提供者与版本历史",
+        "url": "https://apps.apple.com/cn/app/%E5%B0%8F%E5%96%B5%E5%B8%8C%E6%8B%89/id6743750414"
+      },
+      {
+        "title": "小喵希拉 · 2025 年 4 月 5 日开发者声明",
+        "url": "https://sync-xyz.com/privacy/"
+      },
+      {
+        "title": "黄思铭访谈转载 · 合伙人与小喵希拉的产品选择",
+        "url": "https://www.10100.com/article/2739665"
+      }
+    ]
+  },
+  {
+    "id": "2014-吴驰域",
+    "title": "访谈模拟系统，哪些结论还需要向真人求证",
+    "key": "先研究模型的偏差，后用模型辅助消费决策。",
+    "story": "2021 年的论文关注模型会带来怎样的社会偏见。在创业营里，吴驰域和尚晋尝试让搭建调研、模拟问答、整理结论的成本降下来。两件事相连，恰好提出一个问题。模型代替用户回答时，研究者怎样分辨消费者真实偏好和训练材料里的常见说法？",
+    "now": "两人的访谈调研模拟系统已有公开的发明申请。企业团队页和创业营资料能够核对人员和业务，但对模型回答与实地调查结果之间的吻合度没有给出独立评估。",
+    "question": "尚缺真实样本复核结果、客户续费和上海与杭州两种申请主体称谓的登记沿革。",
+    "sources": [
+      {
+        "title": "PMLR · ICML 2021，语言模型中的社会偏见",
+        "url": "https://proceedings.mlr.press/v139/liang21a.html"
+      },
+      {
+        "title": "奇绩创坛 · 2024 年春季营，查找心芯相栖及同调引擎",
+        "url": "https://apply.miracleplus.com/high_quality_content/10765"
+      },
+      {
+        "title": "DICA · 团队与用户研究方向，Jin Shang 和 Chiyu Wu",
+        "url": "https://www.dica.cc/zh/about"
+      },
+      {
+        "title": "CN121414407A · 吴驰域、尚晋的访谈调研模拟申请",
+        "url": "https://patents.google.com/patent/CN121414407A/zh"
+      },
+      {
+        "title": "铅笔道 · 同调未来新增投资人与注册资本，2024 年 9 月 10 日",
+        "url": "https://www.pencilnews.cn/p/45028.html"
+      }
+    ]
+  },
+  {
+    "id": "2014-胡宸瀚",
+    "title": "从脑控赛车到扭蛋机，原来的技术后来去了哪里",
+    "key": "离开一项业务后，人的职业去向、股东权益、专利权会分别变化。",
+    "story": "2015 年，胡宸瀚所在的团队从赛车转到睡眠产品。喜临门投资时，协议把新成果留给神灯，并给投资方有偿使用权和优先购买权。五位自然人出资者不久后共同署名一件睡眠研究专利。",
+    "now": "到 2019 年，胡宸瀚已在做扭蛋零售，原专利则先后转给喜临门和其控股的宝褓海南。追踪另一组扭蛋机专利，能从杭州反身网络反查到苏州反身镜象和胡宸瀚约 30.80% 的认缴记录。",
+    "question": "缺专利实际转让价格、增资协议第二期的支付凭证和最新完整股东表。页面登记状态各异，旧校招中的终端数没有当作现有门店。",
+    "sources": [
+      {
+        "title": "浙江在线 · 胡宸瀚回忆早期赛车、眼罩和人员变化",
+        "url": "https://zjnews.zjol.com.cn/zjnews/hznews/201511/t20151124_570171.shtml"
+      },
+      {
+        "title": "喜临门 2015-071 · 第 3 页，增资前后两张出资表与财务摘要",
+        "url": "https://static.cninfo.com.cn/finalpage/2015-10-24/1201717588.PDF#page=3"
+      },
+      {
+        "title": "喜临门 2015-071 · 第 4 页，分期付款、知识产权及董事提名",
+        "url": "https://static.cninfo.com.cn/finalpage/2015-10-24/1201717588.PDF#page=4"
+      },
+      {
+        "title": "CN105496363A/B · 五位发明人，两次 TR01 权利转移记录",
+        "url": "https://patents.google.com/patent/CN105496363A/zh"
+      },
+      {
+        "title": "喜临门 2024 年报 · 第 60 页，宝褓海南出资与原名",
+        "url": "https://static.cninfo.com.cn/finalpage/2025-04-25/1223278165.PDF#page=60"
+      },
+      {
+        "title": "喜临门 2025 年报 · 第 135 页，浙江神灯减少投资栏",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-04-25/1225186132.PDF#page=135"
+      },
+      {
+        "title": "福布斯中国 · 胡宸瀚上榜零售与电商类别",
+        "url": "https://www.forbeschina.com/entrepreneur/44798"
+      },
+      {
+        "title": "杭州反身网络 · 一种扭蛋机，CN110211307B 授权扉页",
+        "url": "https://patentimages.storage.googleapis.com/42/0b/d7/1344eadb1cc3d7/CN110211307B.pdf#page=1"
+      },
+      {
+        "title": "水滴信用 · 杭州反身网络，股东、任职和对外投资",
+        "url": "https://m.shuidi.cn/company-290bca4d8f38b56d6477fe725a4b11bf.html"
+      },
+      {
+        "title": "水滴信用 · 苏州反身镜象，登记、股东摘要与对外投资",
+        "url": "https://m.shuidi.cn/company-6b1a5b2966ba92321e8eedfac82d7a01.html"
+      }
+    ]
+  },
+  {
+    "id": "2014-黄春喜",
+    "title": "同一辆重卡里有两个研究问题",
+    "key": "黄春喜研究人在驾驶中如何感知和行动，黄奇浩做车载感知与规划。两位 2014 级同学在重卡研究中至少两次共同署名。",
+    "story": "第一项工作把观察时间拉到 120 多个小时，比较开久之后司机反应是否变慢。第二项则只看有其他车辆从右侧汇入的时刻。两次研究所问的问题和观察单位都不同。",
+    "now": "黄春喜随后又参与整理自动化失效场景。这条合作线跨越港科大、智加与蔚来，各单位以论文署名为准。",
+    "question": "两篇研究都不能单独说明车辆安全表现或实际事故率，也未据此推断企业间存在持股或采购。",
+    "sources": [
+      {
+        "title": "同济大学学报 · 辅助驾驶系统与重卡长途疲劳，2024 年第 6 期",
+        "url": "https://tjxb.ijournals.cn/jtuns/article/abstract/202406003"
+      },
+      {
+        "title": "港科大（广州）课题组 · 重卡防御性驾驶研究作者稿",
+        "url": "https://personal.hkust-gz.edu.cn/hedengbo/assets/publicationPDFs/Huang-IJHCI_2025a.pdf#page=1"
+      },
+      {
+        "url": "https://doi.org/10.1080/10447318.2025.2505775",
+        "title": "The Effect of Advanced Driver Assistance Systems on Truck Drivers’ Defensive Driving Behaviors: Insights from a Preliminary On-Road Study"
+      },
+      {
+        "url": "https://doi.org/10.1080/10447318.2026.2721890",
+        "title": "A Taxonomy and Systematic Review of Driving Automation Failure Scenarios"
+      },
+      {
+        "title": "黄奇浩 · 团队项目、专利索引和研究回顾",
+        "url": "https://qihao-huang.github.io/"
+      },
+      {
+        "title": "黄春喜-湖南大学设计艺术学院 - School of Design, Hunan University",
+        "url": "https://design.hnu.edu.cn/info/1025/8568.htm"
+      }
+    ]
+  },
+  {
+    "id": "2014-黄奇浩",
+    "title": "视觉算法、长途驾驶与机器人之间",
+    "key": "黄奇浩个人页的项目按研发时间排列。沿着它给出的专利号回查，能看到成果走出团队、以公司名义申请的时间。",
+    "story": "早年的图像处理研究对应 2022 年提出、2024 年获得授权的腾讯专利。在智加做双目视觉时，黄奇浩还与黄春喜研究司机的疲劳。到蔚来阶段，有同一主题的合作论文，也有数据闭环系统专利申请。",
+    "now": "2026 年，个人主页把最新项目放在三一的机器人移动与操作上，同年公开的一篇独著预印本却是对早年双目测距的回顾。只看发表年份很容易把两段经历混在一起。",
+    "question": "另一项障碍物分类申请还需核对发明人原件。三一项目的产品部署和业务规模没有足够材料。",
+    "sources": [
+      {
+        "title": "黄奇浩 · 团队项目、专利索引和研究回顾",
+        "url": "https://qihao-huang.github.io/"
+      },
+      {
+        "title": "国家知识产权局 · 腾讯图像处理专利授权公告 CN114612510B",
+        "url": "https://patentimages.storage.googleapis.com/66/7d/50/488d728340fed1/CN114612510B.pdf#page=1"
+      },
+      {
+        "url": "https://patentimages.storage.googleapis.com/84/42/60/94bc598e967b06/CN120259812A.pdf#page=1",
+        "title": "国家知识产权局 · 安徽蔚来智驾申请公布 CN120259812A"
+      },
+      {
+        "title": "同济大学学报 · 辅助驾驶系统与重卡长途疲劳，2024 年第 6 期",
+        "url": "https://tjxb.ijournals.cn/jtuns/article/abstract/202406003"
+      },
+      {
+        "title": "港科大（广州）课题组 · 重卡防御性驾驶研究作者稿",
+        "url": "https://personal.hkust-gz.edu.cn/hedengbo/assets/publicationPDFs/Huang-IJHCI_2025a.pdf#page=1"
+      },
+      {
+        "title": "[2604.07980] Object-Centric Stereo Ranging for Autonomous Driving: From Dense Disparit",
+        "url": "https://arxiv.org/abs/2604.07980"
+      }
+    ]
+  },
+  {
+    "id": "2014-李颖翀",
+    "title": "从租一个展位到替品牌算一笔开店账",
+    "key": "一次快闪活动，场地方关心哪一天租出去，品牌关心哪一个点位值这个价。李颖翀先把前一件事放上网。邻汇的投资方后来披露的一笔采购，说明团队怎样接着回答后一件事。",
+    "story": "汇纳科技投入 1,500 万元后，邻汇向它购买了客流数据分析服务。2024 年，邻汇分立出杭州可计算。2025 年，李颖翀作为首位发明人出现在邻汇的商业空间分析专利上。2026 年，海愿资本出资的则是下一层的浙江可计算。",
+    "now": "工商摘要往下还有一家万一商业。它的两名股东，一名能向上追到可计算母子公司，另一名合伙企业也列李颖翀。沿两路分别相乘，表列份额合计约 30.40%。",
+    "question": "分立协议中哪些业务、人员和知识产权发生转移？浙江公司这一轮的增资协议和合伙企业分配规则仍未见。投资方说数千万元，媒体的 4,500 万元和 3 亿元投后估值单列。",
+    "sources": [
+      {
+        "title": "36 氪 · 由李颖翀讲解场地供需两端，2017-12-26",
+        "url": "https://www.36kr.com/p/1722118209537"
+      },
+      {
+        "title": "青年时报 · 李颖翀在梦想小镇介绍邻汇，2018-11-25",
+        "url": "https://www.sohu.com/a/277681544_264933"
+      },
+      {
+        "title": "汇纳科技 2020 年三季报 · 投资额，PDF 第 7 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2020-10-30/1208647734.PDF#page=7"
+      },
+      {
+        "title": "立信答复深交所 · 参股比例与分立注 1，PDF 第 48 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-03-10/1225000901.PDF#page=48"
+      },
+      {
+        "title": "立信答复深交所 · 客流数据与采购合同，PDF 第 51 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-03-10/1225000901.PDF#page=51"
+      },
+      {
+        "title": "立信答复深交所 · 经营数据，第 14 项，PDF 第 53 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-03-10/1225000901.PDF#page=53"
+      },
+      {
+        "url": "https://patentimages.storage.googleapis.com/4c/de/4b/4681ae72f733cc/CN119850253B.pdf#page=1",
+        "title": "国家知识产权局 · 授权公告第 1 页"
+      },
+      {
+        "title": "海愿资本投资公告 · 浙江可计算、拱墅产业基金与 36 氪，2026-07-23",
+        "url": "https://www.hyvccapital.com/sow/62.html"
+      },
+      {
+        "title": "水滴信用 · 杭州可计算开店科技有限公司，登记及股东摘要",
+        "url": "https://m.shuidi.cn/company-bce97c2b3c5dce6b993cbd3595e63601.html"
+      },
+      {
+        "title": "水滴信用 · 浙江可计算开店科技有限公司，登记及股东摘要",
+        "url": "https://m.shuidi.cn/company-39aa337e8efbfbfe25c26b632fcacd01.html"
+      },
+      {
+        "title": "水滴信用 · 杭州万一商业管理有限公司，登记及股东摘要",
+        "url": "https://m.shuidi.cn/company-6b1133b5cf85f1dc4b8bc647ec584574.html"
+      },
+      {
+        "title": "水滴信用 · 杭州覆盖宇宙网络科技合伙企业（有限合伙），登记及股东摘要",
+        "url": "https://m.shuidi.cn/company-8fce275383a5c16b4caa00c16d209801.html"
+      },
+      {
+        "title": "大河财立方 · 6 月 24 日简讯写杭州公司",
+        "url": "https://app.dahecube.com/nweb/spider/20260624/810823n4d5dad7ef5a.htm"
+      },
+      {
+        "title": "蓝鲨消费 · 6 月 25 日报道写浙江公司",
+        "url": "https://www.sohu.com/a/1041337420_120773210"
+      }
+    ]
+  },
+  {
+    "id": "2014-张登攀",
+    "title": "研究浙大创业者的人，也在 ITP 名册里",
+    "key": "2018 年，张登攀谈起个信参加校友创业大赛时，方毅的公司刚过会。后来，张登攀需要跟踪的也不再只是一届比赛里的项目。",
+    "story": "研究哪些团队走得更远，先要解决谁创办了哪家公司。浙江股权服务集团的路演介绍明确记载，他建立了浙大系创业创投数据库。浙大管院又列明他与郑刚一起负责独角兽和准独角兽榜单。",
+    "now": "在 2025 年的蓝皮书现场，他主持的圆桌刚好有两位 ITP 同级校友。张洁在做天使投资，蒋雪冬在做虚拟电厂。到 2026 年，他又以通讯员身份记录了人工智能创业榜。",
+    "question": "已能核对榜单分工和若干授课、路演活动。没有逐家获得数据库原表，也没有把全部上榜者当成强化班成员。",
+    "sources": [
+      {
+        "title": "中国发展网 · 采访 2018 年杭州赛区承办方",
+        "url": "https://m.chinadevelopment.com.cn/?s=index%2Farticle%2Fid%2F1418543%2Furl%2Fhttp%3A%2F%2Ffinance.chinadevelopment.com.cn%2Fhy%2Fct%2F2018%2F12%2F1418543.shtml"
+      },
+      {
+        "title": "浙大管院 · 2023 年蓝皮书与三个课题的分工",
+        "url": "https://www.thepaper.cn/newsDetail_forward_23903209"
+      },
+      {
+        "title": "浙江股权服务集团 · 一月一链、创业创投数据库及蓝皮书作者",
+        "url": "https://www.zjex.com.cn/web/home/newsDetail?by=1&cid=3002&id=44367&top=5"
+      },
+      {
+        "title": "潮新闻 · 张登攀、张云山报道求是科创沙龙，2025-05-23",
+        "url": "https://tidenews.com.cn/news.html?cnl=SOHU&id=3132418&source=000038"
+      },
+      {
+        "title": "潮新闻 · 通讯员张登攀报道浙大系 AI 创业榜，2026-12-08",
+        "url": "https://tidenews.com.cn/news.html?id=3636372"
+      }
+    ]
+  },
+  {
+    "id": "2014-刘步展",
+    "title": "同一天申请的两台回收机，授权隔了近八年",
+    "key": "省级立项表、阀门实验室和专利公告，把刘步展从课题组的毕业去向表带回到一台回收机前。",
+    "story": "2015 年，刘步展一边研究阀门，一边跟金志江做可乐瓶回收。8 月，他和钱锦远的传送称量系统已经申请专利。12 月 3 日，杭州步展科技又提交两件申请。一件面向饮料瓶，另一件要让读者把旧书送进机器，完成识别、存放和收款。",
+    "now": "2016 年 5 月饮料瓶设备获实用新型授权。旧书设备等到 2024 年 2 月才取得发明授权。两份授权首页均列杭州步展科技，恰好可以把企业和学校两条记录分开。",
+    "question": "需要工商设立、变更或股东出资材料才能判断刘步展是否为创始股东。还没有样机批量销售或图书回收业务持续运营的证据。",
+    "sources": [
+      {
+        "title": "2015 年浙江省新苗计划 · 第 8 页，2015R401230",
+        "url": "https://bksy.zju.edu.cn/_upload/article/files/76/8d/72bb33dc4758bd80d77c7a07fe59/b5247913-937d-45b7-ad90-edc7acac5123.pdf#page=8"
+      },
+      {
+        "title": "CN204833443U · 智能饮料瓶回收机的传送称量识别系统",
+        "url": "https://patents.google.com/patent/CN204833443U/zh"
+      },
+      {
+        "title": "CN205247499U · 授权公告首页列杭州步展科技有限公司",
+        "url": "https://patentimages.storage.googleapis.com/8a/0a/0e/2bbb24f3524e77/CN205247499U.pdf"
+      },
+      {
+        "title": "CN205247499U · 钱锦远、刘步展及申请时间",
+        "url": "https://patents.google.com/patent/CN205247499U/zh"
+      },
+      {
+        "title": "CN105354919B · 2024 年二手图书智能回收机授权公告",
+        "url": "https://patentimages.storage.googleapis.com/3e/cf/3a/84aa82194d114a/CN105354919B.pdf"
+      },
+      {
+        "title": "垂直管线型先导式截止阀的阀芯运动过程数值分析",
+        "url": "https://zzs.ujs.edu.cn/pgjxgcxb/CN/10.3969/j.issn.1674-8530.15.0206"
+      },
+      {
+        "title": "IOP · 先导阀开闭时间与动态响应",
+        "url": "https://iopscience.iop.org/article/10.1088/1742-6596/745/3/032046"
+      },
+      {
+        "title": "浙江大学特种控制阀研究团队",
+        "url": "https://www.valvezju.cn/h-col-117.html"
+      }
+    ]
+  },
+  {
+    "id": "2014-肖忠湘",
+    "title": "从一份绿色贸易建议到电池厂的一笔用电账",
+    "key": "只看 2020 年的学位论文，肖忠湘的研究还在土壤。2021 年《决策参阅》出现了一项新议题，企业如何应对全球绿色贸易壁垒。省社科联的获奖通报把他列在宋青与陈军之间。",
+    "story": "到亿纬锂能后，问题变得具体。同一家工厂在清洁电力充足的时段开工，按全年的电力平均碳排放因子核算，结果能反映这种差别吗？他在湖北日报的采访中谈到这种局限。电网团队给出另一种核算结果，差额约 37.56%。",
+    "now": "在第 137 届广交会上，肖忠湘代表公司发布 E-Carbon。SGS 的记录可以查核发布及核查对象。公司年度报告写明，12 个主体公司随后利用平台完成年度盘查。2026 年 11 月，他在 COP31 中国角介绍企业的低碳实践。",
+    "question": "电网核算案例和企业平台是两个可分别验证的项目。未见资料证明前者已完整接入后者。核算口径变化、实际能源消耗和真实减排需要分别验证。",
+    "sources": [
+      {
+        "title": "深圳职业技术大学 · 2024 年 1 月 12 日碳中和论坛",
+        "url": "https://kyc.szpu.edu.cn/info/1099/1598.htm"
+      },
+      {
+        "title": "江苏省社科联 2022 年第 9 号文件 · 一等成果第 12 项，作者三人",
+        "url": "https://crep.njau.edu.cn/__local/8/AD/03/F193B88A6AFDCB52B13DDE8E427_5BD73B25_6C188.pdf#page=4"
+      },
+      {
+        "title": "苏州科技大学 · 2021 年决策参阅与咨询研究课题",
+        "url": "https://ttud.usts.edu.cn/info/1004/1299.htm"
+      },
+      {
+        "title": "亿纬锂能 · 肖忠湘在广交会发布 E-Carbon，2025 年 4 月",
+        "url": "https://www.evebattery.com/news-950"
+      },
+      {
+        "title": "SGS · 第 137 届广交会联合发布及核查范围",
+        "url": "https://www.sgsgroup.com.cn/zh-cn/news/2025/05/sgs-held-press-conferences-at-the-canton-fair"
+      },
+      {
+        "title": "亿纬锂能 2025 年可持续发展报告 · PDF 第 51 页，使用范围",
+        "url": "https://www.evebattery.com/Public/Uploads/uploadfile/files/20261111/%E4%BA%BF%E7%BA%AC%E9%94%82%E8%83%BD2025%E5%B9%B4%E7%8E%AF%E5%A2%83%E3%80%81%E7%A4%BE%E4%BC%9A%E5%8F%8A%E7%AE%A1%E6%B2%BB%28ESG%29%E6%8A%A5%E5%91%8A.pdf#page=51"
+      },
+      {
+        "title": "湖北日报 · 电力碳排放因子，肖忠湘和国网湖北电力项目负责人的发言",
+        "url": "https://news.hubeidaily.net/pc/c_5504537.html"
+      },
+      {
+        "title": "亿纬锂能 · 2026 年 11 月 9 日 COP31 中国角演讲",
+        "url": "https://www.evebattery.com/news-1151"
+      }
+    ]
+  },
+  {
+    "id": "2014-杨鹏",
+    "title": "1,000 万元是当时想筹的钱",
+    "key": "在杨鹏看来，争夺热门 IP、投入大量美术资源和集中投放广告，都有利于资金雄厚的厂商。缘趣团队选择避开这几项正面竞争。",
+    "story": "访谈介绍了八名有多年合作经验的成员，过半毕业于浙大。他们看好需要长期打磨的策略类游戏，考虑由发行商代理运营。市场负责人杨鹏讲到的 1,000 万元是研发和上线的预算需求。",
+    "now": "另一份能查到的记录来自主管部门。2017 年获批的同名移动游戏，出版和运营栏分别是出版社与北京风云万象，行业产品目录则把缘趣列为出品方。",
+    "question": "缺少合同与版权登记来确认同名产品版本、分工和收入。八人名单也未公开，不能从「过半浙大」直接推断其余成员具有强化班经历。",
+    "sources": [
+      {
+        "title": "缘趣科技《泰坦联盟》团队访谈（转载）",
+        "url": "https://youxijia.net/7289.html"
+      },
+      {
+        "title": "国家新闻出版署 · 国产网络游戏审批信息第 471 项，同名产品",
+        "url": "https://www.nppa.gov.cn/bsfw/jggs/yxspjg/gcwlyxspxx/201706/t20170608_4869.html"
+      },
+      {
+        "title": "游戏观察 · 《泰坦联盟》出品署名",
+        "url": "https://www.youxiguancha.com/file/index.php?ac=game&page=3"
+      }
+    ]
+  },
+  {
+    "id": "2014-许言君",
+    "title": "同一名学生，两种电池材料，三个不同的奖次栏",
+    "key": "2017 年的名单在许言君名字旁写着“二等”。如果略过表头，就容易把这一栏看成节能减排竞赛的奖次。",
+    "story": "这张表的用途是推荐研究与创新奖学金。同一时期的科研训练安排能确定许言君参加了陈雨婷负责的钠离子电池正极研究。2018 年 3 月许言君又进入校级和省级优秀毕业生初评。那份公示明确写有毕业设计成绩条件。",
+    "now": "当年 12 月，决赛表将许言君列为 2018 级硕士生，导师栏为涂江平。两天后颁布的名单把以钛酸锂负极为题的《揭秘海底世界》列在一等奖，许言君为负责人。",
+    "question": "仍缺 2017 年节能减排竞赛的项目名、个人分工和奖级，以及硕士之后的可靠身份资料。",
+    "sources": [
+      {
+        "title": "浙大材料学院 · 2016 至 2017 学年研究与创新奖学金拟推荐公示，第 11 项",
+        "url": "https://mse.zju.edu.cn/2017/0929/c35988a1635351/pagem.htm"
+      },
+      {
+        "title": "浙江大学材料学院 · 2016 年度院级 SRTP 结题安排，第二组第 6、10 项",
+        "url": "https://mse.zju.edu.cn/2017/0426/c35987a1630294/page.htm"
+      },
+      {
+        "title": "浙大材料学院 · 2018 届优秀毕业生推荐初评，列明授予条件",
+        "url": "https://mse.zju.edu.cn/2018/0309/c35988a1635691/page.htm"
+      },
+      {
+        "title": "浙大材料学院 · 材料微结构探索大赛答辩顺序，导师和作品",
+        "url": "https://mse.zju.edu.cn/2018/1204/c35980a2051156/pagem.htm"
+      },
+      {
+        "title": "浙大材料学院 · 第九届材料微结构探索大赛获奖公示",
+        "url": "https://mse.zju.edu.cn/2018/1212/c50932a1627062/page.htm"
+      }
+    ]
+  }
+]

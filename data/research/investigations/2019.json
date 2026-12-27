@@ -1,0 +1,394 @@
+[
+  {
+    "id": "2019-孟楚天",
+    "title": "一份中文专利，串起两篇英文论文",
+    "key": "多模态生成研究的作者核对",
+    "story": "只读论文，会看到 Chutian Meng 和五位合作者。浙大专利记录把同一组人写成中文。三份资料的六个姓名和机构相互印证，人物轨迹也从 2020 年的计算机本科生延伸到两届国际会议。",
+    "now": "2025 年，团队问的是把同一幅图重新生成，可以用什么方式衡量质量。2026 年，他们把问题扩展到连续画面间的逻辑与一致性。",
+    "question": "尚需个人主页或校方学位资料确认目前的研究身份。这里分别标明第一作者和共同发明人。",
+    "sources": [
+      {
+        "title": "浙江大学广播电视台 · 混合班孟楚天，2020-12-11",
+        "url": "https://www.sohu.com/a/437545704_656903"
+      },
+      {
+        "url": "https://doi.org/10.1609/aaai.v39i6.32651",
+        "title": "AAAI 2025 · Image Regeneration，DOI 10.1609/aaai.v39i6.32651"
+      },
+      {
+        "title": "浙江大学 · 扩散模型训练与采样，CN120046048A 及授权记录",
+        "url": "https://patents.google.com/patent/CN120046048A/zh"
+      },
+      {
+        "title": "ICLR 2026 · LogiStory，论文首页与摘要",
+        "url": "https://openreview.net/pdf?id=OG1JMhoBKU#page=1"
+      }
+    ]
+  },
+  {
+    "id": "2019-阳月",
+    "title": "从一件会改变形状的支具到 MIT 的有形媒体组",
+    "key": "阳月最早想解决的一个问题很具体。如果支具需要随人调整，能不能保留原来的支具，给它增加新功能？",
+    "story": "2022 年的 ThermoWear 参加戴森设计奖并在迪拜展出。次年她以第一作者发表 E-Orthosis。另一边，和孙凌云等人共同署名的 Nature 论文把会随湿度变化的材料用在播种上。材料自身的形变，成了这两条研究线的共同点。",
+    "now": "在伯克利访问之后，她和甄倩姿等人合作研究会随温湿度改变的木片，又把剪纸结构用于充气装置。2025 年 10 月到 MIT 工作后，2026 年会议论文已经出现她的 MIT 署名。",
+    "question": "浙大实验室列表和个人网站给出的博士阶段结束年份差一年。MIT 能确认博士学位与当前职位，现有资料仍不足以确定授予的具体月份。作品展、设计奖和论文也不代表产品已经上市。",
+    "sources": [
+      {
+        "title": "James Dyson Award · ThermoWear 参赛作品，2022",
+        "url": "https://www.jamesdysonaward.org/en-US/2022/project/thermowear"
+      },
+      {
+        "title": "浙大智慧形态实验室 · 阳月的本科、博士与设计展记录",
+        "url": "https://design.zju.edu.cn/guanyunlab/members/Yue_Yang"
+      },
+      {
+        "title": "阳月作品页 · E-Orthosis，CHI 2023",
+        "url": "https://yueyang.design/e-orthosis/"
+      },
+      {
+        "title": "阳月个人履历 · 实验室、学术报告、获奖与出版物",
+        "url": "https://yueyang.design/about/"
+      },
+      {
+        "url": "https://doi.org/10.1038/s41586-022-05656-3",
+        "title": "Autonomous self-burying seed carriers for aerial seeding"
+      },
+      {
+        "title": "加州大学伯克利分校 Morphing Matter Lab · 访问研究者简介",
+        "url": "https://morphingmatter.org/member/yue-yang"
+      },
+      {
+        "title": "浙大智慧形态实验室 · 温湿巧木 TH-Wood，CHI 2025 论文荣誉提名",
+        "url": "https://design.zju.edu.cn/guanyunlab/projects/TH-Wood"
+      },
+      {
+        "title": "阳月作品页 · KiriInflate，UIST 2025",
+        "url": "https://yueyang.design/kiriinflate/"
+      },
+      {
+        "title": "MIT Media Lab 有形媒体组 · 博士后 Yue Yang",
+        "url": "https://tangible.media.mit.edu/person/yue-yang/"
+      },
+      {
+        "title": "MIT | LUMA · 阳月的教育、访问与论文奖记录",
+        "url": "https://lumalab.mit.edu/people/yue-yang"
+      },
+      {
+        "url": "https://doi.org/10.1145/3731459.3779044",
+        "title": "Rapid Prototyping of Shape-Morphing Fabrics through Parametric Design"
+      }
+    ]
+  },
+  {
+    "id": "2019-李韶仪",
+    "title": "两份全国金奖名单中的同一个名字",
+    "key": "一套盲文阅读器和一台微型光谱仪都在 2022 年获得全国金奖。跨两个赛道查，队员栏里都出现了李韶仪。",
+    "story": "在 2022 年的访谈里，李韶仪更常谈的是教学资源、教育机构和乡村调研。把这些材料和竞赛表放在一起，可以看到她前一年就参加了黄强豪带队的青少年科技教育项目。那一年，她和董乘闻在两支队伍里都曾合作。",
+    "now": "在全国赛红旅赛道，她和董乘闻、汪芷淇等一起参加视界科技。主赛道另有她随丁继峥参加微纳精光的记录。前一支队伍后续披露了盲文阅读器的试用情况。",
+    "question": "她在教育公司的市场岗位来自访谈。创赛名单没有写明她负责销售、融资还是研发，无法按先前职位替参赛团队分配工作。",
+    "sources": [
+      {
+        "title": "浙江省教育厅 · 2021 年第七届省赛 · PDF 第 9 页，序号 10 库叮科技",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/ed6b039b780f4bb28a891ce5880e8fd2.pdf#page=9"
+      },
+      {
+        "title": "人民日报海外版 · 余村机器人创新教育基地，2023-02-03",
+        "url": "https://paper.people.com.cn/rmrbhwb/html/2023-02/03/content_25962841.htm"
+      },
+      {
+        "title": "松果仁研习社 · 李韶仪谈艺术教育与乡村调研，2022-05-15",
+        "url": "https://www.sohu.com/a/547229389_120116196"
+      },
+      {
+        "title": "浙江省教育厅 · 第八届省赛总表，微纳精光与视界科技队员",
+        "url": "https://jyt.zj.gov.cn/module/download/downfile.jsp?classid=0&filename=a846ed847f7f4fcd8aeed6077ecc3fb5.pdf#page=1"
+      },
+      {
+        "title": "浙大计算机学院云创计划招募稿转载 · 丁继峥团队省赛冠军、谓尔全国四强",
+        "url": "https://www.sohu.com/a/753817415_121123685"
+      },
+      {
+        "title": "浙大本科生招生网 · 2019 级姜雨彤与省赛冠军身份，2023-06-23",
+        "url": "https://zdzsc.zju.edu.cn/_s1200/2023/0623/c87516a2775221/page.psp"
+      },
+      {
+        "title": "教育部 · 2022 年第八届全国赛高教主赛道 · PDF 第 12 页，序号 83 万物皆可光谱—微纳精光微",
+        "url": "https://jyt.shaanxi.gov.cn/gk/zc/gfxwj_20255/gfxwj_20254/202305/P020250122006955786220.pdf#page=12"
+      },
+      {
+        "title": "陕西省教育厅存档 · 第八届国赛红旅赛道金奖第 24 项，PDF 第 4 页",
+        "url": "https://jyt.shaanxi.gov.cn/gk/zc/gfxwj_20255/gfxwj_20254/202305/P020250122006958191849.pdf#page=4"
+      },
+      {
+        "title": "浙大校网 · 王非凡、王振阳谈获奖项目从何而来，2023-03-17",
+        "url": "https://www.zju.edu.cn/2023/0317/c75048a2729796/pagem.htm"
+      }
+    ]
+  },
+  {
+    "id": "2019-姜雨彤",
+    "title": "如何确认一个没有写项目名的省赛冠军",
+    "key": "浙大信电学院的介绍讲到姜雨彤参加了省赛冠军团队，项目名藏在另一份文件里。",
+    "story": "在浙江省教育厅第八届省赛冠军表中，丁继峥之后紧接着就是姜雨彤。学院云创计划介绍也明确，这项微型光谱仪工作拿下了冠军。她的院系和年级与录取名单相符。",
+    "now": "2023 年她又出现在癫复科技项目。前一年光谱仪项目的两位指导教师杨宗银、吴晓波也在新团队中。",
+    "question": "公开的国赛微型光谱仪队员表没有列姜雨彤，只把浙江省冠军记到她的档案中。同名研究生录取记录缺少本科衔接，不据此更新去向。",
+    "sources": [
+      {
+        "title": "浙江省教育厅 · 第八届省赛总表，微纳精光与视界科技队员",
+        "url": "https://jyt.zj.gov.cn/module/download/downfile.jsp?classid=0&filename=a846ed847f7f4fcd8aeed6077ecc3fb5.pdf#page=1"
+      },
+      {
+        "title": "浙大计算机学院云创计划招募稿转载 · 丁继峥团队省赛冠军、谓尔全国四强",
+        "url": "https://www.sohu.com/a/753817415_121123685"
+      },
+      {
+        "title": "浙大本科生招生网 · 2019 级姜雨彤与省赛冠军身份，2023-06-23",
+        "url": "https://zdzsc.zju.edu.cn/_s1200/2023/0623/c87516a2775221/page.psp"
+      },
+      {
+        "title": "教育部 · 2022 年第八届全国赛高教主赛道 · PDF 第 12 页，序号 83 万物皆可光谱—微纳精光微",
+        "url": "https://jyt.shaanxi.gov.cn/gk/zc/gfxwj_20255/gfxwj_20254/202305/P020250122006955786220.pdf#page=12"
+      },
+      {
+        "title": "浙江省教育厅 · 2023 年第九届省赛 · PDF 第 2 页，序号 3 癫复科技",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/b3eb0892477045789f80db524e3b5a7d.pdf#page=2"
+      }
+    ]
+  },
+  {
+    "id": "2019-郭文博",
+    "title": "赛场上的指导教师，后来成为公司的首席科学家",
+    "key": "追踪郭文博的团队，有一条比同名更可靠的线索。两届项目的指导教师和公司的首席科学家都指向范骁辉。",
+    "story": "2021 年郭文博与同届药学院的苏语嫣、沈心远做质检项目。2022 年他和俞昕旻都是队员，到 2024 年产业命题赛，郭文博已是浙大队负责人。范骁辉又在指导教师栏出现。",
+    "now": "2025 年底成立的泽济智药由两名出资人认缴。浙大教师页分别确认郭文博与邵鑫的创始团队职务，官网另列范骁辉为首席科学家。回看上一年国赛，队员栏也出现“邵鑫”，这一重合尚不能证明就是后来的股东。",
+    "question": "缺实缴与表决协议、公司技术许可文件、合同回款及 2024 年国赛同名队员的身份材料。没有将参赛同学视为员工或股东。",
+    "sources": [
+      {
+        "title": "中国高等教育博览会 · 浙大项目成员的年级、专业与获奖表",
+        "url": "https://www.heecshop.cn/school/startup-project/2303.html"
+      },
+      {
+        "title": "浙大长三角智慧绿洲创新中心 · 郭文博的产业化岗位、奖项和任职时间",
+        "url": "https://yrd.zju.edu.cn/2026/0909/c90460a3200722/page.htm"
+      },
+      {
+        "title": "浙大长三角智慧绿洲创新中心 · 邵鑫履历与联合创始人身份",
+        "url": "https://yrd.zju.edu.cn/2026/0330/c90460a3145268/page6.htm"
+      },
+      {
+        "title": "水滴信用 · 泽济智药，登记日期、认缴表及主要人员",
+        "url": "https://www.shuididp.cn/yp-e7b76f0916b215ef99cf68f3e2e47c01.html"
+      },
+      {
+        "url": "https://zeji-aipharm.com/about",
+        "title": "泽济智药官网 · 关于我们，孵化单位、首席科学家和累计合同口径"
+      },
+      {
+        "title": "教育部 · 全国大学生创新大赛（2024）产业命题赛道 · PDF 第 10 页，序号 91 药食同源功能性食品研发",
+        "url": "https://www.moe.gov.cn/srcsite/A08/s7056/202504/W020250902544273281627.pdf#page=10"
+      },
+      {
+        "title": "浙江省教育厅 · 2024 年省赛 · PDF 第 59 页，序号 319 药食同源功能性食品研发",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/39a780eaf6d14b24ae23a57c3a1569c6.pdf#page=59"
+      }
+    ]
+  },
+  {
+    "id": "2019-俞昕旻",
+    "title": "把八个项目排成时间表，哪些队友反复出现",
+    "key": "同一名队员出现在多条赛道，名单之间的交集比单个姓名更有帮助。",
+    "story": "在 2022 年的 GluFree 和 2024 年的产业命题项目里，俞昕旻与郭文博都列名。另一路从 Easy cell 到易赛生物、GluEase，能看到史佳齐等队员再次出现。",
+    "now": "2024 年 FlyDrug 到 2025 年积木生命也有两名队员重合。另有一位“饶佳蕊”连续出现在两届名单，但还缺院系证据，单独留待核查。",
+    "question": "尚缺个人分工、后续职业、股东或劳动关系文件。项目表中的金银奖都属于相应团队，同一项目升级参赛只计一次。",
+    "sources": [
+      {
+        "title": "教育部 · 2022 年第八届全国赛高教主赛道 · PDF 第 44 页，序号 345 GluFree",
+        "url": "https://jyt.shaanxi.gov.cn/gk/zc/gfxwj_20255/gfxwj_20254/202305/P020250122006955786220.pdf#page=44"
+      },
+      {
+        "title": "浙大长三角智慧绿洲创新中心 · 郭文博的产业化岗位、奖项和任职时间",
+        "url": "https://yrd.zju.edu.cn/2026/0909/c90460a3200722/page.htm"
+      },
+      {
+        "title": "教育部 · 全国大学生创新大赛（2024）产业命题赛道 · PDF 第 10 页，序号 91 药食同源功能性食品研发",
+        "url": "https://www.moe.gov.cn/srcsite/A08/s7056/202504/W020250902544273281627.pdf#page=10"
+      },
+      {
+        "title": "浙江省教育厅 · 2024 年省赛 · PDF 第 59 页，序号 319 药食同源功能性食品研发",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/39a780eaf6d14b24ae23a57c3a1569c6.pdf#page=59"
+      },
+      {
+        "title": "教育部 · 全国大学生创新大赛（2024）高教主赛道 · PDF 第 10 页，序号 92 FlyDrug",
+        "url": "https://www.moe.gov.cn/srcsite/A08/s7056/202504/W020250902544273269100.pdf#page=10"
+      },
+      {
+        "title": "浙江省教育厅 · 2024 年省赛 · PDF 第 10 页，序号 82 FlyDrug",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/39a780eaf6d14b24ae23a57c3a1569c6.pdf#page=10"
+      },
+      {
+        "title": "教育部 · 全国大学生创新大赛（2025）高教主赛道 · PDF 第 17 页，序号 132 积木生命",
+        "url": "https://www.moe.gov.cn/srcsite/A08/s7056/202602/W020261215618052139487.pdf#page=17"
+      },
+      {
+        "title": "教育部 · 全国大学生创新大赛（2025）高教主赛道 · PDF 第 63 页，序号 495 GluEase-智能口服",
+        "url": "https://www.moe.gov.cn/srcsite/A08/s7056/202602/W020261215618052139487.pdf#page=63"
+      },
+      {
+        "title": "浙江省教育厅 · 第八届省赛第 8 页，第 9、12 项公开索引",
+        "url": "https://jyt.zj.gov.cn/module/download/downfile.jsp?classid=0&filename=a846ed847f7f4fcd8aeed6077ecc3fb5.pdf#page=8"
+      }
+    ]
+  },
+  {
+    "id": "2019-郑开开",
+    "title": "省赛、国赛、两件授权专利，四份名单如何拼在一起",
+    "key": "省赛写网络摄像头安防，国赛改为隐藏摄像头检测。要确认是谁在做这件事，最有用的是两份赛表里的人员交集。",
+    "story": "两份名单均可见郑开开、陈航宇、何柔含和朱嘉珺，国赛另列负责人郑开开。两份专利均在 2022 年申请，徐文渊、冀晓宇、程雨诗从竞赛指导教师变成了授权公告上的共同发明人。",
+    "now": "同一个比赛项目对应多个时间点。2023 年和 2025 年的授权证明技术成果有后续，也能避免把全队的参赛名单误读成发明人清单。",
+    "question": "两份公告均载浙江大学为权利人。要确认商业归属，还需技术转移公示、许可合同或独立的公司披露。",
+    "sources": [
+      {
+        "title": "教育部 · 2022 年第八届全国赛高教主赛道 · PDF 第 44 页，序号 343 DeWiCam",
+        "url": "https://jyt.shaanxi.gov.cn/gk/zc/gfxwj_20255/gfxwj_20254/202305/P020250122006955786220.pdf#page=44"
+      },
+      {
+        "title": "浙江大学 · CN115085978B，2023 年授权",
+        "url": "https://patents.google.com/patent/CN115085978B/zh"
+      },
+      {
+        "title": "浙江大学 · CN114554185B，2025 年授权",
+        "url": "https://patents.google.com/patent/CN114554185B/zh"
+      },
+      {
+        "title": "第十五届全国节能减排竞赛 · 作品 1517712，第 33 页",
+        "url": "https://www.jienengjianpai.org/Editor/UploadFile/file/20220807/202208071829542665088.pdf#page=33"
+      },
+      {
+        "title": "浙江省教育厅 · 2022 年省赛金奖第 8 项及第 13 项，PDF 第 2 页",
+        "url": "https://jyt.zj.gov.cn/module/download/downfile.jsp?classid=0&filename=a846ed847f7f4fcd8aeed6077ecc3fb5.pdf#page=2"
+      }
+    ]
+  },
+  {
+    "id": "2019-陈航宇",
+    "title": "从分布式光伏竞赛到电网稳定性研究",
+    "key": "陈航宇与汪若瑜之间最牢靠的连接，来自三张不同项目的团队表。",
+    "story": "2022 年两人都参与光伏能量管理项目，毕宇辰也在其中。三人随后又出现在同届另一项全国赛事中。下一年，陈航宇、汪若瑜再次共同出现在无人机项目名单。竞赛能证明他们在同一个团队，无法说明谁写了哪段程序。",
+    "now": "2026 年的一条英文作者简介标明浙大电气 2023 年工学学士及博士在读。另一篇中文论文的双语引文给出陈航宇与 Hangyu Chen 的对应关系。再按庄可好、黄林彬等共同作者追踪，可以接到动态虚拟阻抗与电网稳定性研究。",
+    "question": "研究能否转为创业或产业化？目前只确认论文、团队和学术身份。尚无经核实的本人企业股权或产品归属。",
+    "sources": [
+      {
+        "title": "教育部 · 2022 年第八届全国赛高教主赛道 · PDF 第 44 页，序号 343 DeWiCam",
+        "url": "https://jyt.shaanxi.gov.cn/gk/zc/gfxwj_20255/gfxwj_20254/202305/P020250122006955786220.pdf#page=44"
+      },
+      {
+        "title": "浙江大学 · CN115085978B，2023 年授权",
+        "url": "https://patents.google.com/patent/CN115085978B/zh"
+      },
+      {
+        "title": "浙江大学 · CN114554185B，2025 年授权",
+        "url": "https://patents.google.com/patent/CN114554185B/zh"
+      },
+      {
+        "title": "第十五届全国节能减排竞赛 · 作品 1517712，第 33 页",
+        "url": "https://www.jienengjianpai.org/Editor/UploadFile/file/20220807/202208071829542665088.pdf#page=33"
+      },
+      {
+        "title": "浙江省教育厅 · 2022 年省赛金奖第 8 项及第 13 项，PDF 第 2 页",
+        "url": "https://jyt.zj.gov.cn/module/download/downfile.jsp?classid=0&filename=a846ed847f7f4fcd8aeed6077ecc3fb5.pdf#page=2"
+      },
+      {
+        "title": "浙江省教育厅 · 2023 年第九届省赛 · PDF 第 28 页，序号 118 Swarm",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/b3eb0892477045789f80db524e3b5a7d.pdf#page=28"
+      },
+      {
+        "title": "第十五届全国节能减排竞赛 · 8 月 19 日版第 33 页",
+        "url": "https://www.jienengjianpai.org/Editor/UploadFile/file/20220819/202208191021242041202.pdf#page=33"
+      },
+      {
+        "title": "CSEE JPES · 2026 年 1 月，第 55 页作者简介",
+        "url": "https://epjournal.csee.org.cn/rc-pub/front/front-article/download/152885413/lowqualitypdf/Synthesis%20of%20Dynamic%20Virtual%20Impedance%20for%20Grid-Forming%20Converters%20to%20Improve%20Self-Stability%20and%20Stabilizing%20Ability.pdf#page=12"
+      },
+      {
+        "title": "中英文题录对照 · 参考文献 16，陈航宇、庄可好等",
+        "url": "https://epjournal.csee.org.cn/zh/article/doi/10.19805/j.cnki.jcspe.2025.250326/"
+      },
+      {
+        "title": "国家科技期刊平台 · 《电力系统自动化》跟网与构网系统强度研究",
+        "url": "https://coaa.istic.ac.cn/openjournal/periodicalArticle/0120250403607572"
+      },
+      {
+        "title": "CSEE JPES · 陈航宇等关于动态虚拟阻抗的论文首页",
+        "url": "https://epjournal.csee.org.cn/rc-pub/front/front-article/download/152885413/lowqualitypdf/Synthesis%20of%20Dynamic%20Virtual%20Impedance%20for%20Grid-Forming%20Converters%20to%20Improve%20Self-Stability%20and%20Stabilizing%20Ability.pdf#page=1"
+      },
+      {
+        "url": "https://doi.org/10.1109/tste.2026.3662898",
+        "title": "Quantitative Parameter Conditions for Stability and Coupling in GFM–GFL Converter Hybrid Systems From a Small-Signal Synchronous Perspective"
+      }
+    ]
+  },
+  {
+    "id": "2019-朱治江",
+    "title": "在空调运维和工程硕士课堂之间",
+    "key": "一份短短的校友录取表只给出了单位。但工程师学院的导师表在 2021 和 2025 年两次给出了同一个名字、同一个单位。",
+    "story": "公司的出发点是把传统机电运维搬到云端，服务对象包括中央空调系统。校外导师的专业先写动力工程，后写能源动力。这条记录能把他的产业经历和研究生培养连接起来。",
+    "now": "36氪的部分股东记录可交叉算到 1,000 万元认缴基数。朱治江对应 400 万元。另有一份采购结果提到公司，但它只出现在评分栏，不在成交栏。",
+    "question": "还缺完整股东名单、分年度实缴和可验证的客户合同。项目库显示的头名出资比例不足以判定控制权。",
+    "sources": [
+      {
+        "title": "36氪项目库 · 杭州云起能源登记主体及部分出资人",
+        "url": "https://pitchhub.36kr.com/project/2012736014042883"
+      },
+      {
+        "title": "浙江大学工程师学院 · 2021 年校外合作导师第 196 项，PDF 第 6 页",
+        "url": "https://pi.zju.edu.cn/_upload/article/files/82/54/53fc76af454989b6675a91b663e8/c12ca8fc-147d-43f7-ad89-e79e88daae15.pdf#page=6"
+      },
+      {
+        "title": "浙江大学工程师学院 · 2025 年校外行业导师第 522 项，PDF 第 15 页",
+        "url": "https://pi.zju.edu.cn/_upload/article/files/04/4f/9afd344d4e6fb88b6ab0ad04f583/bfbf8d31-29f9-4f76-8721-fa3dae7b9b18.pdf#page=15"
+      },
+      {
+        "title": "浙江经纬项目评审公示转载 · 西湖区道路智慧治理系统，2021-06-21",
+        "url": "https://www.ruanfujia.com/post/4447928/"
+      }
+    ]
+  },
+  {
+    "id": "2019-章易博",
+    "title": "把碳排放算进一座污水处理厂",
+    "key": "做循环经济示范园方案时，章易博要向评委说明废弃物还有什么用途。两年后的论文追问了一个更细的问题，污水变干净的过程中，又产生了多少排放？",
+    "story": "在昆虫工场参赛前三年，指导教师张志剑就向记者介绍过余杭的实验，黑水虻幼虫分解餐厨垃圾，产生的有机肥用于种植。2022 年红旅赛道的金奖表把章易博列为负责人。此后他与另一组作者用 BioWin 仿真，比较溶解氧、回流比和碳源投加量等对出水和排放的影响。",
+    "now": "2024 年的第一作者论文同时列出浙大和复旦。按摘要，优化后的模拟排放比基准低 17.25%。",
+    "question": "能否在实际运行中复现减排量，需要连续监测数据。早期昆虫农场、参赛方案和这篇论文分别有自己的参与者，尚未找到三者共用同一家运营公司的证据。",
+    "sources": [
+      {
+        "title": "第八届中国国际“互联网+”大赛 · 红旅赛道金奖，PDF 第 4 页第 25 项，陕西省教育厅存档",
+        "url": "https://jyt.shaanxi.gov.cn/gk/zc/gfxwj_20255/gfxwj_20254/202305/P020250122006958191849.pdf#page=4"
+      },
+      {
+        "title": "浙江省教育厅 · 2022 年省赛第 1 页，金奖第 1 项（公开索引）",
+        "url": "https://jyt.zj.gov.cn/module/download/downfile.jsp?classid=0&filename=a846ed847f7f4fcd8aeed6077ecc3fb5.pdf#page=1"
+      },
+      {
+        "title": "钱江晚报 · 在余杭用黑水虻处理餐厨垃圾，2019-03-30",
+        "url": "https://edu.zjol.com.cn/jyjsb/gx/201903/t20190330_9792040.shtml"
+      },
+      {
+        "title": "浙大环境污染与生态健康研究中心 · 张志剑的研究方向与代表作",
+        "url": "https://ereh.zju.edu.cn/2021/0527/c58348a2379049/page.htm"
+      },
+      {
+        "title": "日本科学技术振兴机构 J-GLOBAL · 万方题录和摘要，5 位作者与单位",
+        "url": "https://jglobal.jst.go.jp/detail?JGLOBAL_ID=202402230098156004"
+      },
+      {
+        "title": "《环境科学研究》2025 年第 10 期，PDF 第 9 页参考文献第 25 条，中文题名和作者",
+        "url": "https://www.hjkxyj.org.cn/cn/article/pdf/preview/10.13198/j.issn.1001-6929.2025.08.12.pdf#page=9"
+      },
+      {
+        "title": "浙大本科招生办 · 2019 年三位一体录取名单，环境工程",
+        "url": "https://zdzsc.zju.edu.cn/2019/0624/c87333a1272666/page.htm"
+      }
+    ]
+  }
+]

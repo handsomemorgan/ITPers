@@ -12,15 +12,17 @@
       "status": "人物资料",
       "major": "计算机科学",
       "note": "校方受访时介绍其为2003级校友，曾为2013级强化班讲授商业计划书写作。后续报道明确曾进入创新与创业管理强化班。",
-      "summary": "曾主导纪源资本对作业帮的投资。离开美团龙珠后创办兔咚咚，转向儿童社会情感学习。",
+      "summary": "曾主导纪源资本对作业帮的投资，参与酷家乐等早期项目。担任美团龙珠合伙人后转向创业，开发面向儿童和家长的社会情感学习应用兔咚咚 SEL。",
       "category": "投资/VC/创业",
-      "org": "兔咚咚／美团龙珠／GGV 纪源资本",
-      "role": "兔咚咚创始人、原美团龙珠合伙人",
-      "asof": "2026-10",
+      "org": "北京诸小葛科技有限公司（兔咚咚）",
+      "role": "创始人、原美团龙珠合伙人",
+      "asof": "2026-12 访谈／公司及产品页",
       "education": "2003 年进入浙江大学学习计算机科学，参加创新与创业管理强化班，后获浙江大学企业管理硕士学位。",
-      "career": "2010 年加入华兴资本，从融资与并购顾问业务起步。此后在纪源资本从事风险投资，参与流利说、小站教育等项目，主导对作业帮的投资。2021 年加入美团龙珠任合伙人。2026 年在《十字路口》访谈中介绍自己已离开投资行业，创办兔咚咚，帮助儿童认识自己、与人相处和适应社会。",
+      "career": "2010 年进入华兴资本做融资并购顾问，2013 年加入纪源资本，后任执行董事。2021 年成为美团龙珠合伙人与投资委员会成员。诸小葛成立于 2025 年，官网列于红为创始人。2026 年她在两期公开对话中谈到产品设计和定价。",
       "life": "曾回到强化班，为 2013 级学员讲授商业计划书写作。",
+      "caution": "历史投资均属任职机构的项目。群核科技权益申报人是基金及其普通合伙人。北京诸小葛的完整股东名册和创始人出资比例待核。",
       "tag": "国内代表",
+      "revision": "补充核对",
       "rank": 9,
       "enroll": [
         {
@@ -32,22 +34,267 @@
           "title": "新浪财经｜于红，成为王兴合伙人"
         }
       ],
-      "sources": [
+      "updates": [
         {
-          "url": "https://zjnews.zjol.com.cn/zjnews/zjxw/201601/t20160113_582443.shtml",
-          "title": "浙江在线｜高校如何锻造现象级创业潮"
+          "date": "2026-12-17",
+          "kind": "机构持仓变动",
+          "title": "另一张较晚的表只列一只基金",
+          "text": "GGV Capital V L.P. 申报在 12 月 17 日售出 3,433,008 股，事件后持有群核科技 119,975,781 股，占 6.85%。",
+          "match": "申报编号 CS20261221E00144。主体为单只基金，无法从这张表推断同日两只基金合计比例，更不能归为于红个人交易。",
+          "sources": [
+            {
+              "title": "港交所权益披露 CS20261221E00144 · GGV Capital V L.P.，12 月 17 日",
+              "url": "https://di.hkex.com.hk/di/NSForm2.aspx?cid=0&cn=1&corpn=Manycore+Tech+Inc.&ed=17%2F12%2F2026&fn=CS20261221E00144&lang=EN&sa1=cl&sa2=an&sced=17%2F12%2F2026&scsd=17%2F12%2F2025&sd=17%2F12%2F2025&sid=541814&src=Main&srchCorpName=Manycore+Tech+Inc."
+            },
+            {
+              "title": "港交所权益披露 CS20261216E00421 · 两基金分列，12 月 14 日",
+              "url": "https://di.hkex.com.hk/di/NSForm2.aspx?cid=0&cn=1&corpn=Manycore+Tech+Inc.&ed=16%2F12%2F2026&fn=CS20261216E00421&lang=EN&sa1=cl&sa2=ns&sced=16%2F12%2F2026&scsd=16%2F12%2F2025&sd=16%2F12%2F2025&sid=541814&src=Main&srchCorpName=Manycore+Tech+Inc."
+            }
+          ]
         },
         {
-          "url": "https://finance.sina.cn/chanjing/gsxw/2021-06-02/detail-ikqciyzi7359312.d.html",
-          "title": "新浪财经｜于红，成为王兴合伙人"
+          "date": "2026-12-14",
+          "kind": "机构持仓变动",
+          "title": "两只基金的合计权益降至 7.69%",
+          "text": "11 月 6 日，GGV Capital V L.L.C. 申报处于其控制下的基金合计持有 148,414,909 股。12 月 14 日事件申报本次出售 8,238,500 股，事后两只基金分别剩 129,946,359 股和 4,769,050 股，合计 134,715,409 股。",
+          "match": "12 月当次交易前是 142,953,909 股。两次事件之间还有变动，不能用 11 月余额直接减去这次出售量。普通合伙人申报的合计数不能再与两只基金相加。",
+          "sources": [
+            {
+              "title": "港交所权益披露 CS20261110E00184 · GGV Capital V L.L.C.，11 月 6 日",
+              "url": "https://di.hkex.com.hk/di/NSForm2.aspx?fn=CS20261110E00184&g_lang=zh-HK&lang=ZH"
+            },
+            {
+              "title": "港交所权益披露 CS20261216E00421 · 两基金分列，12 月 14 日",
+              "url": "https://di.hkex.com.hk/di/NSForm2.aspx?cid=0&cn=1&corpn=Manycore+Tech+Inc.&ed=16%2F12%2F2026&fn=CS20261216E00421&lang=EN&sa1=cl&sa2=ns&sced=16%2F12%2F2026&scsd=16%2F12%2F2025&sd=16%2F12%2F2025&sid=541814&src=Main&srchCorpName=Manycore+Tech+Inc."
+            },
+            {
+              "title": "港交所 · 群核科技招股章程，PDF 第 222 页，普通合伙人与两只基金的关系",
+              "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0409/2026040900026_c.pdf#page=222"
+            }
+          ]
         },
         {
-          "url": "https://www.36kr.com/p/1150055144260995",
-          "title": "36氪｜于红加入美团龙珠"
+          "date": "2026-12",
+          "kind": "商业模式",
+          "title": "一门课怎样定价，家长会拿它和什么比",
+          "text": "在《中国好生意》对话约 50 分 54 秒处，于红谈为何采用 App，约 70 分 37 秒谈定价。中国区应用商店展示免费下载，并列出 499 元的情绪管理课程内购。版本记录还能看到新增课表、平板适配与互动反馈。",
+          "match": "价格取自查阅时商店展示。不能以此推算付费用户数、成交均价或公司收入。",
+          "sources": [
+            {
+              "title": "中国好生意 · 对谈于红，情绪课的产品形态和定价，2026 年 12 月",
+              "url": "https://www.xiaoyuzhoufm.com/episode/6b16a64a1cf81347ed86ad7f"
+            },
+            {
+              "title": "苹果中国区 App Store · 兔咚咚 SEL 开发者、版本历史和内购项目",
+              "url": "https://apps.apple.com/cn/app/%E5%85%94%E5%92%9A%E5%92%9Asel/id6760290547"
+            },
+            {
+              "title": "兔咚咚官网 · 诸小葛的产品与团队分工",
+              "url": "https://zhuxiaoge.net/"
+            }
+          ]
         },
         {
-          "url": "https://elsewhere.news/zh/crossing/in-the-age-of-ai-what-should-we-actually-learn-a-conversatio",
-          "title": "十字路口｜对谈于红，儿童教育与创业"
+          "date": "2026-09-27",
+          "kind": "产品设计",
+          "title": "把原本看作投资赛道的问题做成一堂课",
+          "text": "于红在《十字路口》谈离开投资岗位、转向儿童社会情感学习。应用把常见冲突做成动画和互动练习，例如游戏失利、玩具被拿走，最后安排在家庭生活中讨论。",
+          "match": "创始人对话与应用说明相互对应。产品说明中的效果主张没有当作独立评估结论。",
+          "sources": [
+            {
+              "title": "十字路口 Crossing · 于红谈从投资到创业，2026-09-27",
+              "url": "https://www.youtube.com/watch?v=_hTi6iNhHgg"
+            },
+            {
+              "title": "十字路口｜对谈于红，儿童教育与创业",
+              "url": "https://elsewhere.news/zh/crossing/in-the-age-of-ai-what-should-we-actually-learn-a-conversatio"
+            },
+            {
+              "title": "苹果中国区 App Store · 兔咚咚 SEL 开发者、版本历史和内购项目",
+              "url": "https://apps.apple.com/cn/app/%E5%85%94%E5%92%9A%E5%92%9Asel/id6760290547"
+            }
+          ]
+        },
+        {
+          "date": "2026-04-23",
+          "kind": "股份稀释",
+          "title": "股数没变，权益比例也会变",
+          "text": "港交所 4 月 23 日事件申报中，GGV Capital V L.P. 仍持 170,989,568 股，比例由 10.06% 降为 9.91%。文件里的已发行股份增至 1,726,199,340 股。",
+          "match": "发售表按未行使超额配股权计算。此处没有把持股比例下降误写成卖股。",
+          "sources": [
+            {
+              "title": "港交所 · 群核科技发售结果，PDF 第 12 页，发售前投资者禁售表",
+              "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0416/2026041601684.pdf#page=12"
+            },
+            {
+              "title": "港交所 · 群核科技招股章程，PDF 第 125 页，发售前后总股本与假设",
+              "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0409/2026040900026_c.pdf#page=125"
+            },
+            {
+              "title": "港交所权益披露 CS20260430E00524 · GGV Capital V L.P.，4 月 23 日",
+              "url": "https://di.hkex.com.hk/di/NSForm2.aspx?cid=0&cn=1&corpn=Manycore+Tech+Inc.&ed=16%2F12%2F2026&fn=CS20260430E00524&lang=EN&sa1=cl&sa2=ns&sced=16%2F12%2F2026&scsd=16%2F12%2F2025&sd=16%2F12%2F2025&sid=541814&src=Main&srchCorpName=Manycore+Tech+Inc."
+            }
+          ]
+        },
+        {
+          "date": "2026-04-17",
+          "kind": "被投企业",
+          "title": "早年调研的酷家乐出现在港交所招股章程里",
+          "text": "酷家乐为群核科技的核心设计软件，海外产品名 Coohom。港交所文件中，GGV Capital V 两只基金在发售前分别持有 170,989,568 股及 6,275,341 股，股份数按转换基准列示。",
+          "match": "群核科技于 4 月 17 日上市。申报人是投资载体，于红此前的项目回顾用来确认她参与该项投资，不能当作个人持股表。",
+          "sources": [
+            {
+              "title": "于红署名文章 · 投资七年后的公司与团队观察，GGV 纪源资本，2020-06-24",
+              "url": "https://news.pedaily.cn/202006/456558.shtml"
+            },
+            {
+              "title": "港交所 · 群核科技招股章程，PDF 第 10 页，酷家乐和 Coohom",
+              "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0409/2026040900026_c.pdf#page=10"
+            },
+            {
+              "title": "港交所 · 群核科技招股章程，PDF 第 124 页，两只 GGV 基金及优先股",
+              "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0409/2026040900026_c.pdf#page=124"
+            },
+            {
+              "title": "港交所 · 群核科技招股章程，PDF 第 125 页，发售前后总股本与假设",
+              "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0409/2026040900026_c.pdf#page=125"
+            },
+            {
+              "title": "港交所 · 群核科技招股章程，PDF 第 222 页，普通合伙人与两只基金的关系",
+              "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0409/2026040900026_c.pdf#page=222"
+            },
+            {
+              "title": "每日经济新闻 · 群核科技 2026 年 4 月 17 日上市",
+              "url": "https://www.nbd.com.cn/articles/2026-04-17/4344578.html"
+            }
+          ]
+        },
+        {
+          "date": "2025-02-24",
+          "kind": "创业主体",
+          "title": "从兔咚咚这个名称找到开发公司",
+          "text": "企业介绍页的工商栏列北京诸小葛科技有限公司、法定代表人于红、注册资本 121.7778 万元。产品官网列于红为创始人，罗堃虎负责产品和技术，孔聪负责市场和运营。",
+          "match": "应用商店提供者也是北京诸小葛。法定代表人、团队职务与注册资本均不足以推算股比。",
+          "sources": [
+            {
+              "title": "兔咚咚官网 · 诸小葛的产品与团队分工",
+              "url": "https://zhuxiaoge.net/"
+            },
+            {
+              "title": "北京诸小葛公司介绍及工商信息摘要 · BOSS 直聘",
+              "url": "https://m.zhipin.com/companys/1ba7454a1788585a03x90tq7EVQ~.html"
+            },
+            {
+              "title": "苹果中国区 App Store · 兔咚咚 SEL 开发者、版本历史和内购项目",
+              "url": "https://apps.apple.com/cn/app/%E5%85%94%E5%92%9A%E5%92%9Asel/id6760290547"
+            }
+          ]
+        },
+        {
+          "date": "2021-03",
+          "kind": "机构任职",
+          "title": "加入美团龙珠投资委员会",
+          "text": "于红离开纪源资本执行董事岗位，加入美团龙珠。36氪列出王兴、陈少晖、朱拥华等投委会成员。诸小葛创始团队介绍也保留她此前的合伙人和投委身份。",
+          "match": "按基金投委会职务列示，不能把美团其他投资团队的全部项目归于她。",
+          "sources": [
+            {
+              "title": "36氪｜于红加入美团龙珠",
+              "url": "https://www.36kr.com/p/1150055144260995"
+            },
+            {
+              "title": "新浪财经｜于红，成为王兴合伙人",
+              "url": "https://finance.sina.cn/chanjing/gsxw/2021-06-02/detail-ikqciyzi7359312.d.html"
+            },
+            {
+              "title": "兔咚咚官网 · 诸小葛的产品与团队分工",
+              "url": "https://zhuxiaoge.net/"
+            }
+          ]
+        },
+        {
+          "date": "2020-06-24",
+          "kind": "署名文章",
+          "title": "在酷家乐，成熟设计师的评价和新人使用情况不一样",
+          "text": "于红写道，早期访谈中一些经验丰富的设计师嫌产品不够完善，调查却发现不少入行不久的设计师在用。更快的渲染让他们能当面根据客户意见反复修改。",
+          "match": "文章由纪源资本发布、投资界转载，文中另及满帮、Musical.ly 等项目。使用反馈是她对当年调研的回顾。",
+          "sources": [
+            {
+              "title": "于红署名文章 · 投资七年后的公司与团队观察，GGV 纪源资本，2020-06-24",
+              "url": "https://news.pedaily.cn/202006/456558.shtml"
+            }
+          ]
+        },
+        {
+          "date": "2016-01-13",
+          "kind": "教学",
+          "title": "把投资人的经验带回 2013 级的课堂",
+          "text": "据上一届班长杜美欣介绍，时任纪源资本投资人的于红曾给 2013 级强化班讲授如何撰写创业计划书。",
+          "match": "受访者明确指出姓名、2003 级与机构，和于红的公开履历一致。",
+          "sources": [
+            {
+              "title": "高校如何锻造现象级创业潮-浙江新闻-浙江在线",
+              "url": "https://zjnews.zjol.com.cn/zjnews/zjxw/201601/t20160113_582443.shtml"
+            }
+          ]
+        },
+        {
+          "date": "2016-01",
+          "kind": "回校授课",
+          "title": "从 2003 级学员到 2013 级的商业计划书讲师",
+          "text": "浙江在线回访 ITP 培养方式时，记录当时在纪源资本的于红曾给 2013 级学生讲如何撰写创业计划书。",
+          "match": "文章刊发于 2016 年 1 月，2013 是听课学员年级。",
+          "sources": [
+            {
+              "title": "浙江在线｜高校如何锻造现象级创业潮",
+              "url": "https://zjnews.zjol.com.cn/zjnews/zjxw/201601/t20160113_582443.shtml"
+            },
+            {
+              "title": "新浪财经｜于红，成为王兴合伙人",
+              "url": "https://finance.sina.cn/chanjing/gsxw/2021-06-02/detail-ikqciyzi7359312.d.html"
+            }
+          ]
+        },
+        {
+          "date": "2016",
+          "kind": "投资判断",
+          "title": "为什么等了一年才投作业帮",
+          "text": "报道记载，GGV 在 2015 年接触作业帮，观察其从百度独立后的表现。于红认同侯建彬先用拍照搜题吸引需求明确的用户，再提供教学服务的思路。纪源参与 B 轮，后来又跟投。",
+          "match": "个人主导角色见后续人物报道，经济观察网 2018 年对话另可核 D 轮跟投。并未把整轮融资额归为纪源出资。",
+          "sources": [
+            {
+              "title": "新浪财经｜于红，成为王兴合伙人",
+              "url": "https://finance.sina.cn/chanjing/gsxw/2021-06-02/detail-ikqciyzi7359312.d.html"
+            },
+            {
+              "title": "经济观察网 · 于红谈教育产品与作业帮 D 轮，2018-08",
+              "url": "https://m.eeo.com.cn/2018/0801/333775.shtml"
+            },
+            {
+              "title": "兔咚咚官网 · 诸小葛的产品与团队分工",
+              "url": "https://zhuxiaoge.net/"
+            }
+          ]
+        },
+        {
+          "date": "2010",
+          "kind": "职业选择",
+          "title": "在杭州试过投资工作，毕业后先做财务顾问",
+          "text": "于红在浙大读计算机科学，选修强化班的管理和投资课程。她曾在一家杭州投资机构实践近一年，正式毕业后先进入华兴资本，接触企业融资和并购。",
+          "match": "求职经过来自早年专访，2010 年入职和 2013 年转到纪源由 36氪报道补充。",
+          "sources": [
+            {
+              "title": "投资界 · 于红谈选择创投、进入华兴及纪源",
+              "url": "https://m.pedaily.cn/news/392235"
+            },
+            {
+              "title": "新浪财经｜于红，成为王兴合伙人",
+              "url": "https://finance.sina.cn/chanjing/gsxw/2021-06-02/detail-ikqciyzi7359312.d.html"
+            },
+            {
+              "title": "36氪｜于红加入美团龙珠",
+              "url": "https://www.36kr.com/p/1150055144260995"
+            }
+          ]
         }
       ]
     },
@@ -55,29 +302,160 @@
       "name": "林威",
       "kind": "校友报道",
       "status": "人物资料",
-      "summary": "参与把母婴内容品牌年糕妈妈从育儿科普发展到电商与启蒙服务。",
+      "note": "浙大管理学院明确标注林威为 2003 级 ITPer、杭州智聪网络科技有限公司 CEO。",
+      "summary": "曾在宝洁做供应链，后负责年糕妈妈的运营和电商。团队从读者询问购买渠道做起，发展出团购、自营商品与付费内容。投资以后也经历了一次关于早教业务去留的决定。",
       "category": "创业/消费",
       "org": "杭州智聪网络科技有限公司",
-      "role": "年糕妈妈联合创始人",
-      "asof": "2015 起／登记页未标更新日",
-      "education": "2003 级 ITP。",
-      "career": "品牌官网将自媒体起点记为 2014 年。2015 年，林威与李丹阳共同创办杭州智聪网络科技有限公司。36氪项目库列林威为法定代表人。",
+      "role": "年糕妈妈联合创始人、CEO（2025 年报道）",
+      "asof": "2026-12 品牌动态",
+      "education": "浙江大学光电专业，2003 级 ITP。",
+      "career": "2015 年与李丹阳创办杭州智聪，后全职加入运营。2017 年以 CEO 身份公布 B 轮融资和电商服务升级。2019 至 2020 年间两位创始人反复讨论业务选择，之后聚焦内容、品牌与电商。",
       "life": "与李丹阳共同创业的经历见浙大管院人物介绍。",
-      "caution": "公司登记与品牌创办是两个时间点。",
+      "caution": "历史工商页中的董事长与后续采访中的职称口径不同。CEO 采用注明身份的报道。早期认缴表不足以证明今天的控制权。",
       "tag": "国内代表",
+      "revision": "补充核对",
       "rank": 50,
-      "sources": [
+      "enroll": [
         {
-          "url": "https://edp.zju.edu.cn/news/53",
-          "title": "浙江大学管理学院《ITP 创业琅琊榜》"
+          "title": "浙江大学管理学院《ITP 创业琅琊榜》",
+          "url": "https://edp.zju.edu.cn/news/53"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12",
+          "kind": "公益",
+          "title": "从线上育儿内容延伸到乡村绘本点",
+          "text": "中国经济新闻网在 12 月报道林威、李丹阳共同创办的品牌。绘本微光始于 2018 年，报道统计覆盖一百多处幼儿园、小学和社区点，累计捐赠六万多册。",
+          "match": "属于品牌的累计项目数据，未写作个人捐款或当年新增。",
+          "sources": [
+            {
+              "title": "中国经济新闻网 · 2026 年 12 月绘本微光及其他公益项目",
+              "url": "https://www.cet.com.cn/cms/show-10688657.html"
+            }
+          ]
         },
         {
-          "url": "https://www.nicomama.com/about-us/",
-          "title": "年糕妈妈—科学育儿 快乐启蒙"
+          "date": "2022-06",
+          "kind": "机构交叉核验",
+          "title": "另一家公司招股书里的三次投资",
+          "text": "思维造物申报稿将紫牛列为 2015 年 9 月天使轮领投方、2016 年 1 月 A 轮与 10 月 B 轮跟投方。该稿也列出天津紫牛基业成立于 2015 年 11 月 4 日，晚于表内天使轮月份。",
+          "match": "按项目表与基金成立表分别保留。不能据此认定该法律实体在成立前就完成了打款。B 轮投资表月份亦早于对外发布日。",
+          "sources": [
+            {
+              "title": "思维造物 2022 招股申报稿 · 第 593 页，年糕妈妈三轮投资表",
+              "url": "https://reportdocs.static.szse.cn/UpFiles/rasinfodisc1/202206/RAS_202206_0001814686E1DF3FE3DFA6D5C6019A3F.pdf#page=593"
+            },
+            {
+              "title": "思维造物 2022 招股申报稿 · 紫牛基金企业全称，第 77 页",
+              "url": "https://reportdocs.static.szse.cn/UpFiles/rasinfodisc1/202206/RAS_202206_0001814686E1DF3FE3DFA6D5C6019A3F.pdf#page=77"
+            },
+            {
+              "title": "思维造物 2022 招股申报稿 · 天津紫牛的成立日期、合伙人及所投项目",
+              "url": "https://reportdocs.static.szse.cn/UpFiles/rasinfodisc1/202206/RAS_202206_0001814686E1DF3FE3DFA6D5C6019A3F.pdf#page=78"
+            },
+            {
+              "title": "国际在线 · 2017 年 1 月 13 日 B 轮发布会",
+              "url": "https://news.cri.cn/20170113/e6872e3e-3257-cc52-29ad-273710543bdc.html"
+            }
+          ]
         },
         {
-          "url": "https://pitchhub.36kr.com/project/1678415540761604",
-          "title": "年糕妈妈 | 项目信息-36氪"
+          "date": "2019-04-16",
+          "kind": "历史出资",
+          "title": "八方认缴能否加到注册资本",
+          "text": "投资界工商栏列注册资本 131.368 万元，八项相加为 131.3676 万元，差 4 元。林威认缴 31.376 万元，李丹阳 33.792 万元。直接比例各约 23.88% 和 25.72%。",
+          "match": "两人的金额与 36氪 列值一致。采用登记栏作分母，保留 4 元差额，不归给任何股东。",
+          "sources": [
+            {
+              "title": "投资界 · 智聪 2019 年核准信息与八名股东认缴额",
+              "url": "https://m.pedaily.cn/data/company/46817"
+            },
+            {
+              "title": "36氪 · 智聪的发起人、认缴与融资信息",
+              "url": "https://pitchhub.36kr.com/project/1678415540761604"
+            }
+          ]
+        },
+        {
+          "date": "2019—2020",
+          "kind": "经营选择",
+          "title": "一度考虑拆成两支团队，后来收缩早教",
+          "text": "李丹阳和同事回忆，林威看好独立发展线上早教，也曾考虑双方各自带队。围绕这一设想的讨论跨越两个年度。林威后来支持由李丹阳主导方向，公司停下当时的早教和线下扩张计划，把资源集中到内容、品牌和电商。",
+          "match": "三联与潮新闻采访分别从管理者和老员工视角回顾。未把讨论中的分拆当作公司设立或股权交易。",
+          "sources": [
+            {
+              "title": "三联生活周刊 · 公司分工与放弃扩张的决定，2025 年 5 月",
+              "url": "https://www.lifeweek.com.cn/h5/article/detail.do?artId=246551"
+            },
+            {
+              "title": "潮新闻 · 李丹阳、团队成员回顾 2019 年的战略争论",
+              "url": "https://tidenews.com.cn/news.html?id=3388645"
+            },
+            {
+              "title": "杭州网 · 2018 年 B+ 轮与早教盒子",
+              "url": "https://hznews.hangzhou.com.cn/jingji/content/2018-09/13/content_7066978.htm"
+            }
+          ]
+        },
+        {
+          "date": "2018-09-13",
+          "kind": "产品与融资",
+          "title": "早教盒子走到台前",
+          "text": "杭州网报道年糕妈妈完成过亿元 B+ 轮融资。早教盒子把课程和教具组合成亲子陪伴产品，2018 年 6 月上线。报道援引前三个月销售额超过 3,000 万元。",
+          "match": "销售额作为当时的产品报道保存，未经审计，融资额另计。",
+          "sources": [
+            {
+              "title": "杭州网 · 2018 年 B+ 轮与早教盒子",
+              "url": "https://hznews.hangzhou.com.cn/jingji/content/2018-09/13/content_7066978.htm"
+            }
+          ]
+        },
+        {
+          "date": "2017-01-13",
+          "kind": "融资与运营",
+          "title": "读者已经知道买什么，为什么还要自己做电商",
+          "text": "林威在访谈中说，读者看到推荐后还想知道去哪里买、怎样放心买。发布会上他宣布获得紫牛基金和经纬中国追加的 6,000 万元 B 轮融资，后续改进供应链、选品和售后。",
+          "match": "发布会列明林威为 CEO，李丹阳、张泉灵、黄云刚同场出席。此处采用披露日。",
+          "sources": [
+            {
+              "title": "国际在线 · 2017 年 1 月 13 日 B 轮发布会",
+              "url": "https://news.cri.cn/20170113/e6872e3e-3257-cc52-29ad-273710543bdc.html"
+            },
+            {
+              "title": "亿邦动力网访谈转载 · 林威谈宝洁、供应链与母婴电商",
+              "url": "https://finance.ifeng.com/c/7ZyA1v4rplv"
+            }
+          ]
+        },
+        {
+          "date": "2015—2016",
+          "kind": "创业分工",
+          "title": "先有育儿内容，再有公司和电商团队",
+          "text": "品牌从 2014 年的育儿文章起步。学校资料记载两人 2015 年创办杭州智聪，企业登记日是 9 月 7 日。次年林威从宝洁的供应链岗位转入全职运营，开始搭建糕妈优选。",
+          "match": "浙大、公司登记资料、早期发布会各自记录不同时间点。",
+          "sources": [
+            {
+              "title": "浙江大学管理学院《ITP 创业琅琊榜》",
+              "url": "https://edp.zju.edu.cn/news/53"
+            },
+            {
+              "title": "年糕妈妈—科学育儿 快乐启蒙",
+              "url": "https://www.nicomama.com/about-us/"
+            },
+            {
+              "title": "36氪 · 智聪的发起人、认缴与融资信息",
+              "url": "https://pitchhub.36kr.com/project/1678415540761604"
+            },
+            {
+              "title": "国际在线 · 2017 年 1 月 13 日 B 轮发布会",
+              "url": "https://news.cri.cn/20170113/e6872e3e-3257-cc52-29ad-273710543bdc.html"
+            },
+            {
+              "title": "亿邦动力网访谈转载 · 林威谈宝洁、供应链与母婴电商",
+              "url": "https://finance.ifeng.com/c/7ZyA1v4rplv"
+            }
+          ]
         }
       ]
     },
@@ -85,32 +463,242 @@
       "name": "梅杰",
       "kind": "校友报道",
       "status": "人物资料",
-      "summary": "从教育咨询进入教育软件和在线英语培训，项目包括小麦助教和 PandaABC。",
+      "note": "梅杰的专访和原创业团队的报道均指向浙大创新与创业管理强化班，按本科入学年份归档。",
+      "summary": "从教育软件和在线英语转向语音 AI。与上海交大教授钱彦旻共同创办 VUI Labs，推动语音合成和实时对话技术产品化。",
       "category": "创业/教育",
-      "org": "杭州杰竞科技有限公司",
-      "role": "董事长（项目库记录）",
-      "asof": "资料未标日期",
-      "education": "2003 至 2007 年就读浙江大学，获创新与创业管理强化班荣誉学位。",
-      "career": "2010 年创办杭州晟睿教育咨询有限公司，2015 年参与杰竞科技。36氪项目库将其列为董事长，并记载其创办 PandaABC。",
+      "org": "宇生月伴 VUI Labs／杰竞科技（早期）",
+      "role": "VUI Labs 联合创始人、CEO",
+      "asof": "2026-12-04",
+      "education": "2003 至 2007 年就读浙大，获创新与创业管理强化班荣誉学位。校报称其为材化学院毕业生，求是强鹰介绍又记载了化工系研究生经历。",
+      "career": "在校参与挑战杯，成为求是强鹰一期学员。创办晟睿教育，参与学智教育、小麦助教和潘哒的创业。企业介绍列其为潘哒联合创始人兼 CEO。后来与钱彦旻共同创办宇生月伴，负责产品和商业化。2026 年 12 月在杭州临平介绍机器人交互产品，企业参加当地产业签约。",
       "life": "在校参加过“挑战杯”创业计划竞赛及三井化学杯化工设计竞赛。",
-      "rank": 60,
-      "sources": [
+      "caution": "公开材料使用宇生月伴及 VUI Labs 品牌。各地同名或近名的法定主体仍需逐一核对。",
+      "tag": "国内代表",
+      "revision": "补充核对",
+      "rank": 15,
+      "enroll": [
         {
-          "url": "https://pitchhub.36kr.com/project/1678405613728771",
-          "title": "小麦助教 | 项目信息-36氪"
+          "title": "AI Founder 请回答｜梅杰谈 VUI Labs 的语音技术与产品，2026-03-10",
+          "url": "https://finance.ifeng.com/c/8rNqLEzPknI"
+        },
+        {
+          "title": "杭州潘哒教育科技 · 企业介绍与三位高管的 ITP 履历",
+          "url": "https://m.zhipin.com/companys/00f116bafad0fe1e1nN83dm9E1Y~.html"
+        },
+        {
+          "title": "投资界 · Panda ABC 的三位浙大强化班创业者与课程设计，2019-04-29",
+          "url": "https://m.pedaily.cn/news/442679"
         }
       ],
       "updates": [
+        {
+          "date": "2026-12-04",
+          "kind": "经营进展",
+          "title": "临平签约与交互模型的下一步",
+          "text": "宇生月伴在长三角具身智能产业开放合作大会参加签约，报道说计划把总部落在临平。梅杰以机器人能否主动帮人提重物为例，谈多模态理解、自然表达和低延迟，并预告 Luna-TTS 2.0。",
+          "match": "两篇当地报道相符。企业签约与迁址完成分别判断，2.0 按预告记录。",
+          "sources": [
+            {
+              "title": "杭州网 · 长三角具身智能产业开放合作大会与项目签约，2026-12-05",
+              "url": "https://hznews.hangzhou.com.cn/chengshi/content/2026-12/05/content_9381402.htm"
+            },
+            {
+              "title": "都市快报 · 梅杰谈交互模型、临平总部计划，2026-12-04",
+              "url": "https://www.dskb.cn/articles/2026-12-04/9kKhUtwRk6w"
+            },
+            {
+              "title": "Luna-TTS · 团队代码仓库的版本发布页",
+              "url": "https://github.com/vuilabs-ai/luna-tts/releases"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-01",
+          "kind": "服务主体",
+          "title": "海外网站由谁提供服务",
+          "text": "VUI Labs 英文用户协议和隐私政策把服务方写作 VUILABS HK LIMITED 及其关联方。国内项目库另列上海宇生月伴智能科技有限公司，法定代表人为梅杰。",
+          "match": "两份服务文件的生效日相同。合同主体可以核实，股权方向及各方出资比例尚不明。",
+          "sources": [
+            {
+              "title": "VUI Labs · 2026 年 12 月 1 日生效的用户协议",
+              "url": "https://www.vuilabs.ai/terms"
+            },
+            {
+              "title": "VUI Labs · 2026 年 12 月 1 日隐私政策的服务主体",
+              "url": "https://www.vuilabs.ai/en/privacy"
+            },
+            {
+              "title": "投资界 · 上海宇生月伴智能科技的登记主体与天使轮",
+              "url": "https://vc.pedaily.cn/company/818499.html"
+            }
+          ]
+        },
+        {
+          "date": "2026-08-21",
+          "kind": "产品",
+          "title": "Luna-TTS 从逐字发声走向整句生成",
+          "text": "余杭发布介绍团队对表达节奏、音色和情感表现的改进，并报道其在 TTS Arena 盲听榜上的阶段表现。榜单随样本和模型变化，不当作长期排名。",
+          "match": "通过 VUI Labs、宇生月伴与产品名核对，按团队成果记录。",
+          "sources": [
+            {
+              "title": "余杭发布｜Luna-TTS 技术及阶段性榜单，2026-08-21",
+              "url": "https://m.thepaper.cn/newsDetail_forward_33828281"
+            },
+            {
+              "title": "AI Founder 请回答｜梅杰谈 VUI Labs 的语音技术与产品，2026-03-10",
+              "url": "https://finance.ifeng.com/c/8rNqLEzPknI"
+            }
+          ]
+        },
+        {
+          "date": "2026-08",
+          "kind": "团队论文",
+          "title": "谁署名了 Luna-TTS 的技术报告",
+          "text": "模型技术报告列 Feng Yin、Shuai Shi、Junjie Zheng 等作者，钱彦旻以 Yanmin Qian 署名。梅杰是公司与产品负责人，在该版本作者名单中未见其署名。",
+          "match": "论文作者、团队成果与企业管理者分别标记。",
+          "sources": [
+            {
+              "title": "Luna-TTS Family Technical Report · 作者表及论文索引",
+              "url": "https://huggingface.co/papers/2608.11593"
+            },
+            {
+              "title": "AI Founder 请回答｜梅杰谈 VUI Labs 的语音技术与产品，2026-03-10",
+              "url": "https://finance.ifeng.com/c/8rNqLEzPknI"
+            }
+          ]
+        },
+        {
+          "date": "2026-03-10",
+          "kind": "融资",
+          "title": "宇生月伴完成数千万元天使加轮",
+          "text": "据专访，同创伟业领投，靖亚资本、小苗朗程继续出资。梅杰举例解释，真实对话里有大量嘈杂场景，训练数据过度干净未必能让产品在用户手里表现更好。",
+          "match": "专访同时写明创始人、ITP 经历和投资方。",
+          "sources": [
+            {
+              "title": "AI Founder 请回答｜梅杰谈 VUI Labs 的语音技术与产品，2026-03-10",
+              "url": "https://finance.ifeng.com/c/8rNqLEzPknI"
+            },
+            {
+              "title": "上海语音企业融资报道｜梅杰、钱彦旻与宇生月伴",
+              "url": "https://news.sina.cn/ai/2026-02-28/detail-inhpkpeq6981029.d.html?wm=3049_0015"
+            }
+          ]
+        },
+        {
+          "date": "2025-11-20",
+          "kind": "创业",
+          "title": "与钱彦旻搭档，把语音研究推向产品",
+          "text": "投中网介绍钱彦旻的语音研究背景和梅杰的科技、教育创业经历。梅杰任联合创始人兼 CEO，主要负责产品和商业化。",
+          "match": "同一团队的专访直接写明浙大 ITP、姓名与连续创业经历，报道另点明教育行业背景。",
+          "sources": [
+            {
+              "title": "投中网｜钱彦旻、梅杰及两人的商业化分工，2025-11-20",
+              "url": "https://www.chinaventure.com.cn/news/78-20251120-388961.html"
+            },
+            {
+              "title": "AI Founder 请回答｜梅杰谈 VUI Labs 的语音技术与产品，2026-03-10",
+              "url": "https://finance.ifeng.com/c/8rNqLEzPknI"
+            },
+            {
+              "title": "小麦助教 | 项目信息-36氪",
+              "url": "https://pitchhub.36kr.com/project/1678405613728771"
+            }
+          ]
+        },
+        {
+          "date": "2025",
+          "kind": "大学与企业",
+          "title": "语音研究怎样进入公司",
+          "text": "上海交通大学在未来产业科创策源大会把宇生月伴列为交大 2025 未来之星企业。计算机学院资料也记载情感语音项目的早期投资。",
+          "match": "学校记录可核团队背景，不据获奖推定学校直接持股或专利归属。",
+          "sources": [
+            {
+              "title": "上海交大未来产业科创策源大会举办_交大要闻_上海交通大学新闻学术网",
+              "url": "https://news.sjtu.edu.cn/jdyw/20251224/218389.html"
+            },
+            {
+              "title": "上海交通大学计算机学院 · 学术资料，PDF 第 32 页",
+              "url": "https://www.cs.sjtu.edu.cn/upload/file/20260114/20260114094737.pdf#page=32"
+            },
+            {
+              "title": "投资界 · 上海宇生月伴智能科技的登记主体与天使轮",
+              "url": "https://vc.pedaily.cn/company/818499.html"
+            }
+          ]
+        },
+        {
+          "date": "2007-06-01",
+          "kind": "在校访谈",
+          "title": "拿到三个创业奖以后",
+          "text": "毕业前接受浙江大学报采访，谈到日常收集信息、跨领域积累与比赛的关系。报道列第五届全国挑战杯创业计划银奖、省赛特等奖与校蒲公英竞赛一等奖。",
+          "match": "学院和 2007 届毕业时间、创业履历与项目库一致。未根据奖项相同把他与顾莹樱划入同队。",
+          "sources": [
+            {
+              "title": "浙江大学报第 241 期，第 7 版 · 访材化学院毕业生梅杰",
+              "url": "https://zdjy.zju.edu.cn/review/toReview?dbID=23&dbName=ZHEJIANGDAXUEBAO&sysID=44750"
+            },
+            {
+              "title": "36氪项目库 · 小麦助教与杰竞科技出资人",
+              "url": "https://pitchhub.36kr.com/project/1678405613728771"
+            }
+          ]
+        },
         {
           "date": "项目库记录",
           "kind": "企业",
           "title": "PandaABC 与杰竞科技",
           "text": "项目数据库分别列为在线英语教育品牌 PandaABC 创始人兼总裁、杭州杰竞科技董事长。",
-          "match": "姓名、两个教育项目和企业任职与此前创业资料吻合。",
+          "match": "企业高管页和投资界直接列出浙大 ITP、创业团队和产品。创业时职位与最新职务分别记录。",
           "sources": [
+            {
+              "title": "杭州潘哒教育科技 · 企业介绍与三位高管的 ITP 履历",
+              "url": "https://m.zhipin.com/companys/00f116bafad0fe1e1nN83dm9E1Y~.html"
+            },
+            {
+              "title": "投资界 · Panda ABC 的三位浙大强化班创业者与课程设计，2019-04-29",
+              "url": "https://m.pedaily.cn/news/442679"
+            },
+            {
+              "title": "36氪项目库 · 小麦助教与杰竞科技出资人",
+              "url": "https://pitchhub.36kr.com/project/1678405613728771"
+            },
             {
               "title": "精灵数据｜梅杰与 PandaABC",
               "url": "https://www.jinglingshuju.com/data/person/247a386683abacebe3f858e27d0d3eed"
+            }
+          ]
+        },
+        {
+          "date": "杰竞科技登记摘要",
+          "kind": "出资",
+          "title": "把管理职务与注册出资分开查",
+          "text": "小麦助教项目库列杭州杰竞科技法定代表人为朱俊尔，梅杰认缴 100 万元。按注册资本 611.1112 万元复算，约为 16.36%。",
+          "match": "两处公司资料可核对登记资本。项目库只展示部分股东，不能据此认定实际控制人。",
+          "sources": [
+            {
+              "title": "36氪项目库 · 小麦助教与杰竞科技出资人",
+              "url": "https://pitchhub.36kr.com/project/1678405613728771"
+            },
+            {
+              "title": "投资界 · 杰竞科技登记资本和经营业务",
+              "url": "https://m.pedaily.cn/vc/company/10199.html"
+            },
+            {
+              "title": "电信业务经营许可信息汇编 · 杭州杰竞登记资本",
+              "url": "https://www.51miit.com/details/105112c8d4264dc9b2423c392789d46a/"
+            }
+          ]
+        },
+        {
+          "date": "强鹰一期",
+          "kind": "导师与创业",
+          "title": "化工系研究生进入教育行业之前",
+          "text": "求是强鹰记载梅杰在国和集团董事长陈乃科指导下先后创业，所涉领域包括电子芯片研发和教育培训。资料未写明第一家芯片企业的名称。",
+          "match": "项目方直接列出导师和学员，导师关系不代表双方共同出资。",
+          "sources": [
+            {
+              "title": "求是强鹰实践成长计划 · 一期学员梅杰与陈乃科导师",
+              "url": "https://www.zjueagleclub.com/czjh/index.htm"
             }
           ]
         }
@@ -119,14 +707,274 @@
     {
       "name": "向骞",
       "kind": "校友活动",
-      "status": "校友记录",
+      "status": "项目报道",
       "major": "通信工程",
       "note": "2017年集体演唱浙大120周年校庆主打歌《最美青春遇见你》。按报道中所列本科年级归档。",
-      "summary": "2017年集体演唱浙大120周年校庆主打歌《最美青春遇见你》。按报道中所列本科年级归档。",
+      "summary": "2017 年参与演唱浙大 120 周年校庆主打歌《最美青春遇见你》。主创名单标注其为2003级通信工程专业 ITP 学员。",
+      "category": "校园文化",
+      "org": "浙大 120 周年校庆",
+      "role": "集体演唱者",
+      "asof": "2017-05",
+      "revision": "补充核对",
+      "rank": 79,
       "enroll": [
         {
           "url": "https://www.sohu.com/a/140445884_329003",
           "title": "浙江大学120周年校庆主打歌首发｜集体演唱者名单"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2017-05",
+          "kind": "校庆作品",
+          "title": "浙大 120 周年主打歌集体演唱",
+          "text": "与王润宇等校友参加《最美青春遇见你》的集体演唱。该作品收录于浙大校庆纪念专辑。",
+          "match": "演唱名单明列姓名、专业、年级和 ITP。年级按该报道所列本科入学年。",
+          "sources": [
+            {
+              "title": "浙江大学 120 周年校庆主打歌 · 主创回忆、专业和集体演唱名单",
+              "url": "https://www.sohu.com/a/140445884_329003"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "陈杰勋",
+      "kind": "校友报道",
+      "status": "人物资料",
+      "major": "化学工程与工艺",
+      "note": "浙大课题组履历明确列 2003—2007 年本科，2005—2007 年修读竺可桢学院 ITP；按本科入学年份归档。",
+      "summary": "在校参与脱墨剂创业项目，又将研究重心转向聚合物的质量检测。留下了创业奖项、拉曼光谱论文和非接触式测量的专利记录。",
+      "category": "科研/校园项目",
+      "org": "浙江大学化学工程研究团队（历史）",
+      "role": "化学工程硕士、创赛项目成员",
+      "asof": "2011 年论文及专利",
+      "education": "2003—2007 年在浙大主修化学工程与工艺，2005—2007 年修读 ITP，2007—2010 年在浙大读化学工程硕士。",
+      "career": "本科参加学生科研训练和创业竞赛。研究生阶段与王靖岱等研究聚合物质量检测，后续成果还涉及由声信号估计流体黏度。",
+      "caution": "四川中蓝新能源材料的同名企业负责人尚缺完整教育及任职连接证据，未列作其现职。",
+      "revision": "新增名录",
+      "rank": 52,
+      "enroll": [
+        {
+          "title": "浙大化学工程与烯烃聚合团队｜陈杰勋的学业、SRTP 与创赛",
+          "url": "https://www.encregroup.zju.edu.cn/persons/chenjiexun.html"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2011",
+          "kind": "论文",
+          "title": "聚氯乙烯溶液浓度的拉曼光谱检测",
+          "text": "与黄正梁、王靖岱、蒋斌波等共同研究聚合物溶液的浓度检测。论文发表于《光谱学与光谱分析》2011 年第 3 期。",
+          "match": "署名单位、王靖岱与陈杰勋的共同研究记录和聚合物检测方向都吻合。",
+          "sources": [
+            {
+              "title": "光谱学与光谱分析｜聚氯乙烯溶液浓度检测，2011 年第 3 期",
+              "url": "https://www.chemalink.net/data/download/319c135107316581.html#page=1"
+            },
+            {
+              "title": "浙江大学化学工程联合国家重点实验室｜2009 年发表论文，第 101 项",
+              "url": "https://sklpre.zju.edu.cn/english/redir.php?catalog_id=12382&object_id=12612"
+            }
+          ]
+        },
+        {
+          "date": "2011",
+          "kind": "专利",
+          "title": "一种流动体系的粘度的测定方法",
+          "text": "浙大授权专利 CN101706403B 将王靖岱、汪兵、陈杰勋、黄正梁列作共同发明人，使用管壁接收的声信号估计黏度。",
+          "match": "发明人组合与同年浙大论文中的多名作者相符。专利权人是浙江大学。",
+          "sources": [
+            {
+              "title": "国家知识产权局｜流动体系粘度测定方法 CN101706403B",
+              "url": "https://patentimages.storage.googleapis.com/d9/c9/9c/447bc6da0efbce/CN101706403B.pdf#page=1"
+            },
+            {
+              "title": "光谱学与光谱分析｜聚氯乙烯溶液浓度检测，2011 年第 3 期",
+              "url": "https://www.chemalink.net/data/download/319c135107316581.html#page=1"
+            }
+          ]
+        },
+        {
+          "date": "2009",
+          "kind": "论文",
+          "title": "基于拉曼光谱的高密度聚乙烯质量检测",
+          "text": "浙江大学实验室年度论文目录第 101 项列陈杰勋、王靖岱。关注用光谱信号判断高密度聚乙烯的产品质量。",
+          "match": "院校、化学工程硕士时段与课题组对应。",
+          "sources": [
+            {
+              "title": "浙江大学化学工程联合国家重点实验室｜2009 年发表论文，第 101 项",
+              "url": "https://sklpre.zju.edu.cn/english/redir.php?catalog_id=12382&object_id=12612"
+            },
+            {
+              "title": "浙大化学工程与烯烃聚合团队｜陈杰勋的学业、SRTP 与创赛",
+              "url": "https://www.encregroup.zju.edu.cn/persons/chenjiexun.html"
+            }
+          ]
+        },
+        {
+          "date": "本科期间",
+          "kind": "创赛",
+          "title": "SEP 系列聚醚类非离子型脱墨剂",
+          "text": "课题组个人履历把该创业项目与浙江省挑战者杯·利时创业大赛特等奖、浙大蒲公英创业大赛一等奖列在一起。未提及成立公司。",
+          "match": "本人所在课题组列出项目和奖项，同页能够核定 ITP 修读时间。",
+          "sources": [
+            {
+              "title": "浙大化学工程与烯烃聚合团队｜陈杰勋的学业、SRTP 与创赛",
+              "url": "https://www.encregroup.zju.edu.cn/persons/chenjiexun.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "门林娟",
+      "kind": "署名回忆",
+      "status": "人物资料",
+      "note": "署名门林娟 Rita 的回忆在谈及所读强化班时写到 03 级 ITP。校友资料有中英文姓名对照，迈阿密大学材料列 2007 年浙大学士。按 2003 级补录，尚未见当年录取原表。",
+      "summary": "门林娟以 Linjuan Rita Men 署名，研究创业者和管理者怎样与员工沟通。她在佛罗里达大学创办内部沟通研究中心，2026 年团队为一项美国职场调查的经济模型做了验证。",
+      "category": "学术/科研",
+      "org": "佛罗里达大学新闻与传播学院",
+      "role": "公共关系学教授、内部沟通研究中心创办人兼主任",
+      "asof": "2026-09 论文，7 月校方项目",
+      "education": "2007 年浙江大学学士，2009 年香港浸会大学传播学研究型硕士，2012 年迈阿密大学传播学博士。",
+      "career": "校方简历列有与阿里巴巴、凯旋公关（Ketchum）等机构的工作经历及管理沟通咨询。2016—2020 年任美国公共关系研究所组织沟通研究中心首席研究编辑。2022 年获 AEJMC 的 Hillier Krieghbaum 青年学者奖，2025 年入选佛罗里达大学研究基金会研究教授。",
+      "caution": "班级依据来自署名回忆的转载，校友资料仅协助中英文对照。学位年份优先使用学位授予单位的记录。校方没有给出与企业合作的具体职称或股权。",
+      "tag": "国际学术",
+      "revision": "新增名录",
+      "rank": 53,
+      "enroll": [
+        {
+          "title": "门林娟 Rita 署名回忆 · 2012 年转载，文中提及 03 级 ITP",
+          "url": "https://blog.sina.cn/dpool/blog/s/blog_5cc9b97c0102du7v.html?pos=6&vt=4"
+        },
+        {
+          "title": "国立浙江大学维基 · 佛罗里达大学校友的中英文姓名对照",
+          "url": "https://ncku1897.cc/wiki/index.php?mobileaction=toggle_view_desktop&title=%E7%BE%8E%E5%9B%BD%E5%AD%A6%E6%9C%AF%E7%95%8C%E6%A0%A1%E5%8F%8B-%E7%BB%BC%E5%90%88%E6%80%A7%E5%A4%A7%E5%AD%A6"
+        },
+        {
+          "title": "迈阿密大学毕业资料 · Linjuan Men 的浙大本科和香港硕士记录",
+          "url": "https://digitalcollections.library.miami.edu/digital/api/collection/asu0017/id/7173/download#page=9"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-09-05",
+          "kind": "研究发表",
+          "title": "AI 采用和员工工作热情是两条不同的研究线",
+          "text": "7 月与 Hanzi He、Wenlin Liu 等署名的研究比较高管与直接主管在引入 AI 时的沟通。9 月以第一作者发表内部沟通与员工工作热情的混合方法研究。",
+          "match": "两文使用各自 DOI 和上线日期。未将学术论文解释为前述行业调查的直接产出。",
+          "sources": [
+            {
+              "url": "https://doi.org/10.1177/23294884261464148",
+              "title": "Role of Leadership Communication in Organizations’ AI Adoption: The Impact of CEO Transformational Leadership and Supervisors’ Use of Direction-giving and Empathetic Language"
+            },
+            {
+              "url": "https://doi.org/10.1177/08933189261486032",
+              "title": "A Mixed-Method Approach to Exploring the Role of Strategic Internal Communication in Fostering Employee Passion at Work"
+            },
+            {
+              "title": "SAGE · 2026 年内部沟通论文及 Linjuan Rita Men 的 ORCID",
+              "url": "https://journals.sagepub.com/doi/pdf/10.1177/08933189261486032"
+            }
+          ]
+        },
+        {
+          "date": "2026-07-02",
+          "kind": "产业合作",
+          "title": "为 Integral Index 验证经济模型",
+          "text": "员工体验机构 Integral 与 The Harris Poll 开展年度美国职场调查。佛罗里达大学明确说明，门林娟主持的研究中心参与验证将工作条件折算为年度成本与价值的交互模型。",
+          "match": "校方将角色写作验证方。调查执行、模型验证与出资分开记录。",
+          "sources": [
+            {
+              "title": "佛罗里达大学 · 2026 Integral Index 中研究团队的职责",
+              "url": "https://www.jou.ufl.edu/2026/07/02/rita-men-and-the-ufcjc-internal-communication-research-hub-help-validate-results-of-the-2026-integral-index-study-on-employee-engagement/"
+            },
+            {
+              "title": "佛罗里达大学 · Internal Communication Research Hub 团队",
+              "url": "https://www.jou.ufl.edu/internal-communication-research-hub/icrh-team/"
+            }
+          ]
+        },
+        {
+          "date": "2025",
+          "kind": "学术任职",
+          "title": "把企业内部沟通研究组织成校内研究中心",
+          "text": "佛罗里达大学研究基金会入选介绍列出研究伙伴，涉及 Arthur W. Page Center、Institute for Public Relations 和美国全国制造商协会。研究中心关注员工反馈、领导透明度和人工智能使用。",
+          "match": "基金会列出的是资助研究的机构，未给出各笔金额。中心是学术组织。",
+          "sources": [
+            {
+              "title": "佛罗里达大学研究基金会 · 2025 年研究教授入选记录",
+              "url": "https://ufrfprofessors.research.ufl.edu/linjuan-rita-men-phd/"
+            },
+            {
+              "title": "佛罗里达大学新闻传播学院 · Linjuan Rita Men，工作与荣誉",
+              "url": "https://www.jou.ufl.edu/staff/rita-men-2/"
+            },
+            {
+              "title": "佛罗里达大学 · Internal Communication Research Hub 团队",
+              "url": "https://www.jou.ufl.edu/internal-communication-research-hub/icrh-team/"
+            }
+          ]
+        },
+        {
+          "date": "2021—2024",
+          "kind": "创业研究",
+          "title": "把创业公司的沟通问题带回研究",
+          "text": "2021 年的论文分别研究初创公司领导者的沟通和员工关系、员工参与。2024 年与 Alexander Godulla 合编创业传播研究书籍。书中另有与 Yi Grace Ji、Zifei Fay Chen 合作的章节。",
+          "match": "合编书、书中章节与期刊论文分列。研究创业团队不代表担任被研究公司的职务。",
+          "sources": [
+            {
+              "url": "https://doi.org/10.1016/j.pubrev.2021.102078",
+              "title": "The impact of startup CEO communication on employee relational and behavioral outcomes: Responsiveness, assertiveness, and authenticity"
+            },
+            {
+              "url": "https://doi.org/10.1177/23294884211020488",
+              "title": "Engaging Startup Employees via Charismatic Leadership Communication: The Importance of Communicating “Vision, Passion, and Care”"
+            },
+            {
+              "url": "https://doi.org/10.1177/08933189211017918",
+              "title": "Cultivating Relationships with Startup Employees: The Role of Entrepreneurs’ Leadership Communication"
+            },
+            {
+              "title": "Routledge · Alexander Godulla 与 Linjuan Rita Men 合编的创业传播研究",
+              "url": "https://www.routledge.com/Start-up-and-Entrepreneurial-Communication-Theoretical-Foundations-and/Godulla-Men/p/book/9781032770734"
+            },
+            {
+              "url": "https://doi.org/10.4324/9781003481171-9",
+              "title": "Carving Start-up Character: Effects of Symmetrical Communication on Start-up Corporate Character, Customer-start-up Identification, and Customer Advocacy"
+            }
+          ]
+        },
+        {
+          "date": "2007—2012",
+          "kind": "学位核验",
+          "title": "按学校学位记录衔接两个英文署名",
+          "text": "早期学位记录使用 Linjuan Men。香港浸会大学的硕士论文研究组织与公众关系，迈阿密大学博士论文转向领导者、内部沟通和员工反应。佛罗里达大学使用 Linjuan Rita Men。",
+          "match": "迈阿密大学毕业资料和两所研究生院校的学位库可以互证。没有依靠校友维基的单个年份确定学位。",
+          "sources": [
+            {
+              "title": "迈阿密大学毕业资料 · Linjuan Men 的浙大本科和香港硕士记录",
+              "url": "https://digitalcollections.library.miami.edu/digital/api/collection/asu0017/id/7173/download#page=9"
+            },
+            {
+              "title": "香港浸会大学学位库 · Linjuan Men，2009 年硕士论文",
+              "url": "https://scholars.hkbu.edu.hk/en/studentTheses/towards-an-integrated-model-of-organization-public-relationships-/"
+            },
+            {
+              "title": "迈阿密大学学位库 · Linjuan Men，2012 年传播学博士论文",
+              "url": "https://scholarship.miami.edu/esploro/outputs/doctoral/The-Effects-of-Organizational-Leadership-on/991031447137702976"
+            },
+            {
+              "title": "佛罗里达大学新闻传播学院 · Linjuan Rita Men，工作与荣誉",
+              "url": "https://www.jou.ufl.edu/staff/rita-men-2/"
+            },
+            {
+              "title": "国立浙江大学维基 · 佛罗里达大学校友的中英文姓名对照",
+              "url": "https://ncku1897.cc/wiki/index.php?mobileaction=toggle_view_desktop&title=%E7%BE%8E%E5%9B%BD%E5%AD%A6%E6%9C%AF%E7%95%8C%E6%A0%A1%E5%8F%8B-%E7%BB%BC%E5%90%88%E6%80%A7%E5%A4%A7%E5%AD%A6"
+            }
+          ]
         }
       ]
     }

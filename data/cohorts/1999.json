@@ -13,16 +13,17 @@
       "major": "计算机",
       "history": "保送计算机学院研究生",
       "note": "2005年存档，毕业去向栏记载“保送计算机学院研究生”。仅代表当时记录。 2003年获强化班证书，学院通知列为竺可桢学院。",
-      "summary": "从手机通讯录备份转向消息推送，随后把个推发展为数据智能服务企业。每日互动于 2019 年在深交所上市。",
+      "summary": "从通讯录备份充电器、免费通信产品做到个推，带领每日互动上市。近年在做企业智能工作站、交通信号优化和具身智能数据服务。",
       "category": "创业/企业管理",
       "org": "每日互动股份有限公司",
       "role": "创始人、董事长兼总经理",
-      "asof": "2026-04",
+      "asof": "2026-12-03",
       "education": "1999 年入读浙大竺院混合班，2001 年进入 ITP，2003 年保送计算机学院，2006 年硕士毕业。2025 年报列为浙大工程师学院博士在读。",
-      "career": "做过手机备份硬件和免费通讯工具个信。2012 年推出个推，为开发者提供消息推送。2025 年报仍列其为董事长、总经理。",
+      "career": "做过手机备份硬件和免费通讯工具个信。2012 年推出个推，为开发者提供消息推送。2025 年报仍列其为董事长、总经理。2026 年 4 月通过全资子公司参与设立每回互动，11 月公司在乌镇展示仝人办公。12 月公司披露的董事、高管持股表仍列其为董事长、总经理。",
       "life": "学生时代参与制定班级制度，牵头创办校内 ASES 社团，毕业后回校与学生分享创业中的试错经历。",
       "caution": "2021 年 10 月，浙江证监局就每日互动信息披露违法事项对方毅给予警告并罚款 100 万元。详见处罚决定书。",
       "tag": "国内代表",
+      "revision": "补充核对",
       "rank": 0,
       "enroll": [
         {
@@ -34,33 +35,66 @@
           "title": "浙大竺发〔2003〕10号｜1999级强化班证书获得者"
         }
       ],
-      "sources": [
-        {
-          "url": "https://edp.zju.edu.cn/news/53",
-          "title": "浙江大学管理学院《ITP 创业琅琊榜》"
-        },
-        {
-          "url": "https://www.zju.edu.cn/2019/0408/c32930a1510553/pagem.htm",
-          "title": "身价超10亿！80后浙大校友敲响上市钟声"
-        },
-        {
-          "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-04-29/0060fbc4-d1aa-4d80-a502-80e9d682982f.PDF#page=43",
-          "title": "每日互动 2025 年报，管理人员履历"
-        },
-        {
-          "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-04-29/0060fbc4-d1aa-4d80-a502-80e9d682982f.PDF#page=42",
-          "title": "每日互动 2025 年报，任职情况"
-        },
-        {
-          "url": "https://www.csrc.gov.cn/zhejiang/c103940/c1493858/content.shtml",
-          "title": "浙江证监局行政处罚决定书（每日互动等）"
-        },
-        {
-          "url": "https://www.sohu.com/a/349370962_175828",
-          "title": "杭州未来科技城发布的 ITP 20 周年论坛嘉宾介绍"
-        }
-      ],
       "updates": [
+        {
+          "date": "2026-12-03",
+          "kind": "股权变动",
+          "title": "方毅持股数未变，直接比例由 12.23% 降至 10.94%",
+          "text": "每日互动发行 46,344,736 股后，总股本增至 441,094,493 股。方毅持 48,265,192 股，我了个推持 14,161,213 股。两者合计 62,426,405 股，比例从 15.81% 降至 14.15%。",
+          "match": "按 2026-057 公告所列权益变动日期。变动来自增发及总股本扩大，两者均未在此交易中减持。",
+          "sources": [
+            {
+              "title": "每日互动 2026-057｜新增股份上市对方毅及一致行动人持股的影响",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-11-30/1225697585.PDF#page=1"
+            },
+            {
+              "title": "每日互动 2026-057｜第 2 页，两名持有人各自股数与比例",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-11-30/1225697585.PDF#page=2"
+            },
+            {
+              "title": "每日互动 2026-057｜第 3 页，一致行动人合计口径",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-11-30/1225697585.PDF#page=3"
+            },
+            {
+              "title": "每日互动 2026-058｜发行前后董事、高管持股数量与比例",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-11-30/1225697584.PDF#page=1"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-01",
+          "kind": "产品",
+          "title": "同一时期的两种数据业务",
+          "text": "都市快报对话中，方毅与其个人智能体“仝毅”一起参与访谈。另一份企业披露称，与云通数达合作的数智绿波进入武汉市级智能体产品库，用于路口分析、信号配时和通行评估。",
+          "match": "第一项为本人访谈，第二项为公司项目。入库没有直接对应采购合同和收入。",
+          "sources": [
+            {
+              "title": "都市快报｜方毅与智能体共同参与访谈，2026-12-01",
+              "url": "https://www.dskb.cn/articles/2026-12-01/wIo29TKbUmL"
+            },
+            {
+              "title": "每日互动｜与云通数达合作的交通治理产品进入武汉市级产品库，2026-12-01",
+              "url": "https://ge.cn/news/news-details/558"
+            },
+            {
+              "title": "每日互动｜2026 世界互联网大会，仝人办公首次亮相",
+              "url": "https://www.getui.com/news/2026110533"
+            }
+          ]
+        },
+        {
+          "date": "2026-10-27",
+          "kind": "公司报表",
+          "title": "前三季度收入、利润与现金流出现不同信号",
+          "text": "每日互动第三季度营业收入 1.584 亿元、归母净利润 236.27 万元。前三季度营业收入 4.302 亿元，同比增长 28.64%，归母净亏损 847.04 万元，经营活动现金流量净额为负 4386.41 万元。",
+          "match": "上市公司三季报，单季与年初至报告期末使用不同列。数据对应整家公司。",
+          "sources": [
+            {
+              "title": "每日互动 2026 年三季报｜第 2 页，单季与前三季主要数据",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225622926.PDF#page=2"
+            }
+          ]
+        },
         {
           "date": "2026-10-23",
           "kind": "公开演讲",
@@ -71,6 +105,85 @@
             {
               "title": "数据私有化 模型专有化｜ 方毅受邀出席浙江大学第11期“干部双周讲堂” 每日互动公司官网",
               "url": "https://ge.cn/news/news-details/545"
+            }
+          ]
+        },
+        {
+          "date": "2026-09-30",
+          "kind": "投资组合",
+          "title": "从领投有数到披露两项联合业务",
+          "text": "每日互动 2019 年领投张利江创办的有数。到 2026 年 9 月末，每日互动通过杭州独角兽持有浙江有数数字 10.35%。问询回复提及双方合作的政策直达产品。",
+          "match": "上市公司股权与个人权益分开。张利江另有独立人物档案。",
+          "sources": [
+            {
+              "title": "每日互动 2019 年报摘要 · 领投有数，公共服务业务",
+              "url": "https://static.cninfo.com.cn/finalpage/2021-02-10/1209265036.PDF#page=10"
+            },
+            {
+              "title": "每日互动与东方证券审核问询回复 · 第 136 页，浙江有数合作与销售",
+              "url": "https://file.finance.sina.com.cn/211.154.219.97%3A9494/MRGG/CNSESZ_STOCK/2026/2026-7/2026-07-08/12436533.PDF?wm=3049_0015#page=136"
+            },
+            {
+              "title": "每日互动发行注册稿 · 杭州独角兽、浙江有数的定义",
+              "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-10-27/f8f19001-c4a8-414e-82aa-54e68a8618e2.PDF#page=15"
+            },
+            {
+              "title": "每日互动发行注册稿 · 长期股权投资表的期末日期",
+              "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-10-27/f8f19001-c4a8-414e-82aa-54e68a8618e2.PDF#page=53"
+            },
+            {
+              "title": "每日互动发行注册稿 · 第 54 页第一项，2026 年 9 月末比例",
+              "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-10-27/f8f19001-c4a8-414e-82aa-54e68a8618e2.PDF#page=54"
+            },
+            {
+              "title": "浙江工商大学｜张利江口述史访谈",
+              "url": "https://lib.zjgsu.edu.cn/2025/0725/c1119a202764/page.htm"
+            }
+          ]
+        },
+        {
+          "date": "2026-06-30",
+          "kind": "公司报表",
+          "title": "从设立公告追到半年报中的一行",
+          "text": "每回互动出现在每日互动的长期股权投资变动表中。新增投资 100 万元，当期权益法确认投资损失 17,048.55 元，期末账面价值为 982,951.45 元。",
+          "match": "对应上市公司合并报表的这笔长期股权投资。不能据此对其他五家股东的实缴情况或每回互动的市场估值作判断。",
+          "sources": [
+            {
+              "title": "每日互动半年报｜第 96 页，长期股权投资变动",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225529667.PDF#page=96"
+            },
+            {
+              "title": "每日互动募集说明书｜第 69 页，每回互动基本情况及前两家股东",
+              "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-07-08/f241b1a0-1c15-4c61-8a80-1afcacf4021f.PDF#page=69"
+            }
+          ]
+        },
+        {
+          "date": "2026-04-27",
+          "kind": "共同投资",
+          "title": "每回互动有六家直接股东",
+          "text": "公司全资子公司杭州独角兽、方毅另行控制的浙江每日向善、杭州回车电子、杭州仝心具力各认缴 100 万元，图灵具身智能、杭州云栖产业投资各认缴 50 万元。每回互动拟用双目智能眼镜采集现实操作和空间信息。",
+          "match": "募集说明书共两页股东表与半年报相互印证。半年报提及整数智能参与，但未见整数智能以本名直接持股。",
+          "sources": [
+            {
+              "title": "每日互动募集说明书｜第 15 页，杭州独角兽的全资子公司性质",
+              "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-07-08/f241b1a0-1c15-4c61-8a80-1afcacf4021f.PDF#page=15"
+            },
+            {
+              "title": "每日互动募集说明书｜第 69 页，每回互动基本情况及前两家股东",
+              "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-07-08/f241b1a0-1c15-4c61-8a80-1afcacf4021f.PDF#page=69"
+            },
+            {
+              "title": "每日互动募集说明书｜第 70 页，其余四家股东与设立目的",
+              "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-07-08/f241b1a0-1c15-4c61-8a80-1afcacf4021f.PDF#page=70"
+            },
+            {
+              "title": "每日互动半年报｜第 22 页，每回互动与双目智能眼镜",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225529667.PDF#page=22"
+            },
+            {
+              "title": "每日互动募集说明书｜第 72 页，方毅控制的其他企业",
+              "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-07-08/f241b1a0-1c15-4c61-8a80-1afcacf4021f.PDF#page=72"
             }
           ]
         },
@@ -88,6 +201,52 @@
           ]
         },
         {
+          "date": "2026-03-31",
+          "kind": "公司结构",
+          "title": "三条控制关系指向不同法律主体",
+          "text": "募集说明书载方毅持杭州每日科技 70.75%，经该公司间接控制华旦丹阳。另持浙江每日向善 51%，在我了个推担任执行事务合伙人、持有 34.34% 出资份额。",
+          "match": "这张表的基准日为 2026 年 3 月末，与 2019 年我了个推出资比例不同。每日科技、每日向善均有别于上市公司。",
+          "sources": [
+            {
+              "title": "每日互动募集说明书｜第 72 页，方毅控制的其他企业",
+              "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-07-08/f241b1a0-1c15-4c61-8a80-1afcacf4021f.PDF#page=72"
+            },
+            {
+              "title": "每日互动募集说明书｜第 73 页，华旦丹阳执行事务的合伙企业",
+              "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-07-08/f241b1a0-1c15-4c61-8a80-1afcacf4021f.PDF#page=73"
+            },
+            {
+              "title": "每日互动上市法律意见书｜第 18 页，我了个推合伙结构",
+              "url": "https://disc.static.szse.cn/disc/disk01/finalpage/2019-03-04/0c2dd437-2479-4095-8261-47ea01f9097a.PDF#page=18"
+            },
+            {
+              "title": "每日互动 2025-044｜董事回避、华旦丹阳控制权及法定代表人",
+              "url": "https://static.cninfo.com.cn/finalpage/2025-11-17/1224811341.PDF#page=2"
+            }
+          ]
+        },
+        {
+          "date": "2026-03-31",
+          "kind": "持股测算",
+          "title": "为什么同一天能得到 12.23%、13.46% 和 15.81%",
+          "text": "方毅直接持有 48,265,192 股，约占 12.23%。按其在我了个推的 34.34% 份额，折入平台 14,161,213 股中对应的部分，两条路径合计约 13.46%。若依一致行动协议计入整个平台，合计控制的表决权为 15.81%。",
+          "match": "采用同一份募集说明书、同一天的三张表。中间值为比例估算，协议投票权由发行人载明。",
+          "sources": [
+            {
+              "title": "每日互动募集说明书 · 2026 年 3 月末前十大股东，文件第 20 页",
+              "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-07-08/f241b1a0-1c15-4c61-8a80-1afcacf4021f.PDF#page=20"
+            },
+            {
+              "title": "每日互动募集说明书 · 一致行动协议的变更及表决权，文件第 21 页",
+              "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-07-08/f241b1a0-1c15-4c61-8a80-1afcacf4021f.PDF#page=21"
+            },
+            {
+              "title": "每日互动募集说明书｜第 72 页，方毅控制的其他企业",
+              "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-07-08/f241b1a0-1c15-4c61-8a80-1afcacf4021f.PDF#page=72"
+            }
+          ]
+        },
+        {
           "date": "2026",
           "kind": "公开演讲",
           "title": "从模拟到模型，from SUMO to MUMO",
@@ -99,6 +258,126 @@
               "url": "https://www.ge.cn/news/news-details/503"
             }
           ]
+        },
+        {
+          "date": "2024-03-25",
+          "kind": "治理",
+          "title": "一致行动人由三方改为两方",
+          "text": "2015 年协议规定，沈欣和我了个推表决时均以方毅意见为准。2024 年三方签补充协议，沈欣不再参与，方毅与我了个推继续保持一致行动。",
+          "match": "募集说明书将协议、个人持股、平台持股分列，并说明公司无控股股东，实际控制人为方毅。",
+          "sources": [
+            {
+              "title": "每日互动募集说明书 · 一致行动协议的变更及表决权，文件第 21 页",
+              "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-07-08/f241b1a0-1c15-4c61-8a80-1afcacf4021f.PDF#page=21"
+            }
+          ]
+        },
+        {
+          "date": "2023-04-07",
+          "kind": "共同发明",
+          "title": "三届校友同列一件校企图像处理专利",
+          "text": "浙大和每日互动于 2021 年 1 月申请，2023 年 4 月授权，涉及从不同摄影视角观测动作的图像处理。八名发明人中包括 1999 级方毅、2002 级董霖和 2014 级吴昊潜。",
+          "match": "CN112733704A/B 发明人栏同时有吴昊潜、董霖和方毅，申请单位分别对应浙大与每日互动。",
+          "sources": [
+            {
+              "title": "CN112733704B · 浙大与每日互动联合申请，图像处理发明",
+              "url": "https://patents.google.com/patent/CN112733704B/en"
+            },
+            {
+              "title": "CN112733704A · 申请人、共同发明人和授权时间",
+              "url": "https://patents.google.com/patent/CN112733704A/en"
+            }
+          ]
+        },
+        {
+          "date": "2021-10-18",
+          "kind": "监管记录",
+          "title": "信息披露事项的管理责任与处理结果",
+          "text": "浙江证监局认定，公司未及时识别业务人员虚构的合同，多期定期报告存在虚假记载。时任董事长、总经理方毅被认定为直接负责的主管人员，获警告并被罚 100 万元。",
+          "match": "行政决定区分了具体业务人员和管理责任。没有把虚构合同的行为直接归给方毅。2026 年募集说明书也列明该案。",
+          "sources": [
+            {
+              "title": "中国证监会浙江监管局｜行政处罚决定书〔2021〕19 号",
+              "url": "https://www.csrc.gov.cn/zhejiang/c103940/c1493858/content.shtml"
+            },
+            {
+              "title": "每日互动募集说明书｜第 72 页，方毅控制的其他企业",
+              "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-07-08/f241b1a0-1c15-4c61-8a80-1afcacf4021f.PDF#page=72"
+            }
+          ]
+        },
+        {
+          "date": "2019-03-04",
+          "kind": "历史股权",
+          "title": "上市前的持股平台里找到了另一名 ITP 学员",
+          "text": "发行法律意见书列方毅为我了个推的普通合伙人，认缴 55.9712 万元、占 31.0780%。董霖是有限合伙人，认缴 29.4143 万元、占 16.3323%。",
+          "match": "同一出资表，与董霖自述在 ITP 认识方毅相符。比例指持股平台内部份额。",
+          "sources": [
+            {
+              "title": "每日互动上市法律意见书｜第 18 页，我了个推合伙结构",
+              "url": "https://disc.static.szse.cn/disc/disk01/finalpage/2019-03-04/0c2dd437-2479-4095-8261-47ea01f9097a.PDF#page=18"
+            },
+            {
+              "title": "环球人物｜董霖的创业和数据产品经历",
+              "url": "https://www.globalpeople.com.cn/channel/163/120506.html"
+            }
+          ]
+        },
+        {
+          "date": "2005",
+          "kind": "创业",
+          "title": "在校园里同时做通讯录备份和下载平台",
+          "text": "方毅和同伴做了能备份联系人信息的“备备”充电器，同时尝试下载平台“下蛋网”。手机型号频繁变化，适配工作越来越重。另一款通信产品“个信”遭遇激烈竞争，团队后来把消息推送能力独立为开发者服务。",
+          "match": "方毅、张洁接受的两次采访回述相同项目。2005 年为早期项目时间，转入推送发生在后续。",
+          "sources": [
+            {
+              "title": "身价超10亿！80后浙大校友敲响上市钟声",
+              "url": "https://www.zju.edu.cn/2019/0408/c32930a1510553/pagem.htm"
+            },
+            {
+              "title": "杭州网｜张洁回顾备备、下蛋网、外资创投与创业小饭桌",
+              "url": "https://hznews.hangzhou.com.cn/jingji/content/2019-03/22/content_7165923.htm"
+            },
+            {
+              "title": "浙江大学管理学院《ITP 创业琅琊榜》",
+              "url": "https://edp.zju.edu.cn/news/53"
+            }
+          ]
+        },
+        {
+          "date": "8 月 8 日（原文未标年）",
+          "kind": "班级记忆",
+          "title": "参与《梦与追求》录制",
+          "text": "杭州录音，安排好客户工作后赶到。三地共有 18 届同学参与。",
+          "match": "强化班班歌录制实录逐人标注年级。",
+          "sources": [
+            {
+              "title": "ITP 原站存档｜班歌，18年ITP师生共赴的约",
+              "url": "https://web.archive.org/web/20200109022254id_/http://itper.org/index.php/Index/viewPost/id/51"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-04-29/0060fbc4-d1aa-4d80-a502-80e9d682982f.PDF#page=43",
+          "title": "每日互动 2025 年报，管理人员履历"
+        },
+        {
+          "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-04-29/0060fbc4-d1aa-4d80-a502-80e9d682982f.PDF#page=42",
+          "title": "每日互动 2025 年报，任职情况"
+        },
+        {
+          "url": "https://www.sohu.com/a/349370962_175828",
+          "title": "杭州未来科技城发布的 ITP 20 周年论坛嘉宾介绍"
+        },
+        {
+          "title": "强化班校友会｜组织机构与五周年工作委员会",
+          "url": "https://web.archive.org/web/20050418202849id_/http://ckc.zju.edu.cn:80/qhb/alumni/organization.htm"
+        },
+        {
+          "title": "强化班官网存档 · 招聘会企业介绍，艾科瑞思、游戏多、有数金服及杭州方格科技",
+          "url": "https://web.archive.org/web/20200116165320id_/http://itper.org/index.php/Index/viewPost/id/48"
         }
       ]
     },
@@ -109,15 +388,16 @@
       "major": "计算机",
       "history": "浙江大学计算机系直博",
       "note": "2005年存档，毕业去向栏记载“浙江大学计算机系直博”。仅代表当时记录。",
-      "summary": "研究人机交互、智能设计与工业设计，曾负责浙大人工智能通识和基础课程建设。",
+      "summary": "研究人机交互与智能设计，参与浙大人工智能课程建设。五个创赛团队的指导栏可见其名，题目涉及音乐、水墨与数字人。近两届 CHI 成果包括协同设计系统与三维水墨创作工具。",
       "category": "科研",
       "org": "浙江大学",
       "role": "教授、博士生导师、人工智能学院副院长",
-      "asof": "2026-02-09",
+      "asof": "2026-11 论文，6 月校方报道",
       "education": "校友会早期名册记载毕业后进入浙江大学计算机系直接攻读博士，2008 年毕业后留校从事博士后研究。",
-      "career": "2010 年留校任教。校方奖教金申报材料记载其担任计算机科学与技术学院副院长、国际设计研究院院长、现代工业设计研究所所长，参与援建新加坡科技设计大学。2026 年个人主页列为人工智能学院副院长。",
+      "career": "2010 年留校任教。校方奖教金申报材料记载其担任计算机科学与技术学院副院长、国际设计研究院院长、现代工业设计研究所所长，参与援建新加坡科技设计大学。2026 年个人主页列为人工智能学院副院长。2025 年与团队发表协同设计工具 CoExploreDS，2026 年参与三维水墨项目 3DInkGen。",
       "life": "组织课程成果发布会、学生设计竞赛和校企交流，把学生的设计作业引向专利申请和企业转化。",
       "tag": "国内代表",
+      "revision": "补充核对",
       "rank": 6,
       "enroll": [
         {
@@ -125,21 +405,96 @@
           "title": "浙江大学强化班校友会｜1999级校友名册（2005年存档，链接至去向统计页）"
         }
       ],
-      "sources": [
-        {
-          "url": "https://rsc.zju.edu.cn/ypjjj/redir.php?catalog_id=8&object_id=745728",
-          "title": "浙江大学永平奖教金｜教学与科研工作"
-        },
-        {
-          "url": "https://m.koolearn.com/kaobo/20160526/809447.html",
-          "title": "新东方转载｜孙凌云早年任教经历"
-        },
-        {
-          "url": "https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm",
-          "title": "浙江大学强化班校友会｜1999级校友名册（2005年存档，链接至去向统计页）"
-        }
-      ],
       "updates": [
+        {
+          "date": "2026-04-13",
+          "kind": "论文与工具",
+          "title": "3DInkGen 从水墨笔触到可以编辑的立体作品",
+          "text": "团队让没有三维建模基础的人从熟悉的水墨元素开始，尝试把线条、造型和墨色带进可编辑的三维作品。张杰斯是第一学生作者，孙凌云列在六名作者中。",
+          "match": "CHI 2026 论文和学院说明相互印证。资助包括浙江省属高校基本科研业务费、国家自然科学基金和阿里巴巴与浙大联合研究中心。",
+          "sources": [
+            {
+              "title": "浙江大学人工智能学院 · 3DInkGen 的六位作者及项目资助，2026-06-16",
+              "url": "https://ai.zju.edu.cn/2026/0521/c90228a3165052/page.htm"
+            },
+            {
+              "url": "https://doi.org/10.1145/3772318.3791234",
+              "title": "ACM CHI 2026 · 3DInkGen，DOI 10.1145/3772318.3791234"
+            }
+          ]
+        },
+        {
+          "date": "2025-12-31",
+          "kind": "课程建设",
+          "title": "从通识课延伸到教师教学智能体",
+          "text": "浙江大学「智能时代下教师教学智能体的研究与实践」获列本科常规项目 JGCG2025029。张克俊主持，孙凌云、向为、曹颖萍参与。",
+          "match": "公文落款为 2025 年底，教务处转发时间为 2026 年 1 月。校对附件 2 第 29 行。",
+          "sources": [
+            {
+              "title": "浙江工商大学教务处转发 · 2025 年省教改立项通知及附件",
+              "url": "https://jww.zjgsu.edu.cn/2026/0107/c1353a213506/page.psp"
+            },
+            {
+              "title": "浙江省教育厅 · 2025 年本科省级教学改革常规项目第 29 项（Word）",
+              "url": "https://jww.zjgsu.edu.cn/_upload/article/files/9f/6f/1d31ae70417eb19dfbeacdc71ea8/56887253-e18b-4507-b640-e1988e82e995.doc"
+            }
+          ]
+        },
+        {
+          "date": "2025-08",
+          "kind": "教材",
+          "title": "与厉向东、陈培、张克俊共同编著通识教材",
+          "text": "浙江大学人工智能学院介绍《人工智能通识基础（大模型篇）》的五篇结构、适用对象和出版信息。另有第二版书目，ISBN 与首版不同。",
+          "match": "首版 ISBN 9787308265102，第二版 ISBN 9787308273183。未把书名相同的两版算成两部独立著作。",
+          "sources": [
+            {
+              "title": "浙江大学人工智能学院 · 教材编著与「百校支持计划」",
+              "url": "https://ai.zju.edu.cn/2026/0112/c89504a3127571/page.htm"
+            },
+            {
+              "title": "浙大出版社精品教材 · 第二版，ISBN 9787308273183",
+              "url": "https://detail.youzan.com/show/goods?alias=2x9emo9had8s3jt&from_source=gbox_seo"
+            }
+          ]
+        },
+        {
+          "date": "2025-04-25",
+          "kind": "论文与工具",
+          "title": "CoExploreDS 让设计师看见更多部件方案",
+          "text": "浙大团队把设计问题、部件方案和下一步可选方向放进同一创作工具。使用者调整目标时，系统根据进度重新提出建议。学院列姚佳怡为第一学生作者，论文首位为陈培，孙凌云参与合作。",
+          "match": "学校同时提供中文署名、作者角色与论文 DOI。学生作者与论文署名顺序分别表述。",
+          "sources": [
+            {
+              "title": "浙江大学人工智能学院 · CoExploreDS 和第一学生作者，2025-05-27",
+              "url": "https://ai.zju.edu.cn/2026/0112/c89505a3127578/page.htm"
+            },
+            {
+              "url": "https://doi.org/10.1145/3706598.3713869",
+              "title": "ACM CHI 2025 · CoExploreDS，DOI 10.1145/3706598.3713869"
+            }
+          ]
+        },
+        {
+          "date": "2024-12-31",
+          "kind": "课程建设",
+          "title": "主持省级重点教改项目 JGZD2024002",
+          "text": "孙凌云任人工智能通识教育的理念创新与课程体系构建项目主持人，参与人有张克俊、陈建海、许端清和吴超。",
+          "match": "省教育厅重点项目表第 2 项。浙大人事处另介绍其参与本研公共课程体系建设。",
+          "sources": [
+            {
+              "title": "省教育厅附件一 · 本科重点项目第 2 项，孙凌云主持",
+              "url": "https://jww.zjgsu.edu.cn/_upload/article/files/f4/bf/90b003484416b0efeb0dbc0b5c60/eed92b46-8b6a-43f6-a870-cb7f5143e9f7.pdf#page=3"
+            },
+            {
+              "title": "浙教办函〔2024〕241 号，第二批省级教改项目",
+              "url": "https://jww.zjgsu.edu.cn/_upload/article/files/f4/bf/90b003484416b0efeb0dbc0b5c60/eed92b46-8b6a-43f6-a870-cb7f5143e9f7.pdf#page=1"
+            },
+            {
+              "title": "评选人 - 永平奖教金评选网",
+              "url": "https://rsc.zju.edu.cn/ypjjj/redir.php?catalog_id=8&object_id=745728"
+            }
+          ]
+        },
         {
           "date": "2023",
           "kind": "论文",
@@ -158,6 +513,81 @@
           ]
         },
         {
+          "date": "2023",
+          "kind": "创赛",
+          "title": "AlphaMan · 浙江省银奖",
+          "text": "第九届浙江省国际“互联网+”大学生创新创业大赛 · 高教主赛道，孙凌云列为指导教师。研究生初创组的数智人项目。陈小雨、潘之禾与方宇阳、马梓睿等同列成员，四位导师包括孙凌云和方霞。 省表未单列个人职责。尚未找到把项目商标、软件著作权或收入明确归到像素跃迁的文件。",
+          "match": "教育部或省教育厅名册指明浙大项目与指导教师，校内任职和智能设计研究与课题相符。",
+          "sources": [
+            {
+              "title": "浙江省教育厅 · 2023 年第九届省赛 · PDF 第 15 页，序号 107 AlphaMan",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/b3eb0892477045789f80db524e3b5a7d.pdf#page=15"
+            },
+            {
+              "title": "浙江大学情绪与文化实验室 · 方霞与潘之禾中英文名、研究兴趣",
+              "url": "https://zju-eclab.github.io/people/"
+            },
+            {
+              "title": "《心理科学进展》2025 第 1 期 · 方霞、潘之禾",
+              "url": "https://journal.psych.ac.cn/xlkxjz/CN/Y2025/V33/I1/1"
+            },
+            {
+              "title": "杭州日报 · 陈小雨口述产品、取舍与策展，2026-04-07",
+              "url": "https://mdaily.hangzhou.com.cn/hzrb/2026/04/07/article_detail_1_20260407A051.html"
+            },
+            {
+              "title": "科技金融时报 · 像素跃迁的场馆导览和教学经历，2025-11-18",
+              "url": "https://kjb.zjol.com.cn/html/2025-11/18/content_3636_1427355.htm"
+            }
+          ]
+        },
+        {
+          "date": "2023",
+          "kind": "创赛",
+          "title": "心乐神怡 · 浙江省铜奖",
+          "text": "第九届浙江省国际“互联网+”大学生创新创业大赛 · 高教主赛道，孙凌云列为指导教师。个性化音乐助眠项目。省赛表由马玏起列，张克俊、孙凌云指导。后来马玏、王子豪和张克俊有另一篇 IJCAI 合作论文。 成员栏未拆分项目负责人，不按先后顺序指定职务。",
+          "match": "教育部或省教育厅名册指明浙大项目与指导教师，校内任职和智能设计研究与课题相符。",
+          "sources": [
+            {
+              "title": "浙江省教育厅 · 2023 年第九届省赛 · PDF 第 28 页，序号 122 心乐神怡—AI赋能的多方",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/b3eb0892477045789f80db524e3b5a7d.pdf#page=28"
+            },
+            {
+              "title": "IJCAI 2025 · 王子豪与马玏等合作，浙大及卡内基梅隆大学署名",
+              "url": "https://ijcai.org/proceedings/2025/1135.pdf#page=1"
+            },
+            {
+              "title": "浙江大学 NEXT Lab · 王子豪，音乐组、张克俊、联合培养与创业",
+              "url": "https://next.zju.edu.cn/team/wang-zihao"
+            },
+            {
+              "title": "浙江大学 NEXT Lab · 马玏，音乐组及设计学博士",
+              "url": "https://next.zju.edu.cn/team/ma-le"
+            },
+            {
+              "title": "颜邦毅｜个人研究与教育经历",
+              "url": "https://bangyi.me/"
+            },
+            {
+              "title": "教育部 · 全国大学生创新大赛（2023）高教主赛道 · PDF 第 306 页，序号 2401 羿彀科技",
+              "url": "https://hudong.moe.gov.cn/srcsite/A08/s5672/202404/W020240429313050982117.pdf#page=306"
+            }
+          ]
+        },
+        {
+          "date": "2022",
+          "kind": "创赛",
+          "title": "AIsic 创音 · 浙江省金奖",
+          "text": "第八届浙江省国际“互联网+”大学生创新创业大赛 · 高教主赛道，孙凌云列为指导教师。由严婉颖负责，尝试人机协同音乐创编。学院参赛表列张克俊、孙凌云、章国锋指导。",
+          "match": "姓名和学院匹配，与多项创意设计、音乐项目及共同指导教师相符。",
+          "sources": [
+            {
+              "title": "浙大计算机学院省赛团队介绍转载 · 视界、谓尔与 AIsic 三组完整队员，2022",
+              "url": "https://www.sohu.com/a/573402743_121123685"
+            }
+          ]
+        },
+        {
           "date": "2021-10",
           "kind": "著作",
           "title": "设计智能",
@@ -171,6 +601,61 @@
             {
               "title": "设计智能_图书馆",
               "url": "https://opac.uibe.edu.cn/opac/book/51abf3c71e57836154f2d5ed7c635b51"
+            }
+          ]
+        },
+        {
+          "date": "2020",
+          "kind": "创赛",
+          "title": "点石智造 · 全国银奖",
+          "text": "第六届中国国际“互联网+”大学生创新创业大赛 · 高教主赛道，孙凌云列为指导教师。题目聚焦传统文化创意产业。2019 年在两支队伍中担任队员的伍文棋，在本届表中列为负责人，叶雨晴、殷叶航又与他同队。孙凌云是五位指导教师之一。",
+          "match": "教育部或省教育厅名册指明浙大项目与指导教师，校内任职和智能设计研究与课题相符。",
+          "sources": [
+            {
+              "title": "教育部 · 第六届全国互联网+大赛高教主赛道 · PDF 第 11 页，序号 142 点石智造",
+              "url": "https://www.moe.gov.cn/srcsite/A08/s5672/202101/W020260304370687544901.pdf#page=11"
+            },
+            {
+              "title": "浙江大学永平奖教金｜教学与科研工作",
+              "url": "https://rsc.zju.edu.cn/ypjjj/redir.php?catalog_id=8&object_id=745728"
+            },
+            {
+              "title": "教育部 · 第五届全国互联网+大赛高教主赛道 · PDF 第 8 页，序号 106 Mubik-乐感唤醒驱动",
+              "url": "https://www.moe.gov.cn/srcsite/A08/s5672/202001/W020260304374457774791.pdf#page=8"
+            }
+          ]
+        },
+        {
+          "date": "2019",
+          "kind": "创赛",
+          "title": "Mubik · 全国银奖",
+          "text": "第五届中国“互联网+”大学生创新创业大赛 · 高教主赛道，孙凌云列为指导教师。熊卡尔负责乐感唤醒和音乐重塑平台，孙凌云、张克俊指导。伍文棋、叶雨晴、殷叶航等学生也在同页的“入画”团队中。",
+          "match": "教育部或省教育厅名册指明浙大项目与指导教师，校内任职和智能设计研究与课题相符。",
+          "sources": [
+            {
+              "title": "教育部 · 第五届全国互联网+大赛高教主赛道 · PDF 第 8 页，序号 106 Mubik-乐感唤醒驱动",
+              "url": "https://www.moe.gov.cn/srcsite/A08/s5672/202001/W020260304374457774791.pdf#page=8"
+            },
+            {
+              "title": "浙江大学永平奖教金｜教学与科研工作",
+              "url": "https://rsc.zju.edu.cn/ypjjj/redir.php?catalog_id=8&object_id=745728"
+            }
+          ]
+        },
+        {
+          "date": "2019",
+          "kind": "创赛",
+          "title": "入画 · ArtEasiest · 全国银奖",
+          "text": "第五届中国“互联网+”大学生创新创业大赛 · 高教主赛道，孙凌云列为指导教师。俞佳兴负责将视觉和声音结合起来的跨媒体生成平台，张克俊、孙凌云指导。队员表与 Mubik 有多人重合。",
+          "match": "教育部或省教育厅名册指明浙大项目与指导教师，校内任职和智能设计研究与课题相符。",
+          "sources": [
+            {
+              "title": "教育部 · 第五届全国互联网+大赛高教主赛道 · PDF 第 8 页，序号 107 入画·ArtEasies",
+              "url": "https://www.moe.gov.cn/srcsite/A08/s5672/202001/W020260304374457774791.pdf#page=8"
+            },
+            {
+              "title": "浙江大学永平奖教金｜教学与科研工作",
+              "url": "https://rsc.zju.edu.cn/ypjjj/redir.php?catalog_id=8&object_id=745728"
             }
           ]
         },
@@ -208,6 +693,32 @@
             }
           ]
         }
+      ],
+      "sources": [
+        {
+          "url": "https://m.koolearn.com/kaobo/20160526/809447.html",
+          "title": "新东方转载｜孙凌云早年任教经历"
+        },
+        {
+          "url": "https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm",
+          "title": "浙江大学强化班校友会｜1999级校友名册（2005年存档，链接至去向统计页）"
+        },
+        {
+          "title": "浙江大学 · 孙凌云任职与人机交互研究",
+          "url": "https://person.zju.edu.cn/sly/645681.html"
+        },
+        {
+          "title": "浙大智慧形态实验室 · 温湿巧木 TH-Wood，CHI 2025 论文荣誉提名",
+          "url": "https://design.zju.edu.cn/guanyunlab/projects/TH-Wood"
+        },
+        {
+          "title": "浙大智慧形态实验室 · 4D 涂鸦，CHI 2023，中英双语作者表",
+          "url": "https://design.zju.edu.cn/guanyunlab/projects/4Doodle"
+        },
+        {
+          "title": "浙大智慧形态实验室 · X-Hair，UIST 2024，中英双语作者表",
+          "url": "https://design.zju.edu.cn/guanyunlab/projects/X-Hair"
+        }
       ]
     },
     {
@@ -217,13 +728,15 @@
       "major": "自动化",
       "history": "保送攻读管理学院管理工程专业博士研究生",
       "note": "2005年存档，毕业去向栏记载“保送攻读管理学院管理工程专业博士研究生”。仅代表当时记录。 2003年获强化班证书，学院通知列为电气工程学院。",
-      "summary": "研究如何培养工程人才的创造力、怎样利用人工智能帮助人与团队创新。",
+      "summary": "研究怎样评价工程师的创造力、怎样把科研成果做成产品。与合作者在浙江大学工程师学院用 167 名工程硕士的课程样本验证了一套评价方法。",
       "category": "科研",
       "org": "浙江大学中国科教战略研究院",
       "role": "副研究员、博士生导师、工程教育研究所副所长",
-      "asof": "2024-05-08",
+      "asof": "2024-05-08 职务，2025 年第 3 期论文",
       "education": "早期名册记载毕业后保送浙大管理学院。浙大校报 2004 年报道时为该院硕博一贯制研究生，获得 2003 年度浙江省青少年英才奖学生组三等奖。",
-      "career": "从事创新管理和工程教育研究，参与工程硕士创造力评价体系的构建，并以浙江大学工程师学院为例研究其应用。任职信息取自浙江大学教师主页。",
+      "career": "从工程教育研究延伸到数字学术创业。国科大创新方法研究中心介绍，他曾在波特兰州立大学访问，参与企业研发流程和创新方法咨询。浙大教师页列副研究员、博士生导师及工程教育研究所副所长。",
+      "caution": "国科大页面另用副教授称谓。职称按浙大页面，项目资助和培训服务分别记录。",
+      "revision": "补充核对",
       "rank": 50,
       "enroll": [
         {
@@ -235,17 +748,33 @@
           "title": "浙大竺发〔2003〕10号｜1999级强化班证书获得者"
         }
       ],
-      "sources": [
+      "updates": [
         {
-          "url": "https://zdjy.zju.edu.cn/review/toReview?dbID=23&dbName=ZHEJIANGDAXUEBAO&sysID=35144",
-          "title": "浙大校报｜2003 年度省青少年英才奖"
+          "date": "2025 年第 3 期",
+          "kind": "学术创业",
+          "title": "把从科学发现到收入的过程拆成两段",
+          "text": "姚威、谢雯港、钱圣凡讨论基础研究走向产品、产品再走向商业应用各自遇到的障碍，考察知识管理和协作网络的数字化能起什么作用。",
+          "match": "论文属于理论研究。第一作者的研究领域与参与创办公司的经历分别核实。",
+          "sources": [
+            {
+              "title": "数字学术创业:理论模型与研究展望",
+              "url": "https://www.kjjb.org/article/2025/1001-7348/2025-42-3-014.htm"
+            }
+          ]
         },
         {
-          "url": "https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm",
-          "title": "浙江大学强化班校友会｜1999级校友名册（2005年存档，链接至去向统计页）"
-        }
-      ],
-      "updates": [
+          "date": "2022 年第 4 期",
+          "kind": "课程研究",
+          "title": "用 167 名工程硕士的课程样本检验评价方法",
+          "text": "姚威、储昭卫、胡顺顺、韩旭以浙大工程师学院“创新思维与创新方法”课程为例，分开考察流畅性、丰富性、原创性、可行性、经济性和可靠性。",
+          "match": "论文同时公布样本范围和项目全名。结果限于研究样本，不能据此推断所有工程师的能力。",
+          "sources": [
+            {
+              "title": "工程硕士创造力评价体系构建与应用研究——以浙江大学工程师学院为例",
+              "url": "https://html.rhhz.net/yjyjyyj/html/20220407.htm"
+            }
+          ]
+        },
         {
           "date": "2022",
           "kind": "论文",
@@ -262,6 +791,72 @@
               "title": "浙大教师主页｜姚威"
             }
           ]
+        },
+        {
+          "date": "2021-09",
+          "kind": "研究综述",
+          "title": "创新工具用到企业后，效果怎样评估",
+          "text": "姚威与储昭卫梳理系统化创新方法的研究。作者指出，学习成本高和作用机理证据不足都会制约这些方法的推广。",
+          "match": "原文首页列两位作者和国家自然科学基金面上项目 71974172。",
+          "sources": [
+            {
+              "title": "广东工业大学学报 · 系统化创新方法研究，2021 年第 5 期",
+              "url": "https://xbzrb.gdut.edu.cn/en/article/pdf/preview/10.12052/gdutxb.210034.pdf#page=1"
+            }
+          ]
+        },
+        {
+          "date": "2013 年新年",
+          "kind": "班级服务",
+          "title": "同学会秘书处成员名单",
+          "text": "99 级顾问。同学会发布两支新年视频，公布了工作人员名单。",
+          "match": "正文有姓名及年级，没有发布个人制作分工。",
+          "sources": [
+            {
+              "title": "ITP 原站存档｜2013新年祝福及强化班同学会秘书处工作人员名单",
+              "url": "https://web.archive.org/web/20131206163545id_/http://itper.org/index.php/Index/viewPost/id/17"
+            }
+          ]
+        },
+        {
+          "date": "2004-11-25",
+          "kind": "班级记忆",
+          "title": "毕业以后，怎样记起强化班",
+          "text": "回忆从小组讨论到共同做事，同学之间的信任是怎样慢慢积累的。",
+          "match": "浙大强化班校友会网络组页面的署名和年级。按原页更新日记录。",
+          "sources": [
+            {
+              "title": "强化班校友会｜毕业感言（2004年）",
+              "url": "https://web.archive.org/web/20050418202334id_/http://ckc.zju.edu.cn:80/qhb/alumni/elite.htm"
+            }
+          ]
+        },
+        {
+          "date": "机构简介",
+          "kind": "企业服务",
+          "title": "国科大收录的创新方法培训与咨询经历",
+          "text": "国科大创新方法研究中心将其列作特聘研究员，介绍的服务对象包括海尔、中集、吉利、大华、娃哈哈等。服务内容包括技术创新能力评估、创新方法导入和研发流程调整。",
+          "match": "来源未将具体咨询项目逐项分配给各家公司，也未列明收费、股权或任职关系。",
+          "sources": [
+            {
+              "title": "中国科学院大学创新方法研究中心 · 姚威特聘研究员",
+              "url": "https://rcim.ucas.ac.cn/index.php/gaikuang/yjtd/187-2019-11-19-03-59-10"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://zdjy.zju.edu.cn/review/toReview?dbID=23&dbName=ZHEJIANGDAXUEBAO&sysID=35144",
+          "title": "浙大校报｜2003 年度省青少年英才奖"
+        },
+        {
+          "url": "https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm",
+          "title": "浙江大学强化班校友会｜1999级校友名册（2005年存档，链接至去向统计页）"
+        },
+        {
+          "title": "强化班校友会｜组织机构与五周年工作委员会",
+          "url": "https://web.archive.org/web/20050418202849id_/http://ckc.zju.edu.cn:80/qhb/alumni/organization.htm"
         }
       ]
     },
@@ -272,14 +867,17 @@
       "major": "环境工程",
       "history": "保送本校硕博连读环境工程研究生",
       "note": "2005年存档，毕业去向栏记载“保送本校硕博连读环境工程研究生”。仅代表当时记录。 2003年获强化班证书，学院通知列为环境与资源学院。",
-      "summary": "研究环境微生物与土壤、地下水修复。浙大院系履历明确记载其 1999—2003 年参加 ITP。",
-      "category": "科研",
-      "org": "浙江大学环境与资源学院",
-      "role": "教授、博士生导师",
-      "asof": "2026-03-25",
-      "education": "浙江大学环境工程本科，浙大与中科院生态环境研究中心联合培养博士。",
-      "career": "2008 年起在浙江大学环境工程系任教，2010 年 12 月任副教授，2022 年 12 月起任教授。曾在斯坦福大学、佛罗里达大学、香港理工大学等机构访问研究。2021 年入选国家万人计划青年拔尖人才。",
-      "rank": 50,
+      "summary": "在浙大从事土壤与地下水污染修复研究。曾负责省内土壤修复工程技术工作，参与台州、长兴和丽水的污染防治项目，现还负责未来环境实验室的科研组织与成果转化。",
+      "category": "学术/环境工程/成果转化",
+      "org": "浙江大学／长三角智慧绿洲创新中心",
+      "role": "环境工程系教授、未来环境实验室执行主任",
+      "asof": "2026-12-23",
+      "education": "浙大环境工程本科，1999 至 2003 年参加竺可桢学院创管班。2003 至 2008 年在浙江大学与中科院生态环境研究中心接受博士联合培养。",
+      "career": "2008 年 6 月开始在浙大做博士后，2010 年 7 月任讲师、12 月升为副教授，2022 年 12 月任教授。曾在斯坦福大学、佛罗里达大学、香港理工大学及香港科技大学等机构访问。2021 年入选国家万人计划青年拔尖人才。",
+      "caution": "环境实验室执行主任与整个创新中心负责人是两个岗位。地方治理经历来自学校履历，交流报道只证明双方讨论过有关项目。",
+      "tag": "国内代表",
+      "revision": "补充核对",
+      "rank": 27,
       "enroll": [
         {
           "url": "https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm",
@@ -290,17 +888,105 @@
           "title": "浙大竺发〔2003〕10号｜1999级强化班证书获得者"
         }
       ],
-      "sources": [
+      "updates": [
         {
-          "url": "https://yrd.zju.edu.cn/2026/0325/c90464a3144117/page.htm",
-          "title": "浙江大学｜沈超峰近期履历"
+          "date": "2026-12-14",
+          "kind": "论文",
+          "title": "参与工业废气处理设备热响应研究",
+          "text": "ACS Omega 论文关注工况扰动下装置的热响应。共同作者包括陈宝梁。",
+          "match": "以 ORCID、浙大单位和期刊署名核对。",
+          "sources": [
+            {
+              "url": "https://doi.org/10.1021/acsomega.6c09656",
+              "title": "Numerical Investigation of Dynamic Thermal Response in a Regenerative Thermal Oxidizer for Ventilation Air Methane Oxidation under Operating Parameter Disturbances"
+            },
+            {
+              "title": "Scilit · 2026 年 12 月环境工程论文作者列表",
+              "url": "https://www.scilit.com/publications/f0e797714b040cc76d46667f38edac0a"
+            },
+            {
+              "title": "ORCID · Chaofeng Shen，浙江大学环境工程系",
+              "url": "https://orcid.org/0000-0002-8576-6712"
+            }
+          ]
         },
         {
-          "url": "https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm",
-          "title": "浙江大学强化班校友会｜1999级校友名册（2005年存档，链接至去向统计页）"
-        }
-      ],
-      "updates": [
+          "date": "2026-07-24",
+          "kind": "教育",
+          "title": "列入智慧环境工程硕士培养项目",
+          "text": "浙大工程师学院公布 2027 级校内导师表，沈超峰列第 4 项，属先进环境材料方向。",
+          "match": "表中注明同一学院、同名导师。名单是培养安排，尚不能确认学生人数。",
+          "sources": [
+            {
+              "title": "浙江大学工程师学院 · 智慧环境项目 2027 级校内导师表第 4 项",
+              "url": "https://pi.zju.edu.cn/2026/0724/c68814a3191568/page.psp"
+            }
+          ]
+        },
+        {
+          "date": "2026-06-16",
+          "kind": "论文",
+          "title": "污泥处理后的磷资源利用",
+          "text": "ACS Sustainable Resource Management 的论文列他为九名作者中的第八位，贡献栏包括方法设计、验证和文稿修订。",
+          "match": "按期刊作者贡献记录，论文的整体成果不单独归在他名下。",
+          "sources": [
+            {
+              "title": "美国化学会 · 污泥资源化论文及作者贡献",
+              "url": "https://pubs.acs.org/doi/abs/10.1021/acssusresmgt.5c00694"
+            },
+            {
+              "title": "ORCID · Chaofeng Shen，浙江大学环境工程系",
+              "url": "https://orcid.org/0000-0002-8576-6712"
+            }
+          ]
+        },
+        {
+          "date": "2026-03-31",
+          "kind": "交流",
+          "title": "介绍实验室成果如何进入中试车间",
+          "text": "在接待浙江工商大学环境学院时介绍科研与产业应用的衔接。师生培养与校地合作也是座谈内容。",
+          "match": "到访学校有独立记录。职务按浙大实验室自己的组织介绍。",
+          "sources": [
+            {
+              "title": "浙江工商大学环境学院 · 2026 年 3 月 31 日赴中心调研",
+              "url": "https://hjxy.zjgsu.edu.cn/View-7339.html"
+            },
+            {
+              "title": "长三角智慧绿洲创新中心 · 未来环境实验室负责人名单",
+              "url": "https://yrd.zju.edu.cn/wlhjsys_74968/list.htm"
+            }
+          ]
+        },
+        {
+          "date": "2026-03-25",
+          "kind": "工程",
+          "title": "同一份履历里的三个地方项目",
+          "text": "校方介绍他协助台州申报、建设国家土壤污染防治先行区，为长兴重金属污染防治和丽水地下水污染防治示范区提供技术支持。另曾作为技术总负责实施浙江首例土壤污染修复工程。",
+          "match": "日期为学校刊登履历时间。三个地区的工作职责不同，首例修复工程未在履历中注明具体城市。",
+          "sources": [
+            {
+              "title": "浙江大学｜沈超峰近期履历",
+              "url": "https://yrd.zju.edu.cn/2026/0325/c90464a3144117/page.htm"
+            }
+          ]
+        },
+        {
+          "date": "2025-04-29",
+          "kind": "交流",
+          "title": "环境修复与固废资源化的企业交流",
+          "text": "蔚复来披露的访问纪要里，沈超峰介绍场地修复、固废资源化与先进材料，来访企业提出无废工厂等合作方向。",
+          "match": "企业供稿记录双方的讨论。未见附带的委托合同、出资或转让文件。",
+          "sources": [
+            {
+              "title": "蔚复来供稿 · 2025 年 4 月技术交流，国际节能环保网转载",
+              "url": "https://mhuanbao.in-en.com/html/huanbao-2394783.shtml"
+            },
+            {
+              "title": "长三角智慧绿洲创新中心 · 未来环境实验室负责人名单",
+              "url": "https://yrd.zju.edu.cn/wlhjsys_74968/list.htm"
+            }
+          ]
+        },
         {
           "date": "2011",
           "kind": "论文",
@@ -337,6 +1023,23 @@
             {
               "url": "https://ereh.zju.edu.cn/2021/0527/c58348a2379042/page.htm",
               "title": "浙江大学｜沈超峰个人教育与 ITP 经历"
+            }
+          ]
+        },
+        {
+          "date": "2008–2022",
+          "kind": "任职",
+          "title": "从博士后到教授",
+          "text": "早期主页把 2008 年起的经历合称任教。更新版将头两年列为化学工程与技术博士后，2010 年才开始列出讲师、副教授职务。",
+          "match": "对照两份浙江大学资料。教授起始月按新版履历的 2022 年 12 月。",
+          "sources": [
+            {
+              "title": "浙江大学｜沈超峰近期履历",
+              "url": "https://yrd.zju.edu.cn/2026/0325/c90464a3144117/page.htm"
+            },
+            {
+              "title": "浙江大学｜沈超峰个人教育与 ITP 经历",
+              "url": "https://ereh.zju.edu.cn/2021/0527/c58348a2379042/page.htm"
             }
           ]
         },
@@ -378,6 +1081,46 @@
               "title": "浙江大学｜沈超峰个人教育与 ITP 经历"
             }
           ]
+        },
+        {
+          "date": "2004-11-25",
+          "kind": "班级记忆",
+          "title": "毕业以后，怎样记起强化班",
+          "text": "把强化班经历概括为一次自我突破，特别感谢老师和同学。",
+          "match": "浙大强化班校友会网络组页面的署名和年级。按原页更新日记录。",
+          "sources": [
+            {
+              "title": "强化班校友会｜毕业感言（2004年）",
+              "url": "https://web.archive.org/web/20050418202334id_/http://ckc.zju.edu.cn:80/qhb/alumni/elite.htm"
+            }
+          ]
+        },
+        {
+          "date": "1999–2003",
+          "kind": "身份",
+          "title": "院系旧履历给出了确切班籍",
+          "text": "环境工程专业和竺可桢学院创管班同时列在本科教育一栏。",
+          "match": "老版简介直接写明 ITP。2008 年后职业阶段以更新的校方分段履历为准。",
+          "sources": [
+            {
+              "title": "浙江大学｜沈超峰个人教育与 ITP 经历",
+              "url": "https://ereh.zju.edu.cn/2021/0527/c58348a2379042/page.htm"
+            },
+            {
+              "title": "浙江大学｜沈超峰近期履历",
+              "url": "https://yrd.zju.edu.cn/2026/0325/c90464a3144117/page.htm"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm",
+          "title": "浙江大学强化班校友会｜1999级校友名册（2005年存档，链接至去向统计页）"
+        },
+        {
+          "title": "浙大教师主页 · 2026 年 12 月 23 日更新的职务和研究方向",
+          "url": "https://person.zju.edu.cn/shenchaofeng"
         }
       ]
     },
@@ -388,19 +1131,129 @@
       "major": "高分子",
       "history": "保送浙江大学高分子系攻读研究生",
       "note": "2005年存档，毕业去向栏记载“保送浙江大学高分子系攻读研究生”。仅代表当时记录。",
-      "summary": "从浙大高分子研究起步，在新加坡国立大学研究多孔材料、膜分离技术及其在能源与环境领域的应用。",
+      "summary": "赵丹研究多孔材料怎样分离气体。新加坡国立大学团队把试验从实验室搬到垃圾发电设施，两位创业者以相关材料为基础建立 Terraco Earth，赵丹担任技术顾问。",
       "category": "科研",
       "org": "新加坡国立大学",
-      "role": "化学与生物分子工程系教授",
-      "asof": "2024-12 访问，另核院系主页",
+      "role": "化学与生物分子工程系教授、Terraco Earth 技术顾问",
+      "asof": "2026-12 论文及团队页，10 月示范项目",
       "education": "2003 年、2006 年分别获浙江大学高分子材料与工程学士、高分子化学与物理硕士。2010 年获美国得克萨斯农工大学无机化学博士学位。",
-      "career": "曾在美国阿贡国家实验室开展博士后研究，2012 年加入新加坡国立大学。2017 年获校工程学院青年研究奖，2019 年入选跨学科高被引学者。2024 年南京大学访问报道列为副教授，新国大院系主页已列为教授。",
+      "career": "在美国阿贡国家实验室做博士后，2012 年加入新国大。2018 年获校级青年研究奖。2021 年担任低碳能源计划中吸附捕碳项目负责人，2024 年底在南京大学报告时为副教授。2026 年新国大以教授头衔公布他主持的扩大示范项目，12 月仍有新论文发表。",
+      "caution": "学校报告列出的两位联合创办人是 Felicia Effendi 和 Sumarni Rifemi。ACRA 公开数据未给出股东比例。赵丹的技术顾问身份有据，个人出资和技术许可收益未披露。",
       "tag": "国际学术",
+      "revision": "补充核对",
       "rank": 60,
       "enroll": [
         {
           "url": "https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm",
           "title": "浙江大学强化班校友会｜1999级校友名册（2005年存档，链接至去向统计页）"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-23",
+          "kind": "研究发表",
+          "title": "两篇年末论文分别讨论膜筛分与分子识别",
+          "text": "10 月的 Science Advances 论文研究多晶共价有机框架膜中的分子筛分。12 月的 Angewandte Chemie 国际版论文转向二甲苯异构体识别。赵丹在两篇论文中均列末位。",
+          "match": "12 月论文另有德文版登记，共用一条成果记录。没有将论文涉及的材料指认为企业在售产品。",
+          "sources": [
+            {
+              "url": "https://doi.org/10.1126/sciadv.aee9683",
+              "title": "Precise molecular sieving in polycrystalline covalent organic framework membranes"
+            },
+            {
+              "url": "https://doi.org/10.1002/anie-26-24098",
+              "title": "Sub‐Angstrom‐Scale Window Engineering Programs Molecular Diffusion Barriers for Kinetic Xylene Isomer Recognition in Metal–Organic Frameworks"
+            },
+            {
+              "url": "https://doi.org/10.1002/ange-26-24098",
+              "title": "德文版同题记录"
+            },
+            {
+              "title": "美国化学会 · Dan Zhao 的新国大单位与 ORCID",
+              "url": "https://pubs.acs.org/ancac3/article/20/20/14717/5078352/Computationally-Guided-Discovery-of-Metal-Organic"
+            }
+          ]
+        },
+        {
+          "date": "2026-12 查阅校方报告",
+          "kind": "成果转化",
+          "title": "两位创业者把材料带到大士，赵丹担任技术顾问",
+          "text": "新国大报告介绍 Felicia Effendi 与 Sumarni Rifemi 如何寻找愿意试用早期设备的伙伴。SGInnovate 等机构提供支持，团队在大士的垃圾发电研究设施使用真实尾气，报告记载日捕集量为 1 吨。",
+          "match": "五年内增至每日 300 吨是团队目标。报告中的支持关系不等同于股权融资或订单。",
+          "sources": [
+            {
+              "title": "新国大可持续发展报告 · Terraco Earth 创办团队与大士中试",
+              "url": "https://sustainability.nus.edu.sg/report/innovation-enterprise/"
+            },
+            {
+              "title": "Terraco Earth · 团队与业务",
+              "url": "https://terracoearth.com/"
+            }
+          ]
+        },
+        {
+          "date": "2026-10-27",
+          "kind": "项目进展",
+          "title": "从每天约 400 公斤的早期试验走向两处示范",
+          "text": "新国大介绍，团队此前使用真实烟气时每天捕集约 400 公斤二氧化碳。后续拟开展面向高浓度烟气的每日 5 吨示范，以及 YTL PowerSeraya 燃气电厂的每日 2 吨中试，并研究将捕集的气体用于混凝土生产。与雪佛龙合作的材料和工艺评估另列。",
+          "match": "新一批 6,500 万新元覆盖五个项目，新国大牵头其中三个。不把两套目标能力相加，也不把它们写成创业公司的当前产量。",
+          "sources": [
+            {
+              "title": "新国大 · 2026 年 10 月三组低碳示范项目",
+              "url": "https://cde.nus.edu.sg/news/nus-cde-researchers-awarded-funding-to-scale-up-low-carbon-technologies/"
+            }
+          ]
+        },
+        {
+          "date": "2025-11-28",
+          "kind": "企业登记",
+          "title": "同名新加坡公司的成立时间可在 ACRA 复核",
+          "text": "TERRACO EARTH PTE. LTD. 在新加坡登记为私人股份有限公司，企业编号 202552943E。覆盖至 2026 年 10 月的 T 表状态为 Live Company。",
+          "match": "按企业编号可重新定位。该表不披露股东名册，也不足以确定团队的知识产权归属。",
+          "sources": [
+            {
+              "title": "新加坡会计与企业管理局（ACRA） · 企业登记 T 表，按 202552943E 查找",
+              "url": "https://data.gov.sg/datasets/d_72f37e5c5d192951ddc5513c2b134482/view"
+            },
+            {
+              "title": "Terraco Earth · 团队与业务",
+              "url": "https://terracoearth.com/"
+            }
+          ]
+        },
+        {
+          "date": "2021-10-25",
+          "kind": "科研立项",
+          "title": "低碳能源附件第 11 项列出跨校和产业伙伴",
+          "text": "赵丹牵头用框架材料吸附捕集二氧化碳的课题。团队中有新国大和南洋理工大学成员，合作方另列埃克森美孚、新国大和美国西北大学。",
+          "match": "5,500 万新元为 12 个项目合计。附件第 11 页列明本项负责人和合作方，未列个人获资助数。",
+          "sources": [
+            {
+              "title": "新加坡经济发展局 · 2021 年低碳能源计划的 12 项资助",
+              "url": "https://www.edb.gov.sg/en/about-edb/media-releases-publications/twelve-projects-awarded-fifty-five-million-to-accelerate-decarbonisation-in-singapore.html"
+            },
+            {
+              "title": "新加坡能源市场管理局 · 2021 年项目附件第 11 页，第 11 项",
+              "url": "https://www.ema.gov.sg/content/dam/corporate/news/media-releases/2021/251021-Media-Release-12-Projects-Awarded-55-Million-to-Accelerate-Decarbonisation.pdf.coredownload.pdf#page=11"
+            }
+          ]
+        },
+        {
+          "date": "2018",
+          "kind": "校级荣誉",
+          "title": "青年研究奖表彰了哪一部分工作",
+          "text": "校级评奖材料关注吸附和膜分离两条研究路线，以及面向气体分离的潜在应用。工程学院把赵丹列入当年的校级获奖名单。",
+          "match": "奖项年份采用大学公告，院级奖励另计。",
+          "sources": [
+            {
+              "title": "新国大校级青年研究奖 · 赵丹获奖介绍",
+              "url": "https://www.nus.edu.sg/docs/default-source/universityawards/2018/citations/ua-2018-yra-citation-for-asst-prof-zhao-dan.pdf#page=1"
+            },
+            {
+              "title": "新国大工程学院 · 2018 年校级奖项",
+              "url": "https://cde.nus.edu.sg/news/recognition-for-nus-engineering-researcher-at-the-2018-university-awards/"
+            }
+          ]
         }
       ],
       "sources": [
@@ -429,13 +1282,15 @@
       "major": "资源",
       "history": "保送浙江大学环境修复与生态健康研究生",
       "note": "2005年存档，毕业去向栏记载“保送浙江大学环境修复与生态健康研究生”。仅代表当时记录。 2003年获强化班证书，学院通知列为环境与资源学院。",
-      "summary": "在浙大攻读环境方向研究生，曾参与筹建环保公益组织“绿色浙江”。",
+      "summary": "参与组织千年环保世纪行，是绿色浙江早期六名筹备者之一。此后在浙大研究环境修复，博士论文和专利中都可找到东南景天研究。",
       "category": "科研/社会创新",
       "org": "浙江大学、绿色浙江（早期经历）",
       "role": "环境研究、公益组织筹备成员",
-      "asof": "2022 回顾文章",
-      "education": "早期名册记载获保送攻读环境修复与生态健康方向研究生。2008 年有浙大同名博士论文，研究东南景天对重金属镉的响应。",
-      "career": "阮俊华对筹建过程的回忆提到，金晓芬参与组织“千年环保世纪行”，是该环保组织早期六人小组成员之一。近年任职未核实。",
+      "asof": "2008 年学位记录，公益经历见后续回顾",
+      "education": "强化班早期名册记载保送浙江大学环境修复与生态健康方向。图书馆题录列 2008 年浙大博士论文，导师信息另见论文索引。",
+      "career": "阮俊华回忆，最初的筹备者来自浙大环资学院两个年级。2007 年公开的浙大研究成果还可核对团队与导师。",
+      "caution": "曾参与筹备不代表目前在公益组织任职。未确认其目前所在机构。",
+      "revision": "补充核对",
       "rank": 60,
       "enroll": [
         {
@@ -447,18 +1302,41 @@
           "title": "浙大竺发〔2003〕10号｜1999级强化班证书获得者"
         }
       ],
+      "updates": [
+        {
+          "date": "2008",
+          "kind": "学位与成果",
+          "title": "从保送去向核对导师和研究组",
+          "text": "早期校友名册列环境修复与生态健康方向。浙大博士论文索引列导师杨肖娥。同一方向的专利公告列杨肖娥、金晓芬、冯英、吴春勇、刘勇军，权利人为浙江大学。",
+          "match": "学位题录、导师、研究主题和校方团队成果可以对应。按署名记录，发明人不等于拥有专利的个人。",
+          "sources": [
+            {
+              "title": "四川农业大学图书馆｜浙大学位论文题录",
+              "url": "https://lib.sicau.edu.cn/LibSicau/lanmu/mulu.asp?id=69"
+            },
+            {
+              "title": "浙江大学强化班校友会｜1999级校友名册（2005年存档，链接至去向统计页）",
+              "url": "https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm"
+            },
+            {
+              "title": "浙大博士论文题录 · 金晓芬，导师杨肖娥",
+              "url": "https://www.xueweilunwen.com/doc/1647949"
+            },
+            {
+              "title": "浙江大学 · 环境修复与生态健康研究中心冯英团队成果",
+              "url": "https://ereh.zju.edu.cn/2021/0527/c58348a2379038/page.htm"
+            },
+            {
+              "title": "CN1973617B · 浙大专利署名及权利人",
+              "url": "https://patentimages.storage.googleapis.com/a9/46/d6/99f71f50f7cf48/CN1973617B.pdf#page=1"
+            }
+          ]
+        }
+      ],
       "sources": [
         {
           "url": "https://blog.sina.com.cn/s/blog_6b84aa070102z9s0.html",
           "title": "阮俊华｜回顾绿色浙江筹建经过"
-        },
-        {
-          "url": "https://lib.sicau.edu.cn/LibSicau/lanmu/mulu.asp?id=69",
-          "title": "四川农业大学图书馆｜浙大学位论文题录"
-        },
-        {
-          "url": "https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm",
-          "title": "浙江大学强化班校友会｜1999级校友名册（2005年存档，链接至去向统计页）"
         }
       ]
     },
@@ -469,11 +1347,15 @@
       "major": "自动化",
       "history": "杭州松下马达有限公司（日本研修）",
       "note": "2005年存档，毕业去向栏记载“杭州松下马达有限公司（日本研修）”。仅代表当时记录。 2003年获强化班证书，学院通知列为电气工程学院。",
-      "summary": "浙江大学自动化学士、项目管理金融方向硕士。2003—2006 年任职杭州松下马达，2007 年进入浙江中大期货，之后在国海良时期货负责农产品研究。2014 年起任宁波东融资本证券投资部副总监，力合微早期招股书将其列入监事会。",
+      "summary": "从马达制造转向期货研究，2014 年进入东融资本。2015 年由宁波东钱提名，获选力合微监事会主席。科创板申报稿把他的监事任期截止日明确到 2016 年 8 月。",
       "category": "投资/企业管理",
-      "org": "宁波东融资本",
-      "role": "证券投资部副总监，曾任力合微监事",
-      "asof": "2014",
+      "org": "宁波东融资本管理有限公司、深圳市力合微电子股份有限公司",
+      "role": "东融资本证券投资部原披露副总监、力合微原监事会主席",
+      "asof": "任职核至 2016-08，提名机构退出核至 2019-08",
+      "education": "浙江大学自动化学士、项目管理硕士（金融方向）。1999 级校友名册所列首家单位与力合微披露一致。",
+      "career": "2003 至 2006 年在杭州松下马达。2007 年进入浙江中大期货，后在国海良时期货任农产品研究主管至 2014 年。随后转入证券投资。力合微早期申报稿还列出他在杭州安恒信息技术有限公司的董事职务。",
+      "caution": "持股公司、执行事务合伙人和他的雇主是三家主体。股份转让在他离任后发生，未见证据把机构权益或所得归给他个人。未把早期董事、监事职务延续至今。",
+      "revision": "补充核对",
       "rank": 64,
       "enroll": [
         {
@@ -486,6 +1368,82 @@
         }
       ],
       "updates": [
+        {
+          "date": "2019-08-27",
+          "kind": "机构退出",
+          "title": "宁波东钱转让全部 500 万股",
+          "text": "2 月 18 日签约转让 229.88 万股，4 月 15 日签约转让 270.12 万股。两批共 12 名受让人，每股 7 元，按合同计算总价 3,500 万元。8 月 27 日完成交割。",
+          "match": "逐项加总申报稿列出的转让数量。合同价没有扣除成本和税费，无法据此计算个人收益。",
+          "sources": [
+            {
+              "title": "力合微科创板申报稿 · PDF 第 40 页 · 宁波东钱分两批签约并在 8 月交割",
+              "url": "https://pdf.dfcfw.com/pdf/H2_AN201911071370498659_1.pdf#page=40"
+            },
+            {
+              "title": "力合微科创板申报稿 · PDF 第 189 页 · 报告期内持股 5% 以上的历史股东",
+              "url": "https://pdf.dfcfw.com/pdf/H2_AN201911071370498659_1.pdf#page=189"
+            }
+          ]
+        },
+        {
+          "date": "2016-08",
+          "kind": "任期更正",
+          "title": "实际离任早于原定的 2018 年",
+          "text": "早期申报稿中的监事任期安排写到 2018 年 1 月 31 日。后续文件将他列入曾任监事，写明 2015 年 2 月至 2016 年 8 月。",
+          "match": "原计划和已发生任期可以同时成立，后者用于履历。",
+          "sources": [
+            {
+              "title": "力合微科创板申报稿 · PDF 第 191 页 · 曾任监事的自然人及任期",
+              "url": "https://pdf.dfcfw.com/pdf/H2_AN201911071370498659_1.pdf#page=191"
+            },
+            {
+              "title": "力合微创业板申报稿 · PDF 第 143 页 · 监事会提名人与原定任期",
+              "url": "https://stock.tianyancha.com/Announcement/cninfo/a8a99ddcd1dccb40e21631278cb90a67.pdf#page=143"
+            }
+          ]
+        },
+        {
+          "date": "2015-08-20",
+          "kind": "出资关系",
+          "title": "东融资本如何与提名机构发生联系",
+          "text": "宁波东钱在发行前持有力合微 500 万股，占 7,300 万股约 6.8493%。宁波东融资本持有宁波华瓯东融 40% 股权，后者是宁波东钱的执行事务合伙人。",
+          "match": "股本表、基金基本资料和上层结构图分别核对。只按图示比例折算两条路径。",
+          "sources": [
+            {
+              "title": "力合微创业板申报稿 · PDF 第 39 页 · 宁波东钱的出资总额及执行事务合伙人",
+              "url": "https://stock.tianyancha.com/Announcement/cninfo/a8a99ddcd1dccb40e21631278cb90a67.pdf#page=39"
+            },
+            {
+              "title": "力合微创业板申报稿 · PDF 第 40 页 · 宁波东钱股权结构图，华瓯东融、东钱慧谷和东融资本",
+              "url": "https://stock.tianyancha.com/Announcement/cninfo/a8a99ddcd1dccb40e21631278cb90a67.pdf#page=40"
+            },
+            {
+              "title": "力合微创业板申报稿 · PDF 第 58 页 · 发行前总股本及前十名股东",
+              "url": "https://stock.tianyancha.com/Announcement/cninfo/a8a99ddcd1dccb40e21631278cb90a67.pdf#page=58"
+            }
+          ]
+        },
+        {
+          "date": "2015-02-01",
+          "kind": "治理",
+          "title": "机构提名和监事会选举是两个步骤",
+          "text": "宁波东钱提名蒋伟良，股东大会选举其为监事。同日监事会选举其为主席。同期列出的另一项兼职为杭州安恒信息技术有限公司董事。",
+          "match": "力合微列出职务、提名人、期限和兼职单位。",
+          "sources": [
+            {
+              "title": "力合微创业板申报稿 · PDF 第 143 页 · 监事会提名人与原定任期",
+              "url": "https://stock.tianyancha.com/Announcement/cninfo/a8a99ddcd1dccb40e21631278cb90a67.pdf#page=143"
+            },
+            {
+              "title": "力合微创业板申报稿 · PDF 第 149 页 · 兼职情况 · 安恒信息技术有限公司董事",
+              "url": "https://stock.tianyancha.com/Announcement/cninfo/a8a99ddcd1dccb40e21631278cb90a67.pdf#page=149"
+            },
+            {
+              "title": "力合微创业板申报稿 · PDF 第 141 页 · 蒋伟良的学位和工作履历",
+              "url": "https://stock.tianyancha.com/Announcement/cninfo/a8a99ddcd1dccb40e21631278cb90a67.pdf#page=141"
+            }
+          ]
+        },
         {
           "date": "2014",
           "kind": "投资",
@@ -502,6 +1460,32 @@
               "url": "https://spdf.askci.com/pdf/%E6%B7%B1%E5%9C%B3%E5%B8%82%E5%8A%9B%E5%90%88%E5%BE%AE%E7%94%B5%E5%AD%90%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8.pdf#page=141"
             }
           ]
+        },
+        {
+          "date": "2004-11-25",
+          "kind": "班级记忆",
+          "title": "毕业以后，怎样记起强化班",
+          "text": "把两年学习比作品茶，邀请后来人亲自体验。",
+          "match": "浙大强化班校友会网络组页面的署名和年级。按原页更新日记录。",
+          "sources": [
+            {
+              "title": "强化班校友会｜毕业感言（2004年）",
+              "url": "https://web.archive.org/web/20050418202334id_/http://ckc.zju.edu.cn:80/qhb/alumni/elite.htm"
+            }
+          ]
+        },
+        {
+          "date": "2003—2014",
+          "kind": "履历",
+          "title": "松下马达、期货研究与证券投资",
+          "text": "毕业后在杭州松下马达工作三年。2007 年先后进入两家期货公司，后任国海良时期货农产品研究主管，2014 年转入宁波东融资本。",
+          "match": "毕业去向的单位、浙大学位和专业三项吻合。",
+          "sources": [
+            {
+              "title": "力合微创业板申报稿 · PDF 第 141 页 · 蒋伟良的学位和工作履历",
+              "url": "https://stock.tianyancha.com/Announcement/cninfo/a8a99ddcd1dccb40e21631278cb90a67.pdf#page=141"
+            }
+          ]
         }
       ]
     },
@@ -512,11 +1496,18 @@
       "major": "过控",
       "history": "考研：浙大管理学院管理科学与工程专业",
       "note": "2005年存档，毕业去向栏记载“考研：浙大管理学院管理科学与工程专业”。仅代表当时记录。 2003年获强化班证书，学院通知列为材化学院。",
-      "summary": "与吴晓波、许冠南共同发表 IEEE 工程管理会议论文，讨论全球生产网络内的知识转移。",
+      "summary": "裴珍珍的研究关注本地企业如何从全球生产网络中获得知识。2006 年与吴晓波、许冠南发表工程管理会议论文，2013 年与杜健、吴东、吴晓波合作的文章给出了 105 家企业的样本研究。",
       "category": "科研",
-      "org": "过控",
-      "role": "研究成果",
-      "asof": "2006",
+      "org": "浙江大学管理学院（发表时）",
+      "role": "全球制造网络与知识转移研究作者",
+      "asof": "2013-03-15",
+      "education": "浙大过程装备与控制工程方向。历史名册记录考研进入管理学院管理科学与工程专业，另一篇学位论文引有其 2005 年浙大硕士论文。",
+      "career": "2005 年硕士论文题录、IEEE 工程管理会议和《科学学研究》三个时间点，研究对象均围绕全球制造网络中的知识转移。",
+      "caution": "硕士论文经他文参考文献识别，未见原件。2013 年的论文署名单位不能当作此后雇主。",
+      "aliases": [
+        "Zhenzhen Pei"
+      ],
+      "revision": "补充核对",
       "rank": 64,
       "enroll": [
         {
@@ -529,6 +1520,19 @@
         }
       ],
       "updates": [
+        {
+          "date": "2013-03-15",
+          "kind": "学术发表",
+          "title": "为什么本地企业进入同一个网络，学习效果却不一样",
+          "text": "在 105 家中国企业的样本中，文章考察了旗舰企业向外传授知识的力度、本地企业的吸收能力，以及交流平台上的障碍。作者依次为杜健、吴东、吴晓波、裴珍珍，通讯作者为吴东。",
+          "match": "《科学学研究》论文页写明 2012 年收稿，2013 年 3 月 15 日出版。",
+          "sources": [
+            {
+              "title": "《科学学研究》2013 年第 3 期第 407 至 414 页",
+              "url": "https://kxxyj.magtechjournal.com/kxxyj/CN/Y2013/V/I3/407"
+            }
+          ]
+        },
         {
           "date": "2006",
           "kind": "论文",
@@ -545,6 +1549,23 @@
               "url": "https://www.researchgate.net/publication/4264745_Factors_of_Knowledge_Transfer_in_Global_Production_Network_In_View_of_a_Developing_Country"
             }
           ]
+        },
+        {
+          "date": "2005",
+          "kind": "学位题录",
+          "title": "硕士论文题目见于第 86 条参考文献",
+          "text": "江苏科技大学一篇研究 ERP 知识转移的论文引述裴珍珍《全球制造网络中知识转移影响因素研究》，列明为 2005 年浙江大学硕士学位论文。",
+          "match": "学位论文的书目记录与原名册、次年会议论文能衔接。仅据二手题录，不补写导师和样本。",
+          "sources": [
+            {
+              "title": "江苏科技大学论文《ERP 知识转移影响因素实证研究》参考文献第 86 项",
+              "url": "https://mba.just.edu.cn/_upload/article/files/a9/f6/c869077b4d62beede71d7a34e230/3de94bbf-e2ab-431b-8fc7-a2515d385eed.pdf#page=38"
+            },
+            {
+              "title": "浙江大学 · 2006 年人文社科研究成果名单第 11 页",
+              "url": "https://rwsk.zju.edu.cn/_upload/article/files/bd/cd/17b4747d49debacbb05e78f3c358/38da0f93-020d-4ad2-a3cb-d87bafb40643.pdf#page=11"
+            }
+          ]
         }
       ]
     },
@@ -555,11 +1576,15 @@
       "major": "通信工程",
       "history": "香港科技大学读经济学硕士",
       "note": "2005年存档，毕业去向栏记载“香港科技大学读经济学硕士”。仅代表当时记录。 2003年获强化班证书，学院通知列为信息学院。",
-      "summary": "浙大通信工程本科，后获香港科技大学经济学硕士。曾在大疆创新主管投资与资本市场，兼管法务与知识产权。2025 年 3 月报道将他列为迪洛斯人工智能科技（四川）有限公司创始团队成员、首席财务官。",
+      "summary": "高进在大疆负责投资和资本市场，后来以禧涤智能总裁身份介绍商用清洁机器人。2025 年报道列他为成都迪洛斯的首席财务官，并引述企业数据库称其当时持股 11%。",
       "category": "企业管理",
       "org": "迪洛斯人工智能科技（四川）有限公司",
-      "role": "首席财务官，前大疆副总裁",
-      "asof": "2025-03-11",
+      "role": "创始团队首席财务官（2025 年报道），曾任禧涤智能总裁、大疆副总裁",
+      "asof": "2025-03 人物岗位，2026-04 股东年报",
+      "education": "浙江大学竺可桢学院、信息与电子工程学系通信工程专业，香港科技大学经济学硕士。",
+      "career": "大会资料记载早年从事宏观经济研究，曾在麦肯锡及麦格劳–希尔工作。此后负责大疆投资与资本市场。2019 年大会和 2021 年北京国际清洁展均列为禧涤智能总裁。2025 年在迪洛斯创始团队与总经理项国明共事，负责财务。",
+      "caution": "迪洛斯岗位和 11% 股比取自 2025 年 3 月同一篇报道。东珠生态另有上市公司公告证明自己的 10% 参股，两类资料不能相互替代。未核到高进最新个人持股或留任证明。",
+      "revision": "补充核对",
       "rank": 64,
       "enroll": [
         {
@@ -572,6 +1597,40 @@
         }
       ],
       "updates": [
+        {
+          "date": "2026-04-30",
+          "kind": "年报复核",
+          "title": "年报仍列迪洛斯，如何读相邻的财务表格",
+          "text": "东珠生态 2025 年报把迪洛斯等三家未上市企业一并列入第三层次公允价值计量的说明，使用投资成本计量。该表汇总列示的是其他非流动金融资产。",
+          "match": "汇总的购买额、期末余额都未逐笔标注归属，不拿来倒推迪洛斯估值、投资款或高进持股市值。",
+          "sources": [
+            {
+              "title": "东珠生态 2025 年报 · 第 161 页，未上市股权的计量方法",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225264979.PDF#page=161"
+            }
+          ]
+        },
+        {
+          "date": "2025-05—08",
+          "kind": "业务跟踪",
+          "title": "商超方案、文旅调研与思和信息合作计划",
+          "text": "汤浩在西博会谈及从选址到巡店、仓储的商超业务设想。7 月苍溪调研一行在迪洛斯听取沉浸式文旅案例。8 月与哈尔滨思和信息技术股份有限公司公布的共创计划涉及智能体平台与多模型协作。",
+          "match": "对应公司及董事长的公开陈述。调研、展示和联合计划均未提供验收或收入凭证，不能记为高进个人业绩。",
+          "sources": [
+            {
+              "title": "西博会访谈 · 迪洛斯董事长汤浩谈商超和供应链",
+              "url": "https://tech.ifeng.com/c/8jhJIqgttxx"
+            },
+            {
+              "title": "调研活动主办方报道 · 苍溪文旅团队考察，2025 年 7 月",
+              "url": "https://www.wxdlnet.com/zhaoshang/zsdt/85.html"
+            },
+            {
+              "title": "凤凰网 · 迪洛斯与思和信息公布共创计划",
+              "url": "https://tech.ifeng.com/c/8lZXE23RGYD"
+            }
+          ]
+        },
         {
           "date": "2025-03-11",
           "kind": "企业高管",
@@ -588,6 +1647,82 @@
               "url": "https://m.nbd.com.cn/articles/2025-03-11/3784232.html"
             }
           ]
+        },
+        {
+          "date": "2025-03-11",
+          "kind": "团队与持股",
+          "title": "董事长、总经理和首席财务官分属三人",
+          "text": "报道将汤浩列为董事长、项国明列为总经理、高进列为首席财务官。记者引述天眼查数据称项国明、高进当时各持 11%。项国明另有宁波少广合伙人背景。",
+          "match": "转载稿与首发稿按一个来源计算。没有宁波少广的完整合伙份额明细，也未见该合伙企业出资迪洛斯的证据。",
+          "sources": [
+            {
+              "title": "每日经济新闻 · 采访、迪洛斯管理层与天眼查数据，2025 年 3 月 11 日",
+              "url": "https://www.nbd.com.cn/articles/2025-03-11/3784199.html"
+            },
+            {
+              "title": "36氪创投平台 · 杭州幻方科技及宁波少广的认缴比例",
+              "url": "https://pitchhub.36kr.com/project/2205187535401603"
+            },
+            {
+              "title": "西博会访谈 · 迪洛斯董事长汤浩谈商超和供应链",
+              "url": "https://tech.ifeng.com/c/8jhJIqgttxx"
+            }
+          ]
+        },
+        {
+          "date": "2025-03—05",
+          "kind": "上市公司核验",
+          "title": "“战略投资”究竟包含什么",
+          "text": "3 月 21 日东珠生态公告说明，只参股迪洛斯 10%，没有控制权，双方当时无实质业务合作，迪洛斯当时尚未实际开展经营。5 月 17 日公告再次确认比例及合作边界。",
+          "match": "3 月的经营状态有明确时点，后续公告不重复这一项。并未据此判断今天仍未开展经营。",
+          "sources": [
+            {
+              "title": "东珠生态 2025-009 公告 · 3 月的经营与参股说明",
+              "url": "https://static.cninfo.com.cn/finalpage/2025-03-21/1222856682.PDF#page=1"
+            },
+            {
+              "title": "东珠生态 2025-025 公告 · 5 月的业务关系说明",
+              "url": "https://static.cninfo.com.cn/finalpage/2025-05-17/1223569709.PDF#page=1"
+            }
+          ]
+        },
+        {
+          "date": "2021-04-21",
+          "kind": "业务转向",
+          "title": "在北京展会解释清洁设备如何走进公共场所",
+          "text": "现场采访和图注均将他列作禧涤智能（北京）科技有限公司总裁。他介绍了清洁机器人的生产、销售和服务。融资报道及项目库列有 StarVC，项目库另列史航为联合创始人兼 CEO。",
+          "match": "总裁、联合创始人和 CEO 分别按原始称谓记载。可见股东表只有三行，未据任职推定个人权益。",
+          "sources": [
+            {
+              "title": "中国网展会采访，海外网转载 · 禧涤智能总裁高进，2021 年 4 月",
+              "url": "https://m.haiwainet.cn/middle/3541083/2021/0421/content_32065330_1.html"
+            },
+            {
+              "title": "36氪创投平台 · 禧涤智能可见股东、CEO 及历次融资",
+              "url": "https://pitchhub.36kr.com/project/2371491214412935"
+            },
+            {
+              "title": "铅笔道 · 禧涤智能获 StarVC 投资",
+              "url": "https://www.sohu.com/a/424072758_649045"
+            }
+          ]
+        },
+        {
+          "date": "2019 年大会",
+          "kind": "任职线索",
+          "title": "从大疆的资本市场岗位到商用清洁机器人",
+          "text": "CCF-GAIR 将高进介绍为禧涤智能总裁，并记有大疆投资与资本市场、哈苏董事和早期宏观研究经历。后来的创始团队报道再次说明他曾兼管大疆法务和知识产权工作。",
+          "match": "大会嘉宾介绍和创始团队报道共同指向大疆资本市场履历。哈苏一职仅见于嘉宾介绍，没有确认任免时间。",
+          "sources": [
+            {
+              "title": "CCF-GAIR 2019 · 高进的演讲嘉宾履历",
+              "url": "https://gair.leiphone.com/gair/gair2019"
+            },
+            {
+              "title": "每日经济新闻 · 采访、迪洛斯管理层与天眼查数据，2025 年 3 月 11 日",
+              "url": "https://www.nbd.com.cn/articles/2025-03-11/3784199.html"
+            }
+          ]
         }
       ]
     },
@@ -598,11 +1733,14 @@
       "major": "工程力学",
       "history": "保送机械与能源工程学院固体力学研究生",
       "note": "2005年存档，毕业去向栏记载“保送机械与能源工程学院固体力学研究生”。仅代表当时记录。 2003年获强化班证书，学院通知列为机械与能源学院。",
-      "summary": "浙大固体力学方向硕士学位论文，后被有限元软件应用研究引用。",
+      "summary": "吕景贵的学位论文涉及两类有限元问题，分别是压力容器局部屈曲分析和肺组织材料参数反演。2008 年，廖公云在 ABAQUS 道路工程讲义中把这篇论文列为第二条参考文献。",
       "category": "科研",
-      "org": "工程力学",
-      "role": "研究成果",
-      "asof": "2006",
+      "org": "浙江大学固体力学方向",
+      "role": "硕士论文作者（讲义转引）",
+      "asof": "2006 年学位论文，2008 年讲义引用",
+      "education": "浙大工程力学专业。校友名册写明保送机械与能源工程学院固体力学方向，讲义列 2006 年浙江大学硕士学位论文。",
+      "caution": "可查的是论文引用。未确认学位原件、导师或工作单位。讲义讨论道路工程，不能据此将作者记为道路工程从业者。",
+      "revision": "补充核对",
       "rank": 64,
       "enroll": [
         {
@@ -619,11 +1757,11 @@
           "date": "2006",
           "kind": "论文",
           "title": "有限元方法及其软件的几个应用——压力容器局部屈曲分析及肺组织材料参数反演",
-          "text": "浙大固体力学方向硕士学位论文，后被有限元软件应用研究引用。",
+          "text": "硕士论文题名见于廖公云 2008 年 10 月课程讲义。两项应用中，一项分析结构受力下的局部失稳，另一项通过观测来推断材料参数。",
           "match": "早期校友会名册载明工程力学专业、保送浙大固体力学硕士，姓名与 2006 年浙大学位论文方向和时间相符。",
           "sources": [
             {
-              "title": "道路工程有限元应用文献｜参考文献",
+              "title": "廖公云《ABAQUS 软件在道路工程中的应用》2008 年讲义，第 5 页参考文献第 2 项",
               "url": "https://oss.jishulink.com/upload/202101/bc7f6ae18c0045559c4c063fe8142c9a.pdf#page=5"
             }
           ]
@@ -637,12 +1775,17 @@
       "major": "电机",
       "history": "本校研究生",
       "note": "2005年存档，毕业去向栏记载“本校研究生”。仅代表当时记录。",
-      "summary": "2003 年获浙大电子信息工程学士，2006 年获电路与系统硕士，后在比利时鲁汶大学获得博士学位。创办纽创信安，研究芯片与物联网安全，2020 年以创始人兼首席执行官身份参加浙江大学暑期学校。",
+      "summary": "从比利时鲁汶大学回国后在深圳创业。纽创信安为芯片厂商提供安全产品与许可服务，客户泰凌微在上市材料中列出合作起点、初始许可费和与销售挂钩的持续费用。",
       "category": "创业/企业管理",
       "org": "深圳市纽创信安科技开发有限公司",
-      "role": "创始人兼首席执行官",
-      "asof": "2020-08",
-      "rank": 64,
+      "role": "创始人，泰凌微申报材料披露时的实际控制人",
+      "asof": "2024-11 融资及官网后续记录",
+      "education": "2003 年获浙江大学电子信息工程学士、2006 年获电路与系统硕士，后在比利时鲁汶大学获博士学位。",
+      "career": "2014 年在深圳创办纽创信安。公司资料列 2015 年获得深圳市孔雀计划资助，2017 年入选南山区领航团队。2020 年以创始人、首席执行官身份参加浙江大学暑期学校。2024 年公司引入汇川产投、建发新兴投资。",
+      "caution": "客户文件给出历史实际控制人，未给出樊俊锋持股比例。融资公告没有披露本次投资金额或估值。",
+      "tag": "国内代表",
+      "revision": "补充核对",
+      "rank": 19,
       "enroll": [
         {
           "url": "https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm",
@@ -651,12 +1794,41 @@
       ],
       "updates": [
         {
+          "date": "2024-11-05",
+          "kind": "融资",
+          "title": "工业自动化背景的投资方加入",
+          "text": "投中网披露汇川产投、建发新兴投资共同参与战略融资，报道列出工业、汽车方向。36氪把该轮标为 B 轮，金额未披露。",
+          "match": "轮次与投资性质来源各异，视为同一轮，不重复计算。",
+          "sources": [
+            {
+              "title": "投中网 · 汇川产投与建发新兴投资参与战略融资，2024-11-05",
+              "url": "https://m.chinaventure.com.cn/news/108-20241105-383718.html"
+            },
+            {
+              "title": "36氪项目库 · 纽创信安融资及工商摘要",
+              "url": "https://pitchhub.36kr.com/project/1679689066009351"
+            },
+            {
+              "title": "纽创信安获得战略投资-艾媒网",
+              "url": "https://www.iimedia.cn/c1064/103066.html"
+            }
+          ]
+        },
+        {
           "date": "2020-08",
           "kind": "创业",
-          "title": "深圳市纽创信安科技开发有限公司",
-          "text": "2003 年获浙大电子信息工程学士，2006 年获电路与系统硕士，后在比利时鲁汶大学获得博士学位。创办纽创信安，研究芯片与物联网安全，2020 年以创始人兼首席执行官身份参加浙江大学暑期学校。",
-          "match": "本科毕业年份及留校攻读硕士的经历与名册吻合，浙大报道和讲者简历同时给出姓名与企业。早期名册的院系简称按原文保留。",
+          "title": "回到浙大暑期学校分享创业领域经验",
+          "text": "2020 年浙江大学网络安全暑期学校报道列其为纽创信安创始人、首席执行官。",
+          "match": "校方资料、公司创始人页和校友名册的姓名及专业相互印证。",
           "sources": [
+            {
+              "title": "纽创信安 · 创始人、企业资助与团队荣誉",
+              "url": "https://www.osr-tech.com/about-us.html"
+            },
+            {
+              "title": "深圳商报专访 · 樊俊锋归国创业，2021-02-24",
+              "url": "https://www.osr-tech.com/technical-information-show-63.html"
+            },
             {
               "title": "浙大网安学院｜2020 年暑期学校",
               "url": "https://icsr.zju.edu.cn/2020/0804/c70143a2678939/page.htm"
@@ -664,6 +1836,48 @@
             {
               "title": "讲者简介与教育经历",
               "url": "https://www.10100.com/article/49393763"
+            }
+          ]
+        },
+        {
+          "date": "2018—2022",
+          "kind": "客户披露",
+          "title": "上市客户把两类许可费分开列了",
+          "text": "泰凌微称双方从 2018 年开始合作。2020 年初始许可费的主要供应商表中，纽创信安对应 67.92 万元。另一张与销售挂钩的特许权使用费表中，2020、2021、2022 年分别为 2.07 万元、29.52 万元和 55.56 万元。",
+          "match": "客户的审核问询回复按费用口径披露。未见其他年份初始许可费的完整明细，未上榜的年份不填零。",
+          "sources": [
+            {
+              "title": "泰凌微 IPO 审核问询回复 · 初始许可费，PDF 第 116 页",
+              "url": "https://dataclouds.cninfo.com.cn/sjother/ipo_data/zjh_publish/6a8d8afaf62411ed8389fa163ebe0297.pdf#page=116"
+            },
+            {
+              "title": "泰凌微 IPO 审核问询回复 · 与销售挂钩的特许权使用费，PDF 第 117 页",
+              "url": "https://dataclouds.cninfo.com.cn/sjother/ipo_data/zjh_publish/6a8d8afaf62411ed8389fa163ebe0297.pdf#page=117"
+            },
+            {
+              "title": "泰凌微 IPO 审核问询回复 · 供应商简介、实控人与合作起点，PDF 第 118 页",
+              "url": "https://dataclouds.cninfo.com.cn/sjother/ipo_data/zjh_publish/6a8d8afaf62411ed8389fa163ebe0297.pdf#page=118"
+            }
+          ]
+        },
+        {
+          "date": "2014—2017",
+          "kind": "创业起点",
+          "title": "从海外求学到深圳创业",
+          "text": "公司创始人页及深圳商报采访记录了归国创业经过。成立后的头几年，团队获得深圳市创业资助，并入选南山区领航团队。",
+          "match": "商业经历按公司和媒体材料记载，资助金额未列。",
+          "sources": [
+            {
+              "title": "纽创信安 · 创始人、企业资助与团队荣誉",
+              "url": "https://www.osr-tech.com/about-us.html"
+            },
+            {
+              "title": "深圳商报专访 · 樊俊锋归国创业，2021-02-24",
+              "url": "https://www.osr-tech.com/technical-information-show-63.html"
+            },
+            {
+              "title": "纽创信安官网 · 企业定位与主要业务",
+              "url": "https://www.osr-tech.com/about-us-3.html"
             }
           ]
         }
@@ -676,12 +1890,17 @@
       "major": "国贸",
       "history": "中国银行深圳分行",
       "note": "2005年存档，毕业去向栏记载“中国银行深圳分行”。仅代表当时记录。 2003年获强化班证书，学院通知列为经济学院。",
-      "summary": "浙江大学经济学、管理学双学士，德国杜塞尔多夫商学院工商管理专业硕士。先后在中国银行深圳分行、华为西欧地区部销售融资部和华润集团财务部工作。2025 年银行披露文件及评级资料列为珠海华润银行副行长。",
-      "category": "企业管理/金融",
-      "org": "珠海华润银行",
-      "role": "副行长",
-      "asof": "2025",
-      "rank": 64,
+      "summary": "从中行深圳分行的人力资源与流程岗位，转到华为西欧销售融资，再到华润集团财务部。广东华润银行 2025 年报列他为财务负责人，官网管理团队列其为副行长。",
+      "category": "金融/银行",
+      "org": "广东华润银行（原珠海华润银行）",
+      "role": "副行长，2025 年报列为分管财务的副行长",
+      "asof": "2026-07",
+      "education": "浙江大学经济学、管理学双学士，德国杜塞尔多夫商学院工商管理硕士。银行履历记载 2007 年获得特许金融分析师资格。",
+      "career": "在中国银行深圳分行负责人力资源部机构与流程团队，曾任华为西欧地区部销售融资经理。后在华润集团财务部历任经理、高级经理、专业副总监和专业总监，再出任银行副行长。",
+      "caution": "董事会于 2025 年 12 月聘任其为董事会秘书，2025 年报披露时该项任职资格尚待监管核准。仅据聘任决议不能确定履职起始日。",
+      "tag": "国内代表",
+      "revision": "补充核对",
+      "rank": 16,
       "enroll": [
         {
           "url": "https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm",
@@ -694,12 +1913,96 @@
       ],
       "updates": [
         {
+          "date": "2026-04-30",
+          "kind": "财务职责",
+          "title": "以财务负责人身份为报告作出保证",
+          "text": "2025 年年报开篇由董事长钱曦、行长袁志忠、分管财务的副行长陈世长等对财务报告的真实、完整作出保证。合并资产负债表的财务负责人栏可交叉验证。",
+          "match": "姓名、职务、具体分工和签字页。",
+          "sources": [
+            {
+              "title": "广东华润银行 2025 年报 · 财务报告责任人，第 2 页",
+              "url": "https://www.chinamoney.com.cn/dqs/cm-s-notice-query/fileDownLoad.do?mode=open&contentId=3334051&priority=0#page=2"
+            },
+            {
+              "title": "广东华润银行 2025 年报 · 合并资产负债表，第 70 页",
+              "url": "https://www.chinamoney.com.cn/dqs/cm-s-notice-query/fileDownLoad.do?mode=open&contentId=3334051&priority=0#page=70"
+            },
+            {
+              "title": "广东华润银行股份有限公司2025年年度报告_中国货币网",
+              "url": "https://www.chinamoney.com.cn/chinese/cwbg/20260430/3334051.html"
+            }
+          ]
+        },
+        {
+          "date": "2026-02-26",
+          "kind": "机构变更",
+          "title": "珠海华润银行正式更名",
+          "text": "2 月 11 日监管批复，2 月 26 日完成工商变更。外汇交易中心另行通知自 7 月 13 日起更改交易系统中的成员名称。两个银行名称对应同一机构。",
+          "match": "银行更名公告及交易中心通知。",
+          "sources": [
+            {
+              "title": "广东华润银行 · 珠海华润银行更名公告",
+              "url": "https://www.crbank.com.cn/xxgk_news_zygg/2026-02-28/2315420.html"
+            },
+            {
+              "title": "外汇交易中心关于更改成员名称的通知（广东华润银行股份有限公司）_中国货币网",
+              "url": "https://www.chinamoney.com.cn/chinese/scggwhscggzxhygg/20260708/3372096.html"
+            }
+          ]
+        },
+        {
+          "date": "2025-12-31",
+          "kind": "机构财务",
+          "title": "为什么税前利润下滑，净利润却增长",
+          "text": "2025 年营业收入同比下降 13.00%，利润总额下降 75.08%，净利润增长 5.37%。合并利润表列税前利润 0.555 亿元，减去负 4.175 亿元的所得税费用后得净利润 4.730 亿元。附注列明非应税收入和递延所得税等影响。",
+          "match": "该行合并报表及所得税费用附注，负税费不能直接当成现金流入。",
+          "sources": [
+            {
+              "title": "广东华润银行 2025 年报 · 近三年财务指标，第 6 页",
+              "url": "https://www.chinamoney.com.cn/dqs/cm-s-notice-query/fileDownLoad.do?mode=open&contentId=3334051&priority=0#page=6"
+            },
+            {
+              "title": "广东华润银行 2025 年报 · 合并利润表，第 72 页",
+              "url": "https://www.chinamoney.com.cn/dqs/cm-s-notice-query/fileDownLoad.do?mode=open&contentId=3334051&priority=0#page=72"
+            },
+            {
+              "title": "广东华润银行 2025 年报 · 所得税费用调节表，PDF 第 167 页",
+              "url": "https://www.chinamoney.com.cn/dqs/cm-s-notice-query/fileDownLoad.do?mode=open&contentId=3334051&priority=0#page=167"
+            }
+          ]
+        },
+        {
+          "date": "2025-12",
+          "kind": "公司治理",
+          "title": "同月两项人事变动，有一项仍待核准",
+          "text": "张宏山卸任董事会秘书，银行聘任陈世长。年报第 49 页对新任资格另作说明，至年报披露时仍待核准。",
+          "match": "任免表与表后说明同时核对。",
+          "sources": [
+            {
+              "title": "广东华润银行 2025 年报 · 董事会秘书任职资格附注，第 49 页",
+              "url": "https://www.chinamoney.com.cn/dqs/cm-s-notice-query/fileDownLoad.do?mode=open&contentId=3334051&priority=0#page=49"
+            },
+            {
+              "title": "广东华润银行官网 · 管理团队",
+              "url": "https://www.crbank.com.cn/team/index.html"
+            }
+          ]
+        },
+        {
           "date": "2025",
           "kind": "企业高管",
           "title": "珠海华润银行副行长",
-          "text": "浙江大学经济学、管理学双学士，德国杜塞尔多夫商学院工商管理专业硕士。先后在中国银行深圳分行、华为西欧地区部销售融资部和华润集团财务部工作。2025 年银行披露文件及评级资料列为珠海华润银行副行长。",
+          "text": "2025 年评级及银行文件均列为副行长。年报还披露，报告期内高级管理人员均未持有本行股份。",
           "match": "浙大经济学与管理学双学位、毕业去向中国银行深圳分行和姓名均与校友会国贸专业记录吻合。",
           "sources": [
+            {
+              "title": "广东华润银行 2025 年报 · 陈世长履历，第 48 页",
+              "url": "https://www.chinamoney.com.cn/dqs/cm-s-notice-query/fileDownLoad.do?mode=open&contentId=3334051&priority=0#page=48"
+            },
+            {
+              "title": "广东华润银行 2025 年报 · 任职及股权情况，第 44 页",
+              "url": "https://www.chinamoney.com.cn/dqs/cm-s-notice-query/fileDownLoad.do?mode=open&contentId=3334051&priority=0#page=44"
+            },
             {
               "title": "中证鹏元｜珠海华润银行信用评级报告第 12 页",
               "url": "https://www.cspengyuan.com/pengyuancmscn/rating-announcement/rating-infor/20221109152125197/20250512083714954/20250512083826518/%E7%8F%A0%E6%B5%B7%E5%8D%8E%E6%B6%A6%E9%93%B6%E8%A1%8C%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B82025%E5%B9%B4%E6%97%A0%E5%9B%BA%E5%AE%9A%E6%9C%9F%E9%99%90%E8%B5%84%E6%9C%AC%E5%80%BA%E5%88%B8%E4%BF%A1%E7%94%A8%E8%AF%84%E7%BA%A7%E6%8A%A5%E5%91%8A.pdf#page=12"
@@ -739,12 +2042,21 @@
     {
       "name": "王玉顺",
       "kind": "校友名册",
-      "status": "历史去向",
+      "status": "人物资料",
       "major": "计算机",
       "history": "保送浙大计算机学院计算机应用专业研究生",
       "note": "2005年存档，毕业去向栏记载“保送浙大计算机学院计算机应用专业研究生”。仅代表当时记录。 2003年获强化班证书，学院通知列为计算机学院。",
-      "summary": "2005 年校友会存档记载的去向为保送浙大计算机学院计算机应用专业研究生。后续经历待核。",
-      "rank": 85,
+      "summary": "早期资料记其保送浙大计算机应用方向。此后以王玉顺、Yushun Wang 署名的研究围绕一个问题展开，怎样把视频里真实的表情变成可以在三维模型上重现的动作。",
+      "category": "计算机图形学／校友服务",
+      "org": "浙江大学计算机学院（历史）",
+      "role": "三维表情动画研究，返校活动秘书组组长",
+      "asof": "2004—2009 年",
+      "education": "1999 级计算机，校友名册去向列保送浙江大学计算机学院计算机应用专业研究生。",
+      "career": "校友会 2004 年会议秘书组组长。2006 年与庄越挺、张剑、肖俊共同署名浙大专利，随后有两篇会议论文延续了三维动画方向。",
+      "life": "2004 年校友会《毕业感言》里，回顾学员个性各异，谈到自治与合作怎样在班级里延续。他也用同乘一艘船来形容团队成员间的信任。",
+      "caution": "中文姓名、学校专业和研究生时期相符，英文记录另核合作者及题目。未据数据库同名作者聚合页推定后续任职。",
+      "revision": "补充核对",
+      "rank": 56,
       "enroll": [
         {
           "url": "https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm",
@@ -753,6 +2065,111 @@
         {
           "url": "https://web.archive.org/web/20030729121706id_/http://ckc.zju.edu.cn:80/news/ReadNews.asp?NewsID=782&BigClassID=22&SmallClassID=18&SpecialID=0",
           "title": "浙大竺发〔2003〕10号｜1999级强化班证书获得者"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2008—2009",
+          "kind": "研究进展",
+          "title": "在线学习和图像修复中的应用",
+          "text": "2008 年 Wang 与 Zhuang 写到用三维模型改善远程学习时的交流。2009 年 ISCAS 的五人论文讨论人脸图像缺损修复，Wang 署名第三。",
+          "match": "名册的计算机方向、中文专利以及连续的 Yueting Zhuang 合作记录相合，按具体论文匹配。",
+          "sources": [
+            {
+              "url": "https://doi.org/10.4018/jdet.2008010105",
+              "title": "2008 年 · 三维模型与在线学习交流"
+            },
+            {
+              "url": "https://doi.org/10.1109/iscas.2009.5118337",
+              "title": "ISCAS 2009 · 特征引导的人脸图像修复"
+            },
+            {
+              "url": "https://doi.org/10.1007/978-3-540-69423-6_7",
+              "title": "MMM 2007 · 三维面部动画的非线性建模，第 64–73 页"
+            }
+          ]
+        },
+        {
+          "date": "2007",
+          "kind": "会议论文",
+          "title": "把表情动画带到两个学术会议",
+          "text": "MMM 收录 Yushun Wang 与 Yueting Zhuang 的非线性建模论文。ICWL 论文改用分段学习来讨论面部动画，合作者中再次出现 肖俊（Jun Xiao），另有 Fei Wu。",
+          "match": "两次会议均由 Yushun Wang 第一署名。MMM 会议年为 2007，出版元数据为 2006，分别保留。",
+          "sources": [
+            {
+              "url": "https://doi.org/10.1007/978-3-540-69423-6_7",
+              "title": "MMM 2007 · 三维面部动画的非线性建模，第 64–73 页"
+            },
+            {
+              "url": "https://doi.org/10.1007/978-3-540-78139-4_37",
+              "title": "ICWL 2007 · 面向三维表情动画的分段学习，第 416–427 页"
+            },
+            {
+              "title": "Advances in Multimedia Modeling",
+              "url": "https://link.springer.com/book/10.1007/978-3-540-69423-6"
+            },
+            {
+              "title": "dblp: A Piece-Wise Learning Approach to 3D Facial Animation.",
+              "url": "https://dblp1.uni-trier.de/rec/conf/icwl/WangZXW07.html"
+            },
+            {
+              "title": "Advances in Web Based Learning - ICWL 2007",
+              "url": "https://link.springer.com/book/10.1007/978-3-540-78139-4?page=2"
+            },
+            {
+              "title": "CN100416612C · 庄越挺、张剑、肖俊、王玉顺",
+              "url": "https://patents.google.com/patent/CN100416612C/zh"
+            }
+          ]
+        },
+        {
+          "date": "2006-09-14",
+          "kind": "专利申请",
+          "title": "从视频提取三维表情",
+          "text": "浙江大学申请基于视频流的三维动态人脸表情建模方法，庄越挺、张剑、肖俊、王玉顺依次署名。2008 年 9 月 3 日获授权。",
+          "match": "核对授权公告扉页与校友名册计算机应用去向。",
+          "sources": [
+            {
+              "title": "CN100416612C · 庄越挺、张剑、肖俊、王玉顺",
+              "url": "https://patents.google.com/patent/CN100416612C/zh"
+            },
+            {
+              "title": "[19] 中华人民共和国国家知识产权局",
+              "url": "https://patentimages.storage.googleapis.com/37/2e/a9/2ae8b2065a998b/CN100416612C.pdf#page=1"
+            }
+          ]
+        },
+        {
+          "date": "2004-11-30",
+          "kind": "班级服务",
+          "title": "参与五周年返校活动筹备",
+          "text": "校友会秘书组组长，也出现在会议工作委员会名单中。",
+          "match": "校友会组织页第二、第三栏交叉核对，第二栏有年级。",
+          "sources": [
+            {
+              "title": "强化班校友会｜组织机构与五周年工作委员会",
+              "url": "https://web.archive.org/web/20050418202849id_/http://ckc.zju.edu.cn:80/qhb/alumni/organization.htm"
+            }
+          ]
+        },
+        {
+          "date": "2004-11-25",
+          "kind": "班级记忆",
+          "title": "毕业以后，怎样记起强化班",
+          "text": "回顾学员个性各异，谈到自治与合作怎样在班级里延续。他也用同乘一艘船来形容团队成员间的信任。",
+          "match": "浙大强化班校友会网络组页面的署名和年级。按原页更新日记录。",
+          "sources": [
+            {
+              "title": "强化班校友会｜毕业感言（2004年）",
+              "url": "https://web.archive.org/web/20050418202334id_/http://ckc.zju.edu.cn:80/qhb/alumni/elite.htm"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "dblp: Yushun Wang",
+          "url": "https://dblp.org/pid/27/5048.html"
         }
       ]
     },
@@ -764,6 +2181,7 @@
       "history": "浙江大学电气工程学院电力电子国家工程中心免试硕士研究生",
       "note": "2005年存档，毕业去向栏记载“浙江大学电气工程学院电力电子国家工程中心免试硕士研究生”。仅代表当时记录。 2003年获强化班证书，学院通知列为电气工程学院。",
       "summary": "2005 年校友会存档记载的去向为浙江大学电气工程学院电力电子国家工程中心免试硕士研究生。后续经历待核。",
+      "revision": "补充核对",
       "rank": 85,
       "enroll": [
         {
@@ -773,6 +2191,21 @@
         {
           "url": "https://web.archive.org/web/20030729121706id_/http://ckc.zju.edu.cn:80/news/ReadNews.asp?NewsID=782&BigClassID=22&SmallClassID=18&SpecialID=0",
           "title": "浙大竺发〔2003〕10号｜1999级强化班证书获得者"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2004-11-30",
+          "kind": "班级服务",
+          "title": "返校活动工作委员会列名",
+          "text": "返校活动筹备页将王武斌列入工作委员会，未细分个人分工。",
+          "match": "姓名与同期名册一致。委员会一栏未写年级，仍可能存在同名。",
+          "sources": [
+            {
+              "title": "强化班校友会｜组织机构与五周年工作委员会",
+              "url": "https://web.archive.org/web/20050418202849id_/http://ckc.zju.edu.cn:80/qhb/alumni/organization.htm"
+            }
+          ]
         }
       ]
     },
@@ -784,6 +2217,8 @@
       "history": "市场部（单位名称原表作“保洁”，待核）",
       "note": "2005年存档，毕业去向栏记载“市场部（单位名称原表作“保洁”，待核）”。仅代表当时记录。 2003年获强化班证书，学院通知列为计算机学院。",
       "summary": "2005 年校友会存档记载的去向为市场部（单位名称原表作“保洁”，待核）。后续经历待核。",
+      "life": "2004 年校友会《毕业感言》里，以短诗回忆集体中的历练，向强化班五周年致意。",
+      "revision": "补充核对",
       "rank": 85,
       "enroll": [
         {
@@ -793,6 +2228,21 @@
         {
           "url": "https://web.archive.org/web/20030729121706id_/http://ckc.zju.edu.cn:80/news/ReadNews.asp?NewsID=782&BigClassID=22&SmallClassID=18&SpecialID=0",
           "title": "浙大竺发〔2003〕10号｜1999级强化班证书获得者"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2004-11-25",
+          "kind": "班级记忆",
+          "title": "毕业以后，怎样记起强化班",
+          "text": "以短诗回忆集体中的历练，向强化班五周年致意。",
+          "match": "浙大强化班校友会网络组页面的署名和年级。按原页更新日记录。",
+          "sources": [
+            {
+              "title": "强化班校友会｜毕业感言（2004年）",
+              "url": "https://web.archive.org/web/20050418202334id_/http://ckc.zju.edu.cn:80/qhb/alumni/elite.htm"
+            }
+          ]
         }
       ]
     },
@@ -1056,6 +2506,7 @@
       "history": "保研浙江大学经济学院西方经济学系",
       "note": "2005年存档，毕业去向栏记载“保研浙江大学经济学院西方经济学系”。仅代表当时记录。 2003年获强化班证书，学院通知列为经济学院。",
       "summary": "2005 年校友会存档记载的去向为保研浙江大学经济学院西方经济学系。后续经历待核。",
+      "revision": "补充核对",
       "rank": 85,
       "enroll": [
         {
@@ -1065,6 +2516,21 @@
         {
           "url": "https://web.archive.org/web/20030729121706id_/http://ckc.zju.edu.cn:80/news/ReadNews.asp?NewsID=782&BigClassID=22&SmallClassID=18&SpecialID=0",
           "title": "浙大竺发〔2003〕10号｜1999级强化班证书获得者"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2004-11-30",
+          "kind": "班级服务",
+          "title": "返校活动工作委员会列名",
+          "text": "返校活动筹备页将李婧列入工作委员会，未细分个人分工。",
+          "match": "姓名与同期名册一致。委员会一栏未写年级，仍可能存在同名。",
+          "sources": [
+            {
+              "title": "强化班校友会｜组织机构与五周年工作委员会",
+              "url": "https://web.archive.org/web/20050418202849id_/http://ckc.zju.edu.cn:80/qhb/alumni/organization.htm"
+            }
+          ]
         }
       ]
     },
@@ -1116,6 +2582,8 @@
       "history": "保本校环境工程研究生",
       "note": "2005年存档，毕业去向栏记载“保本校环境工程研究生”。仅代表当时记录。 2003年获强化班证书，学院通知列为环境与资源学院。",
       "summary": "2005 年校友会存档记载的去向为保本校环境工程研究生。后续经历待核。",
+      "life": "2004 年校友会《毕业感言》里，从栀子花开的校园，写到离校后依然会想起的同伴。",
+      "revision": "补充核对",
       "rank": 85,
       "enroll": [
         {
@@ -1125,6 +2593,21 @@
         {
           "url": "https://web.archive.org/web/20030729121706id_/http://ckc.zju.edu.cn:80/news/ReadNews.asp?NewsID=782&BigClassID=22&SmallClassID=18&SpecialID=0",
           "title": "浙大竺发〔2003〕10号｜1999级强化班证书获得者"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2004-11-25",
+          "kind": "班级记忆",
+          "title": "毕业以后，怎样记起强化班",
+          "text": "从栀子花开的校园，写到离校后依然会想起的同伴。",
+          "match": "浙大强化班校友会网络组页面的署名和年级。按原页更新日记录。",
+          "sources": [
+            {
+              "title": "强化班校友会｜毕业感言（2004年）",
+              "url": "https://web.archive.org/web/20050418202334id_/http://ckc.zju.edu.cn:80/qhb/alumni/elite.htm"
+            }
+          ]
         }
       ]
     },

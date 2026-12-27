@@ -1,0 +1,510 @@
+[
+  {
+    "id": "2007-钱锦远",
+    "other": "",
+    "date": "公司报道时",
+    "a": "钱锦远",
+    "relation": "首席科学家",
+    "b": "阀源智能科技（杭州）有限公司",
+    "text": "公司新闻明确职务，总经理为钱铭。两家工商摘要另将钱锦远列为法定代表人，未核实持股。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "阀源智能｜新总部启用及科学、经营分工",
+        "url": "https://www.valvever.com/newsinfo/5866816.html"
+      },
+      {
+        "title": "投资界｜阀源智能工商摘要",
+        "url": "https://vc.pedaily.cn/company/659566.html"
+      },
+      {
+        "title": "阀查查｜阀源智能工商信息",
+        "url": "https://www.famencha.com/changshang/fyznk/company/"
+      }
+    ]
+  },
+  {
+    "id": "2007-钱锦远",
+    "other": "",
+    "date": "2023-03-15",
+    "a": "钱锦远、钱铭、林振浩等七人",
+    "relation": "共同发明",
+    "b": "CN116222905A",
+    "text": "申请人为阀源智能。林振浩亦出现在浙大团队 2026 年学术会议报道中。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "国家知识产权局｜CN116222905A 发明专利申请公布文本",
+        "url": "https://patentimages.storage.googleapis.com/14/d3/cc/7744f642bc3ac5/CN116222905A.pdf#page=1"
+      },
+      {
+        "title": "浙大特种控制阀研究团队｜ICFDM 2026 面上项目结题交流",
+        "url": "https://www.zjuvalve.cn/sys-nd/657.html"
+      }
+    ]
+  },
+  {
+    "id": "2007-钱锦远",
+    "other": "",
+    "date": "2025-08",
+    "a": "钱锦远",
+    "relation": "指导第一作者",
+    "b": "杭凌峰",
+    "text": "研究节流槽与阀芯热变形。仅记录指导关系，未据此判断学生所属班级。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙大特种控制阀研究团队｜杭凌峰等关于滑阀热变形的论文",
+        "url": "https://www.zjuvalve.cn/nd.jsp?id=47"
+      }
+    ]
+  },
+  {
+    "id": "2007-杨泱",
+    "other": "2007-秦旭斌",
+    "date": "2012—2015",
+    "a": "杨泱",
+    "relation": "友谦联合创业",
+    "b": "秦旭斌",
+    "text": "11点11分的公司条目分别列杨泱为 CEO、秦旭斌为 COO。校方活动亦可核实秦旭斌的合作经历。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "36氪 · 杭州友谦与 11点11分团队",
+        "url": "https://pitchhub.36kr.com/project/2144534805218564"
+      },
+      {
+        "title": "西南交通大学 · 创享沙龙嘉宾简介，2015-05-06",
+        "url": "https://youth.swjtu.edu.cn/info/1191/20121.htm"
+      },
+      {
+        "title": "浙江大学e-WORKS创业实验室正式启动",
+        "url": "https://www.zju.edu.cn/2014/1222/c32861a1519512/pagem.htm"
+      },
+      {
+        "title": "36氪 · 杨泱披露 11点11分 Pre-A 轮和社区改版，2015 年 11 月",
+        "url": "https://www.36kr.com/p/1720967610369"
+      }
+    ]
+  },
+  {
+    "id": "2007-杨泱",
+    "other": "2002-张洁",
+    "date": "2015-11",
+    "a": "华旦天使",
+    "relation": "参与跟投",
+    "b": "11点11分",
+    "text": "创始人向媒体披露本轮跟投机构。没有证据将该笔出资归到张洁个人。",
+    "level": "机构交集",
+    "sources": [
+      {
+        "title": "36氪 · 杨泱披露 11点11分 Pre-A 轮和社区改版，2015 年 11 月",
+        "url": "https://www.36kr.com/p/1720967610369"
+      },
+      {
+        "title": "36氪 · 杭州友谦与 11点11分团队",
+        "url": "https://pitchhub.36kr.com/project/2144534805218564"
+      }
+    ]
+  },
+  {
+    "id": "2007-杨泱",
+    "other": "",
+    "date": "2018-03-13",
+    "a": "杨泱",
+    "relation": "曾直接列入投资人",
+    "b": "杭州啊啦屋里智能科技有限公司",
+    "text": "2018 年 3 月变更后可见，2020 年 7 月 10 日从该子公司直接股东名单退出。不能据此判断是否仍通过上层持有。",
+    "level": "工商摘录",
+    "sources": [
+      {
+        "title": "动脉网工商摘录 · 杭州啊啦屋里股东、出资与 2018—2024 年历次变更",
+        "url": "https://www.vbdata.cn/comp/bc2cfe5db4ac7031a542233ba495bc1c"
+      }
+    ]
+  },
+  {
+    "id": "2007-秦旭斌",
+    "other": "",
+    "date": "2018-03-13",
+    "a": "秦旭斌",
+    "relation": "曾直接列入投资人",
+    "b": "杭州啊啦屋里智能科技有限公司",
+    "text": "2018 年 3 月变更后可见，2020 年 7 月 10 日从该子公司直接股东名单退出。不能据此判断是否仍通过上层持有。",
+    "level": "工商摘录",
+    "sources": [
+      {
+        "title": "动脉网工商摘录 · 杭州啊啦屋里股东、出资与 2018—2024 年历次变更",
+        "url": "https://www.vbdata.cn/comp/bc2cfe5db4ac7031a542233ba495bc1c"
+      }
+    ]
+  },
+  {
+    "id": "2007-杨泱",
+    "other": "",
+    "date": "2018-03 至 2020-07",
+    "a": "宁波梅山保税港区谦友投资管理合伙企业（有限合伙）",
+    "relation": "曾直接列入股东",
+    "b": "杭州啊啦屋里智能科技有限公司",
+    "text": "2018 年 3 月新增、2020 年 7 月 10 日退出，未取得可复核出资率。",
+    "level": "工商摘录",
+    "sources": [
+      {
+        "title": "动脉网工商摘录 · 杭州啊啦屋里股东、出资与 2018—2024 年历次变更",
+        "url": "https://www.vbdata.cn/comp/bc2cfe5db4ac7031a542233ba495bc1c"
+      }
+    ]
+  },
+  {
+    "id": "2007-杨泱",
+    "other": "2005-胡昊",
+    "date": "2018-04 至 2020-07",
+    "a": "杭州藕舫投资合伙企业（有限合伙）",
+    "relation": "曾直接列入股东",
+    "b": "杭州啊啦屋里智能科技有限公司",
+    "text": "以变更表为准。浙大友创与藕舫名称在项目数据库并列，不据此认定有两笔独立出资，也不推定胡昊本人经办。",
+    "level": "机构交集",
+    "sources": [
+      {
+        "title": "动脉网工商摘录 · 杭州啊啦屋里股东、出资与 2018—2024 年历次变更",
+        "url": "https://www.vbdata.cn/comp/bc2cfe5db4ac7031a542233ba495bc1c"
+      },
+      {
+        "title": "36氪项目库 · 屋里咖啡融资及杭州全在屋里",
+        "url": "https://pitchhub.36kr.com/project/1678407536587783"
+      },
+      {
+        "title": "阿里云创新中心 · 杨泱谈校园社交与办公室咖啡的选择",
+        "url": "https://startup.aliyun.com/city/yh/case/625"
+      }
+    ]
+  },
+  {
+    "id": "2007-杨泱",
+    "other": "",
+    "date": "2018-04 起，见年报",
+    "a": "刘建斌",
+    "relation": "董事",
+    "b": "杭州啊啦屋里智能科技有限公司",
+    "text": "大丰实业年报所列外部任职从 2018 年 4 月起，2024 年 1 月变更后董事中仍有其姓名。藕舫简介另列刘建斌为创始人。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "大丰实业 2022 年年报 · 刘建斌的外部任职，PDF 第 39 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2023-04-28/1216654372.PDF#page=39"
+      },
+      {
+        "title": "大丰实业 2021 年年报 · 其他单位任职，PDF 第 39 页",
+        "url": "https://dataclouds.cninfo.com.cn/shgonggao/2022/2022-04-26/6082bbeac47811ec95a8fa163e26e5de.pdf#page=39"
+      },
+      {
+        "title": "动脉网工商摘录 · 杭州啊啦屋里股东、出资与 2018—2024 年历次变更",
+        "url": "https://www.vbdata.cn/comp/bc2cfe5db4ac7031a542233ba495bc1c"
+      },
+      {
+        "title": "藕舫天使 · 刘建斌与合伙人团队",
+        "url": "https://ofound-angel.tech/about/"
+      }
+    ]
+  },
+  {
+    "id": "2007-杨泱",
+    "other": "",
+    "date": "2020-07-21 后",
+    "a": "杭州全在屋里智能科技有限公司",
+    "relation": "全资持有",
+    "b": "杭州啊啦屋里智能科技有限公司",
+    "text": "变更记录及股东信息显示 100%，子公司认缴注册资本 111.1111 万元。",
+    "level": "工商摘录",
+    "sources": [
+      {
+        "title": "动脉网工商摘录 · 杭州啊啦屋里股东、出资与 2018—2024 年历次变更",
+        "url": "https://www.vbdata.cn/comp/bc2cfe5db4ac7031a542233ba495bc1c"
+      },
+      {
+        "title": "企查查品牌页 · 啊啦屋里企业摘要",
+        "url": "https://top.qcc.com/tc/ad43bd97a681.html"
+      }
+    ]
+  },
+  {
+    "id": "2007-杨泱",
+    "other": "",
+    "date": "项目库及官网",
+    "a": "屋里咖啡",
+    "relation": "品牌与两家主体",
+    "b": "杭州全在屋里智能科技有限公司／杭州啊啦屋里智能科技有限公司",
+    "text": "项目库将品牌列在全在屋里名下，官网展示的营业执照代码对应子公司啊啦屋里。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "屋里咖啡官网 · 景东咖啡、校园项目和品牌动态",
+        "url": "https://www.wulicoffee.com/index/brand"
+      },
+      {
+        "title": "动脉网工商摘录 · 杭州啊啦屋里股东、出资与 2018—2024 年历次变更",
+        "url": "https://www.vbdata.cn/comp/bc2cfe5db4ac7031a542233ba495bc1c"
+      },
+      {
+        "title": "36氪项目库 · 屋里咖啡融资及杭州全在屋里",
+        "url": "https://pitchhub.36kr.com/project/1678407536587783"
+      }
+    ]
+  },
+  {
+    "id": "2007-杨泱",
+    "other": "2015-豆佳",
+    "date": "2018—2023",
+    "a": "杨泱",
+    "relation": "联合创业与共同发明",
+    "b": "豆佳",
+    "text": "36氪团队采访与专利原件均将两人连到屋里咖啡。定量滴滤专利登记在啊啦屋里。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "36氪团队采访 · 杨泱、豆佳的前一家公司及咖啡产品选择，2020-04-25",
+        "url": "https://www.36kr.com/p/679141741445510"
+      },
+      {
+        "title": "CN212089245U · 便携式定量滴滤装置，授权公告原件",
+        "url": "https://patentimages.storage.googleapis.com/de/34/88/1f60f303041e89/CN212089245U.pdf#page=1"
+      },
+      {
+        "title": "CN109619977B · 定量滴滤装置及方法，发明授权公告",
+        "url": "https://patentimages.storage.googleapis.com/a6/0f/a3/a28fdcbc96bd60/CN109619977B.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "2007-杨泱",
+    "other": "2007-秦旭斌",
+    "date": "2023-10-20",
+    "a": "杨泱",
+    "relation": "共同发明",
+    "b": "秦旭斌",
+    "text": "两人和吕鹏同列发明人，咖啡机出水端结构是全在屋里的实用新型。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "CN219846119U · 咖啡机出水端结构，实用新型公告",
+        "url": "https://patentimages.storage.googleapis.com/44/21/b5/e245ad976afe3a/CN219846119U.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "2007-秦旭斌",
+    "other": "",
+    "date": "2020、2024 年变更表",
+    "a": "秦旭斌",
+    "relation": "董事",
+    "b": "杭州啊啦屋里智能科技有限公司",
+    "text": "2024 年 1 月子公司负责人变化，秦旭斌在变更前后均列董事。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "动脉网工商摘录 · 杭州啊啦屋里股东、出资与 2018—2024 年历次变更",
+        "url": "https://www.vbdata.cn/comp/bc2cfe5db4ac7031a542233ba495bc1c"
+      }
+    ]
+  },
+  {
+    "id": "2007-秦旭斌",
+    "other": "",
+    "date": "2026-03-27",
+    "a": "秦旭斌",
+    "relation": "投标项目负责人",
+    "b": "杭州全在屋里智能科技有限公司",
+    "text": "黄鹤楼公园第 3、4 包第一中标候选人。未将候选状态写成项目已交付。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "湖北省成套招标 · 黄鹤楼公园自助设备招标公告，第 3、4 包要求",
+        "url": "https://www.hubeibidding.com/view/46103.html"
+      },
+      {
+        "title": "湖北省成套招标 · 第 3、4 包评标结果公示，2026-03-27",
+        "url": "https://www.hubeibidding.com/view/46703.html"
+      }
+    ]
+  },
+  {
+    "id": "2007-杨泱",
+    "other": "2002-张洁",
+    "date": "2022-10",
+    "a": "华旦天使",
+    "relation": "项目库列 B 轮投资方",
+    "b": "屋里咖啡",
+    "text": "11点11分的跟投与本次品牌融资分别核对。不可推定两次由同一基金实体投资，也无据认定经办人为张洁。",
+    "level": "机构交集",
+    "sources": [
+      {
+        "title": "36氪项目库 · 屋里咖啡融资及杭州全在屋里",
+        "url": "https://pitchhub.36kr.com/project/1678407536587783"
+      },
+      {
+        "title": "36氪 · 杨泱披露 11点11分 Pre-A 轮和社区改版，2015 年 11 月",
+        "url": "https://www.36kr.com/p/1720967610369"
+      }
+    ]
+  },
+  {
+    "id": "2007-杨泱",
+    "other": "",
+    "date": "2026-04",
+    "a": "安益资本",
+    "relation": "项目库列 B+ 轮投资方",
+    "b": "杭州全在屋里智能科技有限公司",
+    "text": "没有据此推定金额或比例，未将融资事件算成第二家子公司增资。",
+    "level": "二手记录",
+    "sources": [
+      {
+        "title": "36氪项目库 · 屋里咖啡融资及杭州全在屋里",
+        "url": "https://pitchhub.36kr.com/project/1678407536587783"
+      },
+      {
+        "title": "投资界 · 杭州全在屋里智能科技有限公司企业及融资信息",
+        "url": "https://vc.pedaily.cn/company/654994.html"
+      },
+      {
+        "title": "证券之星据天眼查整理 · 2026 年 4 月融资记录",
+        "url": "https://www.sohu.com/a/1013632791_115377"
+      }
+    ]
+  },
+  {
+    "id": "2007-杨泱",
+    "other": "",
+    "date": "2026-04-24",
+    "a": "杨泱",
+    "relation": "报道列董事长",
+    "b": "杭州全在屋里智能科技有限公司",
+    "text": "以公司全称核对，不能由职务推算穿透持股。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "青年浙商谈出海 · 杭州全在屋里董事长杨泱，2026-04-24",
+        "url": "https://finance.sina.com.cn/roll/2026-04-24/doc-inhvrnzq4250399.shtml"
+      },
+      {
+        "title": "36氪项目库 · 屋里咖啡融资及杭州全在屋里",
+        "url": "https://pitchhub.36kr.com/project/1678407536587783"
+      }
+    ]
+  },
+  {
+    "id": "2007-杨泱",
+    "other": "",
+    "date": "2026-08-18",
+    "a": "杭州全在屋里智能科技有限公司",
+    "relation": "遴选成交",
+    "b": "大连理工大学自助咖啡机服务",
+    "text": "采购人的正式成交结果，未披露杨泱或秦旭斌是否负责该校项目。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "大连理工大学后勤处 · 自助咖啡机服务遴选成交公告，2026-08-18",
+        "url": "https://houqin.dlut.edu.cn/info/1036/8631.htm"
+      }
+    ]
+  },
+  {
+    "id": "2007-钱锦远",
+    "other": "2009-雷李楠",
+    "date": "2015–2016",
+    "a": "钱锦远",
+    "relation": "共同发表",
+    "b": "雷李楠",
+    "text": "先后共同署名大学建筑能耗预测、减压阀和先导式截止阀研究。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "隆德大学 · 2015 年 ASME 大学校舍能耗会议论文",
+        "url": "https://www.lunduniversity.lu.se/publication/284dd2ee-0632-492f-829e-50c3e33d0cbc"
+      },
+      {
+        "title": "隆德大学 · 高压减压阀流动分析，2016 年 7 月",
+        "url": "https://portal.research.lu.se/sv/publications/mach-number-analysis-on-multi-stage-perforated-plates-in-high-pre/"
+      },
+      {
+        "title": "隆德大学研究门户 · 不同节流孔与阀门压差",
+        "url": "https://portal.research.lu.se/en/publications/effects-of-orifice-on-pressure-difference-in-pilot-control-globe-/"
+      },
+      {
+        "title": "日本科学技术振兴机构 J-GLOBAL · 2016 年论文七位作者单位",
+        "url": "https://jglobal.jst.go.jp/detail?JGLOBAL_ID=201602279151816243"
+      },
+      {
+        "title": "浙大校友报道｜2007 级钱锦远、2009 级雷李楠的 ITP 与协会记录，2017-05-27",
+        "url": "https://www.zju.edu.cn/2017/0527/c33279a1516393/pagem.htm"
+      }
+    ]
+  },
+  {
+    "id": "2007-钱锦远",
+    "other": "2014-刘步展",
+    "date": "2015–2024",
+    "a": "钱锦远",
+    "relation": "共同署名",
+    "b": "刘步展",
+    "text": "从学校阀门研究到杭州步展科技名下的回收设备，合作见多件专利和论文。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "CN104896111B · 浙江大学先导活塞式截止阀",
+        "url": "https://patents.google.com/patent/CN104896111B/zh"
+      },
+      {
+        "title": "CN205247499U · 授权公告首页列杭州步展科技有限公司",
+        "url": "https://patentimages.storage.googleapis.com/8a/0a/0e/2bbb24f3524e77/CN205247499U.pdf"
+      },
+      {
+        "title": "CN105354919B · 2024 年二手图书智能回收机授权公告",
+        "url": "https://patentimages.storage.googleapis.com/3e/cf/3a/84aa82194d114a/CN105354919B.pdf"
+      },
+      {
+        "title": "垂直管线型先导式截止阀的阀芯运动过程数值分析",
+        "url": "https://zzs.ujs.edu.cn/pgjxgcxb/CN/10.3969/j.issn.1674-8530.15.0206"
+      },
+      {
+        "title": "日本科学技术振兴机构 J-GLOBAL · 2016 年论文七位作者单位",
+        "url": "https://jglobal.jst.go.jp/detail?JGLOBAL_ID=201602279151816243"
+      }
+    ]
+  },
+  {
+    "id": "2007-秦旭斌",
+    "other": "",
+    "date": "官网历史资料",
+    "a": "秦旭斌",
+    "relation": "同学会秘书处负责人",
+    "b": "强化班同学会",
+    "text": "学生项目组的历史职务，未列具体起止。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "强化班官网存档 · 企业家导师项目组与同学会，含三人署名",
+        "url": "https://web.archive.org/web/20160803174128id_/http://itper.org/index.php/Index/viewPost/id/4"
+      }
+    ]
+  },
+  {
+    "id": "2007-杨泱",
+    "other": "",
+    "date": "2025-04-15",
+    "a": "杭州啊啦屋里智能科技有限公司",
+    "relation": "登记专利质押",
+    "b": "浙江泰隆商业银行杭州分行",
+    "text": "标的为 CN109619977B，编号 Y2025980011690。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "CN109619977B · 定量滴滤装置及方法，发明授权公告",
+        "url": "https://patentimages.storage.googleapis.com/a6/0f/a3/a28fdcbc96bd60/CN109619977B.pdf#page=1"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN109619977B/zh",
+        "title": "Google Patents · CN109619977B 滴滤装置发明授权与质押登记"
+      }
+    ]
+  }
+]

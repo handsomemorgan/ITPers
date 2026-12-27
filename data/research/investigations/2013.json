@@ -1,0 +1,402 @@
+[
+  {
+    "id": "2013-李景元",
+    "title": "从打印巧克力，到给宠物佩戴传感器",
+    "key": "前一个项目卖出甜点即完成一次交易，新的硬件要靠持续佩戴才会积累可用数据。",
+    "story": "李景元早期做 3D 打印与自动售货。新项目初期以“宠物翻译器”吸引用户。到了 2026 年底的演示里，更具体的产品是按时间还原宠物何时吃饭、喝水和休息。前者依赖用户对一句翻译的直觉，后者能回到可观察行为逐个验证。",
+    "now": "4 月有藕舫、华旦共同投资，12 月出现科大讯飞等新投资人。两次披露把硬件渠道、声纹识别和评价体系拉到一起。",
+    "question": "还缺活跃设备数、连续佩戴率、退货率和按品种划分的验证结果。没有把销售台数乘海外标价当作收入，也没有把投资机构的校友合伙人写成经办人。",
+    "sources": [
+      {
+        "title": "盼打创始人李景元： 我的甜点贩卖机，可以打印巧克力",
+        "url": "https://www.qxzh.zj.cn/art/2024/9/2/art_1228965109_58930678.html"
+      },
+      {
+        "title": "宠物 AI 硬件行业报道｜李景元、时印科技与 PettiChat",
+        "url": "https://finance.sina.com.cn/wm/2026-12-08/doc-inkcmkmq2881173.shtml"
+      },
+      {
+        "title": "36氪｜PettiChat 种子轮及两家校友投资机构的说明",
+        "url": "https://www.36kr.com/p/3769659305427459"
+      },
+      {
+        "title": "36氪｜PettiChat 新一轮投资、销售和研发方向，2026-12-25",
+        "url": "https://eu.36kr.com/zh/p/4126212773829120"
+      }
+    ]
+  },
+  {
+    "id": "2013-何苗",
+    "title": "一位跨栏运动员怎样参与创投行业调研",
+    "key": "创业地图中的数据工作",
+    "story": "何苗习惯把一场跨栏比赛拆成每百米的速度和每个栏之间的步数。在轮滑社，她把上任前的四个月留给规划。到了元璟资本，新的问题是怎样把分散的创业信息整理成能分析、能发布的地图。她向计算机方向的同班同学请教数据采集，又自己补上表格分析。",
+    "now": "同一时期，她还以教育学院学生的身份带着“葱课”进入 ITP 承办的创业实践组决赛。",
+    "question": "毕业去向、项目后续和创业地图的完整署名仍缺可交叉验证的记录。",
+    "sources": [
+      {
+        "title": "浙大 · 何苗在跨栏、社团和元璟资本的故事，2017-11-30",
+        "url": "https://www.zju.edu.cn/2017/1130/c33165a1514461/pagem.htm"
+      },
+      {
+        "title": "竺可桢奖学金获得者交流 · 何苗的专业与 ITP 辅修",
+        "url": "https://www.sohu.com/a/200458581_281584"
+      },
+      {
+        "title": "浙大竺院人 · 2017 捷昌驱动杯决赛团队及负责人，2017-06-11",
+        "url": "https://www.sohu.com/a/148010409_281584"
+      }
+    ]
+  },
+  {
+    "id": "2013-赵人娴",
+    "title": "同一届大赛的两种身份",
+    "key": "一份奖表把赵人娴列为负责人，另一份把她列在团队成员中。两个项目同获金奖。",
+    "story": "空气洗手的早期故事由李启章讲述，教育部的创业大赛原表则明确列赵人娴为这一届的项目负责人。她和同班彭畅在两个奖项栏重复出现。另一支由黄步添带领的队伍里，同时出现了她和郭宣宏的名字。",
+    "now": "到了次年，教育部又把同名队员列入视障辅助眼镜项目。不同项目的参赛角色能从来源读出，未将创意、发明或注册公司统一记在她名下。",
+    "question": "各项目中的实际分工、离校去向及是否参与后续运营，仍需直接材料。",
+    "sources": [
+      {
+        "title": "教育部 · 第二届全国互联网+大赛 · Sheet1 第 24 行，序号 1 空气洗手装置",
+        "url": "https://www.moe.gov.cn/srcsite/A08/s5672/201612/W020240925304347707805.xls"
+      },
+      {
+        "title": "教育部 · 第三届全国互联网+大赛 · Sheet1 第 125 行，序号 31 盲人视觉辅助眼镜",
+        "url": "https://www.moe.gov.cn/srcsite/A08/s5672/201711/W020250115517336944632.xls"
+      },
+      {
+        "title": "浙大校报 · 2016 年全国赛三金一银及最佳创意奖",
+        "url": "https://www.zju.edu.cn/2016/1021/c33382a1517888/pagem.htm"
+      },
+      {
+        "title": "浙江大学 · 李启章回忆空气洗手的早期组队及验证过程",
+        "url": "https://www.zju.edu.cn/2017/0515/c32779a1514146/pagem.htm"
+      },
+      {
+        "title": "浙江大学 · 视氪科技团队与视觉辅助眼镜",
+        "url": "https://www.zju.edu.cn/2017/0922/c33210a1515144/pagem.htm"
+      }
+    ]
+  },
+  {
+    "id": "2013-倪王泽",
+    "title": "把“谁先到、谁后到”的问题带到医院后勤",
+    "key": "时空数据库研究与企业产品的交集，能在一场签约活动和一张任务调度界面上找到。",
+    "story": "在港科大时，倪王泽研究有先后关系的现场任务。最先到达的人未必能马上开工。前面的任务一旦拖延，以它为前提的其他安排也会受影响。到浙大后，他同时做多轮问答的计算复用研究，并指导了有六名 ITP 学生参与的曦和科技创赛团队。",
+    "now": "2026 年初，他以联合研发中心执行主任的身份介绍集群调度研究。合作方元杰瑞智展示的医院后勤系统需要协调医护、调度和运送人员。年底又有该企业融资的报道。",
+    "question": "执行主任是校企研究角色。尚未看到中心成果的验收清单、具体医院的使用数据或许可费用。没有把企业产品和融资归为倪王泽个人所有。",
+    "sources": [
+      {
+        "title": "香港科技大学成果库 · 倪王泽等，ICDE 2020，第 985—996 页",
+        "url": "https://researchportal.hkust.edu.hk/en/publications/task-allocation-in-dependency-aware-spatial-crowdsourcing/"
+      },
+      {
+        "title": "香港科技大学时空众包组 · ICDE 2021，CrowdRebate",
+        "url": "https://cse.hkust.edu.hk/stc/publication.html"
+      },
+      {
+        "title": "PVLDB 第 18 卷第 12 期 · ContextCache，2025",
+        "url": "https://www.vldb.org/pvldb/vol18/p5391-yan.pdf#page=1"
+      },
+      {
+        "title": "浙大计算机学院 2025 年省赛团队名单与项目介绍（转载）",
+        "url": "https://www.sohu.com/a/913501034_121123685"
+      },
+      {
+        "title": "强化班 2025 省赛十项金奖回顾 · 年级与队内分工（转载）",
+        "url": "https://www.sohu.com/a/914486193_121124334"
+      },
+      {
+        "title": "浙江大学 · 机器人异构集群联合研发中心签约及执行主任，2026-01",
+        "url": "https://icsr.zju.edu.cn/2026/0127/c70143a3131653/page.htm"
+      },
+      {
+        "title": "元杰瑞智 · 医院物业运送与调度系统说明",
+        "url": "https://yjept.tech/"
+      },
+      {
+        "title": "证券之星转述天眼查 · 杭州元杰瑞智 A 轮融资消息，2026-12-15",
+        "url": "https://stock.stockstar.com/RB2026121500034870.shtml"
+      },
+      {
+        "title": "QCFuse: Query-Aware Cache Fusion via Compressed View for Efficient RAG Serving",
+        "url": "https://www.vldb.org/pvldb/vol20/p677-ni.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "2013-黄步威",
+    "title": "Xaira 的十亿美元与黄步威的实际角色",
+    "key": "合照、任职介绍和融资新闻稿分别回答了早期有哪些人、哪几位担任高管、谁在出资。",
+    "story": "本科时想创业的黄步威在浙大辅修 ITP，赴美深造后进入华盛顿大学的研究团队。公司在西雅图起步时，多名同一学术机构出来的研究人员又在一间办公室里共事。",
+    "now": "中文报道中的“联合创始人”和现场报道中的团队成员表述分列。启动融资则要看公司的英文新闻稿，逾十亿美元是机构承诺，孵化与领投的 Foresite 主体也有区别。",
+    "question": "缺公司董事会或创立协议对其具体创始人身份的界定、最新职级和期权明细。未将公司融资写成个人权益。",
+    "sources": [
+      {
+        "title": "浙大系创业报道 · 2013 级药学院、辅修 ITP",
+        "url": "https://finance.sina.com.cn/jjxw/2025-05-22/doc-inexmwyy6921927.shtml"
+      },
+      {
+        "title": "投资界 · 黄步威学历及“联合创始人”表述",
+        "url": "https://news.pedaily.cn/202405/533951.shtml"
+      },
+      {
+        "title": "博士毕业后加入创始团队的中文访谈报道",
+        "url": "https://finance.sina.com.cn/roll/2024-11-06/doc-incvckzz0125108.shtml"
+      },
+      {
+        "title": "GeekWire · 2024 年 8 月走访西雅图办公室，列出早期成员",
+        "url": "https://www.geekwire.com/2024/inside-the-seattle-labs-of-xaira-the-ai-powered-startup-launched-with-1b-from-investors/"
+      },
+      {
+        "title": "Xaira 启动新闻稿 · Business Wire，2024 年 4 月 23 日",
+        "url": "https://www.streetinsider.com/Business%2BWire/Xaira%2BTherapeutics%2BLaunches%2Bto%2BDeliver%2BTransformative%2BMedicines%2Bby%2BAdvancing%2Band%2BHarnessing%2BAI%2Bfor%2BDrug%2BDiscovery%2Band%2BDevelopment/23104886.html"
+      },
+      {
+        "title": "Xaira 官网 · 董事长兼 CEO Marc Tessier-Lavigne",
+        "url": "https://www.xaira.com/team/marc-tessier-lavigne"
+      },
+      {
+        "title": "Xaira 官网 · 联合创始人与首席技术官岗位",
+        "url": "https://www.xaira.com/team/hetu-kamichetty"
+      },
+      {
+        "title": "Xaira 官网 · 2026 年 10 月研究署名",
+        "url": "https://www.xaira.com/news/de-novo-design-of-progressable-antibodies-to-therapeutic-targets"
+      }
+    ]
+  },
+  {
+    "id": "2013-郭洋",
+    "title": "为什么注册用户越来越多，二手货却未必够卖",
+    "key": "第一次进校园时，团队得先解释平台怎么用。学生听明白了，却不一定刚好有东西要卖。",
+    "story": "郭洋做过校园活动，也有二手数码交易经验。云格子铺一开始借同校身份降低陌生人交易的不确定性。扩大到更多学校时，团队开始处理支付、担保和寄售，甚至在学生宿舍附近设置线下体验点。",
+    "now": "云寄售的变化在于谁承担销售过程。平台替卖家估价和销售，先垫付部分款项。交易方便了，平台对成色、售价和周转的判断也更重要。",
+    "question": "要确认后续经营，需要最近的公司披露或创始人履历。早期采访中的交易规模不能替代经审计收入。",
+    "sources": [
+      {
+        "title": "浙江大学 · 郭洋和“造风”团队的初创经历，2016-06-13",
+        "url": "https://www.zju.edu.cn/2016/0613/c33424a1519417/pagem.htm"
+      },
+      {
+        "title": "铅笔道 · 郭洋讲述云寄售和校园获客，2016-11-16",
+        "url": "https://www.pencilnews.cn/p/12165.html"
+      },
+      {
+        "title": "企名片 · 云格子铺与杭州造风电子商务有限公司",
+        "url": "https://s.qimingpian.com/company?id=a340fdee2e7351f191c22d015e4b6c8c"
+      },
+      {
+        "title": "创业家 · 早期投资、跨校推广和二手商品交易方式回顾",
+        "url": "https://news.chuangyejia.com/article/2018/0918/7624107.shtml"
+      },
+      {
+        "title": "郭洋访谈 · 云格子铺团队从校园活动起步",
+        "url": "https://www.sohu.com/a/35551395_256400"
+      }
+    ]
+  },
+  {
+    "id": "2013-苏凯麒",
+    "title": "从一台仪器到一场县里的足球赛",
+    "key": "苏凯麒在浙大做过仪器、参加过设计竞赛。毕业后，最先要解决的问题之一是听懂当地人的方言。",
+    "story": "在学校时，他试过企业工作、创业和科研。到了陕西志丹，他请同事尽量用方言跟自己说话。2019 年群众足球联赛开幕时，他以副县长身份向媒体介绍，县里从六十多支参赛队伍中选拔队员，组成十支队伍。",
+    "now": "公开记录还保留了他在音乐会、乐器捐赠和消费宣传活动中的角色。2022 年换届报道明确他本硕博均在浙大。2026 年 8 月，华商网转引延安市政府的人事决定，披露了市数据局的新任命。",
+    "question": "后续查市数据局领导分工或有署名的工作报告，可进一步判断他直接负责的事项。",
+    "sources": [
+      {
+        "title": "浙江大学 · 2018 年毕业生访问",
+        "url": "https://www.zju.edu.cn/2018/0419/c33095a1513298/pagem.htm"
+      },
+      {
+        "title": "苏凯麒自述 · 到志丹后学方言和下乡的经历",
+        "url": "https://www.sohu.com/a/358634609_201591"
+      },
+      {
+        "title": "中国仪器仪表学会 · 第二届中国智能仪器仪表设计大赛",
+        "url": "https://www.cis.org.cn/post/detail/110/4751"
+      },
+      {
+        "title": "人民网 · 2019 年陕西省群众足球三级联赛",
+        "url": "https://sports.people.com.cn/n1/2019/0414/c202403-31028935.html"
+      },
+      {
+        "title": "澎湃新闻 · 延安市 13 区县市领导班子名单及第七条履历",
+        "url": "https://www.thepaper.cn/newsDetail_forward_17240269"
+      },
+      {
+        "title": "中央音乐学院 · 志丹县群众音乐会和乐器捐赠活动",
+        "url": "https://www.ccom.edu.cn/info/2591/19341.htm"
+      },
+      {
+        "title": "志丹县消费环境宣传活动 · 2024 年 3 月",
+        "url": "https://www.rongyaosx.com/uncategorized/66086.htm"
+      },
+      {
+        "title": "华商网转载延安市政府人事任免信息 · 2026 年 8 月 25 日",
+        "url": "https://news.hsw.cn/system/2026/0825/1954438.shtml"
+      }
+    ]
+  },
+  {
+    "id": "2013-王暾",
+    "title": "从光伏背板到锂电隔膜，赤霄换了什么",
+    "key": "2013 年杭州大创赛，王暾带去一套在线检测片材的设备。光伏企业关心的是背板够不够平整。那时项目获得了奖项和合作意向。",
+    "story": "十年后，融资报道里的客户需求已移向隔膜、铜箔和极片。更薄的材料、更快的产线都要找出瑕疵。两份专利申请把这段变化串起来，王暾、王天塬和潘伟林从 2019 年的缺陷分类到 2024 年的薄膜检测都在共同署名。",
+    "now": "在 36氪列出的 11 笔出资中，王暾为 30.9，王天塬为 4.8。按合计 265.5461 复核，各占约 11.64% 和 1.81%。这能证明他们在这张表上同时有出资记录。",
+    "question": "另一个招聘平台仍列 258.465 万元注册资本。没有两张表各自的生效日和 A 轮增资协议，暂不能确定最新比例。两家合伙企业名称里有「暾」或「赤霄」，也不能直接计入创始人名下。",
+    "sources": [
+      {
+        "title": "浙江大学 · 2013 年创新中国全国总决赛及科技园孵化经过",
+        "url": "https://www.zju.edu.cn/2013/0917/c32861a1518968/pagem.htm"
+      },
+      {
+        "title": "杭州网 · 杭州大创赛双特等奖，2013 年 5 月 30 日",
+        "url": "https://hznews.hangzhou.com.cn/xinzheng/yaolan/content/2013-05/30/content_4755318.htm"
+      },
+      {
+        "title": "CN110517233A · 浙江赤霄智能检测技术有限公司，发明人栏",
+        "url": "https://patentimages.storage.googleapis.com/8f/63/70/bb623bfdc8b7fb/CN110517233A.pdf#page=1"
+      },
+      {
+        "title": "投资界 2023 年 2 月 27 日报道 · IT 产业网转载",
+        "url": "https://www.citmt.cn/news/202302/91695.html"
+      },
+      {
+        "title": "CN119224001A · 杭州赤霄科技有限公司，发明人栏",
+        "url": "https://patentimages.storage.googleapis.com/36/27/ba/b7c74555bc824c/CN119224001A.pdf#page=1"
+      },
+      {
+        "title": "36氪项目库 · 杭州赤霄融资历史及展开的 11 行认缴表",
+        "url": "https://pitchhub.36kr.com/project/1679762475635458"
+      },
+      {
+        "title": "杭州赤霄科技招聘简介 · 注册资本的另一口径",
+        "url": "https://www.job5156.com/hangzhou/job__tvWx3uewh3Jk2s9blo8ag"
+      }
+    ]
+  },
+  {
+    "id": "2013-刘俊飙",
+    "title": "三次共同署名与两个不同的公司主体",
+    "key": "采访里，刘俊飙和戴珅懿、王爽是长期科研伙伴。关于他在创业中做了什么，最明确的公开记录来自杭州妞诺科技的三项申请。2019 至 2020 年，他与戴珅懿、吴端坡都在发明人名单里。",
+    "story": "2021 年 10 月 26 日，另一个名字出现在浙大和上市公司的消息中。与浙大一方共建研究中心、和汤姆猫签约的都是杭州妞诺霄云大数据科技有限公司。2022 年企业类型变更前后，刘俊飙在这家公司的职务都是监事。",
+    "now": "后来登记页显示杭州妞诺科技独资持有妞诺霄云。再往上看，浙江金懿鸿认缴 164.5568 万元，在两个平台分别占约 20.29% 和 16.97%。区别在于一个分母是 810.867 万元，另一个是 969.6601 万元。",
+    "question": "不能据两张表推定谁买卖了股份。上游股东资料仍不完整，尚无刘俊飙个人份额的证据。汤姆猫在 2024 年 4 月仍称合作处于前期，三年期协议的续签和收入也需要后续报告。",
+    "sources": [
+      {
+        "title": "动脉网创业采访 · 戴珅懿、刘俊飙与王爽，2018 年 7 月",
+        "url": "https://www.sohu.com/a/240457944_133140"
+      },
+      {
+        "title": "投资界 · 杭州妞诺科技 2016、2018 年融资记录",
+        "url": "https://m.pedaily.cn/vc/company/120861.html"
+      },
+      {
+        "title": "水滴信用 · 杭州妞诺科技，注册资本及股东信息",
+        "url": "https://m.shuidi.cn/company-7fc2d2af99586a0d31d714ea5caa9947.html"
+      },
+      {
+        "title": "水滴信用 · 浙江金懿鸿，股东信息及认缴金额",
+        "url": "https://m.shuidi.cn/company-714c6ecd2f38a4e21b0e7179c036ce01.html"
+      },
+      {
+        "title": "水滴信用 · 杭州妞诺霄云，法人股东与主要人员",
+        "url": "https://m.shuidi.cn/company-db0ec7434a4c902c3f2d8db32e2b6001.html"
+      },
+      {
+        "title": "动脉橙 · 妞诺霄云 2022 年 10 月 25 日变更记录",
+        "url": "https://www.vbdata.cn/companyDetail/8fd194b5d052b6ba77510d5ea8381ac9"
+      },
+      {
+        "title": "36氪项目库 · 杭州妞诺科技，展开查看 12 笔出资",
+        "url": "https://pitchhub.36kr.com/project/1735561427849095"
+      },
+      {
+        "title": "浙江日报 · 浙江大学计算机创新技术研究院脑科学研究中心成立",
+        "url": "https://zjnews.zjol.com.cn/zjnews/202110/t20211027_23275953.shtml"
+      },
+      {
+        "title": "CN109497997A · 发明人及申请人，2019 年 3 月",
+        "url": "https://patentimages.storage.googleapis.com/d7/5f/5e/e14c555e03697d/CN109497997A.pdf#page=1"
+      },
+      {
+        "title": "CN109602417A · 发明人及申请人，2019 年 4 月",
+        "url": "https://patentimages.storage.googleapis.com/5d/75/e8/d493381aee8fe4/CN109602417A.pdf#page=1"
+      },
+      {
+        "title": "CN111329475A · 发明人及申请人，2020 年 6 月",
+        "url": "https://patentimages.storage.googleapis.com/d3/d6/75/1305e60533c724/CN111329475A.pdf#page=1"
+      },
+      {
+        "title": "浙江省经信厅公开名单 · 第 197 项，刘俊飙与工作单位",
+        "url": "https://jxt.zj.gov.cn/module/download/downfile.jsp?classid=0&filename=2e22bfe8b02e45bba17b997038e2decd.pdf#page=9"
+      },
+      {
+        "title": "汤姆猫 2021 年战略合作公告 · 第 2 页 · 对方名称、成立时间和注册资本",
+        "url": "https://file.finance.sina.com.cn/211.154.219.97%3A9494/MRGG/CNSESZ_STOCK/2021/2021-10/2021-10-26/7613531.PDF#page=2"
+      },
+      {
+        "title": "汤姆猫 2021 年战略合作公告 · 第 3 页 · 合作内容和双方关系说明",
+        "url": "https://file.finance.sina.com.cn/211.154.219.97%3A9494/MRGG/CNSESZ_STOCK/2021/2021-10/2021-10-26/7613531.PDF#page=3"
+      },
+      {
+        "title": "汤姆猫 2021 年战略合作公告 · 第 5 页 · 合作期限和风险提示",
+        "url": "https://file.finance.sina.com.cn/211.154.219.97%3A9494/MRGG/CNSESZ_STOCK/2021/2021-10/2021-10-26/7613531.PDF#page=5"
+      },
+      {
+        "title": "汤姆猫 2021 年战略合作公告 · 第 7 页 · 董事会公告日期",
+        "url": "https://file.finance.sina.com.cn/211.154.219.97%3A9494/MRGG/CNSESZ_STOCK/2021/2021-10/2021-10-26/7613531.PDF#page=7"
+      },
+      {
+        "title": "巨潮资讯 · 汤姆猫 2024 年 4 月 30 日投资者关系记录，第 5 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2024-04-30/1219966355.PDF#page=5"
+      }
+    ]
+  },
+  {
+    "id": "2013-邱钦怡",
+    "title": "从两份立项表到一篇论文的分工栏",
+    "key": "早期名单只记录了邱钦怡的名字。2015 年、2017 年的两份材料学院文件补出了两项课题，也还原了她和王敏雅先后负责项目的经历。",
+    "story": "第一项工作是让气凝胶在常压下干燥，第二项是模拟离子在玻璃中扩散。到了 2017 年的毕业设计，邱钦怡和胡超亮出现在同组，赵新兵和朱铁军担任委员。2020 年，四个名字都出现在研究热电模块的论文中。",
+    "now": "在同年的另一项国际合作中，作者把个人贡献写到了样品制备。这条记录来自论文第 9 页，单看作者排序无法得知。",
+    "question": "公派推荐中有丹麦的计划，尚缺实际到访、学位完成时间及后来单位的一手说明。",
+    "sources": [
+      {
+        "title": "浙大材料学院第 18 期 SRTP · 院级立项第 19 项，气凝胶干燥",
+        "url": "https://mse.zju.edu.cn/2015/0330/c35987a1630034/pagem.htm"
+      },
+      {
+        "title": "浙大材料学院 2013 级毕业设计开题 · 第 1 组",
+        "url": "https://mse.zju.edu.cn/2016/1228/c35987a1630265/page.htm"
+      },
+      {
+        "title": "浙大材料学院 2016 年度结题安排 · 第 1 组第 5、8 项",
+        "url": "https://mse.zju.edu.cn/2017/0426/c35890a1621174/pagem.htm"
+      },
+      {
+        "title": "材料学院2017年夏季第一批授工学学士学位名单公示",
+        "url": "https://mse.zju.edu.cn/2017/0619/c35987a1630313/pagem.htm"
+      },
+      {
+        "title": "关于公示材料学院“2020年国家建设高水平大学公派研究生项目”第二批推荐人选的通知",
+        "url": "https://mse.zju.edu.cn/2020/0421/c51043a2087800/pagem.htm"
+      },
+      {
+        "title": "Advanced Energy Materials · 邱钦怡第一作者，晶界散射",
+        "url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.201803447"
+      },
+      {
+        "title": "Advanced Energy Materials · 半赫斯勒热电模块",
+        "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/aenm.202000888"
+      },
+      {
+        "title": "Nature Communications · 署名、单位及文章摘要",
+        "url": "https://www.nature.com/articles/s41467-020-16913-2.pdf#page=1"
+      },
+      {
+        "title": "Nature Communications · 论文末页 Author contributions，Q.Q.",
+        "url": "https://www.nature.com/articles/s41467-020-16913-2.pdf#page=9"
+      }
+    ]
+  }
+]

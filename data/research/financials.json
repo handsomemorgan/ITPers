@@ -1,0 +1,738 @@
+[
+  {
+    "id": "2018-叶逸昱",
+    "firm": "杭州高爷家有好多猫宠物食品有限责任公司",
+    "period": "2023",
+    "unit": "万元人民币",
+    "sales": 30196.87,
+    "profit": 308.37,
+    "profitRate": 0.010211985546846412,
+    "sources": [
+      {
+        "title": "巨潮资讯 · 依依股份 2025-10-27 重组预案，PDF 第 56 页，2023、2024 年财务指标",
+        "url": "https://static.cninfo.com.cn/finalpage/2025-10-27/1224735503.PDF#page=56"
+      },
+      {
+        "title": "巨潮资讯 · 依依股份 2025-10-27 重组预案，PDF 第 57 页，审计、评估未完成提示",
+        "url": "https://static.cninfo.com.cn/finalpage/2025-10-27/1224735503.PDF#page=57"
+      },
+      {
+        "title": "杭州市创投协会 · 走访高爷家，创始合伙人闻光凯介绍业务，2025-01",
+        "url": "https://www.hzctxh.com/article/581"
+      }
+    ],
+    "scope": "营业收入、净利润",
+    "note": "重组预案披露，审计和评估未完成。与 GMV 区分。",
+    "link": "叶逸昱参加同品牌竞赛，未证实其持股。",
+    "prev": null,
+    "delta": null,
+    "code": "F001"
+  },
+  {
+    "id": "2018-叶逸昱",
+    "firm": "杭州高爷家有好多猫宠物食品有限责任公司",
+    "period": "2024",
+    "unit": "万元人民币",
+    "sales": 46045.23,
+    "profit": 1829.68,
+    "profitRate": 0.03973658074897226,
+    "sources": [
+      {
+        "title": "巨潮资讯 · 依依股份 2025-10-27 重组预案，PDF 第 56 页，2023、2024 年财务指标",
+        "url": "https://static.cninfo.com.cn/finalpage/2025-10-27/1224735503.PDF#page=56"
+      },
+      {
+        "title": "巨潮资讯 · 依依股份 2025-10-27 重组预案，PDF 第 57 页，审计、评估未完成提示",
+        "url": "https://static.cninfo.com.cn/finalpage/2025-10-27/1224735503.PDF#page=57"
+      },
+      {
+        "title": "杭州市创投协会 · 走访高爷家，创始合伙人闻光凯介绍业务，2025-01",
+        "url": "https://www.hzctxh.com/article/581"
+      }
+    ],
+    "scope": "营业收入、净利润",
+    "note": "重组预案披露，审计和评估未完成。与 GMV 区分。",
+    "link": "叶逸昱参加同品牌竞赛，未证实其持股。",
+    "prev": "F001",
+    "delta": 0.5248345275520279,
+    "code": "F002"
+  },
+  {
+    "id": "2003-于红",
+    "firm": "群核科技（Manycore Tech Inc.，00068.HK）",
+    "period": "2023",
+    "unit": "千元人民币",
+    "sales": 663540,
+    "profit": -646097,
+    "profitRate": -0.9737122102661482,
+    "sources": [
+      {
+        "title": "港交所 · 群核科技招股章程，PDF 第 15 页，历史综合损益",
+        "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0409/2026040900026_c.pdf#page=15"
+      },
+      {
+        "title": "港交所 · 群核科技招股章程，PDF 第 17 页，分市场订阅收入",
+        "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0409/2026040900026_c.pdf#page=17"
+      }
+    ],
+    "scope": "合并收入、年内损益",
+    "note": "招股章程损益表列有年内亏损。未替换成经调整非国际财务报告准则数据。",
+    "link": "机构被投项目，非于红创业公司。",
+    "prev": null,
+    "delta": null,
+    "code": "F003"
+  },
+  {
+    "id": "2003-于红",
+    "firm": "群核科技（Manycore Tech Inc.，00068.HK）",
+    "period": "2024",
+    "unit": "千元人民币",
+    "sales": 754830,
+    "profit": -513472,
+    "profitRate": -0.6802485327822159,
+    "sources": [
+      {
+        "title": "港交所 · 群核科技招股章程，PDF 第 15 页，历史综合损益",
+        "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0409/2026040900026_c.pdf#page=15"
+      },
+      {
+        "title": "港交所 · 群核科技招股章程，PDF 第 17 页，分市场订阅收入",
+        "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0409/2026040900026_c.pdf#page=17"
+      }
+    ],
+    "scope": "合并收入、年内损益",
+    "note": "招股章程损益表列有年内亏损。未替换成经调整非国际财务报告准则数据。",
+    "link": "机构被投项目，非于红创业公司。",
+    "prev": "F003",
+    "delta": 0.13758025137896746,
+    "code": "F004"
+  },
+  {
+    "id": "2003-于红",
+    "firm": "群核科技（Manycore Tech Inc.，00068.HK）",
+    "period": "2025",
+    "unit": "千元人民币",
+    "sales": 819994,
+    "profit": -427905,
+    "profitRate": -0.5218391841891526,
+    "sources": [
+      {
+        "title": "港交所 · 群核科技招股章程，PDF 第 15 页，历史综合损益",
+        "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0409/2026040900026_c.pdf#page=15"
+      },
+      {
+        "title": "港交所 · 群核科技招股章程，PDF 第 17 页，分市场订阅收入",
+        "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0409/2026040900026_c.pdf#page=17"
+      }
+    ],
+    "scope": "合并收入、年内损益",
+    "note": "招股章程损益表列有年内亏损。未替换成经调整非国际财务报告准则数据。",
+    "link": "机构被投项目，非于红创业公司。",
+    "prev": "F004",
+    "delta": 0.0863293721765166,
+    "code": "F005"
+  },
+  {
+    "id": "2001-边宇",
+    "firm": "浙江天洁环境科技股份有限公司",
+    "period": "2025 上半年",
+    "unit": "千元人民币",
+    "sales": 224821,
+    "profit": 15843,
+    "profitRate": 0.07046939565254136,
+    "sources": [
+      {
+        "title": "天洁环境中期业绩公告 · 收入和利润",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-28/1225532977.PDF#page=2"
+      },
+      {
+        "title": "天洁环境中期业绩公告 · 在手订单与毛利率",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-28/1225532977.PDF#page=19"
+      }
+    ],
+    "scope": "中期合并收益和期内溢利",
+    "note": "未经审核，半年度同比。在手合同不计入本表。",
+    "link": "边宇任执行董事、副主席",
+    "prev": null,
+    "delta": null,
+    "code": "F006"
+  },
+  {
+    "id": "2001-边宇",
+    "firm": "浙江天洁环境科技股份有限公司",
+    "period": "2026 上半年",
+    "unit": "千元人民币",
+    "sales": 546252,
+    "profit": 126459,
+    "profitRate": 0.23150304255178927,
+    "sources": [
+      {
+        "title": "天洁环境中期业绩公告 · 收入和利润",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-28/1225532977.PDF#page=2"
+      },
+      {
+        "title": "天洁环境中期业绩公告 · 在手订单与毛利率",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-28/1225532977.PDF#page=19"
+      }
+    ],
+    "scope": "中期合并收益和期内溢利",
+    "note": "未经审核，半年度同比。在手合同不计入本表。",
+    "link": "边宇任执行董事、副主席",
+    "prev": "F006",
+    "delta": 1.429719643627597,
+    "code": "F007"
+  },
+  {
+    "id": "2014-武祥吉",
+    "firm": "上海双深信息技术有限公司",
+    "period": "2023 年",
+    "unit": "元人民币",
+    "sales": 1202980.48,
+    "profit": -13980666.83,
+    "profitRate": -11.621690511553439,
+    "sources": [
+      {
+        "title": "富瀚微 2024 年对外投资公告 · 被投主体和财务口径",
+        "url": "https://static.cninfo.com.cn/finalpage/2024-10-29/1221542518.PDF#page=2"
+      },
+      {
+        "title": "富瀚微 2024 年对外投资公告 · 收入、损益及增资前后九名原股东",
+        "url": "https://static.cninfo.com.cn/finalpage/2024-10-29/1221542518.PDF#page=3"
+      }
+    ],
+    "scope": "营业收入和净利润",
+    "note": "年度数据经审计，非上市母公司合并报表。",
+    "link": "武祥吉参与创办的双深",
+    "prev": null,
+    "delta": null,
+    "code": "F008"
+  },
+  {
+    "id": "2014-武祥吉",
+    "firm": "上海双深信息技术有限公司",
+    "period": "2024 前三季度",
+    "unit": "元人民币",
+    "sales": 1222601.69,
+    "profit": -13512227.77,
+    "profitRate": -11.052027721309628,
+    "sources": [
+      {
+        "title": "富瀚微 2024 年对外投资公告 · 被投主体和财务口径",
+        "url": "https://static.cninfo.com.cn/finalpage/2024-10-29/1221542518.PDF#page=2"
+      },
+      {
+        "title": "富瀚微 2024 年对外投资公告 · 收入、损益及增资前后九名原股东",
+        "url": "https://static.cninfo.com.cn/finalpage/2024-10-29/1221542518.PDF#page=3"
+      }
+    ],
+    "scope": "营业收入和净利润",
+    "note": "前三季度数据未经审计，期间不同不计算同比。",
+    "link": "武祥吉参与创办的双深",
+    "prev": null,
+    "delta": null,
+    "code": "F009"
+  },
+  {
+    "id": "2009-余腾",
+    "firm": "Zhangmen Education Inc.",
+    "period": "2020 年",
+    "unit": "千元人民币",
+    "sales": 215750,
+    "profit": -280462,
+    "profitRate": -1.2999397450753187,
+    "sources": [
+      {
+        "title": "掌门教育 2022 年 20-F · 第 6 项与财务报表附注 3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1838937/000121390023033455/f20f2022_zhangmen.htm"
+      }
+    ],
+    "scope": "2022 年报可比口径的持续经营净收入与净损益",
+    "note": "不包含已剥离业务。2022 年合并净利润 724,950 千元另含终止经营相关净收益。",
+    "link": "余腾为联合创始人，2022 年 5 月调整职务",
+    "prev": null,
+    "delta": null,
+    "code": "F010"
+  },
+  {
+    "id": "2009-余腾",
+    "firm": "Zhangmen Education Inc.",
+    "period": "2021 年",
+    "unit": "千元人民币",
+    "sales": 299296,
+    "profit": -264241,
+    "profitRate": -0.882875147011654,
+    "sources": [
+      {
+        "title": "掌门教育 2022 年 20-F · 第 6 项与财务报表附注 3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1838937/000121390023033455/f20f2022_zhangmen.htm"
+      }
+    ],
+    "scope": "2022 年报可比口径的持续经营净收入与净损益",
+    "note": "不包含已剥离业务。2022 年合并净利润 724,950 千元另含终止经营相关净收益。",
+    "link": "余腾为联合创始人，2022 年 5 月调整职务",
+    "prev": "F010",
+    "delta": 0.3872352259559675,
+    "code": "F011"
+  },
+  {
+    "id": "2009-余腾",
+    "firm": "Zhangmen Education Inc.",
+    "period": "2022 年",
+    "unit": "千元人民币",
+    "sales": 97366,
+    "profit": -97838,
+    "profitRate": -1.0048476881046773,
+    "sources": [
+      {
+        "title": "掌门教育 2022 年 20-F · 第 6 项与财务报表附注 3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1838937/000121390023033455/f20f2022_zhangmen.htm"
+      }
+    ],
+    "scope": "2022 年报可比口径的持续经营净收入与净损益",
+    "note": "不包含已剥离业务。2022 年合并净利润 724,950 千元另含终止经营相关净收益。",
+    "link": "余腾为联合创始人，2022 年 5 月调整职务",
+    "prev": "F011",
+    "delta": -0.6746832567090773,
+    "code": "F012"
+  },
+  {
+    "id": "1999-陈世长",
+    "firm": "广东华润银行股份有限公司",
+    "period": "2023",
+    "unit": "万元人民币",
+    "sales": 680042.79,
+    "profit": 140165.24,
+    "profitRate": 0.2061123830163687,
+    "sources": [
+      {
+        "title": "广东华润银行 2025 年报 · 近三年财务指标，第 6 页",
+        "url": "https://www.chinamoney.com.cn/dqs/cm-s-notice-query/fileDownLoad.do?mode=open&contentId=3334051&priority=0#page=6"
+      },
+      {
+        "title": "广东华润银行 2025 年报 · 合并利润表，第 72 页",
+        "url": "https://www.chinamoney.com.cn/dqs/cm-s-notice-query/fileDownLoad.do?mode=open&contentId=3334051&priority=0#page=72"
+      }
+    ],
+    "scope": "合并营业收入、净利润",
+    "note": "采用净利润，含少数股东损益。净利润与营业收入之比不同于银行净息差。",
+    "link": "陈世长为 2025 年年报所列财务负责人。历史数据用于了解机构经营。",
+    "prev": null,
+    "delta": null,
+    "code": "F013"
+  },
+  {
+    "id": "1999-陈世长",
+    "firm": "广东华润银行股份有限公司",
+    "period": "2024",
+    "unit": "万元人民币",
+    "sales": 713168.13,
+    "profit": 44894.79,
+    "profitRate": 0.0629512005815515,
+    "sources": [
+      {
+        "title": "广东华润银行 2025 年报 · 近三年财务指标，第 6 页",
+        "url": "https://www.chinamoney.com.cn/dqs/cm-s-notice-query/fileDownLoad.do?mode=open&contentId=3334051&priority=0#page=6"
+      },
+      {
+        "title": "广东华润银行 2025 年报 · 合并利润表，第 72 页",
+        "url": "https://www.chinamoney.com.cn/dqs/cm-s-notice-query/fileDownLoad.do?mode=open&contentId=3334051&priority=0#page=72"
+      }
+    ],
+    "scope": "合并营业收入、净利润",
+    "note": "采用净利润，含少数股东损益。净利润与营业收入之比不同于银行净息差。",
+    "link": "陈世长为 2025 年年报所列财务负责人。历史数据用于了解机构经营。",
+    "prev": "F013",
+    "delta": 0.048710670103568,
+    "code": "F014"
+  },
+  {
+    "id": "1999-陈世长",
+    "firm": "广东华润银行股份有限公司",
+    "period": "2025",
+    "unit": "万元人民币",
+    "sales": 620460.81,
+    "profit": 47304.68,
+    "profitRate": 0.07624120530674612,
+    "sources": [
+      {
+        "title": "广东华润银行 2025 年报 · 近三年财务指标，第 6 页",
+        "url": "https://www.chinamoney.com.cn/dqs/cm-s-notice-query/fileDownLoad.do?mode=open&contentId=3334051&priority=0#page=6"
+      },
+      {
+        "title": "广东华润银行 2025 年报 · 合并利润表，第 72 页",
+        "url": "https://www.chinamoney.com.cn/dqs/cm-s-notice-query/fileDownLoad.do?mode=open&contentId=3334051&priority=0#page=72"
+      }
+    ],
+    "scope": "合并营业收入、净利润",
+    "note": "采用净利润，含少数股东损益。净利润与营业收入之比不同于银行净息差。",
+    "link": "陈世长为 2025 年年报所列财务负责人。历史数据用于了解机构经营。",
+    "prev": "F014",
+    "delta": -0.1299936383865049,
+    "code": "F015"
+  },
+  {
+    "id": "2015-林文丰",
+    "firm": "云深处科技股份有限公司",
+    "period": "2023",
+    "unit": "万元人民币",
+    "sales": 5011.26,
+    "profit": -2585.01,
+    "profitRate": -0.5158403275822847,
+    "sources": [
+      {
+        "title": "云深处 2026-09-28 申报稿 · 合并经营结果和亏损解释，PDF 第 187 页",
+        "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202609/002190_20260928_NSDJ.pdf#page=187"
+      }
+    ],
+    "scope": "合并营业收入、归母净利润",
+    "note": "2026 年上半年资料见单独事件，未与全年数字计算环比。",
+    "link": "项目背景，林文丰 2018 年尽调项目，方彦彬曾任董事。",
+    "prev": null,
+    "delta": null,
+    "code": "F016"
+  },
+  {
+    "id": "2015-林文丰",
+    "firm": "云深处科技股份有限公司",
+    "period": "2024",
+    "unit": "万元人民币",
+    "sales": 10320.1,
+    "profit": -1328.99,
+    "profitRate": -0.12877685293747154,
+    "sources": [
+      {
+        "title": "云深处 2026-09-28 申报稿 · 合并经营结果和亏损解释，PDF 第 187 页",
+        "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202609/002190_20260928_NSDJ.pdf#page=187"
+      }
+    ],
+    "scope": "合并营业收入、归母净利润",
+    "note": "2026 年上半年资料见单独事件，未与全年数字计算环比。",
+    "link": "项目背景，林文丰 2018 年尽调项目，方彦彬曾任董事。",
+    "prev": "F016",
+    "delta": 1.0593822711254255,
+    "code": "F017"
+  },
+  {
+    "id": "2015-林文丰",
+    "firm": "云深处科技股份有限公司",
+    "period": "2025",
+    "unit": "万元人民币",
+    "sales": 33749.06,
+    "profit": 2868.4,
+    "profitRate": 0.0849919968141335,
+    "sources": [
+      {
+        "title": "云深处 2026-09-28 申报稿 · 合并经营结果和亏损解释，PDF 第 187 页",
+        "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202609/002190_20260928_NSDJ.pdf#page=187"
+      }
+    ],
+    "scope": "合并营业收入、归母净利润",
+    "note": "2026 年上半年资料见单独事件，未与全年数字计算环比。",
+    "link": "项目背景，林文丰 2018 年尽调项目，方彦彬曾任董事。",
+    "prev": "F017",
+    "delta": 2.2702260637009326,
+    "code": "F018"
+  },
+  {
+    "id": "2015-邵建良",
+    "firm": "杭州融都科技股份有限公司",
+    "period": "2014",
+    "unit": "元人民币",
+    "sales": 15928567.58,
+    "profit": 878657.46,
+    "profitRate": 0.05516236507689789,
+    "sources": [
+      {
+        "title": "融都科技 2015 年报 · 收入、毛利率、归母利润，第 9 页",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201602290013651198_1.pdf#page=9"
+      },
+      {
+        "title": "融都科技 2015 年报 · 管理层解释亏损原因，第 14 页",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201602290013651198_1.pdf#page=14"
+      }
+    ],
+    "scope": "营业收入、归属于挂牌公司股东的净利润",
+    "note": "跨盈亏年度不计算利润同比增幅。",
+    "link": "邵建良于 2015 年 8 月受聘董秘，全年数据反映公司整体经营。",
+    "prev": null,
+    "delta": null,
+    "code": "F019"
+  },
+  {
+    "id": "2015-邵建良",
+    "firm": "杭州融都科技股份有限公司",
+    "period": "2015",
+    "unit": "元人民币",
+    "sales": 38889070.76,
+    "profit": -6789053.85,
+    "profitRate": -0.17457485399684566,
+    "sources": [
+      {
+        "title": "融都科技 2015 年报 · 收入、毛利率、归母利润，第 9 页",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201602290013651198_1.pdf#page=9"
+      },
+      {
+        "title": "融都科技 2015 年报 · 管理层解释亏损原因，第 14 页",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201602290013651198_1.pdf#page=14"
+      }
+    ],
+    "scope": "营业收入、归属于挂牌公司股东的净利润",
+    "note": "跨盈亏年度不计算利润同比增幅。",
+    "link": "邵建良于 2015 年 8 月受聘董秘，全年数据反映公司整体经营。",
+    "prev": "F019",
+    "delta": 1.4414669156333515,
+    "code": "F020"
+  },
+  {
+    "id": "2016-叶睿智",
+    "firm": "杭州微著网络有限公司",
+    "period": "2015",
+    "unit": "元人民币",
+    "sales": 574130.82,
+    "profit": -4720386.46,
+    "profitRate": -8.221795966292143,
+    "sources": [
+      {
+        "title": "天健审〔2016〕2929 号 · 审计范围与期间，PDF 第 3 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=3"
+      },
+      {
+        "title": "天健 · 新通入股协议、付款及董事会代表，PDF 第 44 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=44"
+      },
+      {
+        "title": "天健 · 杭州微著 2015 年营业收入与净利润，PDF 第 45 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=45"
+      }
+    ],
+    "scope": "重要联营企业营业收入、净利润",
+    "note": "投资人天健审计附注中的微著财务信息。只有一个会计年度，不能据此计算增速或推断当下经营。",
+    "link": "叶睿智为法律意见书列示的法定代表人和股权转让人。",
+    "prev": null,
+    "delta": null,
+    "code": "F021"
+  },
+  {
+    "id": "2014-李颖翀",
+    "firm": "杭州邻汇网络科技有限公司",
+    "period": "2024",
+    "unit": "万元人民币",
+    "sales": 20412.91,
+    "profit": 590.63,
+    "profitRate": 0.028934140208328945,
+    "sources": [
+      {
+        "title": "立信答复深交所 · 选址服务及财务表说明，PDF 第 52 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-03-10/1225000901.PDF#page=52"
+      },
+      {
+        "title": "立信答复深交所 · 经营数据，第 14 项，PDF 第 53 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-03-10/1225000901.PDF#page=53"
+      },
+      {
+        "title": "立信答复深交所 · 参股比例与分立注 1，PDF 第 48 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-03-10/1225000901.PDF#page=48"
+      }
+    ],
+    "scope": "汇纳参股企业表中杭州邻汇的营业收入、净利润",
+    "note": "2024 全年与 2025 前三季分别记录。未核分立造成的口径变化，不计算跨期增速。",
+    "link": "创始人李颖翀。公司数字不能折算为其个人收入。",
+    "prev": null,
+    "delta": null,
+    "code": "F022"
+  },
+  {
+    "id": "2014-李颖翀",
+    "firm": "杭州邻汇网络科技有限公司",
+    "period": "2025 年 1–9 月",
+    "unit": "万元人民币",
+    "sales": 14725.13,
+    "profit": -2361.81,
+    "profitRate": -0.16039315102820825,
+    "sources": [
+      {
+        "title": "立信答复深交所 · 选址服务及财务表说明，PDF 第 52 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-03-10/1225000901.PDF#page=52"
+      },
+      {
+        "title": "立信答复深交所 · 经营数据，第 14 项，PDF 第 53 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-03-10/1225000901.PDF#page=53"
+      },
+      {
+        "title": "立信答复深交所 · 参股比例与分立注 1，PDF 第 48 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-03-10/1225000901.PDF#page=48"
+      }
+    ],
+    "scope": "汇纳参股企业表中杭州邻汇的营业收入、净利润",
+    "note": "2024 全年与 2025 前三季分别记录。未核分立造成的口径变化，不计算跨期增速。",
+    "link": "创始人李颖翀。公司数字不能折算为其个人收入。",
+    "prev": null,
+    "delta": null,
+    "code": "F023"
+  },
+  {
+    "id": "1998-沈师哲",
+    "firm": "Innoview Foundation Inc",
+    "period": "2024",
+    "unit": "美元",
+    "sales": 77585,
+    "profit": 72642,
+    "profitRate": 0.9362892311658181,
+    "sources": [
+      {
+        "title": "Innoview Foundation 团队 · Shizhe Shen，联合创始人兼 CEO",
+        "url": "https://www.innoview.org/team.html"
+      },
+      {
+        "title": "Innoview Foundation · 沃顿讲座、Rise and Learn 项目实录",
+        "url": "https://www.innoview.org/program.html"
+      },
+      {
+        "title": "Innoview Foundation Inc · 2024、2025 年度 990-EZ 摘要与受托人",
+        "url": "https://projects.propublica.org/nonprofits/organizations/992785246"
+      },
+      {
+        "title": "2025 年 990-EZ 申报表 · 2026 年 4 月 30 日提交",
+        "url": "https://projects.propublica.org/nonprofits/organizations/992785246/202601209349200515/full"
+      }
+    ],
+    "scope": "Form 990-EZ 总收入、年度收支结余",
+    "note": "公益组织口径，结余率与企业净利率不宜比较。2024 年支出 4,943 美元，2025 年支出 23,836 美元。",
+    "link": "受托人及官网列名联合创始人，机构资金与个人收入分开。",
+    "prev": null,
+    "delta": null,
+    "code": "F024"
+  },
+  {
+    "id": "1998-沈师哲",
+    "firm": "Innoview Foundation Inc",
+    "period": "2025",
+    "unit": "美元",
+    "sales": 34023,
+    "profit": 10187,
+    "profitRate": 0.2994151015489522,
+    "sources": [
+      {
+        "title": "Innoview Foundation 团队 · Shizhe Shen，联合创始人兼 CEO",
+        "url": "https://www.innoview.org/team.html"
+      },
+      {
+        "title": "Innoview Foundation · 沃顿讲座、Rise and Learn 项目实录",
+        "url": "https://www.innoview.org/program.html"
+      },
+      {
+        "title": "Innoview Foundation Inc · 2024、2025 年度 990-EZ 摘要与受托人",
+        "url": "https://projects.propublica.org/nonprofits/organizations/992785246"
+      },
+      {
+        "title": "2025 年 990-EZ 申报表 · 2026 年 4 月 30 日提交",
+        "url": "https://projects.propublica.org/nonprofits/organizations/992785246/202601209349200515/full"
+      }
+    ],
+    "scope": "Form 990-EZ 总收入、年度收支结余",
+    "note": "公益组织口径，结余率与企业净利率不宜比较。2024 年支出 4,943 美元，2025 年支出 23,836 美元。",
+    "link": "受托人及官网列名联合创始人，机构资金与个人收入分开。",
+    "prev": "F024",
+    "delta": -0.5614745118257395,
+    "code": "F025"
+  },
+  {
+    "id": "1997-王敕",
+    "firm": "苏州艾科瑞思智能装备股份有限公司",
+    "period": "2017",
+    "unit": "元人民币",
+    "sales": 44883585.31,
+    "profit": 8603481.01,
+    "profitRate": 0.1916843529895807,
+    "sources": [
+      {
+        "title": "艾科瑞思 2018 年报 · 2017、2018 年经营数据",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201904291324325207_1.pdf#page=11"
+      },
+      {
+        "title": "艾科瑞思 2019 年报 · 营业收入与归母净利润",
+        "url": "https://qccdata.qichacha.com/ReportData/PDF/104740b2a046eaea8f151398f8a93355.pdf#page=11"
+      },
+      {
+        "title": "艾科瑞思 2019 年报 · 管理费用中的股份支付",
+        "url": "https://qccdata.qichacha.com/ReportData/PDF/104740b2a046eaea8f151398f8a93355.pdf#page=95"
+      },
+      {
+        "title": "艾科瑞思 2019 年报 · 收入变动和管理费用解释",
+        "url": "https://qccdata.qichacha.com/ReportData/PDF/104740b2a046eaea8f151398f8a93355.pdf#page=19"
+      }
+    ],
+    "scope": "营业收入、归属于挂牌公司股东的净利润",
+    "note": "2017 年取 2018 年年报上年同期数。2019 年管理费用含 1,245 万元股份支付。",
+    "link": "创始人、董事长。报表金额属于公司。",
+    "prev": null,
+    "delta": null,
+    "code": "F026"
+  },
+  {
+    "id": "1997-王敕",
+    "firm": "苏州艾科瑞思智能装备股份有限公司",
+    "period": "2018",
+    "unit": "元人民币",
+    "sales": 70672367.53,
+    "profit": 17145995.51,
+    "profitRate": 0.24261243975902785,
+    "sources": [
+      {
+        "title": "艾科瑞思 2018 年报 · 2017、2018 年经营数据",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201904291324325207_1.pdf#page=11"
+      },
+      {
+        "title": "艾科瑞思 2019 年报 · 营业收入与归母净利润",
+        "url": "https://qccdata.qichacha.com/ReportData/PDF/104740b2a046eaea8f151398f8a93355.pdf#page=11"
+      },
+      {
+        "title": "艾科瑞思 2019 年报 · 管理费用中的股份支付",
+        "url": "https://qccdata.qichacha.com/ReportData/PDF/104740b2a046eaea8f151398f8a93355.pdf#page=95"
+      },
+      {
+        "title": "艾科瑞思 2019 年报 · 收入变动和管理费用解释",
+        "url": "https://qccdata.qichacha.com/ReportData/PDF/104740b2a046eaea8f151398f8a93355.pdf#page=19"
+      }
+    ],
+    "scope": "营业收入、归属于挂牌公司股东的净利润",
+    "note": "2017 年取 2018 年年报上年同期数。2019 年管理费用含 1,245 万元股份支付。",
+    "link": "创始人、董事长。报表金额属于公司。",
+    "prev": "F026",
+    "delta": 0.5745704591530101,
+    "code": "F027"
+  },
+  {
+    "id": "1997-王敕",
+    "firm": "苏州艾科瑞思智能装备股份有限公司",
+    "period": "2019",
+    "unit": "元人民币",
+    "sales": 33080027.21,
+    "profit": -11711451.97,
+    "profitRate": -0.3540339279545593,
+    "sources": [
+      {
+        "title": "艾科瑞思 2018 年报 · 2017、2018 年经营数据",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201904291324325207_1.pdf#page=11"
+      },
+      {
+        "title": "艾科瑞思 2019 年报 · 营业收入与归母净利润",
+        "url": "https://qccdata.qichacha.com/ReportData/PDF/104740b2a046eaea8f151398f8a93355.pdf#page=11"
+      },
+      {
+        "title": "艾科瑞思 2019 年报 · 管理费用中的股份支付",
+        "url": "https://qccdata.qichacha.com/ReportData/PDF/104740b2a046eaea8f151398f8a93355.pdf#page=95"
+      },
+      {
+        "title": "艾科瑞思 2019 年报 · 收入变动和管理费用解释",
+        "url": "https://qccdata.qichacha.com/ReportData/PDF/104740b2a046eaea8f151398f8a93355.pdf#page=19"
+      }
+    ],
+    "scope": "营业收入、归属于挂牌公司股东的净利润",
+    "note": "2017 年取 2018 年年报上年同期数。2019 年管理费用含 1,245 万元股份支付。",
+    "link": "创始人、董事长。报表金额属于公司。",
+    "prev": "F027",
+    "delta": -0.5319241682973515,
+    "code": "F028"
+  }
+]

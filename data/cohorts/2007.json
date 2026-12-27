@@ -10,30 +10,131 @@
       "name": "杨泱",
       "kind": "校友报道",
       "status": "人物资料",
-      "summary": "早期开发校园社交应用，后来把关注点移到办公室里的咖啡需求。",
-      "category": "创业/消费",
-      "org": "友谦网络／屋里咖啡",
-      "role": "创始人",
-      "asof": "2017 起／访谈",
+      "note": "管院创业榜将 2007 级杨泱与友谦网络等项目并列。",
+      "summary": "与秦旭斌做过定时开放的校园社交产品，后与豆佳等把业务重心放到办公室现磨咖啡。2026 年以董事长身份讨论供应链与出海。",
+      "category": "创业/消费/智能设备",
+      "org": "屋里咖啡／杭州全在屋里智能科技有限公司",
+      "role": "创始人、母公司董事长",
+      "asof": "职务见 2026 年 4—5 月报道，业务更新至 12 月",
       "education": "2007 级 ITP。",
-      "career": "曾在个信互动工作，担任过浙大创业实验室主任。2012 年创办友谦网络，推出 11点11分、简爱及微相框等产品。2017 年创办屋里咖啡。",
+      "career": "曾在个信互动工作，担任浙大创业实验室主任。2012 年创办友谦网络。2017 年创办屋里咖啡。曾任杭州啊啦屋里董事长兼总经理，2024 年该职位变更。2026 年的母公司报道仍称其为董事长。",
       "life": "在播客中分享从软件转向咖啡硬件、服务办公室用户的经历。",
-      "rank": 50,
-      "sources": [
+      "caution": "区分屋里咖啡品牌、全在屋里母公司与啊啦屋里子公司。2024 年子公司改任负责人，不能推断杨泱退出集团。",
+      "tag": "国内代表",
+      "revision": "补充核对",
+      "rank": 36,
+      "enroll": [
         {
           "url": "https://edp.zju.edu.cn/news/53",
           "title": "浙江大学管理学院《ITP 创业琅琊榜》"
-        },
-        {
-          "url": "https://pitchhub.36kr.com/project/2144534805218564",
-          "title": "11点11分 | 项目信息-36氪"
-        },
-        {
-          "url": "https://www.xiaoyuzhoufm.com/episode/654bbdbb505e127e6feed601",
-          "title": "Vol.4 小小咖啡机暗藏乾坤 | 对话屋里咖啡创始人：杨泱 - 创业参考 | 小宇宙 - 听播客，上小宇宙"
         }
       ],
       "updates": [
+        {
+          "date": "2026-12-22",
+          "kind": "企业",
+          "title": "母公司列入高企认定报备公示转载名单",
+          "text": "浙江省相关公示的转载将杭州全在屋里列在第 576 项。",
+          "match": "按公示阶段登记，未据此认定证书已签发。",
+          "sources": [
+            {
+              "title": "2026 年浙江省高企认定报备名单公示转载 · 第 576 项",
+              "url": "https://m.sme-gov.cn/zhejiang/news/183880.html"
+            }
+          ]
+        },
+        {
+          "date": "2026-08-18",
+          "kind": "业务",
+          "title": "校园自助咖啡服务有校方成交公告",
+          "text": "大连理工大学 A85WE26084 号项目确认全在屋里成交。美式每杯 5.9 元，拿铁 8.9 元。约定服务期五年，合同一年一签。品牌网站另介绍云南景东咖啡和校园业务。",
+          "match": "成交由校方公告直接确认。单杯价格不能推定销量，五年也不等于一次签下全部履约金额。",
+          "sources": [
+            {
+              "title": "大连理工大学后勤处 · 自助咖啡机服务遴选成交公告，2026-08-18",
+              "url": "https://houqin.dlut.edu.cn/info/1036/8631.htm"
+            },
+            {
+              "title": "屋里咖啡官网 · 景东咖啡、校园项目和品牌动态",
+              "url": "https://www.wulicoffee.com/index/brand"
+            },
+            {
+              "title": "青年浙商谈出海 · 杭州全在屋里董事长杨泱，2026-04-24",
+              "url": "https://finance.sina.com.cn/roll/2026-04-24/doc-inhvrnzq4250399.shtml"
+            }
+          ]
+        },
+        {
+          "date": "2026-05-13",
+          "kind": "职务",
+          "title": "母公司董事长仍在推动饮品供应链合作",
+          "text": "4 月 24 日青年浙商活动中，杨泱以全在屋里董事长身份分享咖啡企业出海观察。5 月新华网称其为屋里咖啡董事长、杭州市咖啡西餐行业协会秘书长，参加黔浙新茶饮交流。",
+          "match": "时间晚于 2024 年子公司变更。报道明确区分公司和行业协会身份。",
+          "sources": [
+            {
+              "title": "青年浙商谈出海 · 杭州全在屋里董事长杨泱，2026-04-24",
+              "url": "https://finance.sina.com.cn/roll/2026-04-24/doc-inhvrnzq4250399.shtml"
+            },
+            {
+              "title": "新华网 · 杨泱参加黔浙新茶饮行业对话，2026-05-13",
+              "url": "https://app.xinhuanet.com/news/article.html?articleId=20260513d5d3aab713bc4df690ad50d83927b404"
+            },
+            {
+              "title": "动脉网工商摘录 · 杭州啊啦屋里股东、出资与 2018—2024 年历次变更",
+              "url": "https://www.vbdata.cn/comp/bc2cfe5db4ac7031a542233ba495bc1c"
+            }
+          ]
+        },
+        {
+          "date": "2026-04",
+          "kind": "融资",
+          "title": "从子公司的早期融资追到母公司的 B+ 轮",
+          "text": "项目库将屋里咖啡 2022 年 10 月 B 轮列为华旦天使投资，2026 年 4 月 B+ 轮列安益资本。投资界和证券之星整理亦将后者指向全在屋里，金额未披露。",
+          "match": "属于投融资数据库及媒体整理，可能同源。未核到协议、付款与交割后完整股权表。",
+          "sources": [
+            {
+              "title": "36氪项目库 · 屋里咖啡融资及杭州全在屋里",
+              "url": "https://pitchhub.36kr.com/project/1678407536587783"
+            },
+            {
+              "title": "投资界 · 杭州全在屋里智能科技有限公司企业及融资信息",
+              "url": "https://vc.pedaily.cn/company/654994.html"
+            },
+            {
+              "title": "证券之星据天眼查整理 · 2026 年 4 月融资记录",
+              "url": "https://www.sohu.com/a/1013632791_115377"
+            }
+          ]
+        },
+        {
+          "date": "2025-04-15",
+          "kind": "专利质押",
+          "title": "屋里咖啡把哪一项滴滤技术用于质押",
+          "text": "两份申请的关键日期是 2023 年 12 月 1 日。当天 CN109619977B 获发明授权，CN212089245U 实用新型的主动放弃也生效。2025 年 4 月 15 日，发明记录新增质押登记，出质人为杭州啊啦屋里智能科技有限公司，质权人为浙江泰隆商业银行杭州分行，登记号 Y2025980011690。",
+          "match": "两件原件都列杨泱和豆佳。登记主体是啊啦屋里，需与品牌另一经营公司全在屋里区分。登记本身不披露借款金额和余额。",
+          "sources": [
+            {
+              "title": "CN212089245U · 便携式定量滴滤装置，授权公告原件",
+              "url": "https://patentimages.storage.googleapis.com/de/34/88/1f60f303041e89/CN212089245U.pdf#page=1"
+            },
+            {
+              "title": "CN109619977B · 定量滴滤装置及方法，发明授权公告",
+              "url": "https://patentimages.storage.googleapis.com/a6/0f/a3/a28fdcbc96bd60/CN109619977B.pdf#page=1"
+            },
+            {
+              "url": "https://patents.google.com/patent/CN212089245U/zh",
+              "title": "Google Patents · CN212089245U 滴滤装置实用新型主动放弃"
+            },
+            {
+              "url": "https://patents.google.com/patent/CN109619977B/zh",
+              "title": "Google Patents · CN109619977B 滴滤装置发明授权与质押登记"
+            },
+            {
+              "title": "动脉网工商摘录 · 杭州啊啦屋里股东、出资与 2018—2024 年历次变更",
+              "url": "https://www.vbdata.cn/comp/bc2cfe5db4ac7031a542233ba495bc1c"
+            }
+          ]
+        },
         {
           "date": "2024-11",
           "kind": "公开演讲",
@@ -44,6 +145,115 @@
             {
               "title": "浙大 ZIBS｜每日互动企业参访",
               "url": "https://zibs.zju.edu.cn/2024/1108/c81949a2985737/page.htm"
+            }
+          ]
+        },
+        {
+          "date": "2023-10-20",
+          "kind": "专利",
+          "title": "CN219846119U · 咖啡机出水端结构",
+          "text": "杨泱、吕鹏、秦旭斌共同署名。装置关注咖啡机出水管路的日常清理。授权文本写明权利人为杭州全在屋里智能科技有限公司。",
+          "match": "姓名、公司与早期股东及董事变更记录相合，权利人与定量滴滤项目不同。",
+          "sources": [
+            {
+              "title": "CN219846119U · 咖啡机出水端结构，实用新型公告",
+              "url": "https://patentimages.storage.googleapis.com/44/21/b5/e245ad976afe3a/CN219846119U.pdf#page=1"
+            },
+            {
+              "title": "动脉网工商摘录 · 杭州啊啦屋里股东、出资与 2018—2024 年历次变更",
+              "url": "https://www.vbdata.cn/comp/bc2cfe5db4ac7031a542233ba495bc1c"
+            }
+          ]
+        },
+        {
+          "date": "2020-07-21",
+          "kind": "股权",
+          "title": "十一天内两次股东变化",
+          "text": "7 月 10 日，全在屋里进入啊啦屋里股东名单，原有四名自然人和谦友投资退出，杭州藕舫仍列。7 月 21 日杭州藕舫退出，此后图示为全在屋里独资。",
+          "match": "同一主体的两次备案及企业类型变更相符。仅穿透至能核对名称和比例的母公司。",
+          "sources": [
+            {
+              "title": "动脉网工商摘录 · 杭州啊啦屋里股东、出资与 2018—2024 年历次变更",
+              "url": "https://www.vbdata.cn/comp/bc2cfe5db4ac7031a542233ba495bc1c"
+            },
+            {
+              "title": "36氪项目库 · 屋里咖啡融资及杭州全在屋里",
+              "url": "https://pitchhub.36kr.com/project/1678407536587783"
+            },
+            {
+              "title": "企查查品牌页 · 啊啦屋里企业摘要",
+              "url": "https://top.qcc.com/tc/ad43bd97a681.html"
+            }
+          ]
+        },
+        {
+          "date": "2020、2023",
+          "kind": "专利",
+          "title": "同日提交的两份定量滴滤申请",
+          "text": "2018 年 12 月 25 日申请。CN212089245U 实用新型于 2020 年 12 月 8 日授权。CN109619977B 发明于 2023 年 12 月 1 日授权，发明人均为杨泱与豆佳，权利人均为啊啦屋里。",
+          "match": "核对两份授权公告首页，以原件署名为准。按同题研发线索合并叙述，不重复计算为不同产品。",
+          "sources": [
+            {
+              "title": "CN212089245U · 便携式定量滴滤装置，授权公告原件",
+              "url": "https://patentimages.storage.googleapis.com/de/34/88/1f60f303041e89/CN212089245U.pdf#page=1"
+            },
+            {
+              "title": "CN109619977B · 定量滴滤装置及方法，发明授权公告",
+              "url": "https://patentimages.storage.googleapis.com/a6/0f/a3/a28fdcbc96bd60/CN109619977B.pdf#page=1"
+            }
+          ]
+        },
+        {
+          "date": "2018-03-13",
+          "kind": "股权",
+          "title": "三位 ITP 校友出现在同一份投资人变更表",
+          "text": "变更后列豆佳、吕鹏、秦旭斌、杨泱及宁波梅山保税港区谦友投资管理合伙企业。4 月 8 日新增杭州藕舫投资合伙企业。",
+          "match": "姓名与历史团队、合作专利和之后的任职资料互证。工商摘录没有可用的个人认缴数字。",
+          "sources": [
+            {
+              "title": "动脉网工商摘录 · 杭州啊啦屋里股东、出资与 2018—2024 年历次变更",
+              "url": "https://www.vbdata.cn/comp/bc2cfe5db4ac7031a542233ba495bc1c"
+            },
+            {
+              "title": "36氪团队采访 · 杨泱、豆佳的前一家公司及咖啡产品选择，2020-04-25",
+              "url": "https://www.36kr.com/p/679141741445510"
+            },
+            {
+              "title": "36氪 · 杭州友谦与 11点11分团队",
+              "url": "https://pitchhub.36kr.com/project/2144534805218564"
+            },
+            {
+              "title": "CN219846119U · 咖啡机出水端结构，实用新型公告",
+              "url": "https://patentimages.storage.googleapis.com/44/21/b5/e245ad976afe3a/CN219846119U.pdf#page=1"
+            },
+            {
+              "title": "CN212089245U · 便携式定量滴滤装置，授权公告原件",
+              "url": "https://patentimages.storage.googleapis.com/de/34/88/1f60f303041e89/CN212089245U.pdf#page=1"
+            }
+          ]
+        },
+        {
+          "date": "2015-11",
+          "kind": "融资",
+          "title": "校园产品从限时聊天转向兴趣社区",
+          "text": "杨泱向媒体披露，盛景相关基金领投千万级人民币 Pre-A，立元创投、华旦天使等跟投。团队尝试围绕摄影等兴趣形成更多长期互动。",
+          "match": "融资以当时创始人披露为准。早一轮 1,111 万元的投资时间、参与者在不同资料中有冲突。",
+          "sources": [
+            {
+              "title": "36氪 · 杨泱披露 11点11分 Pre-A 轮和社区改版，2015 年 11 月",
+              "url": "https://www.36kr.com/p/1720967610369"
+            },
+            {
+              "title": "动点科技 · 11点11分的使用场景和早期融资，2015-01-21",
+              "url": "https://cn.technode.com/post/2015-01-21/11fen/"
+            },
+            {
+              "title": "西南交通大学 · 创享沙龙嘉宾简介，2015-05-06",
+              "url": "https://youth.swjtu.edu.cn/info/1191/20121.htm"
+            },
+            {
+              "title": "36氪 · 杭州友谦与 11点11分团队",
+              "url": "https://pitchhub.36kr.com/project/2144534805218564"
             }
           ]
         },
@@ -60,40 +270,209 @@
             }
           ]
         }
+      ],
+      "sources": [
+        {
+          "url": "https://edp.zju.edu.cn/news/53",
+          "title": "浙江大学管理学院《ITP 创业琅琊榜》"
+        },
+        {
+          "url": "https://www.xiaoyuzhoufm.com/episode/654bbdbb505e127e6feed601",
+          "title": "Vol.4 小小咖啡机暗藏乾坤 | 对话屋里咖啡创始人：杨泱 - 创业参考 | 小宇宙 - 听播客，上小宇宙"
+        },
+        {
+          "title": "阿里云创新中心 · 杨泱谈校园社交与办公室咖啡的选择",
+          "url": "https://startup.aliyun.com/city/yh/case/625"
+        }
       ]
     },
     {
       "name": "秦旭斌",
       "kind": "校友会记录",
       "status": "人物资料",
-      "note": "强化班同学会2013新年公告署名，标为07级。当时担任秘书处顾问。",
-      "summary": "参与创建查好友和 11 点 11 分等校园社交产品，曾在浙江大学创业实验室活动分享创业经历。",
-      "category": "创业/互联网",
-      "org": "杭州友谦网络科技有限公司",
-      "role": "联合创始人、曾任 COO",
-      "asof": "历史活动及公司资料",
+      "note": "强化班项目组介绍明确标出07 级、姓名及分工。",
+      "summary": "在友谦网络与杨泱做校园产品，后参与咖啡设备研发和运营。2026 年是黄鹤楼公园自助设备投标项目的负责人，并以屋里咖啡 COO 身份参加行业峰会。",
+      "category": "创业/运营/智能设备",
+      "org": "屋里咖啡／杭州全在屋里智能科技有限公司",
+      "role": "屋里咖啡 COO、项目负责人",
+      "asof": "2026-06-01 报道，另有 3 月评标资料",
       "education": "西南交通大学活动资料列为浙江大学控制科学与工程学系 2011 级硕士。",
-      "career": "参与社交产品的推广运营。2014 年浙江大学 e-WORKS 创业实验室启动报道列其为友谦科技联合创始人及 COO。",
-      "caution": "ITP 年级据同学会公告。2011 级为硕士年级。",
-      "rank": 60,
+      "career": "参与查好友、11点11分，浙大报道列友谦联合创始人兼 COO。2018 年进入啊啦屋里早期投资人记录，后任董事。2023 年与杨泱、吕鹏共同署名咖啡机专利，2026 年分享门店物联网应用。",
+      "caution": "早年部分活动回顾和后来的单条视频标题使用 CEO。友谦时期以校方简介和项目记录为准，屋里职务采 2026 年湖北日报报道，不据名称推断主体持股。",
+      "revision": "补充核对",
+      "rank": 43,
       "enroll": [
         {
           "url": "https://web.archive.org/web/20131206163545id_/http://itper.org/index.php/Index/viewPost/id/17",
           "title": "ITP 原站存档｜2013新年祝福及强化班同学会秘书处工作人员名单"
+        },
+        {
+          "title": "强化班官网存档 · 企业家导师项目组与同学会，含三人署名",
+          "url": "https://web.archive.org/web/20160803174128id_/http://itper.org/index.php/Index/viewPost/id/4"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-06-01",
+          "kind": "职务",
+          "title": "运营角色从软件延伸到门店物联网",
+          "text": "湖北日报在武汉夏季行业峰会报道中称秦旭斌为屋里咖啡 COO，并记述其就咖啡行业的物联网应用作分享。",
+          "match": "同年公开采购项目可核对人员、运营公司。单条采访视频标题使用 CEO，未用其替换同期署名报道。",
+          "sources": [
+            {
+              "title": "湖北日报 · 行业峰会上的屋里咖啡 COO 秦旭斌，2026-06-01",
+              "url": "https://news.hubeidaily.net/mobile/c_5580545.html"
+            },
+            {
+              "title": "湖北省成套招标 · 第 3、4 包评标结果公示，2026-03-27",
+              "url": "https://www.hubeibidding.com/view/46703.html"
+            },
+            {
+              "title": "屋里咖啡CEO秦旭斌：什么生意可以一年回本？ - YouTube",
+              "url": "https://www.youtube.com/watch?v=5KKtjNDLqqg"
+            }
+          ]
+        },
+        {
+          "date": "2026-03-27",
+          "kind": "项目",
+          "title": "黄鹤楼公园两个标包的项目负责人",
+          "text": "湖北省成套招标的评标结果中，全在屋里在第 3 包自助咖啡机、第 4 包食品类 3D 打印机运营服务均列第一中标候选人，负责人均为秦旭斌。投标给招标人的收益分成分别为 25%、24%。",
+          "match": "招标公告解释标包，评标表直接给出公司、姓名及报价。候选及报价不代表最终签约、成交收入或个人提成。",
+          "sources": [
+            {
+              "title": "湖北省成套招标 · 黄鹤楼公园自助设备招标公告，第 3、4 包要求",
+              "url": "https://www.hubeibidding.com/view/46103.html"
+            },
+            {
+              "title": "湖北省成套招标 · 第 3、4 包评标结果公示，2026-03-27",
+              "url": "https://www.hubeibidding.com/view/46703.html"
+            }
+          ]
+        },
+        {
+          "date": "2023-10-20",
+          "kind": "专利",
+          "title": "CN219846119U · 咖啡机出水端结构",
+          "text": "杨泱、吕鹏、秦旭斌共同署名。装置关注咖啡机出水管路的日常清理。授权文本写明权利人为杭州全在屋里智能科技有限公司。",
+          "match": "姓名、公司与早期股东及董事变更记录相合，权利人与定量滴滤项目不同。",
+          "sources": [
+            {
+              "title": "CN219846119U · 咖啡机出水端结构，实用新型公告",
+              "url": "https://patentimages.storage.googleapis.com/44/21/b5/e245ad976afe3a/CN219846119U.pdf#page=1"
+            },
+            {
+              "title": "动脉网工商摘录 · 杭州啊啦屋里股东、出资与 2018—2024 年历次变更",
+              "url": "https://www.vbdata.cn/comp/bc2cfe5db4ac7031a542233ba495bc1c"
+            }
+          ]
+        },
+        {
+          "date": "2020-07-21",
+          "kind": "股权",
+          "title": "十一天内两次股东变化",
+          "text": "7 月 10 日，全在屋里进入啊啦屋里股东名单，原有四名自然人和谦友投资退出，杭州藕舫仍列。7 月 21 日杭州藕舫退出，此后图示为全在屋里独资。",
+          "match": "同一主体的两次备案及企业类型变更相符。仅穿透至能核对名称和比例的母公司。",
+          "sources": [
+            {
+              "title": "动脉网工商摘录 · 杭州啊啦屋里股东、出资与 2018—2024 年历次变更",
+              "url": "https://www.vbdata.cn/comp/bc2cfe5db4ac7031a542233ba495bc1c"
+            },
+            {
+              "title": "36氪项目库 · 屋里咖啡融资及杭州全在屋里",
+              "url": "https://pitchhub.36kr.com/project/1678407536587783"
+            },
+            {
+              "title": "企查查品牌页 · 啊啦屋里企业摘要",
+              "url": "https://top.qcc.com/tc/ad43bd97a681.html"
+            }
+          ]
+        },
+        {
+          "date": "2018-03-13",
+          "kind": "股权",
+          "title": "三位 ITP 校友出现在同一份投资人变更表",
+          "text": "变更后列豆佳、吕鹏、秦旭斌、杨泱及宁波梅山保税港区谦友投资管理合伙企业。4 月 8 日新增杭州藕舫投资合伙企业。",
+          "match": "姓名与历史团队、合作专利和之后的任职资料互证。工商摘录没有可用的个人认缴数字。",
+          "sources": [
+            {
+              "title": "动脉网工商摘录 · 杭州啊啦屋里股东、出资与 2018—2024 年历次变更",
+              "url": "https://www.vbdata.cn/comp/bc2cfe5db4ac7031a542233ba495bc1c"
+            },
+            {
+              "title": "36氪团队采访 · 杨泱、豆佳的前一家公司及咖啡产品选择，2020-04-25",
+              "url": "https://www.36kr.com/p/679141741445510"
+            },
+            {
+              "title": "36氪 · 杭州友谦与 11点11分团队",
+              "url": "https://pitchhub.36kr.com/project/2144534805218564"
+            },
+            {
+              "title": "CN219846119U · 咖啡机出水端结构，实用新型公告",
+              "url": "https://patentimages.storage.googleapis.com/44/21/b5/e245ad976afe3a/CN219846119U.pdf#page=1"
+            },
+            {
+              "title": "CN212089245U · 便携式定量滴滤装置，授权公告原件",
+              "url": "https://patentimages.storage.googleapis.com/de/34/88/1f60f303041e89/CN212089245U.pdf#page=1"
+            }
+          ]
+        },
+        {
+          "date": "2015-05",
+          "kind": "创业",
+          "title": "熄灯时间和一次只有几分钟的对话",
+          "text": "西南交大沙龙介绍了两项校园应用。回顾稿中，秦旭斌将产品名的前半段联系到宿舍熄灯时间，再用短时间的互动降低陌生人开始对话的难度。",
+          "match": "预告、浙大创业实验室和项目库一致列友谦 COO。现场报道写 CEO，保留差异。",
+          "sources": [
+            {
+              "title": "西南交通大学 · 创享沙龙嘉宾简介，2015-05-06",
+              "url": "https://youth.swjtu.edu.cn/info/1191/20121.htm"
+            },
+            {
+              "title": "西南交通大学 · 活动现场回顾与项目取名缘由",
+              "url": "https://youth.swjtu.edu.cn/info/1281/8061.htm"
+            },
+            {
+              "title": "浙江大学e-WORKS创业实验室正式启动",
+              "url": "https://www.zju.edu.cn/2014/1222/c32861a1519512/pagem.htm"
+            },
+            {
+              "title": "36氪 · 杭州友谦与 11点11分团队",
+              "url": "https://pitchhub.36kr.com/project/2144534805218564"
+            }
+          ]
+        },
+        {
+          "date": "2013 年新年",
+          "kind": "班级服务",
+          "title": "同学会秘书处成员名单",
+          "text": "07 级顾问。同学会发布两支新年视频，公布了工作人员名单。",
+          "match": "正文有姓名及年级，没有发布个人制作分工。",
+          "sources": [
+            {
+              "title": "ITP 原站存档｜2013新年祝福及强化班同学会秘书处工作人员名单",
+              "url": "https://web.archive.org/web/20131206163545id_/http://itper.org/index.php/Index/viewPost/id/17"
+            }
+          ]
+        },
+        {
+          "date": "在校期间",
+          "kind": "班级服务",
+          "title": "同学会秘书处负责人",
+          "text": "官网项目组介绍署名为 07 级同学会秘书处负责人，另有新年活动名单将他列在顾问栏。具体活动按组织的记录列示，不把组织历年的成果归于单届负责人。",
+          "match": "项目组介绍由本人署名，年级、姓名与班籍相合。",
+          "sources": [
+            {
+              "title": "强化班官网存档 · 企业家导师项目组与同学会，含三人署名",
+              "url": "https://web.archive.org/web/20160803174128id_/http://itper.org/index.php/Index/viewPost/id/4"
+            }
+          ]
         }
       ],
       "sources": [
         {
-          "url": "https://youth.swjtu.edu.cn/info/1191/20121.htm",
-          "title": "〖创业季〗关于举行西南交通大学创业季之创享沙龙活动的通知-新青年素质网"
-        },
-        {
-          "url": "https://www.zju.edu.cn/2014/1222/c32861a1519512/pagem.htm",
-          "title": "浙江大学e-WORKS创业实验室正式启动"
-        },
-        {
-          "url": "https://pitchhub.36kr.com/project/2144534805218564",
-          "title": "11点11分 | 项目信息-36氪"
+          "title": "阿里云创新中心 · 杨泱谈校园社交与办公室咖啡的选择",
+          "url": "https://startup.aliyun.com/city/yh/case/625"
         }
       ]
     },
@@ -101,16 +480,277 @@
       "name": "王炳文",
       "kind": "校友报道",
       "status": "人物资料",
-      "summary": "2026 年 1 月在新加坡参与 ITP 研学团交流，分享个人发展与职业选择经验。",
+      "note": "ITP 新加坡研学报道明确称访谈嘉宾为 2007 级 ITPer。",
+      "summary": "在新加坡接受浙大 ITP 研学团第三小组访谈，与当地校友会会长李阳一起，回答同学有关个人发展和职业选择的问题。",
       "category": "校友活动",
-      "role": "ITP 新加坡校友访谈嘉宾",
-      "asof": "2026-01-26",
-      "career": "活动在安星国际教育举行，报道未说明她在该机构任职。",
+      "org": "ITP 新加坡研学活动",
+      "role": "校友访谈嘉宾",
+      "asof": "2026-01-26 研学报道",
+      "career": "活动记录将王炳文标为 2007 级。研学团于 2026 年 1 月 17 日出发，访谈在安星国际教育举行。",
+      "caution": "场所为访谈地点。报道未注明她在该校友企业任职，亦未采用其他行业的同名记录。",
+      "revision": "补充核对",
       "rank": 60,
-      "sources": [
+      "enroll": [
         {
           "url": "https://www.sohu.com/a/980184408_121124334",
           "title": "ITP 新加坡研学记录（转载）"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-01",
+          "kind": "校友活动",
+          "title": "在安星国际教育和研学团对谈",
+          "text": "第三组在安星与王炳文、李阳交流。面对学生对未来的顾虑，王炳文鼓励他们根据自己这一代的处境选择方向。",
+          "match": "报道两处交代访谈内容，明确 07 级 ITPer。",
+          "sources": [
+            {
+              "title": "ITP 新加坡研学记录（转载）",
+              "url": "https://www.sohu.com/a/980184408_121124334"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "钱锦远",
+      "kind": "校友报道",
+      "status": "人物资料",
+      "major": "过程装备与控制工程",
+      "note": "两篇浙大人物报道分别写明 2007 级本科、2009 年选修强化班课程及 ITP 辅修。按本科入学年归档。",
+      "summary": "从本科生节能比赛走向特种控制阀研究。研究方向包括工业阀门的结构设计与服役性能评价，在阀源智能参与阀门故障诊断技术的产业开发。",
+      "category": "科研/企业管理",
+      "org": "浙江大学能源工程学院／阀源智能科技（杭州）有限公司",
+      "role": "教授、博士生导师，阀源智能首席科学家（公司报道时）",
+      "asof": "2026-12-08 论文，另见公司及学校记录",
+      "education": "浙江大学竺可桢学院混合班，辅修 ITP。2011 年进入化工机械研究所直博，师从金志江，赴德国弗莱贝格工业大学联合培养。曾在瑞典隆德大学从事博士后研究。",
+      "career": "本科发起浙大学生节能减排协会，博士阶段研究阀门流动。后来在浙大任教，指导学生研究节流引起的热变形。2026 年参与浙江省阀门标准制修订工作。与不同届 ITP 校友共同发表阀门研究，和刘步展共同署名饮料瓶、二手书回收设备发明。2026 年 12 月有截止阀泄漏预测论文上线。",
+      "caution": "法定代表人、首席科学家与公司股东是三种身份。已查到前两种记载，未把注册资本或专利归作其个人资产。",
+      "tag": "国内代表",
+      "revision": "新增名录",
+      "rank": 14,
+      "enroll": [
+        {
+          "title": "浙江大学｜钱锦远的 ITP 辅修与直博经历，2016-07-03",
+          "url": "https://www.zju.edu.cn/2016/0703/c33408a1518264/pagem.htm"
+        },
+        {
+          "title": "浙江大学｜浙大“全才”钱锦远，2011-09-06",
+          "url": "https://www.zju.edu.cn/2011/0906/c41533a64239/pagem.htm"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-08",
+          "kind": "论文",
+          "title": "金属密封截止阀泄漏预测",
+          "text": "Processes 发表浙江大学团队的研究，钱锦远列第六位并担任通讯作者。该项沿用期刊署名单位，不推断研究已经转让给企业。",
+          "match": "浙大学报通讯作者栏直接列钱锦远的 ORCID。按同一研究者标识、姓名与工程领域逐条归并。",
+          "sources": [
+            {
+              "title": "Processes · 截止阀泄漏预测，2026 年 12 月 8 日",
+              "url": "https://www.mdpi.com/2227-9717/14/24/3987"
+            },
+            {
+              "title": "浙大学报英文版 · 钱锦远通讯署名与 ORCID，2026 年第 3 期",
+              "url": "https://jzus.zju.edu.cn/openiptxt.php?doi=10.1631%2Fjzus.A2500231#page=1"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-15",
+          "kind": "科研项目",
+          "title": "兼顾阀门调节范围与调节精度",
+          "text": "钱锦远在 ICFDM 2026 汇报其负责的国家自然科学基金面上项目，研究组合式阀芯怎样同时实现大的可调范围和高调节精度。团队获得优秀结题展板奖。",
+          "match": "按团队会议报道记录，奖项针对结题展板。",
+          "sources": [
+            {
+              "title": "浙大特种控制阀研究团队｜ICFDM 2026 面上项目结题交流",
+              "url": "https://www.zjuvalve.cn/sys-nd/657.html"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-06",
+          "kind": "行业标准",
+          "title": "进入第四届浙江省阀门标准化技术委员会",
+          "text": "团队报道钱锦远与陈立龙当选副主任委员。此前钱锦远已参与国家或行业标准制修订，覆盖研究、工程和标准审查环节。",
+          "match": "团队换届消息明确列名。",
+          "sources": [
+            {
+              "title": "浙大特种控制阀研究团队｜浙江省阀门标委会换届，2026-11",
+              "url": "https://www.zjuvalve.cn/sys-nd/656.html"
+            }
+          ]
+        },
+        {
+          "date": "2025-08-05",
+          "kind": "论文",
+          "title": "滑阀的节流槽如何影响阀芯热变形",
+          "text": "杭凌峰为第一作者，钱锦远指导。论文讨论流动产生的黏性热如何使阀芯变形，进而影响滑阀工作。团队在《Aerospace Science and Technology》录用消息中介绍了研究。",
+          "match": "课题组写明第一作者和指导关系，日期为团队披露日。",
+          "sources": [
+            {
+              "title": "浙大特种控制阀研究团队｜杭凌峰等关于滑阀热变形的论文",
+              "url": "https://www.zjuvalve.cn/nd.jsp?id=47"
+            }
+          ]
+        },
+        {
+          "date": "2024-02-23",
+          "kind": "发明",
+          "title": "与刘步展共同署名二手图书回收机发明",
+          "text": "授权公告确认钱锦远、刘步展为发明人，杭州步展科技为专利权人。两人还共同署名了传送称量设备和饮料瓶回收机。",
+          "match": "博士阶段与金志江合作研究阀门，并与刘步展共同署名于大学和企业的多项成果。核对中文论文、实验室与专利原件。",
+          "sources": [
+            {
+              "title": "CN204833443U · 智能饮料瓶回收机的传送称量识别系统",
+              "url": "https://patents.google.com/patent/CN204833443U/zh"
+            },
+            {
+              "title": "CN205247499U · 授权公告首页列杭州步展科技有限公司",
+              "url": "https://patentimages.storage.googleapis.com/8a/0a/0e/2bbb24f3524e77/CN205247499U.pdf"
+            },
+            {
+              "title": "CN105354919B · 2024 年二手图书智能回收机授权公告",
+              "url": "https://patentimages.storage.googleapis.com/3e/cf/3a/84aa82194d114a/CN105354919B.pdf"
+            },
+            {
+              "title": "垂直管线型先导式截止阀的阀芯运动过程数值分析",
+              "url": "https://zzs.ujs.edu.cn/pgjxgcxb/CN/10.3969/j.issn.1674-8530.15.0206"
+            },
+            {
+              "title": "2015 年浙江省新苗计划 · 第 8 页，2015R401230",
+              "url": "https://bksy.zju.edu.cn/_upload/article/files/76/8d/72bb33dc4758bd80d77c7a07fe59/b5247913-937d-45b7-ad90-edc7acac5123.pdf#page=8"
+            }
+          ]
+        },
+        {
+          "date": "2023-03-15",
+          "kind": "专利申请",
+          "title": "阀门内漏能否在运行时识别并估算",
+          "text": "CN116222905A 申请公开文本列阀源智能为申请人，董小倩、钱铭、徐岩、张丽清、林振浩、李文庆、钱锦远为发明人。研究针对阀门内漏识别与定量诊断。",
+          "match": "按申请日记录，发明人名单与公司披露分工交叉核对。A 类公开文本本身不能证明授权、许可或收入。",
+          "sources": [
+            {
+              "title": "国家知识产权局｜CN116222905A 发明专利申请公布文本",
+              "url": "https://patentimages.storage.googleapis.com/14/d3/cc/7744f642bc3ac5/CN116222905A.pdf#page=1"
+            },
+            {
+              "title": "阀源智能｜新总部启用及科学、经营分工",
+              "url": "https://www.valvever.com/newsinfo/5866816.html"
+            }
+          ]
+        },
+        {
+          "date": "2021-12-10",
+          "kind": "企业登记",
+          "title": "阀源智能科技（杭州）有限公司成立",
+          "text": "投资界和阀查查均将钱锦远列为法定代表人。公司活动报道将他列为首席科学家，另列钱铭为总经理。公司在第七届浙大校友创新创业大赛智能制造行业决赛获二等奖。",
+          "match": "日期为公司设立日，未据此倒推职务起始日。两人还共同出现在该公司的专利申请中。",
+          "sources": [
+            {
+              "title": "投资界｜阀源智能工商摘要",
+              "url": "https://vc.pedaily.cn/company/659566.html"
+            },
+            {
+              "title": "阀查查｜阀源智能工商信息",
+              "url": "https://www.famencha.com/changshang/fyznk/company/"
+            },
+            {
+              "title": "阀源智能｜新总部启用及科学、经营分工",
+              "url": "https://www.valvever.com/newsinfo/5866816.html"
+            },
+            {
+              "title": "阀源智能｜第七届浙大校友创新创业大赛智能制造行业决赛",
+              "url": "https://www.valvever.com/newsinfo/7249922.html"
+            },
+            {
+              "title": "国家知识产权局｜CN116222905A 发明专利申请公布文本",
+              "url": "https://patentimages.storage.googleapis.com/14/d3/cc/7744f642bc3ac5/CN116222905A.pdf#page=1"
+            }
+          ]
+        },
+        {
+          "date": "2016-11",
+          "kind": "合作论文",
+          "title": "三届校友在同一篇阀门论文上署名",
+          "text": "钱锦远、刘步展、雷李楠分别为第一、第二和第三署名者。研究发表在 International Journal of Hydrogen Energy 第 41 卷，讨论节流孔对先导式截止阀压差的影响。",
+          "match": "隆德大学列七位作者。J-GLOBAL 分列浙大过程设备研究所及管理学院。姓名、院系、重叠在校经历和相邻年份合作者相合。",
+          "sources": [
+            {
+              "title": "隆德大学研究门户 · 不同节流孔与阀门压差",
+              "url": "https://portal.research.lu.se/en/publications/effects-of-orifice-on-pressure-difference-in-pilot-control-globe-/"
+            },
+            {
+              "title": "日本科学技术振兴机构 J-GLOBAL · 2016 年论文七位作者单位",
+              "url": "https://jglobal.jst.go.jp/detail?JGLOBAL_ID=201602279151816243"
+            },
+            {
+              "title": "浙大校友报道｜2007 级钱锦远、2009 级雷李楠的 ITP 与协会记录，2017-05-27",
+              "url": "https://www.zju.edu.cn/2017/0527/c33279a1516393/pagem.htm"
+            },
+            {
+              "title": "ZIBS 英文教师履历｜学历、项目、论文与书目",
+              "url": "https://zibs.zju.edu.cn/enzibs/2024/0626/c82466a2946191/page.htm"
+            },
+            {
+              "title": "垂直管线型先导式截止阀的阀芯运动过程数值分析",
+              "url": "https://zzs.ujs.edu.cn/pgjxgcxb/CN/10.3969/j.issn.1674-8530.15.0206"
+            },
+            {
+              "title": "隆德大学 · 2015 年 ASME 大学校舍能耗会议论文",
+              "url": "https://www.lunduniversity.lu.se/publication/284dd2ee-0632-492f-829e-50c3e33d0cbc"
+            },
+            {
+              "title": "隆德大学 · 高压减压阀流动分析，2016 年 7 月",
+              "url": "https://portal.research.lu.se/sv/publications/mach-number-analysis-on-multi-stage-perforated-plates-in-high-pre/"
+            },
+            {
+              "title": "浙大特种控制阀研究团队 · 七位共同作者",
+              "url": "https://zjuvalve.com/sys-nd/338.html"
+            }
+          ]
+        },
+        {
+          "date": "2010-05",
+          "kind": "校园项目",
+          "title": "从一台二手空调到节能减排协会",
+          "text": "钱锦远和能源系同学拆开一台旧空调，研究外机为何需要那么大的散热空间。随后向胡亚才请教传热学，花了近半个学期做计算和实物。2010 年 5 月与同伴组建学生节能减排协会。",
+          "match": "校方采访，按当事人回顾记录。",
+          "sources": [
+            {
+              "title": "浙江大学｜浙大“全才”钱锦远，2011-09-06",
+              "url": "https://www.zju.edu.cn/2011/0906/c41533a64239/pagem.htm"
+            },
+            {
+              "title": "浙江大学｜钱锦远的 ITP 辅修与直博经历，2016-07-03",
+              "url": "https://www.zju.edu.cn/2016/0703/c33408a1518264/pagem.htm"
+            }
+          ]
+        },
+        {
+          "date": "2009—2010",
+          "kind": "科研训练",
+          "title": "本科生负责节能截止阀项目",
+          "text": "在金志江指导下，围绕大口径阀门开启时消耗的能量，团队设计两种新型截止阀。浙大记载项目获全国大学生节能减排竞赛二等奖并取得两项发明专利。",
+          "match": "学校同时列出姓名、专业、年级、指导教师及项目负责人身份。",
+          "sources": [
+            {
+              "title": "浙江大学｜浙大“全才”钱锦远，2011-09-06",
+              "url": "https://www.zju.edu.cn/2011/0906/c41533a64239/pagem.htm"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "浙江大学能源工程学院｜钱锦远教授",
+          "url": "https://person.zju.edu.cn/0017206"
+        },
+        {
+          "title": "学术报告｜钱锦远的联合培养与博士后经历",
+          "url": "https://www.ifm.eng.cam.ac.uk/uploads/Content_Images/SIN_China_workshop_report_SHARED_.pdf#page=49"
         }
       ]
     }

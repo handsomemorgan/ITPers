@@ -1,0 +1,462 @@
+[
+  {
+    "id": "2005-董明",
+    "other": "",
+    "date": "2026-05-22",
+    "a": "董明、巫天华",
+    "relation": "工商摘要共同列为股东",
+    "b": "北京向上融科科技发展有限公司",
+    "text": "董明另列法定代表人，未核得各自股比。",
+    "level": "登记摘要",
+    "sources": [
+      {
+        "title": "新浪财经转引天眼查｜北京向上融科的股东及法定代表人，2026-05-22",
+        "url": "https://finance.sina.com.cn/7x24/2026-05-22/doc-inhyumqm7637464.shtml"
+      },
+      {
+        "title": "企查查｜老虎证券项目与境内关联公司",
+        "url": "https://top.qcc.com/tc/87d6004c21d3.html"
+      }
+    ]
+  },
+  {
+    "id": "2005-董明",
+    "other": "",
+    "date": "2025 年报",
+    "a": "UP Fintech Holding Limited",
+    "relation": "协议安排下的 VIE",
+    "b": "北京向上融科科技发展有限公司",
+    "text": "对应年报所称 Beijing Rongke。该项不标股权比例。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "美国 SEC｜UP Fintech 2025 年 20-F，组织结构和历史",
+        "url": "https://www.sec.gov/Archives/edgar/data/1756699/000119312526174855/tigr-20251231.htm"
+      }
+    ]
+  },
+  {
+    "id": "2005-董明",
+    "other": "",
+    "date": "2025-12-31",
+    "a": "UP Fintech Holding Limited",
+    "relation": "直接全资持有",
+    "b": "Tiger Fintech Holdings, Inc.",
+    "text": "美国券商财务报表附注列最终母公司，上层全资。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "美国 SEC｜US Tiger Securities 2025 年财务报表附注 1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1172317/000117231726000003/USTIGER25SHORT.pdf#page=7"
+      }
+    ]
+  },
+  {
+    "id": "2005-董明",
+    "other": "",
+    "date": "2025-12-31",
+    "a": "Tiger Fintech Holdings, Inc.",
+    "relation": "直接全资持有",
+    "b": "US Tiger Securities, Inc.",
+    "text": "美国券商报表明确下层全资。与境内 VIE 分列。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "美国 SEC｜US Tiger Securities 2025 年财务报表附注 1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1172317/000117231726000003/USTIGER25SHORT.pdf#page=7"
+      },
+      {
+        "title": "美国 SEC｜UP Fintech 2025 年 20-F，组织结构和历史",
+        "url": "https://www.sec.gov/Archives/edgar/data/1756699/000119312526174855/tigr-20251231.htm"
+      }
+    ]
+  },
+  {
+    "id": "2005-胡昊",
+    "other": "",
+    "date": "2026-07-24",
+    "a": "胡昊",
+    "relation": "合伙人",
+    "b": "杭州藕舫创业投资管理有限公司",
+    "text": "中心公示与机构团队页互证。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙江大学杭州国际科创中心｜首批概念验证专家投委名单公示，2026-07-24",
+        "url": "https://hic.zju.edu.cn/2026/0724/c86075a3191327/page.htm"
+      },
+      {
+        "title": "藕舫天使｜团队与业务介绍",
+        "url": "https://ofound-angel.tech/about/"
+      }
+    ]
+  },
+  {
+    "id": "2005-胡昊",
+    "other": "",
+    "date": "2026-11-28",
+    "a": "刘建斌",
+    "relation": "公告列主要股东或实际控制人",
+    "b": "杭州藕舫创业投资管理有限公司",
+    "text": "金桥信息公告列名，团队介绍称其为创始人。公告未在该栏列具体个人持股比例。",
+    "level": "机构交集",
+    "sources": [
+      {
+        "title": "金桥信息 2026-056 号公告｜第 3 页，管理人主要股东或实际控制人",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-11-28/1225692655.PDF#page=3"
+      },
+      {
+        "title": "藕舫天使｜团队与业务介绍",
+        "url": "https://ofound-angel.tech/about/"
+      }
+    ]
+  },
+  {
+    "id": "2005-胡昊",
+    "other": "",
+    "date": "2026-11-28",
+    "a": "杭州藕舫创业投资管理有限公司",
+    "relation": "普通合伙人、管理人",
+    "b": "杭州藕舫青溪创业投资合伙企业（有限合伙）",
+    "text": "认缴 250 万元，公告列本次合作后 1.7856%。按原表列示，未作为个人出资。",
+    "level": "机构交集",
+    "sources": [
+      {
+        "title": "金桥信息 2026-056 号公告｜第 15 页，基金规模、期限、投向和出资比例",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-11-28/1225692655.PDF#page=15"
+      },
+      {
+        "title": "金桥信息 2026-056 号公告｜第 16 页，有限合伙人及出资情况",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-11-28/1225692655.PDF#page=16"
+      }
+    ]
+  },
+  {
+    "id": "2005-胡昊",
+    "other": "",
+    "date": "2026-11-28",
+    "a": "杭州藕舫创业投资管理有限公司",
+    "relation": "执行事务合伙人",
+    "b": "杭州藕舫白沙创业投资合伙企业（有限合伙）",
+    "text": "公告第 6 页列白沙注册资本 5210 万元，管理公司在该合伙企业的出资比例为 0.1919%。",
+    "level": "机构交集",
+    "sources": [
+      {
+        "title": "金桥信息 2026-056 号公告｜第 6 页，藕舫白沙出资人",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-11-28/1225692655.PDF#page=6"
+      }
+    ]
+  },
+  {
+    "id": "2005-胡昊",
+    "other": "",
+    "date": "2026-11-28",
+    "a": "杭州藕舫白沙创业投资合伙企业（有限合伙）",
+    "relation": "有限合伙人",
+    "b": "杭州藕舫青溪创业投资合伙企业（有限合伙）",
+    "text": "认缴 5200 万元，本次合作前 41.5000%，合作后 37.1428%。该比例以基金认缴为分母，不能套用到其所投企业。",
+    "level": "机构交集",
+    "sources": [
+      {
+        "title": "金桥信息 2026-056 号公告｜第 15 页，基金规模、期限、投向和出资比例",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-11-28/1225692655.PDF#page=15"
+      },
+      {
+        "title": "金桥信息 2026-056 号公告｜第 6 页，藕舫白沙出资人",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-11-28/1225692655.PDF#page=6"
+      }
+    ]
+  },
+  {
+    "id": "2005-胡昊",
+    "other": "",
+    "date": "2026-11-28",
+    "a": "上海金桥信息股份有限公司",
+    "relation": "有限合伙人",
+    "b": "杭州藕舫青溪创业投资合伙企业（有限合伙）",
+    "text": "金桥信息自有资金认购 300 万元。公告将出资与基金投资项目分别披露。",
+    "level": "机构交集",
+    "sources": [
+      {
+        "title": "金桥信息 2026-056 号公告｜第 1 页，金桥信息认购金额与风险提示",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-11-28/1225692655.PDF#page=1"
+      },
+      {
+        "title": "金桥信息 2026-056 号公告｜第 16 页，有限合伙人及出资情况",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-11-28/1225692655.PDF#page=16"
+      }
+    ]
+  },
+  {
+    "id": "2005-许兴军",
+    "other": "",
+    "date": "2021-02-10",
+    "a": "许兴军",
+    "relation": "共同署名半导体研究报告",
+    "b": "王亮、王昭光",
+    "text": "研究对象为华润微的公告，未据此推断个人持有相关证券。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "广发证券研究报告 · 华润微拟收购重庆华微剩余股权，2021-02-10",
+        "url": "https://www.crmicro.com/dyReport/2025-12-02/3895bf79-91e0-4c64-aa06-b64f9b7b99a1.pdf#page=1"
+      },
+      {
+        "title": "广发证券电子元器件和半导体研究小组 · 作者简历，报告第 3 页",
+        "url": "https://www.crmicro.com/dyReport/2025-12-02/3895bf79-91e0-4c64-aa06-b64f9b7b99a1.pdf#page=3"
+      }
+    ]
+  },
+  {
+    "id": "2005-许兴军",
+    "other": "",
+    "date": "2026-11-25",
+    "a": "许兴军",
+    "relation": "总经理",
+    "b": "广发证券发展研究中心",
+    "text": "2024、2025 和 2026 年公开材料可相互核对。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "第四届 21 世纪金牌分析师评选 · 2024 年研究所负责人记录",
+        "url": "https://finance.sina.com.cn/roll/2024-12-13/doc-incziefv5923203.shtml"
+      },
+      {
+        "title": "广发证券 2025 年 AI 与产业论坛，2025-02-27",
+        "url": "https://finance.sina.com.cn/roll/2025-02-27/doc-inemwynr3396016.shtml"
+      },
+      {
+        "title": "工业富联 · 2026 年度科技创新峰会，2026-01-22",
+        "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-01-22/doc-inhiepst7272167.shtml"
+      },
+      {
+        "title": "第八届上证最佳分析师评选 · 广发证券发展研究中心，2026-11-26",
+        "url": "https://www.hstong.com/news/detail/26112607462196111"
+      }
+    ]
+  },
+  {
+    "id": "2005-顾莹樱",
+    "other": "",
+    "date": "2007 至 2010",
+    "a": "顾莹樱",
+    "relation": "合伙创始人",
+    "b": "杭州泛城科技有限公司",
+    "text": "报道提到网页游戏《魔力学堂》。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙江大学校报 · 2019 年 12 月《ITPer 说》顾莹樱署名",
+        "url": "https://www.zju.edu.cn/2019/1227/c44176a1900441/page.htm"
+      },
+      {
+        "title": "上海市政府转载解放日报 · 顾莹樱谈网页游戏和设计软件",
+        "url": "https://www.shanghai.gov.cn/nw4411/20250502/6f4637fbeefa4c12b669bf33fab6f5e8.html"
+      },
+      {
+        "title": "中国企业家 · 顾莹樱回顾泛城、启融与穿衣助手的起点",
+        "url": "https://www.jiemian.com/article/429876.html"
+      }
+    ]
+  },
+  {
+    "id": "2005-顾莹樱",
+    "other": "",
+    "date": "2010",
+    "a": "顾莹樱",
+    "relation": "创办",
+    "b": "杭州启融投资有限公司",
+    "text": "曾从事互联网、移动互联网投资。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "中国企业家 · 顾莹樱回顾泛城、启融与穿衣助手的起点",
+        "url": "https://www.jiemian.com/article/429876.html"
+      },
+      {
+        "title": "36氪项目库 · 穿衣助手及上海优梦登记摘要",
+        "url": "https://pitchhub.36kr.com/project/1679675502826245"
+      }
+    ]
+  },
+  {
+    "id": "2005-顾莹樱",
+    "other": "",
+    "date": "登记摘要",
+    "a": "顾莹樱",
+    "relation": "直接认缴约 76%",
+    "b": "上海优梦信息科技有限公司",
+    "text": "穿衣助手对应的项目公司。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "36氪项目库 · 穿衣助手及上海优梦登记摘要",
+        "url": "https://pitchhub.36kr.com/project/1679675502826245"
+      }
+    ]
+  },
+  {
+    "id": "2005-顾莹樱",
+    "other": "",
+    "date": "2025 至 2026",
+    "a": "顾莹樱",
+    "relation": "董事长、创始人（报道所列）",
+    "b": "上海抖忆科技有限公司",
+    "text": "iMuse.AI 服装设计软件。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙江理工大学服装学院 · 顾莹樱与数智时尚设计学生交流",
+        "url": "https://fzxy.zstu.edu.cn/info/1042/2365.htm"
+      },
+      {
+        "title": "〖2026中华美学时尚发展大会〗上海抖忆科技有限公司创始人顾莹樱：AI时代的到来，让文化第一次成为了时尚竞争中非常重要的元素_上观新闻",
+        "url": "https://www.jfdaily.com/sgh/detail?id=1740566"
+      }
+    ]
+  },
+  {
+    "id": "2005-顾莹樱",
+    "other": "",
+    "date": "登记摘要",
+    "a": "上海优梦信息科技有限公司",
+    "relation": "项目库列为唯一股东",
+    "b": "上海炫时国际贸易有限公司",
+    "text": "上海炫时对应 ICY，登记股东为上海优梦。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "36氪项目库 · ICY 及上海炫时股东摘要",
+        "url": "https://pitchhub.36kr.com/project/1678213288440834"
+      }
+    ]
+  },
+  {
+    "id": "2005-董明",
+    "other": "",
+    "date": "2025-12-31",
+    "a": "UP Fintech Holding Limited",
+    "relation": "集团法定权益 100%",
+    "b": "Tiger Brokers (Singapore) Pte. Ltd.",
+    "text": "SEC 附件列集团范围，未断言上市母公司直接持有。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "美国 SEC · UP Fintech 2025 年 20-F 附件 8.1，主要子公司及法定权益比例",
+        "url": "https://www.sec.gov/Archives/edgar/data/1756699/000119312526174855/tigr-ex8_1.htm"
+      }
+    ]
+  },
+  {
+    "id": "2005-董明",
+    "other": "",
+    "date": "2026-11-24",
+    "a": "Tiger Brokers (Singapore) Pte. Ltd.",
+    "relation": "持牌机构，名录核验",
+    "b": "新加坡金融管理局",
+    "text": "新加坡资本市场服务牌照和豁免财务顾问状态。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "新加坡金融管理局 · 持牌机构名录，Tiger Brokers (Singapore)",
+        "url": "https://eservices.mas.gov.sg/fid/institution/detail/225987-TIGER-BROKERS-"
+      }
+    ]
+  },
+  {
+    "id": "2005-蔡肖羽",
+    "other": "",
+    "date": "2019 年校报、2021 年正式文件",
+    "a": "蔡肖羽",
+    "relation": "创始人、曾任法定代表人",
+    "b": "杭州嘉锐基金管理有限公司",
+    "text": "公司职务采取历史口径。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙江大学校报《ITPer 说》",
+        "url": "https://www.zju.edu.cn/2019/1227/c44176a1900441/page.htm"
+      },
+      {
+        "title": "浙江证监局关于对蔡肖羽出具警示函的决定",
+        "url": "https://www.csrc.gov.cn/zhejiang/c103952/c1606404/content.shtml"
+      },
+      {
+        "title": "上海金融法院（2021）沪74执740号 · 申请人及执行标的",
+        "url": "https://www.hshfy.sh.cn/shfy/web/flws2pdf.jsp?pa=adGFoPaOoMjAyMaOpu6Y3NNa0NzQwusUmd3N4aD0zJndzbGI91rTQ0LLDtqjK6QPdcssPdcssz#page=1"
+      }
+    ]
+  },
+  {
+    "id": "2005-蔡肖羽",
+    "other": "",
+    "date": "2016 年合同样本",
+    "a": "杭州嘉锐基金管理有限公司",
+    "relation": "样本列为管理人",
+    "b": "嘉泰 601 桐庐文创园专项私募基金",
+    "text": "空白合同仅能说明拟议安排，不核算管理规模。",
+    "level": "合同样本",
+    "sources": [
+      {
+        "title": "嘉泰 601 桐庐文创园专项私募基金合同样本 · 管理人、托管人与空白编号，PDF 第 1 页",
+        "url": "https://www.ybycf.com/uploadfile/2016121213045958.pdf#page=1"
+      },
+      {
+        "title": "嘉泰 601 桐庐文创园专项私募基金合同样本 · 合同约定的投资范围，PDF 第 16 页",
+        "url": "https://www.ybycf.com/uploadfile/2016121213045958.pdf#page=16"
+      }
+    ]
+  },
+  {
+    "id": "2005-杨骥",
+    "other": "",
+    "date": "2012–2013",
+    "a": "杨骥",
+    "relation": "与企业研究人员共同署名",
+    "b": "泛亚汽车技术中心有限公司",
+    "text": "合作论文中葛如炜以该公司署名。研究组履历另记杨骥本人在此实习。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙江大学学报 · 发动机冷却模块振动优化，2012",
+        "url": "https://www.zjujournals.com/eng/CN/10.3785/j.issn.1008-973X.2012.12.009"
+      },
+      {
+        "title": "振动与冲击 · 第 32 卷第 1 期，论文首页",
+        "url": "https://jvs.sjtu.edu.cn/CN/article/downloadArticleFile.do?attachType=PDF&id=2759#page=1"
+      },
+      {
+        "title": "UNSW 振动与声学研究组 · 杨骥教育经历、实习及早期论文",
+        "url": "https://www.varg.unsw.edu.au/ji.htm"
+      }
+    ]
+  },
+  {
+    "id": "2005-杨骥",
+    "other": "",
+    "date": "2013–2017",
+    "a": "杨骥",
+    "relation": "共同署名",
+    "b": "Nicole Kessissoglou",
+    "text": "按公开论文作者表记录。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "澳大利亚声学会 · 2013 年会议论文首页",
+        "url": "https://www.acoustics.asn.au/conference_proceedings/AAS2013/papers/p86.pdf#page=1"
+      },
+      {
+        "title": "Inter-Noise 2014 · 四人合作论文首页",
+        "url": "https://acoustics.asn.au/conference_proceedings/INTERNOISE2014/papers/p115.pdf#page=1"
+      },
+      {
+        "url": "https://doi.org/10.1016/j.piutam.2015.01.017",
+        "title": "Procedia IUTAM 第 13 卷 · 2015 年论文"
+      },
+      {
+        "title": "慕尼黑工业大学科研门户 · 2017 年论文、作者及出版记录",
+        "url": "https://portal.fis.tum.de/en/publications/deterministic-and-stochastic-model-order-reduction-for-vibration-/"
+      }
+    ]
+  }
+]

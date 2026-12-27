@@ -1,0 +1,968 @@
+[
+  {
+    "id": "2017-杨怿恒",
+    "date": "2019-10-15",
+    "online": "2019-10-15",
+    "print": "2019-10-15",
+    "doi": "10.1145/3343031.3350610",
+    "url": "https://doi.org/10.1145/3343031.3350610",
+    "orcid": "",
+    "title": "Mind Band: A Crossmedia AI Music Composing Platform",
+    "author": "Yiheng Yang",
+    "position": 6,
+    "total": 11,
+    "journal": "Proceedings of the 27th ACM International Conference on Multimedia",
+    "type": "会议演示论文",
+    "why": "国赛队名、学校、两位队员及导师和负责人的署名均与同题会议记录相符。",
+    "sources": [
+      {
+        "title": "ACM Multimedia 2019 · Demo Session 3，Mind Band 的作者名单",
+        "url": "https://2019.acmmm.org/wp-content/uploads/2019/10/ACMMM19-Booklet_final-0810.pdf#page=70"
+      },
+      {
+        "title": "浙江大学英文网 · 季俊涛与 MindBand 团队，2021-03-04",
+        "url": "https://www.zju.edu.cn/english/_t874/2021/0304/c19573a2254955/page.htm"
+      },
+      {
+        "title": "浙大 NEXT Lab 音乐组 · Mind Band、SongDriver 与音乐研究项目",
+        "url": "https://next.zju.edu.cn/researches/music"
+      },
+      {
+        "title": "CN109992677A · 浙大图像与音乐匹配专利申请著录页",
+        "url": "https://patentimages.storage.googleapis.com/ff/28/59/fba204715065d5/CN109992677A.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "2017-杨怿恒",
+    "date": "2022-10-10",
+    "online": "2022-10-10",
+    "print": "2022-10-10",
+    "doi": "10.1145/3503161.3548368",
+    "url": "https://doi.org/10.1145/3503161.3548368",
+    "orcid": "",
+    "title": "SongDriver: Real-time Music Accompaniment Generation without Logical Latency nor Exposure Bias",
+    "author": "Yiheng Yang",
+    "position": 11,
+    "total": 11,
+    "journal": "Proceedings of the 30th ACM International Conference on Multimedia",
+    "type": "会议论文",
+    "why": "两篇均署 Yiheng Yang，浙江大学、张克俊和音乐应用研究连续。属于跨来源匹配。",
+    "sources": [
+      {
+        "title": "ACM Multimedia 2019 · Demo Session 3，Mind Band 的作者名单",
+        "url": "https://2019.acmmm.org/wp-content/uploads/2019/10/ACMMM19-Booklet_final-0810.pdf#page=70"
+      },
+      {
+        "title": "ACM Multimedia 2022 · 会议日程与作者单位",
+        "url": "https://2022.acmmm.org/wp-content/uploads/2022/09/ACM-Multimedia-2022-Program-Detailed-Sep29.pdf#page=8"
+      },
+      {
+        "title": "浙大 NEXT Lab · SongDriver 团队和会议",
+        "url": "https://next.zju.edu.cn/publications/songdriver"
+      },
+      {
+        "title": "浙大 NEXT Lab 音乐组 · Mind Band、SongDriver 与音乐研究项目",
+        "url": "https://next.zju.edu.cn/researches/music"
+      }
+    ]
+  },
+  {
+    "id": "2017-胡启笠",
+    "date": "2021-12-17",
+    "online": "2021-12-17",
+    "print": "2021-12-20",
+    "doi": "10.1364/oe.445626",
+    "url": "https://doi.org/10.1364/oe.445626",
+    "orcid": "",
+    "title": "Sub-bandgap light absorption enhancement in germanium films through Berreman mode weak coupling to a microcavity mode",
+    "author": "Qili Hu",
+    "position": 3,
+    "total": 6,
+    "journal": "Optics Express",
+    "type": "期刊论文",
+    "why": "英文署名 Qili Hu。首尾论文有浙江大学及光电学院信息，三篇反复出现 Sen Liang 与 Hui Ye。与中文姓名按年级、专业和拼音匹配。",
+    "sources": [
+      {
+        "title": "罗切斯特大学 · Qiang Lin 实验室，Qili Hu 历史团队名册",
+        "url": "https://photonlab.hajim.rochester.edu/member.html"
+      },
+      {
+        "title": "早稻田大学研究库 · Qili Hu 等 2023 年光学论文",
+        "url": "https://waseda.elsevierpure.com/en/publications/tunable-organic-enz-materials-with-large-optical-nonlinearity/"
+      }
+    ]
+  },
+  {
+    "id": "2017-胡启笠",
+    "date": "2022-11-14",
+    "online": "2022-11-14",
+    "print": "2022-11-21",
+    "doi": "10.1364/oe.472115",
+    "url": "https://doi.org/10.1364/oe.472115",
+    "orcid": "",
+    "title": "Tunable Berreman mode in highly conductive organic thin films",
+    "author": "Qili Hu",
+    "position": 3,
+    "total": 8,
+    "journal": "Optics Express",
+    "type": "期刊论文",
+    "why": "英文署名 Qili Hu。首尾论文有浙江大学及光电学院信息，三篇反复出现 Sen Liang 与 Hui Ye。与中文姓名按年级、专业和拼音匹配。",
+    "sources": [
+      {
+        "title": "罗切斯特大学 · Qiang Lin 实验室，Qili Hu 历史团队名册",
+        "url": "https://photonlab.hajim.rochester.edu/member.html"
+      },
+      {
+        "title": "早稻田大学研究库 · Qili Hu 等 2023 年光学论文",
+        "url": "https://waseda.elsevierpure.com/en/publications/tunable-organic-enz-materials-with-large-optical-nonlinearity/"
+      }
+    ]
+  },
+  {
+    "id": "2017-胡启笠",
+    "date": "2023-09-14",
+    "online": "2023-09-14",
+    "print": "2023-10-18",
+    "doi": "10.1021/acsphotonics.3c00675",
+    "url": "https://doi.org/10.1021/acsphotonics.3c00675",
+    "orcid": "",
+    "title": "Tunable Organic ENZ Materials with Large Optical Nonlinearity",
+    "author": "Qili Hu",
+    "position": 1,
+    "total": 10,
+    "journal": "ACS Photonics",
+    "type": "期刊论文",
+    "why": "英文署名 Qili Hu。首尾论文有浙江大学及光电学院信息，三篇反复出现 Sen Liang 与 Hui Ye。与中文姓名按年级、专业和拼音匹配。",
+    "sources": [
+      {
+        "title": "罗切斯特大学 · Qiang Lin 实验室，Qili Hu 历史团队名册",
+        "url": "https://photonlab.hajim.rochester.edu/member.html"
+      },
+      {
+        "title": "早稻田大学研究库 · Qili Hu 等 2023 年光学论文",
+        "url": "https://waseda.elsevierpure.com/en/publications/tunable-organic-enz-materials-with-large-optical-nonlinearity/"
+      }
+    ]
+  },
+  {
+    "id": "2017-胡启笠",
+    "date": "2025",
+    "online": "",
+    "print": "2025",
+    "doi": "10.1364/cleo_si.2025.ss130_1",
+    "url": "https://doi.org/10.1364/cleo_si.2025.ss130_1",
+    "orcid": "",
+    "title": "Broadband soliton microcomb laser",
+    "author": "Qili Hu",
+    "position": 1,
+    "total": 6,
+    "journal": "CLEO 2025",
+    "type": "会议论文",
+    "why": "研究所、Qiang Lin 课题组、浙大毕业年份与姓名拼音相合。会议作者单位与名册对应。",
+    "sources": [
+      {
+        "title": "罗切斯特大学 · Qiang Lin 实验室，Qili Hu 历史团队名册",
+        "url": "https://photonlab.hajim.rochester.edu/member.html"
+      },
+      {
+        "title": "Optica · CLEO 2025，宽带孤子微梳激光器",
+        "url": "https://opg.optica.org/abstract.cfm?uri=CLEO_SI-2025-SS130_1"
+      },
+      {
+        "title": "Optica · CLEO 2026，可电重构片上孤子激光器",
+        "url": "https://opg.optica.org/abstract.cfm?origin=search&uri=cleo_si-2026-SM3C.3"
+      }
+    ]
+  },
+  {
+    "id": "2017-胡启笠",
+    "date": "2026",
+    "online": "",
+    "print": "2026",
+    "doi": "10.1364/cleo_si.2026.sm3c.3",
+    "url": "https://doi.org/10.1364/cleo_si.2026.sm3c.3",
+    "orcid": "",
+    "title": "Electrically reconfigurable on-chip soliton laser",
+    "author": "Qili Hu",
+    "position": 1,
+    "total": 9,
+    "journal": "CLEO 2026",
+    "type": "会议论文",
+    "why": "研究所、Qiang Lin 课题组、浙大毕业年份与姓名拼音相合。会议作者单位与名册对应。",
+    "sources": [
+      {
+        "title": "罗切斯特大学 · Qiang Lin 实验室，Qili Hu 历史团队名册",
+        "url": "https://photonlab.hajim.rochester.edu/member.html"
+      },
+      {
+        "title": "Optica · CLEO 2025，宽带孤子微梳激光器",
+        "url": "https://opg.optica.org/abstract.cfm?uri=CLEO_SI-2025-SS130_1"
+      },
+      {
+        "title": "Optica · CLEO 2026，可电重构片上孤子激光器",
+        "url": "https://opg.optica.org/abstract.cfm?origin=search&uri=cleo_si-2026-SM3C.3"
+      }
+    ]
+  },
+  {
+    "id": "2017-陆丹琦",
+    "date": "2026-06-16",
+    "online": "2026-06-16",
+    "print": "2026-12",
+    "doi": "10.1177/1097184x261459641",
+    "url": "https://doi.org/10.1177/1097184x261459641",
+    "orcid": "0009-0002-0170-9874",
+    "title": "Affective Beta Males: Wonangfei, Precarity, and the Ambivalent Soft Masculinities in Post-2020 China",
+    "author": "Danqi Lu",
+    "position": 1,
+    "total": 1,
+    "journal": "Men and Masculinities",
+    "type": "期刊论文",
+    "why": "港大中英文名录、校友自述与港大研究生院对两篇论文的报道相合。两篇的作者 ORCID 相同，其余英文条目再核对作者与方向。",
+    "sources": [
+      {
+        "title": "香港大学中文学院 · 陆丹琦注册与在读资料",
+        "url": "https://web.chinese.hku.hk/zh-hant/postgraduate/current_rpg/?id=74&page=10"
+      },
+      {
+        "title": "瑞典隆德大学东亚与东南亚研究中心 · 访问博士生介绍",
+        "url": "https://www.ace.lu.se/node/1977"
+      },
+      {
+        "title": "香港大学研究生院 · 2025 年 12 月刊，香港电影与文化论文",
+        "url": "https://gradsch.hku.hk/news_and_events/newsletter/awards-and-achievements-9"
+      },
+      {
+        "title": "香港大学研究生院 · 2026 年 9 月刊，越剧改编和沪港文化论坛",
+        "url": "https://gradsch.hku.hk/news_and_events/newsletter/awards-and-achievements-12"
+      }
+    ]
+  },
+  {
+    "id": "2017-陆丹琦",
+    "date": "2026-06-14",
+    "online": "2026-06-14",
+    "print": "2026-12",
+    "doi": "10.1007/s11059-026-00864-6",
+    "url": "https://doi.org/10.1007/s11059-026-00864-6",
+    "orcid": "0009-0002-0170-9874",
+    "title": "“Granny Wang”: a female Harlequin archetype in traditional Chinese novels",
+    "author": "Danqi Lu",
+    "position": 1,
+    "total": 2,
+    "journal": "Neohelicon",
+    "type": "期刊论文",
+    "why": "港大中英文名录、校友自述与港大研究生院对两篇论文的报道相合。两篇的作者 ORCID 相同，其余英文条目再核对作者与方向。",
+    "sources": [
+      {
+        "title": "香港大学中文学院 · 陆丹琦注册与在读资料",
+        "url": "https://web.chinese.hku.hk/zh-hant/postgraduate/current_rpg/?id=74&page=10"
+      },
+      {
+        "title": "瑞典隆德大学东亚与东南亚研究中心 · 访问博士生介绍",
+        "url": "https://www.ace.lu.se/node/1977"
+      },
+      {
+        "title": "香港大学研究生院 · 2025 年 12 月刊，香港电影与文化论文",
+        "url": "https://gradsch.hku.hk/news_and_events/newsletter/awards-and-achievements-9"
+      },
+      {
+        "title": "香港大学研究生院 · 2026 年 9 月刊，越剧改编和沪港文化论坛",
+        "url": "https://gradsch.hku.hk/news_and_events/newsletter/awards-and-achievements-12"
+      }
+    ]
+  },
+  {
+    "id": "2017-陆丹琦",
+    "date": "2026-06-01",
+    "online": "2026-06-01",
+    "print": "2026-08",
+    "doi": "10.1093/adaptation/apag016",
+    "url": "https://doi.org/10.1093/adaptation/apag016",
+    "orcid": "0009-0002-0170-9874",
+    "title": "Cultural memory, queer affect, and digital economies across the adaptation journey of New Dragon Gate Inn",
+    "author": "Danqi Lu",
+    "position": 1,
+    "total": 1,
+    "journal": "Adaptation",
+    "type": "期刊论文",
+    "why": "港大中英文名录、校友自述与港大研究生院对两篇论文的报道相合。两篇的作者 ORCID 相同，其余英文条目再核对作者与方向。",
+    "sources": [
+      {
+        "title": "香港大学中文学院 · 陆丹琦注册与在读资料",
+        "url": "https://web.chinese.hku.hk/zh-hant/postgraduate/current_rpg/?id=74&page=10"
+      },
+      {
+        "title": "瑞典隆德大学东亚与东南亚研究中心 · 访问博士生介绍",
+        "url": "https://www.ace.lu.se/node/1977"
+      },
+      {
+        "title": "香港大学研究生院 · 2025 年 12 月刊，香港电影与文化论文",
+        "url": "https://gradsch.hku.hk/news_and_events/newsletter/awards-and-achievements-9"
+      },
+      {
+        "title": "香港大学研究生院 · 2026 年 9 月刊，越剧改编和沪港文化论坛",
+        "url": "https://gradsch.hku.hk/news_and_events/newsletter/awards-and-achievements-12"
+      },
+      {
+        "title": "牛津大学出版社 · Adaptation 第 19 卷第 2 期",
+        "url": "https://academic.oup.com/adaptation/issue/19/2"
+      }
+    ]
+  },
+  {
+    "id": "2017-陆丹琦",
+    "date": "2026-02-23",
+    "online": "2026-02-23",
+    "print": "2026-03",
+    "doi": "10.1177/27523543261425261",
+    "url": "https://doi.org/10.1177/27523543261425261",
+    "orcid": "0009-0002-0170-9874",
+    "title": "Black Myth: Wukong in Heteroglossia: Video Adaptations as Articulations and Remediated “Fan Journalism”",
+    "author": "Danqi Lu",
+    "position": 3,
+    "total": 3,
+    "journal": "Emerging Media",
+    "type": "期刊论文",
+    "why": "港大中英文名录、校友自述与港大研究生院对两篇论文的报道相合。两篇的作者 ORCID 相同，其余英文条目再核对作者与方向。",
+    "sources": [
+      {
+        "title": "香港大学中文学院 · 陆丹琦注册与在读资料",
+        "url": "https://web.chinese.hku.hk/zh-hant/postgraduate/current_rpg/?id=74&page=10"
+      },
+      {
+        "title": "瑞典隆德大学东亚与东南亚研究中心 · 访问博士生介绍",
+        "url": "https://www.ace.lu.se/node/1977"
+      },
+      {
+        "title": "香港大学研究生院 · 2025 年 12 月刊，香港电影与文化论文",
+        "url": "https://gradsch.hku.hk/news_and_events/newsletter/awards-and-achievements-9"
+      },
+      {
+        "title": "香港大学研究生院 · 2026 年 9 月刊，越剧改编和沪港文化论坛",
+        "url": "https://gradsch.hku.hk/news_and_events/newsletter/awards-and-achievements-12"
+      }
+    ]
+  },
+  {
+    "id": "2017-陆丹琦",
+    "date": "2024-06-24",
+    "online": "2024-06-24",
+    "print": "2025-01-02",
+    "doi": "10.1080/10357823.2024.2367145",
+    "url": "https://doi.org/10.1080/10357823.2024.2367145",
+    "orcid": "0009-0002-0170-9874",
+    "title": "Reimagining Scholars and Eunuchs: Nationalism, Masculinities, and Historicism in King Hu’s Martial Arts Films",
+    "author": "Danqi Lu",
+    "position": 1,
+    "total": 1,
+    "journal": "Asian Studies Review",
+    "type": "期刊论文",
+    "why": "港大中英文名录、校友自述与港大研究生院对两篇论文的报道相合。两篇的作者 ORCID 相同，其余英文条目再核对作者与方向。",
+    "sources": [
+      {
+        "title": "香港大学中文学院 · 陆丹琦注册与在读资料",
+        "url": "https://web.chinese.hku.hk/zh-hant/postgraduate/current_rpg/?id=74&page=10"
+      },
+      {
+        "title": "瑞典隆德大学东亚与东南亚研究中心 · 访问博士生介绍",
+        "url": "https://www.ace.lu.se/node/1977"
+      },
+      {
+        "title": "香港大学研究生院 · 2025 年 12 月刊，香港电影与文化论文",
+        "url": "https://gradsch.hku.hk/news_and_events/newsletter/awards-and-achievements-9"
+      },
+      {
+        "title": "香港大学研究生院 · 2026 年 9 月刊，越剧改编和沪港文化论坛",
+        "url": "https://gradsch.hku.hk/news_and_events/newsletter/awards-and-achievements-12"
+      }
+    ]
+  },
+  {
+    "id": "2017-陆丹琦",
+    "date": "2024-06-20",
+    "online": "2024-06-20",
+    "print": "2024",
+    "doi": "10.1007/978-981-97-2500-7_17",
+    "url": "https://doi.org/10.1007/978-981-97-2500-7_17",
+    "orcid": "0009-0002-0170-9874",
+    "title": "Family-Nation Narrative: Representations of the Family Unit in China Central Television (CCTV) Spring Festival Gala’s Comedy Sketches, 1983–2022",
+    "author": "Danqi Lu",
+    "position": 1,
+    "total": 5,
+    "journal": "The Asian Family in Literature and Film",
+    "type": "书籍章节",
+    "why": "港大中英文名录、校友自述与港大研究生院对两篇论文的报道相合。两篇的作者 ORCID 相同，其余英文条目再核对作者与方向。",
+    "sources": [
+      {
+        "title": "香港大学中文学院 · 陆丹琦注册与在读资料",
+        "url": "https://web.chinese.hku.hk/zh-hant/postgraduate/current_rpg/?id=74&page=10"
+      },
+      {
+        "title": "瑞典隆德大学东亚与东南亚研究中心 · 访问博士生介绍",
+        "url": "https://www.ace.lu.se/node/1977"
+      },
+      {
+        "title": "香港大学研究生院 · 2025 年 12 月刊，香港电影与文化论文",
+        "url": "https://gradsch.hku.hk/news_and_events/newsletter/awards-and-achievements-9"
+      },
+      {
+        "title": "香港大学研究生院 · 2026 年 9 月刊，越剧改编和沪港文化论坛",
+        "url": "https://gradsch.hku.hk/news_and_events/newsletter/awards-and-achievements-12"
+      },
+      {
+        "title": "香港中文大学中国研究中心 · 任瑞琪与陆丹琦合著成果",
+        "url": "https://www.ccs.cuhk.edu.hk/newsdetails/new-publications-from-ccs-ma-alumnus-ms-ren-ruiqi/"
+      }
+    ]
+  },
+  {
+    "id": "2017-陆丹琦",
+    "date": "2024-04-25",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://www.dhcn.cn/others/25851.html",
+    "orcid": "",
+    "title": "成龙电影“顿进追逐”动作风格的计量考察",
+    "author": "陆丹琦",
+    "position": 1,
+    "total": 2,
+    "journal": "北京电影学院学报 2024 年第 4 期，77–87",
+    "type": "期刊论文",
+    "why": "学校研究生院或合作者所在高校列出这项成果，再以目录和作者页核对署名。",
+    "sources": [
+      {
+        "title": "香港中文大学中国研究中心 · 任瑞琪与陆丹琦合著成果",
+        "url": "https://www.ccs.cuhk.edu.hk/newsdetails/new-publications-from-ccs-ma-alumnus-ms-ren-ruiqi/"
+      },
+      {
+        "title": "数字人文 · 作者顺序、机构与发表日期",
+        "url": "https://www.dhcn.cn/others/25851.html"
+      },
+      {
+        "title": "香港大学中文学院 · 陆丹琦注册与在读资料",
+        "url": "https://web.chinese.hku.hk/zh-hant/postgraduate/current_rpg/?id=74&page=10"
+      }
+    ]
+  },
+  {
+    "id": "2017-陆丹琦",
+    "date": "2025-03",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://toaj.stpi.niar.org.tw/index/journal/volume/article/4b1141f996256a5a019637603324033f",
+    "orcid": "",
+    "title": "黃碧雲小說中的行旅書寫研究",
+    "author": "陸丹琦",
+    "position": 1,
+    "total": 1,
+    "journal": "中外文學 54(1)，129–165",
+    "type": "期刊论文",
+    "why": "学校研究生院或合作者所在高校列出这项成果，再以目录和作者页核对署名。",
+    "sources": [
+      {
+        "title": "香港大学研究生院 · 2025 年 12 月刊，香港电影与文化论文",
+        "url": "https://gradsch.hku.hk/news_and_events/newsletter/awards-and-achievements-9"
+      },
+      {
+        "title": "台湾人文及社会科学引文索引 · 卷 54 第 1 期，页 129–165",
+        "url": "https://tci.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclresource&s=id%3D%22A2025133031%22.&searchmode=basic&tcihsspage=tcisearch_opt1_search"
+      },
+      {
+        "title": "香港大学中文学院 · 陆丹琦注册与在读资料",
+        "url": "https://web.chinese.hku.hk/zh-hant/postgraduate/current_rpg/?id=74&page=10"
+      }
+    ]
+  },
+  {
+    "id": "2017-陆丹琦",
+    "date": "2025-07",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://www.sohu.com/a/909807045_121124735",
+    "orcid": "",
+    "title": "时代转型中的跨界创新与劳工憧憬——以黄卓汉与香港岭光影业公司（1959—1968）为中心的考察",
+    "author": "陆丹琦",
+    "position": 1,
+    "total": 1,
+    "journal": "当代电影 2025 年第 7 期",
+    "type": "期刊论文",
+    "why": "学校研究生院或合作者所在高校列出这项成果，再以目录和作者页核对署名。",
+    "sources": [
+      {
+        "title": "香港大学研究生院 · 2025 年 12 月刊，香港电影与文化论文",
+        "url": "https://gradsch.hku.hk/news_and_events/newsletter/awards-and-achievements-9"
+      },
+      {
+        "title": "香港大学中文学院 · 陆丹琦注册与在读资料",
+        "url": "https://web.chinese.hku.hk/zh-hant/postgraduate/current_rpg/?id=74&page=10"
+      }
+    ]
+  },
+  {
+    "id": "2017-陆丹琦",
+    "date": "2026-05",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://www.researchgate.net/publication/407124369_lengzhanzhongdejiangnan20shiji60niandaihugangxiqudianyinghezuodeceeyushanbian",
+    "orcid": "",
+    "title": "冷战中的“江南”——20世纪60年代沪港戏曲电影合作的策略与嬗变",
+    "author": "陆丹琦",
+    "position": 1,
+    "total": 1,
+    "journal": "北京电影学院学报 2026 年 5 月",
+    "type": "期刊论文",
+    "why": "学校研究生院或合作者所在高校列出这项成果，再以目录和作者页核对署名。",
+    "sources": [
+      {
+        "title": "香港大学研究生院 · 2026 年 9 月刊，越剧改编和沪港文化论坛",
+        "url": "https://gradsch.hku.hk/news_and_events/newsletter/awards-and-achievements-12"
+      },
+      {
+        "title": "香港中文大学 · 第二届沪港文化学术论坛日程初稿第 3 页",
+        "url": "https://www.cuhk.edu.hk/hkiaps/download/20251024.pdf#page=3"
+      },
+      {
+        "title": "香港大学中文学院 · 陆丹琦注册与在读资料",
+        "url": "https://web.chinese.hku.hk/zh-hant/postgraduate/current_rpg/?id=74&page=10"
+      }
+    ]
+  },
+  {
+    "id": "2017-梁乐天",
+    "date": "2020-07-28",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://patents.google.com/patent/CN110874587B/zh",
+    "orcid": "",
+    "title": "一种人脸特征参数提取系统",
+    "author": "梁乐天",
+    "position": 3,
+    "total": 8,
+    "journal": "浙江大学 · CN110874587B",
+    "type": "发明专利",
+    "why": "专利权人为浙大，秦博晟、梁乐天、王泽宇在同年跨院系赛中再次共同署名，姓名、专业及日期相合。",
+    "sources": [
+      {
+        "title": "CN110874587B · 浙大授权发明的八位发明人",
+        "url": "https://patents.google.com/patent/CN110874587B/zh"
+      },
+      {
+        "title": "浙大就业中心 · 2020 年校赛创新创意类第 1 组",
+        "url": "https://www.career.zju.edu.cn/jyxt/jygz/new/newsDetail.zf?lmtype=2&xwid=A80602CD077839E5E055134CA39C9BD7"
+      }
+    ]
+  },
+  {
+    "id": "2017-武靖超",
+    "date": "2020-07-28",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://patents.google.com/patent/CN110874587B/zh",
+    "orcid": "",
+    "title": "一种人脸特征参数提取系统",
+    "author": "武靖超",
+    "position": 5,
+    "total": 8,
+    "journal": "浙江大学 · CN110874587B",
+    "type": "发明专利",
+    "why": "浙大同一时期计算机专业学生，姓名完整相同，同届强化班同学梁乐天也列在发明人中。仅按专利列名，不推断职责。",
+    "sources": [
+      {
+        "title": "CN110874587B · 浙大授权发明的八位发明人",
+        "url": "https://patents.google.com/patent/CN110874587B/zh"
+      },
+      {
+        "title": "浙大就业中心 · 2020 年校赛创新创意类第 1 组",
+        "url": "https://www.career.zju.edu.cn/jyxt/jygz/new/newsDetail.zf?lmtype=2&xwid=A80602CD077839E5E055134CA39C9BD7"
+      },
+      {
+        "title": "奇绩创坛路演 · 武靖超教育与技术背景",
+        "url": "https://www.36kr.com/p/2287091365697280"
+      }
+    ]
+  },
+  {
+    "id": "2017-严铭",
+    "date": "2025",
+    "online": "",
+    "print": "2025",
+    "doi": "10.1109/access.2025.3641645",
+    "url": "https://doi.org/10.1109/access.2025.3641645",
+    "orcid": "0000-0003-0077-5749",
+    "title": "Lightweight Design Approaches of Arm Reactor for MMC-HVdc Offshore Converter Stations",
+    "author": "Ming Yan",
+    "position": 1,
+    "total": 7,
+    "journal": "IEEE Access",
+    "type": "期刊论文",
+    "why": "同一 ORCID 贯穿浙大电气和华东院的署名，浙大合作者张哲任、徐政有中文论文交叉印证。",
+    "sources": [
+      {
+        "title": "电力自动化设备 · 2020 年第 3 期，第一作者严铭",
+        "url": "https://dlzdhsb.alljournals.cn/dlzdhsb/ch/reader/view_abstract.aspx?file_no=202003019&html_url=dlzdhsb%2Farticle%2Fhtml%2F202003019&journal_id=dlzdhsb"
+      },
+      {
+        "title": "能源工程 · 中欧海上风电标准研究署名",
+        "url": "https://nygc.cbpt.cnki.net/portal/journal/portal/client/paper/abdb512a66315dc8e62749e5455dc75b"
+      },
+      {
+        "title": "电力自动化设备 · 2025 年第 5 期，金砚秋、张哲任、严铭、徐政",
+        "url": "https://dlzdhsb.alljournals.cn/dlzdhsb/ch/reader/view_abstract.aspx?file_no=202505021&flag=1"
+      }
+    ]
+  },
+  {
+    "id": "2017-严铭",
+    "date": "2023-04",
+    "online": "",
+    "print": "2023-04",
+    "doi": "10.1109/tpwrd.2022.3198827",
+    "url": "https://doi.org/10.1109/tpwrd.2022.3198827",
+    "orcid": "0000-0003-0077-5749",
+    "title": "A Time-Domain Piecewise Analytical AC Harmonic Current Calculation Method Suitable for Capacitor Commutated Converter",
+    "author": "Ming Yan",
+    "position": 1,
+    "total": 3,
+    "journal": "IEEE Transactions on Power Delivery",
+    "type": "期刊论文",
+    "why": "同一 ORCID 贯穿浙大电气和华东院的署名，浙大合作者张哲任、徐政有中文论文交叉印证。",
+    "sources": [
+      {
+        "title": "电力自动化设备 · 2020 年第 3 期，第一作者严铭",
+        "url": "https://dlzdhsb.alljournals.cn/dlzdhsb/ch/reader/view_abstract.aspx?file_no=202003019&html_url=dlzdhsb%2Farticle%2Fhtml%2F202003019&journal_id=dlzdhsb"
+      },
+      {
+        "title": "能源工程 · 中欧海上风电标准研究署名",
+        "url": "https://nygc.cbpt.cnki.net/portal/journal/portal/client/paper/abdb512a66315dc8e62749e5455dc75b"
+      },
+      {
+        "title": "电力自动化设备 · 2025 年第 5 期，金砚秋、张哲任、严铭、徐政",
+        "url": "https://dlzdhsb.alljournals.cn/dlzdhsb/ch/reader/view_abstract.aspx?file_no=202505021&flag=1"
+      }
+    ]
+  },
+  {
+    "id": "2017-严铭",
+    "date": "2023-01-15",
+    "online": "2023-01-15",
+    "print": "",
+    "doi": "10.3390/app13021171",
+    "url": "https://doi.org/10.3390/app13021171",
+    "orcid": "0000-0003-0077-5749",
+    "title": "Calculation of Main Circuit Steady-State Parameters for Capacitor Commutated Converter System",
+    "author": "Ming Yan",
+    "position": 1,
+    "total": 3,
+    "journal": "Applied Sciences",
+    "type": "期刊论文",
+    "why": "同一 ORCID 贯穿浙大电气和华东院的署名，浙大合作者张哲任、徐政有中文论文交叉印证。",
+    "sources": [
+      {
+        "title": "电力自动化设备 · 2020 年第 3 期，第一作者严铭",
+        "url": "https://dlzdhsb.alljournals.cn/dlzdhsb/ch/reader/view_abstract.aspx?file_no=202003019&html_url=dlzdhsb%2Farticle%2Fhtml%2F202003019&journal_id=dlzdhsb"
+      },
+      {
+        "title": "能源工程 · 中欧海上风电标准研究署名",
+        "url": "https://nygc.cbpt.cnki.net/portal/journal/portal/client/paper/abdb512a66315dc8e62749e5455dc75b"
+      },
+      {
+        "title": "电力自动化设备 · 2025 年第 5 期，金砚秋、张哲任、严铭、徐政",
+        "url": "https://dlzdhsb.alljournals.cn/dlzdhsb/ch/reader/view_abstract.aspx?file_no=202505021&flag=1"
+      }
+    ]
+  },
+  {
+    "id": "2017-严铭",
+    "date": "2025-11-17",
+    "online": "2025-11-17",
+    "print": "",
+    "doi": "10.3390/electronics14224489",
+    "url": "https://doi.org/10.3390/electronics14224489",
+    "orcid": "",
+    "title": "Enhanced Damping Method for Suppressing Sub-Synchronous Oscillations of Grid-Forming Permanent Magnet Synchronous Generator",
+    "author": "Ming Yan",
+    "position": 3,
+    "total": 5,
+    "journal": "Electronics",
+    "type": "期刊论文",
+    "why": "署名单位为华东院，两篇均与 Xiaohe Wang、Chao Wu 合作。Xiaohe Wang 同时参与已核 ORCID 的海上换流站研究。",
+    "sources": [
+      {
+        "url": "https://doi.org/10.1109/access.2025.3641645",
+        "title": "Lightweight Design Approaches of Arm Reactor for MMC-HVdc Offshore Converter Stations"
+      },
+      {
+        "title": "Electronics · 华东院、上海交通大学作者单位，2026 年 1 月",
+        "url": "https://www.mdpi.com/2079-9292/15/2/467"
+      },
+      {
+        "url": "https://doi.org/10.3390/electronics14224489",
+        "title": "Electronics · 2025 年 11 月，华东院作者组"
+      }
+    ]
+  },
+  {
+    "id": "2017-严铭",
+    "date": "2026-01-21",
+    "online": "2026-01-21",
+    "print": "",
+    "doi": "10.3390/electronics15020467",
+    "url": "https://doi.org/10.3390/electronics15020467",
+    "orcid": "",
+    "title": "Transient Synchronization Stability Analysis of DFIG-Based Wind Turbines with Virtual Resistance Demagnetization Control",
+    "author": "Ming Yan",
+    "position": 3,
+    "total": 5,
+    "journal": "Electronics",
+    "type": "期刊论文",
+    "why": "署名单位为华东院，两篇均与 Xiaohe Wang、Chao Wu 合作。Xiaohe Wang 同时参与已核 ORCID 的海上换流站研究。",
+    "sources": [
+      {
+        "url": "https://doi.org/10.1109/access.2025.3641645",
+        "title": "Lightweight Design Approaches of Arm Reactor for MMC-HVdc Offshore Converter Stations"
+      },
+      {
+        "title": "Electronics · 华东院、上海交通大学作者单位，2026 年 1 月",
+        "url": "https://www.mdpi.com/2079-9292/15/2/467"
+      },
+      {
+        "url": "https://doi.org/10.3390/electronics14224489",
+        "title": "Electronics · 2025 年 11 月，华东院作者组"
+      }
+    ]
+  },
+  {
+    "id": "2017-严铭",
+    "date": "2020-03",
+    "online": "",
+    "print": "",
+    "doi": "10.16081/j.epae.202002011",
+    "url": "https://dlzdhsb.alljournals.cn/dlzdhsb/ch/reader/view_abstract.aspx?file_no=202003019&html_url=dlzdhsb%2Farticle%2Fhtml%2F202003019&journal_id=dlzdhsb",
+    "orcid": "",
+    "title": "适用于多端柔性直流输电系统的分布式直流电压控制策略",
+    "author": "严铭",
+    "position": 1,
+    "total": 5,
+    "journal": "电力自动化设备 40(3), 134–140",
+    "type": "期刊论文",
+    "why": "原刊列浙江大学电气工程学院和五名作者。",
+    "sources": [
+      {
+        "title": "浙江大学 CN110829478A · 海上风电低频交流输电，发明人栏",
+        "url": "https://patentimages.storage.googleapis.com/0d/3e/cb/d3b8f8bea4616b/CN110829478A.pdf#page=1"
+      },
+      {
+        "title": "海上风电多端柔直系统分层分布式频率支撑协同控制策略",
+        "url": "https://www.electricpower.com.cn/article/doi/10.11930/j.issn.1004-9649.202606031?viewType=HTML"
+      },
+      {
+        "title": "云南大理光伏±30 kV柔性直流输电工程过电压与绝缘配合研究",
+        "url": "https://epjournal.csee.org.cn/zh/article/doi/10.16527/j.issn.1003-6954.20210104/"
+      }
+    ]
+  },
+  {
+    "id": "2017-严铭",
+    "date": "2023",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://epjournal.csee.org.cn/rc-pub/front/front-article/download/138285570/lowqualitypdf/%E9%AB%98%E5%8E%8B%E7%9B%B4%E6%B5%81%E8%BE%93%E7%94%B5%E6%8A%80%E6%9C%AF%E5%8F%91%E5%B1%95%E7%8E%B0%E7%8A%B6%E5%8F%8A%E8%B6%8B%E5%8A%BF.pdf#page=18",
+    "orcid": "",
+    "title": "电容换相换流器直流输电系统设计技术研究",
+    "author": "严铭",
+    "position": 1,
+    "total": 1,
+    "journal": "浙江大学",
+    "type": "学位论文 · 引文核对",
+    "why": "文后第 47 条，年份、单位、换流器主题与英文论文互证。",
+    "sources": [
+      {
+        "url": "https://doi.org/10.3390/app13021171",
+        "title": "Calculation of Main Circuit Steady-State Parameters for Capacitor Commutated Converter System"
+      },
+      {
+        "title": "电力自动化设备 · 2025 年第 5 期，金砚秋、张哲任、严铭、徐政",
+        "url": "https://dlzdhsb.alljournals.cn/dlzdhsb/ch/reader/view_abstract.aspx?file_no=202505021&flag=1"
+      }
+    ]
+  },
+  {
+    "id": "2017-严铭",
+    "date": "2024",
+    "online": "",
+    "print": "",
+    "doi": "10.16189/j.nygc.2024.06.005",
+    "url": "https://nygc.cbpt.cnki.net/portal/journal/portal/client/paper/abdb512a66315dc8e62749e5455dc75b",
+    "orcid": "",
+    "title": "中欧海上风电前沿技术领域标准对比分析与研究",
+    "author": "严铭",
+    "position": 1,
+    "total": 5,
+    "journal": "能源工程 44(6), 42–50",
+    "type": "期刊论文",
+    "why": "期刊标出第一单位为中国电建华东院。",
+    "sources": [
+      {
+        "url": "https://doi.org/10.1109/access.2025.3641645",
+        "title": "Lightweight Design Approaches of Arm Reactor for MMC-HVdc Offshore Converter Stations"
+      },
+      {
+        "title": "中国电建集团华东勘测设计研究院 CN118572745A，首页",
+        "url": "https://patentimages.storage.googleapis.com/35/ba/15/b59ba4431014d8/CN118572745A.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "2017-严铭",
+    "date": "2025-05",
+    "online": "",
+    "print": "",
+    "doi": "10.16081/j.epae.202412003",
+    "url": "https://dlzdhsb.alljournals.cn/dlzdhsb/ch/reader/view_abstract.aspx?file_no=202505021&flag=1",
+    "orcid": "",
+    "title": "结合阀侧STATCOM的电容换相换流拓扑及基本控制策略",
+    "author": "严铭",
+    "position": 3,
+    "total": 4,
+    "journal": "电力自动化设备 45(5), 177–184",
+    "type": "期刊论文",
+    "why": "团队与 2020 年中文论文及 2023 年两篇英文论文一致。",
+    "sources": [
+      {
+        "title": "电力自动化设备 · 2020 年第 3 期，第一作者严铭",
+        "url": "https://dlzdhsb.alljournals.cn/dlzdhsb/ch/reader/view_abstract.aspx?file_no=202003019&html_url=dlzdhsb%2Farticle%2Fhtml%2F202003019&journal_id=dlzdhsb"
+      },
+      {
+        "url": "https://doi.org/10.1109/tpwrd.2022.3198827",
+        "title": "A Time-Domain Piecewise Analytical AC Harmonic Current Calculation Method Suitable for Capacitor Commutated Converter"
+      }
+    ]
+  },
+  {
+    "id": "2017-严铭",
+    "date": "2020-02-21",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://patentimages.storage.googleapis.com/0d/3e/cb/d3b8f8bea4616b/CN110829478A.pdf#page=1",
+    "orcid": "",
+    "title": "一种海上风电场低频交流不控整流输电系统",
+    "author": "严铭",
+    "position": 3,
+    "total": 3,
+    "journal": "CN110829478A · 浙江大学",
+    "type": "发明专利申请公开",
+    "why": "发明人徐政、张哲任、严铭。",
+    "sources": [
+      {
+        "title": "电力自动化设备 · 2020 年第 3 期，第一作者严铭",
+        "url": "https://dlzdhsb.alljournals.cn/dlzdhsb/ch/reader/view_abstract.aspx?file_no=202003019&html_url=dlzdhsb%2Farticle%2Fhtml%2F202003019&journal_id=dlzdhsb"
+      }
+    ]
+  },
+  {
+    "id": "2017-严铭",
+    "date": "2024-08-30",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://patentimages.storage.googleapis.com/35/ba/15/b59ba4431014d8/CN118572745A.pdf#page=1",
+    "orcid": "",
+    "title": "压缩空气和电池混合储能容量优化配置方法",
+    "author": "严铭",
+    "position": 3,
+    "total": 8,
+    "journal": "CN118572745A · 中国电建华东院",
+    "type": "发明专利申请公开",
+    "why": "申请单位和同年期刊署名相互核对。",
+    "sources": [
+      {
+        "title": "能源工程 · 中欧海上风电标准研究署名",
+        "url": "https://nygc.cbpt.cnki.net/portal/journal/portal/client/paper/abdb512a66315dc8e62749e5455dc75b"
+      }
+    ]
+  },
+  {
+    "id": "2017-陈彦臣",
+    "date": "2024",
+    "online": "",
+    "print": "",
+    "doi": "10.7536/PC230919",
+    "url": "https://manu56.magtech.com.cn/progchem/CN/10.7536/PC230919",
+    "orcid": "",
+    "title": "聚合物多孔表界面材料的构筑及给药应用",
+    "author": "陈彦臣",
+    "position": 1,
+    "total": 5,
+    "journal": "化学进展 36（5）679–695",
+    "type": "综述",
+    "why": "期刊原页列浙大高分子系和完整作者名单。",
+    "sources": [
+      {
+        "title": "《化学进展》2024 年第 5 期，679 至 695 页",
+        "url": "https://manu56.magtech.com.cn/progchem/CN/10.7536/PC230919"
+      }
+    ]
+  },
+  {
+    "id": "2017-冯筱扬",
+    "date": "2020-06-04",
+    "online": "2020-06-04",
+    "print": "2020-08",
+    "doi": "10.1016/j.neuron.2020.04.027",
+    "url": "https://doi.org/10.1016/j.neuron.2020.04.027",
+    "orcid": "",
+    "title": "Incerta-thalamic Circuit Controls Nocifensive Behavior via Cannabinoid Type 1 Receptors",
+    "author": "Xiao-Yang Feng",
+    "position": 4,
+    "total": 14,
+    "journal": "Neuron",
+    "type": "期刊论文",
+    "why": "浙大报道和出版商逐名对应。学校记载 6 月 4 日发表，元数据所列 8 月为卷期。",
+    "sources": [
+      {
+        "title": "浙江大学 · 2020 年《Neuron》团队成员及个人署名",
+        "url": "https://www.zju.edu.cn/2020/0605/c32861a2148319/pagem.htm"
+      },
+      {
+        "title": "Neuron 论文原页 · 作者名单及单位",
+        "url": "https://www.cell.com/neuron/pdf/S0896-6273%2820%2930319-6.pdf#page=2"
+      }
+    ]
+  },
+  {
+    "id": "2017-冯筱扬",
+    "date": "2024-02-12",
+    "online": "2024-02-12",
+    "print": "2024-03",
+    "doi": "10.1038/s41593-023-01562-7",
+    "url": "https://doi.org/10.1038/s41593-023-01562-7",
+    "orcid": "",
+    "title": "A molecularly defined amygdala-independent tetra-synaptic forebrain-to-hindbrain pathway for odor-driven innate fear and anxiety",
+    "author": "Xiaoyang Feng",
+    "position": 4,
+    "total": 12,
+    "journal": "Nature Neuroscience",
+    "type": "期刊论文 · 共同第一作者",
+    "why": "署名次序第四。浙大及期刊说明列为共同第一作者。",
+    "sources": [
+      {
+        "title": "浙大医学院 · 2024 年论文合作分工与共同第一作者",
+        "url": "https://www.zju.edu.cn/2024/0213/c76700a2877658/page.htm"
+      },
+      {
+        "title": "PubMed · Nature Neuroscience 论文题录及作者顺序",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38347199/"
+      }
+    ]
+  }
+]

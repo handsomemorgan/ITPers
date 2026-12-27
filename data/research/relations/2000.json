@@ -1,0 +1,834 @@
+[
+  {
+    "id": "2000-潘晓菡",
+    "other": "",
+    "date": "2015-10-27",
+    "a": "Xiaohan Pan（潘晓菡）",
+    "relation": "历史持股 49%",
+    "b": "英国投资管理公司 09281759",
+    "text": "AR01 列 245 万股与总数 500 万股，Xia Wang 为 255 万股。现行重大控制人页只列 Xia Wang，不能仅据 2015 表推断当前持股。",
+    "level": "历史截面",
+    "sources": [
+      {
+        "title": "Companies House｜09281759，2015 年 AR01 股东全表第 3 页",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/09281759/filing-history/MzEzNjcyMjQwMmFkaXF6a2N4/document?format=pdf&download=0#page=3"
+      },
+      {
+        "title": "Companies House｜09281759 重大控制人登记",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/09281759/persons-with-significant-control"
+      },
+      {
+        "title": "Companies House｜09281759，2026 年 4 月确认声明股本页",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/09281759/filing-history/MzUyMDcxMDM3OWFkaXF6a2N4/document?format=pdf&download=0#page=3"
+      }
+    ]
+  },
+  {
+    "id": "2000-潘晓菡",
+    "other": "",
+    "date": "2021-12-09",
+    "a": "Xiaohan Pan（潘晓菡）",
+    "relation": "设立时 4900／10000 股",
+    "b": "Ark Real Assets Services Ltd · 13791870",
+    "text": "设立时为 49%。英国重大控制人登记为超过 25%、不超过 50%。",
+    "level": "历史截面",
+    "sources": [
+      {
+        "title": "Companies House｜13791870，2021 年设立文件第 6 页初始股东",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/13791870/filing-history/MzMyMjg3MzY5NWFkaXF6a2N4/document?format=pdf&download=0#page=6"
+      },
+      {
+        "url": "https://find-and-update.company-information.service.gov.uk/company/13791870/persons-with-significant-control",
+        "title": "Companies House｜13791870 重大控制人和董事任免权"
+      }
+    ]
+  },
+  {
+    "id": "2000-潘晓菡",
+    "other": "",
+    "date": "2022-03-07",
+    "a": "Xiaohan Pan（潘晓菡）",
+    "relation": "设立时 51／100 股",
+    "b": "Ark Family Office Ltd · 13960353",
+    "text": "设立时为 51%。控制人页的股份和表决权区间为超过 50% 且低于 75%，另列董事任免权。",
+    "level": "历史截面",
+    "sources": [
+      {
+        "title": "Companies House｜13960353，2022 年设立文件第 6 页初始股东",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/13960353/filing-history/MzMzMTk5NjMwMGFkaXF6a2N4/document?format=pdf&download=0#page=6"
+      },
+      {
+        "title": "Companies House｜13960353 重大控制人和表决权区间",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/13960353/persons-with-significant-control"
+      },
+      {
+        "title": "Companies House｜13960353，2026 年 3 月确认声明股本页",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/13960353/filing-history/MzUwOTAyNDMzNGFkaXF6a2N4/document?format=pdf&download=0#page=3"
+      }
+    ]
+  },
+  {
+    "id": "2000-宋玄壁",
+    "other": "",
+    "date": "2019-12-31",
+    "a": "SVF Zen JVCO (Singapore) Pte. Ltd.",
+    "relation": "持有 51% 表决权",
+    "b": "ZA Tech Global Limited",
+    "text": "软银愿景基金相关投资主体。该期董事任命权另有安排。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "众安在线 2018 中期业绩 · 软银愿景基金签约主体",
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2018/0827/ltn20180827309_c.pdf#page=59"
+      },
+      {
+        "title": "众安在线 2019 年报 · SVF 出资和表决权",
+        "url": "https://static.zhongan.com/website/corporate/ipo/2019/pdf/Annual%20Report%202019.pdf#page=175"
+      }
+    ]
+  },
+  {
+    "id": "2000-宋玄壁",
+    "other": "",
+    "date": "2019 年披露",
+    "a": "众安国际",
+    "relation": "持股 49%，拥有多数董事任命权",
+    "b": "ZA Tech Global Limited",
+    "text": "董事会与管理层任命安排构成控制依据。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "百仕达 2019 通函 · 前称安安科技国际、合资公司持股表",
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2019/0816/ltn20190816479_c.pdf#page=10"
+      },
+      {
+        "title": "百仕达 2019 通函 · 持股不足一半仍控制的原因",
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2019/0816/ltn20190816479_c.pdf#page=54"
+      },
+      {
+        "title": "众安在线 2019 年报 · SVF 出资和表决权",
+        "url": "https://static.zhongan.com/website/corporate/ipo/2019/pdf/Annual%20Report%202019.pdf#page=175"
+      }
+    ]
+  },
+  {
+    "id": "2000-宋玄壁",
+    "other": "",
+    "date": "2021-11-30",
+    "a": "宋玄壁",
+    "relation": "董事（当期通函）",
+    "b": "众安科技（国际）集团有限公司",
+    "text": "依据交易通函，不外推至当前。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "百仕达 2021 年 11 月通函 · 合资公司定义",
+        "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2021/1130/2021113000715_c.pdf#page=4"
+      },
+      {
+        "title": "百仕达 2021 年 11 月通函 · 宋玄壁与合资公司董事会",
+        "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2021/1130/2021113000715_c.pdf#page=12"
+      }
+    ]
+  },
+  {
+    "id": "2000-宋玄壁",
+    "other": "",
+    "date": "2023-12-31",
+    "a": "众安国际",
+    "relation": "当期权益 100%",
+    "b": "ZA Tech Global Limited",
+    "text": "同表 2022 年对照为 49%，后续另有外部融资。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "百仕达 2023 年报 · ZA Tech Global 2022 与 2023 年权益对照",
+        "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2024/0429/2024042901316.pdf#page=119"
+      }
+    ]
+  },
+  {
+    "id": "2000-宋玄壁",
+    "other": "",
+    "date": "2024-06",
+    "a": "ZA Tech Global Limited",
+    "relation": "更名",
+    "b": "Peak3 (Hong Kong) Limited",
+    "text": "香港法律主体沿革与品牌发布可相互校验。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "百仕达 2024 年报 · 3 月 A 轮与 6 月更名",
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0423/2025042300695.pdf#page=10"
+      },
+      {
+        "title": "Peak3 · 公布 3,500 万美元 A 轮与更名，2024-06-19",
+        "url": "https://peak3.com/news/zatech-rebrands-as-peak3-raises-us35m"
+      },
+      {
+        "title": "众安在线 2026 中期业绩 · Peak3 的定义与前称",
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500366.pdf#page=73"
+      }
+    ]
+  },
+  {
+    "id": "2000-宋玄壁",
+    "other": "",
+    "date": "2025-12-31",
+    "a": "众安在线",
+    "relation": "合营公司权益 43.43%",
+    "b": "众安国际（ZA Global）",
+    "text": "集团口径。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "众安在线 2025 年度业绩 · 合营公司权益",
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0319/2026031900592.pdf#page=157"
+      },
+      {
+        "title": "众安在线 2026 中期业绩 · 众安国际的定义",
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500366.pdf#page=74"
+      }
+    ]
+  },
+  {
+    "id": "2000-宋玄壁",
+    "other": "",
+    "date": "2025-12-31",
+    "a": "Z Fin Limited",
+    "relation": "直接权益 43.50%",
+    "b": "众安国际（ZA Global）",
+    "text": "年报亦列主要附属公司，列报视角为 Z Fin。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "Z Fin 2025 年报 · 附注 17，ZA Global 与主要附属公司",
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0430/2026043000130_c.pdf#page=110"
+      }
+    ]
+  },
+  {
+    "id": "2000-宋玄壁",
+    "other": "",
+    "date": "2026-08-25",
+    "a": "众安国际（ZA Global）",
+    "relation": "非全资子公司",
+    "b": "Peak3 (Hong Kong) Limited",
+    "text": "最新所引定义页未列明现时直接百分比。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "众安在线 2026 中期业绩 · Peak3 的定义与前称",
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500366.pdf#page=73"
+      },
+      {
+        "title": "众安在线 2026 中期业绩 · 众安国际的定义",
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500366.pdf#page=74"
+      }
+    ]
+  },
+  {
+    "id": "2000-宋玄壁",
+    "other": "",
+    "date": "2026 年官网",
+    "a": "宋玄壁",
+    "relation": "创始人、CEO 及董事",
+    "b": "Peak3",
+    "text": "公司人物页列明英文全名，个人权益未披露。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "Peak3 董事与创始人 · Bill (Xuanbi) Song 的履历及文章",
+        "url": "https://peak3.com/company/team/bill-song"
+      },
+      {
+        "title": "北京大学 · 宋玄壁谈中国保险科技国际化",
+        "url": "https://econ.pku.edu.cn/ccissr/bxxljz/50161zgbxy383059.htm"
+      }
+    ]
+  },
+  {
+    "id": "2000-求非曲",
+    "other": "",
+    "date": "2019-11-28",
+    "a": "求非曲",
+    "relation": "获委任为非执行董事",
+    "b": "喜相逢集团",
+    "text": "以 2020 年申请稿记载为准。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "喜相逢 2020 年申请稿 · 董事履历，第 263 页",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN202007211393200195_22.pdf#page=5"
+      }
+    ]
+  },
+  {
+    "id": "2000-求非曲",
+    "other": "",
+    "date": "2020-11",
+    "a": "求非曲",
+    "relation": "公告列为法定代表人",
+    "b": "杭州金小桔新能源科技有限公司",
+    "text": "两家法人各认缴一半。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "金固 2020-063 · 普通合伙人的法定代表人和三方出资",
+        "url": "https://epaper.cs.com.cn/zgzqb/html/2020-11/20/nw.D110000zgzqb_20201120_7-B017.htm"
+      },
+      {
+        "title": "金固 2020-062 · 金小桔完成设立，两方各出 110 万元",
+        "url": "https://notice.10jqka.com.cn/api/pdf/91e713e910bc6f58.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "2000-求非曲",
+    "other": "",
+    "date": "2021-01",
+    "a": "求非曲",
+    "relation": "受执行事务合伙人委派",
+    "b": "杭州金木吉新能源科技合伙企业（有限合伙）",
+    "text": "执行事务合伙人是金小桔。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "金固 2021 年 1 月进展公告 · 第 1 页，三方出资、执行事务合伙人与委派代表",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN202101191452114395_1.pdf?1611070806000.pdf=#page=1"
+      }
+    ]
+  },
+  {
+    "id": "2000-求非曲",
+    "other": "",
+    "date": "2021-01",
+    "a": "杭州金小桔新能源科技有限公司",
+    "relation": "担任执行事务合伙人",
+    "b": "杭州金木吉新能源科技合伙企业（有限合伙）",
+    "text": "普通合伙人初始认缴 200 万元。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "金固 2021 年 1 月进展公告 · 第 1 页，三方出资、执行事务合伙人与委派代表",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN202101191452114395_1.pdf?1611070806000.pdf=#page=1"
+      }
+    ]
+  },
+  {
+    "id": "2000-求非曲",
+    "other": "",
+    "date": "2023-11",
+    "a": "福州兴星投资发展有限公司",
+    "relation": "财产份额 5%",
+    "b": "杭州金木吉新能源科技合伙企业（有限合伙）",
+    "text": "以星云股份的法律意见书为准。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "星云股份补充法律意见书（三） · 第 5 页，金木吉财产份额",
+        "url": "https://reportdocs.static.szse.cn/UpFiles/rasinfodisc1/202311/RAS_202311_BC9CF7CD40144DFFAD3CD007C90DEB9B.pdf#page=5"
+      },
+      {
+        "title": "星云股份补充法律意见书（三） · 第 53 页，投资时间和业务合作",
+        "url": "https://reportdocs.static.szse.cn/UpFiles/rasinfodisc1/202311/RAS_202311_BC9CF7CD40144DFFAD3CD007C90DEB9B.pdf#page=53"
+      }
+    ]
+  },
+  {
+    "id": "2000-林蕙佳",
+    "other": "",
+    "date": "2026-12 查阅",
+    "a": "Huijia (Rachel) Lin",
+    "relation": "担任讲席教授",
+    "b": "University of Washington · Edward D. Lazowska Professorship",
+    "text": "学校在任名录与教师页一致。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "UW Allen School · Huijia (Rachel) Lin 的现行院系头衔",
+        "url": "https://www.cs.washington.edu/people/faculty/huijia-rachel-lin/"
+      },
+      {
+        "title": "UW 讲席目录 · Edward D. Lazowska Professorship 的在任教师",
+        "url": "https://www.cs.washington.edu/giving/faculty-excellence/professorships-chairs/"
+      }
+    ]
+  },
+  {
+    "id": "2000-程柯",
+    "other": "",
+    "date": "2022—2023",
+    "a": "程柯",
+    "relation": "跨学科研究执行主任",
+    "b": "NC State University",
+    "text": "报道给出了工作职责和生效日期。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "北卡州立大学教务长办公室 · 跨学科工作任命及职责",
+        "url": "https://provost.ncsu.edu/news/2022/12/ke-cheng-named-executive-director-of-interdisciplinary-scholarship/"
+      },
+      {
+        "title": "欧洲科学院 · Ke Cheng，历任职务、学术服务及荣誉",
+        "url": "https://www.ae-info.org/ae/Member/Cheng_Ke"
+      }
+    ]
+  },
+  {
+    "id": "2000-程柯",
+    "other": "",
+    "date": "2024-07",
+    "a": "程柯",
+    "relation": "获任 Alan L. Kaganov 讲席",
+    "b": "Columbia University",
+    "text": "哥大任命公告。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "哥伦比亚大学工程学院 · 2024 年讲席任命公告",
+        "url": "https://www.engineering.columbia.edu/about/news/faculty-appointed-named-professorships"
+      }
+    ]
+  },
+  {
+    "id": "2000-宋玄壁",
+    "other": "",
+    "date": "2018-07-31",
+    "a": "SoftBank Vision Fund L.P.",
+    "relation": "全资持有",
+    "b": "SVF Zen JVCO (Singapore) Pte. Ltd.",
+    "text": "按 2019 年半年报对协议的说明，不代表最新结构。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "百仕达 · 2019 年中报对新加坡签约方及其上层基金的说明",
+        "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2019/0920/ltn20190920105.pdf#page=13"
+      },
+      {
+        "title": "新加坡会计与企业管理局（ACRA） · 登记表 S，查企业编号 201804205C",
+        "url": "https://data.gov.sg/datasets/d_df7d2d661c0c11a7c367c9ee4bf896c1/view"
+      }
+    ]
+  },
+  {
+    "id": "2000-张新觉",
+    "other": "",
+    "date": "2011-02",
+    "a": "张新觉",
+    "relation": "高级投资经理",
+    "b": "通联创业投资股份有限公司",
+    "text": "由该机构提名到海利得董事会。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "海利得 · 通联推荐董事及候选人履历，2011 年 2 月 11 日",
+        "url": "https://epaper.stcn.com/paper/zqsb/page/1/2011-02-11/D005/59751297355930674.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "2000-张新觉",
+    "other": "",
+    "date": "2011-02—08",
+    "a": "张新觉",
+    "relation": "董事、提名委员会委员",
+    "b": "浙江海利得新材料股份有限公司",
+    "text": "2011 年增补董事并于当年 8 月辞职。委员身份见辞职披露。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "海利得 · 通联推荐董事及候选人履历，2011 年 2 月 11 日",
+        "url": "https://epaper.stcn.com/paper/zqsb/page/1/2011-02-11/D005/59751297355930674.pdf#page=1"
+      },
+      {
+        "title": "海利得 · 3 月 31 日出席会议的董事名单",
+        "url": "https://epaper.stcn.com/paper/zqsb/page/1/2011-04-01/D025/81471301600493376.pdf#page=1"
+      },
+      {
+        "title": "新浪财经 · 8 月 18 日海利得董事及提名委员会委员辞职",
+        "url": "https://msn.finance.sina.com.cn/20110818/1721239790.html"
+      }
+    ]
+  },
+  {
+    "id": "2000-张新觉",
+    "other": "",
+    "date": "2011-03-24",
+    "a": "通联创业投资股份有限公司",
+    "relation": "第二大股东",
+    "b": "浙江海利得新材料股份有限公司",
+    "text": "发行登记后 5,440 万股，约 18.23%。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "海利得 2011-011 号公告 · 两次股东名册和增发数",
+        "url": "https://epaper.stcn.com/paper/zqsb/page/1/2011-03-30/D013/4431301427624939.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "2000-张新觉",
+    "other": "",
+    "date": "2011 年",
+    "a": "通联资本管理有限公司",
+    "relation": "控股股东",
+    "b": "通联创业投资股份有限公司",
+    "text": "2.5 亿股，占 3 亿股的 83.33%。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "国浩律师 · 南通锻压 IPO 补充法律意见书，通联创投关联方",
+        "url": "https://static.cninfo.com.cn/finalpage/2011-12-09/60303045.PDF#page=16"
+      },
+      {
+        "title": "民生证券 · 北斗星通收购项目独立财务顾问报告，通联创投沿革",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201502100008350722_1.pdf#page=67"
+      }
+    ]
+  },
+  {
+    "id": "2000-张新觉",
+    "other": "",
+    "date": "2019-12",
+    "a": "张新觉",
+    "relation": "创始人、总经理",
+    "b": "火丁智能照明（广东）有限公司",
+    "text": "校报署名时职衔。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙江大学校报《ITPer 说》",
+        "url": "https://www.zju.edu.cn/2019/1227/c44176a1900441/page.htm"
+      },
+      {
+        "title": "广东省科技厅 · 2020 年第五批更名企业，第 59 项",
+        "url": "https://gdstc.gd.gov.cn/attachment/0/401/401694/3087301.pdf#page=4"
+      }
+    ]
+  },
+  {
+    "id": "2000-张新觉",
+    "other": "",
+    "date": "2021-10",
+    "a": "张新觉",
+    "relation": "格栅灯共同发明人",
+    "b": "郑志宏、谢文锋、金名亮",
+    "text": "专利权人是火丁智能照明。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "国家知识产权局 · 格栅灯，CN214500987U",
+        "url": "https://patentimages.storage.googleapis.com/19/15/d5/97a41baaec1380/CN214500987U.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "2000-魏仕杰",
+    "other": "",
+    "date": "2006",
+    "a": "吴晓波",
+    "relation": "硕士论文指导",
+    "b": "魏仕杰",
+    "text": "学位题录写明导师。同年度管理学院会议论文也有两人署名。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "魏仕杰学位目录 · 管理科学与工程，导师吴晓波",
+        "url": "https://www.xueweilunwen.com/doc/994761"
+      },
+      {
+        "title": "浙大人文社科研究奖励目录｜第 66 项",
+        "url": "https://rwsk.zju.edu.cn/_upload/article/files/bd/cd/17b4747d49debacbb05e78f3c358/38da0f93-020d-4ad2-a3cb-d87bafb40643.pdf#page=11"
+      }
+    ]
+  },
+  {
+    "id": "2000-陶泽",
+    "other": "",
+    "date": "2020、2021、2023 及现任名单",
+    "a": "陶泽",
+    "relation": "监事",
+    "b": "中国儿童少年基金会",
+    "text": "三期审计附注写北京易善信用管理有限公司。现任名单写北京易善智能科技有限公司。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "中国儿童少年基金会 2020 年度财务报表附注 · 第 17 页",
+        "url": "https://www.cctf.org.cn/d/file/report/auditing/2021-03-31/c88d1a5dfaaebfeab2ceb2d9c70263e2.pdf#page=17"
+      },
+      {
+        "title": "中国儿童少年基金会 2021 年度财务报表附注 · 第 19 页",
+        "url": "https://www.cctf.org.cn/d/file/report/auditing/2022-06-08/08b55a747576616dad4746944baf5932.pdf#page=19"
+      },
+      {
+        "title": "中国儿童少年基金会 2023 年度财务报表附注 · 第 18 页",
+        "url": "https://www.cctf.org.cn/d/file/report/auditing/2024-04-01/a27c61d342b30e25ad6525472ec8e791.pdf#page=18"
+      },
+      {
+        "title": "中国儿童少年基金会 · 现任理事、监事，监事栏",
+        "url": "https://www.cctf.org.cn/about/council.html?v=2"
+      }
+    ]
+  },
+  {
+    "id": "2000-陶泽",
+    "other": "",
+    "date": "企业列表及基金会现任页",
+    "a": "陶泽",
+    "relation": "法定代表人，基金会另称总裁",
+    "b": "北京易善智能科技有限公司",
+    "text": "企查查公开列表写注册资本 122.5 万元。未取得股东明细，未推定持股。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "中国儿童少年基金会 · 现任理事、监事，监事栏",
+        "url": "https://www.cctf.org.cn/about/council.html?v=2"
+      },
+      {
+        "title": "企查查 · 主数据管理企业列表中北京易善智能科技有限公司条目",
+        "url": "https://top.qcc.com/tc/4691f5eeb6e9.html"
+      }
+    ]
+  },
+  {
+    "id": "2000-陶泽",
+    "other": "",
+    "date": "2026-01 至 11 月",
+    "a": "易善数据",
+    "relation": "共同举办捐赠研究发布会及专题活动",
+    "b": "清华大学公益慈善研究院",
+    "text": "名单中有陶泽及具名项目负责人张文镝，主持、报告分工按场次记录。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "中国慈善联合会 · 清华大学发布《中国慈善捐赠2025》",
+        "url": "https://www.charityalliance.org.cn/ds/2608985472.html"
+      },
+      {
+        "title": "中国慈善捐赠 · 2026 年 6 月 17 日科技慈善研讨",
+        "url": "https://www.givingchina.org/newsinfo/3201207.html"
+      },
+      {
+        "title": "中国慈善捐赠 · 2026 年 11 月 20 日教育专题沙龙",
+        "url": "https://www.givingchina.org/newsinfo/3230694.html"
+      }
+    ]
+  },
+  {
+    "id": "2000-郑旭颖",
+    "other": "",
+    "date": "2024",
+    "a": "郑旭颖",
+    "relation": "共同参与《文学概论》教改与竞赛",
+    "b": "孙旭辉",
+    "text": "竞赛中分属团队教师、主讲，立项时分别为参与人、主持人。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "省教育厅附件二 · 本科备案项目第 421 项，孙旭辉主持",
+        "url": "https://jww.zjgsu.edu.cn/_upload/article/files/f4/bf/90b003484416b0efeb0dbc0b5c60/eed92b46-8b6a-43f6-a870-cb7f5143e9f7.pdf#page=42"
+      },
+      {
+        "title": "浙江省第四届高校教师教学创新大赛 · 团队教师第 187 项",
+        "url": "https://www.wku.edu.cn/sites/main.prod.dpmgr.wku.edu.cn/files/2024-05/guanyugongbuzhejiangshengdisijiegaoxiaojiaoshijiaoxuechuangxindasaihuojiangmingdandetongzhi.pdf#page=13"
+      }
+    ]
+  },
+  {
+    "id": "2000-梅维泉",
+    "other": "",
+    "date": "招聘会存档及工商页",
+    "a": "梅维泉",
+    "relation": "公司负责人，工商页列为法定代表人",
+    "b": "杭州方格科技有限公司",
+    "text": "两个来源均列名。法定代表人信息不能换算为持股。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "强化班官网存档 · 招聘会企业介绍，艾科瑞思、游戏多、有数金服及杭州方格科技",
+        "url": "https://web.archive.org/web/20200116165320id_/http://itper.org/index.php/Index/viewPost/id/48"
+      },
+      {
+        "title": "建设通 · 杭州方格科技工商信息",
+        "url": "https://www.cbi360.net/hhb/sg_1081422/"
+      }
+    ]
+  },
+  {
+    "id": "2000-陈佳佳",
+    "other": "",
+    "date": "2018-02-27",
+    "a": "陈佳佳",
+    "relation": "发明人，专利权人另列",
+    "b": "江苏艾思特信息科技有限公司",
+    "text": "移动回程光纤通信网络，CN105024755B。只确认该项成果的关系。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "CN105024755B《移动回程光纤通信网络》授权公告首页 · 专利权人、发明人",
+        "url": "https://patentimages.storage.googleapis.com/85/ce/86/db05e2a5ab14d7/CN105024755B.pdf#page=1"
+      },
+      {
+        "title": "CN105024755B · 同一申请的公开、授权记录",
+        "url": "https://patents.google.com/patent/CN105024755B/zh"
+      }
+    ]
+  },
+  {
+    "id": "2000-梅维泉",
+    "other": "",
+    "date": "2018-02-27",
+    "a": "梅维泉",
+    "relation": "发明人，专利权人另列",
+    "b": "江苏艾思特信息科技有限公司",
+    "text": "移动回程光纤通信网络，CN105024755B。只确认该项成果的关系。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "CN105024755B《移动回程光纤通信网络》授权公告首页 · 专利权人、发明人",
+        "url": "https://patentimages.storage.googleapis.com/85/ce/86/db05e2a5ab14d7/CN105024755B.pdf#page=1"
+      },
+      {
+        "title": "CN105024755B · 同一申请的公开、授权记录",
+        "url": "https://patents.google.com/patent/CN105024755B/zh"
+      }
+    ]
+  },
+  {
+    "id": "2000-梅维泉",
+    "other": "2000-陈佳佳",
+    "date": "2002、2014 年申请",
+    "a": "梅维泉",
+    "relation": "两次共同署名，也曾同列公司管理层",
+    "b": "陈佳佳",
+    "text": "早期为共同专利权人，后来为共同发明人。招聘会企业介绍又分别列为杭州方格的负责人和首席技术总监。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "强化班官网存档 · 招聘会企业介绍，艾科瑞思、游戏多、有数金服及杭州方格科技",
+        "url": "https://web.archive.org/web/20200116165320id_/http://itper.org/index.php/Index/viewPost/id/48"
+      },
+      {
+        "title": "CN2588670Y《光纤通信的发射装置》授权公告首页 · 专利权人、设计人",
+        "url": "https://patentimages.storage.googleapis.com/73/5c/b5/675e10ecca350b/CN2588670Y.pdf#page=1"
+      },
+      {
+        "title": "CN105024755B《移动回程光纤通信网络》授权公告首页 · 专利权人、发明人",
+        "url": "https://patentimages.storage.googleapis.com/85/ce/86/db05e2a5ab14d7/CN105024755B.pdf#page=1"
+      },
+      {
+        "title": "CN105024755B · 同一申请的公开、授权记录",
+        "url": "https://patents.google.com/patent/CN105024755B/zh"
+      },
+      {
+        "title": "CN2588670Y · 申请与公告日期",
+        "url": "https://patents.google.com/patent/CN2588670Y/zh"
+      }
+    ]
+  },
+  {
+    "id": "2000-陈佳佳",
+    "other": "",
+    "date": "招聘会存档",
+    "a": "陈佳佳",
+    "relation": "首席技术总监",
+    "b": "杭州方格科技有限公司",
+    "text": "按招聘会当时的描述，未确认职务起止和持股情况。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "强化班官网存档 · 招聘会企业介绍，艾科瑞思、游戏多、有数金服及杭州方格科技",
+        "url": "https://web.archive.org/web/20200116165320id_/http://itper.org/index.php/Index/viewPost/id/48"
+      },
+      {
+        "title": "CN2588670Y《光纤通信的发射装置》授权公告首页 · 专利权人、设计人",
+        "url": "https://patentimages.storage.googleapis.com/73/5c/b5/675e10ecca350b/CN2588670Y.pdf#page=1"
+      },
+      {
+        "title": "KTH · Jiajia Chen 学术简历，含教育经历、中瑞研究中心及指导工作",
+        "url": "https://people.kth.se/~jiajiac/jiajiachen.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "2000-陈佳佳",
+    "other": "",
+    "date": "2009 至 2020 年",
+    "a": "陈佳佳",
+    "relation": "共同发明人及转让人",
+    "b": "爱立信（Ericsson）",
+    "text": "国际申请与各地授权记录可按六个项目核对。第一个项目留有转让登记，没有推定雇佣关系或许可费。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "KTH 收录的陈佳佳 16 页履历 · 专利清单第 1 至 9 项，第 15 页",
+        "url": "https://www.kth.se/files/view/jiajiac/5c25485d83da5d22bbd2f530/jiajia-chen_cv.pdf#page=15"
+      },
+      {
+        "title": "US9331811B2 · 权利转让登记与授权记录",
+        "url": "https://patents.google.com/patent/US9331811B2/fr"
+      },
+      {
+        "title": "WO2013147655A1 · 波分复用无源光网络监测",
+        "url": "https://patents.google.com/patent/WO2013147655A1"
+      },
+      {
+        "title": "EP2929641B1 · 波分复用无源光网络路由",
+        "url": "https://patents.google.com/patent/EP2929641B1/en"
+      },
+      {
+        "title": "US9887770B2 · 光纤传输监测收发器与方法",
+        "url": "https://patents.google.com/patent/US9887770B2/en"
+      },
+      {
+        "title": "WO2016039670A2 · 光网络回传节点，同族见 US10097269B2",
+        "url": "https://patents.google.com/patent/WO2016039670A2/en"
+      },
+      {
+        "title": "EP3391686B1 · 欧洲专利授权首页，申请号及五名发明人",
+        "url": "https://patentimages.storage.googleapis.com/df/e7/83/deebf39704e306/EP3391686B1.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "2000-陈佳佳",
+    "other": "2000-梅维泉",
+    "date": "2014-04",
+    "a": "陈佳佳",
+    "relation": "另有两项共同申请的履历记录",
+    "b": "梅维泉",
+    "text": "KTH 收录的履历第 7 至 9 项在同一月份出现 J. Chen 和 W. Mei。第 9 项申请号与授权原件相符，前两项仅见履历，未核实公开或授权。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "KTH 收录的陈佳佳 16 页履历 · 专利清单第 1 至 9 项，第 15 页",
+        "url": "https://www.kth.se/files/view/jiajiac/5c25485d83da5d22bbd2f530/jiajia-chen_cv.pdf#page=15"
+      },
+      {
+        "title": "KTH 收录的陈佳佳 16 页履历 · 第 9 项在中国的申请号，第 16 页",
+        "url": "https://www.kth.se/files/view/jiajiac/5c25485d83da5d22bbd2f530/jiajia-chen_cv.pdf#page=16"
+      },
+      {
+        "title": "CN105024755B《移动回程光纤通信网络》授权公告首页 · 专利权人、发明人",
+        "url": "https://patentimages.storage.googleapis.com/85/ce/86/db05e2a5ab14d7/CN105024755B.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "2000-梅维泉",
+    "other": "",
+    "date": "2016-07-27",
+    "a": "杭州方格科技有限公司",
+    "relation": "首批成员单位",
+    "b": "浙江省智慧交通产业联盟",
+    "text": "理事与成员为不同名单，方格在成员栏。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙江省智慧交通产业联盟首批理事及成员单位 · 2016 年 7 月",
+        "url": "https://www.doit.com.cn/p/251989.html"
+      }
+    ]
+  }
+]

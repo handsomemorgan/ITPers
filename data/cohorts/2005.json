@@ -10,16 +10,89 @@
       "name": "胡昊",
       "kind": "校友报道",
       "status": "人物资料",
+      "note": "强化班上海院友聚会明确写胡昊为 2005 级，本次活动记录提供补充。",
       "summary": "从化工转入管理和风险投资，关注浙大系早期科技团队。",
       "category": "投资/VC",
       "org": "藕舫天使",
       "role": "合伙人",
-      "asof": "2026",
+      "asof": "2026-11 机构资料／2026-07 个人公示",
       "education": "浙江大学化工系 2005 级，工学学士，辅修 ITP，后获管理学硕士。",
-      "career": "曾任复朴投资、信天创投合伙人。2026 年以藕舫天使合伙人身份担任“浙里”科学家创业营具身智能产业班路演点评导师。",
+      "career": "曾任复朴投资、信天创投合伙人。2026 年以藕舫天使合伙人身份担任“浙里”科学家创业营具身智能产业班路演点评导师。浙江大学杭州国际科创中心首批概念验证专家投委公示亦列其姓名和藕舫职务。",
       "life": "2023 年主持 ITP 上海院友聚会，组织校友按行业组队交流。",
       "tag": "国内代表",
+      "revision": "补充核对",
       "rank": 7,
+      "enroll": [
+        {
+          "url": "https://www.sohu.com/a/695188343_121124334",
+          "title": "ITP 上海院友聚会（强化班公众号转载）"
+        },
+        {
+          "title": "I Talk Party 公开活动资料（2026 年，未附原件）",
+          "archival": true
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-11-28",
+          "kind": "机构披露",
+          "title": "从上市公司公告看到藕舫青溪的资金构成",
+          "text": "金桥信息披露以 300 万元参与基金。公告列基金规模 1.4 亿元，管理人杭州藕舫创业投资管理有限公司为普通合伙人，另一载体藕舫白沙以有限合伙人身份认缴 5200 万元。基金投向强调有浙大师生、校友参与的早期泛科技公司。",
+          "match": "以管理公司全名连接至其任职机构。未认定胡昊个人控制、出资或经办该基金。",
+          "sources": [
+            {
+              "title": "金桥信息 2026-056 号公告｜第 1 页，金桥信息认购金额与风险提示",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-11-28/1225692655.PDF#page=1"
+            },
+            {
+              "title": "金桥信息 2026-056 号公告｜第 15 页，基金规模、期限、投向和出资比例",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-11-28/1225692655.PDF#page=15"
+            },
+            {
+              "title": "金桥信息 2026-056 号公告｜第 16 页，有限合伙人及出资情况",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-11-28/1225692655.PDF#page=16"
+            },
+            {
+              "title": "浙江大学杭州国际科创中心｜首批概念验证专家投委名单公示，2026-07-24",
+              "url": "https://hic.zju.edu.cn/2026/0724/c86075a3191327/page.htm"
+            }
+          ]
+        },
+        {
+          "date": "2026-07-24",
+          "kind": "科技投资",
+          "title": "进入浙大杭州国际科创中心概念验证专家投委公示名单",
+          "text": "中心公示将胡昊列为杭州藕舫创业投资管理有限公司合伙人。该名单能核实其参与概念验证环节的专家身份，不能还原单个项目的投票。",
+          "match": "机构全名及职务与藕舫团队页一致，按公示记录。",
+          "sources": [
+            {
+              "title": "浙江大学杭州国际科创中心｜首批概念验证专家投委名单公示，2026-07-24",
+              "url": "https://hic.zju.edu.cn/2026/0724/c86075a3191327/page.htm"
+            },
+            {
+              "title": "藕舫天使｜团队与业务介绍",
+              "url": "https://ofound-angel.tech/about/"
+            }
+          ]
+        },
+        {
+          "date": "2025-11-27",
+          "kind": "创业辅导",
+          "title": "浙大 MBA 创业俱乐部科创嘉年华路演评委",
+          "text": "作为藕舫天使合伙人参加杭州“智启未来 DemoDay”评审。评委围绕技术壁垒、商业模式、团队和融资路径给出反馈。",
+          "match": "原档案和来源同时列出胡昊与藕舫天使，组织、人物及业务方向一致。",
+          "sources": [
+            {
+              "title": "圆满落幕｜2025 “智启未来 DemoDay” 暨浙大 MBA 创业俱乐部首届科创嘉年华助力10家优质科创企业与资本成功对接！ - 创业邦",
+              "url": "https://www.cyzone.cn/article/817428.html"
+            },
+            {
+              "title": "关于我们 — OFOUND ANGEL 藕舫天使",
+              "url": "https://ofound-angel.tech/about/"
+            }
+          ]
+        }
+      ],
       "sources": [
         {
           "title": "I Talk Party 公开活动资料（2026 年，未附原件）",
@@ -45,46 +118,164 @@
           "url": "https://www.xetznet.cn/company-pc/yi-jiao/content?id=39771",
           "title": "萧山经济技术开发区｜具身智能产业班开营"
         }
-      ],
-      "updates": [
-        {
-          "date": "2025-11-27",
-          "kind": "创业辅导",
-          "title": "浙大 MBA 创业俱乐部科创嘉年华路演评委",
-          "text": "作为藕舫天使合伙人参加杭州“智启未来 DemoDay”评审。评委围绕技术壁垒、商业模式、团队和融资路径给出反馈。",
-          "match": "原档案和来源同时列出胡昊与藕舫天使，组织、人物及业务方向一致。",
-          "sources": [
-            {
-              "title": "圆满落幕｜2025 “智启未来 DemoDay” 暨浙大 MBA 创业俱乐部首届科创嘉年华助力10家优质科创企业与资本成功对接！ - 创业邦",
-              "url": "https://www.cyzone.cn/article/817428.html"
-            },
-            {
-              "title": "关于我们 — OFOUND ANGEL 藕舫天使",
-              "url": "https://ofound-angel.tech/about/"
-            }
-          ]
-        }
       ]
     },
     {
       "name": "董明",
       "kind": "校友报道",
       "status": "人物资料",
+      "note": "ITP 二十周年论坛介绍列 2005 级董明及老虎证券。",
       "summary": "参与创办互联网券商老虎证券。母公司 UP Fintech Holding 于 2019 年在纳斯达克上市，股票代码 TIGR。",
       "category": "创业/金融",
       "org": "老虎证券",
-      "role": "联合创始人",
-      "asof": "2019-10",
+      "role": "联合创始人，曾以集团副总裁身份发言",
+      "asof": "2023 年职务／2026 年企业记录",
       "education": "浙江大学能源与环境系统工程专业，2005 级 ITP。",
-      "career": "2019 年，浙江在线在上市报道中确认其联合创始人身份。同年列入 ITP 二十周年上市圆桌嘉宾介绍。",
-      "caution": "未核实最新管理职务，保留联合创始人身份。",
+      "career": "2019 年，浙江在线在上市报道中确认其联合创始人身份。同年列入 ITP 二十周年上市圆桌嘉宾介绍。2023 年，他以集团副总裁及联合创始人身份评价新加坡 CEO 交接。2026 年公开登记信息仍把他与境内研发主体北京向上融科联系在一起。",
+      "caution": "未确认其目前在上市母公司的执行职务或权益比例。境内法定代表人、VIE 股东和美股上市公司股东是不同概念。",
       "tag": "国际业务",
+      "revision": "补充核对",
       "rank": 23,
-      "sources": [
+      "enroll": [
         {
-          "url": "https://edu.zjol.com.cn/jyjsb/gx/201903/t20190322_9737203.shtml",
-          "title": "浙大校友参与创办的老虎证券赴美上市"
+          "url": "https://www.sohu.com/a/349370962_175828",
+          "title": "杭州未来科技城发布的 ITP 20 周年论坛嘉宾介绍"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-11-24",
+          "kind": "企业动态",
+          "title": "老虎国际第三季度业务数据",
+          "text": "集团三季度未经审计总营收 1.726 亿美元，同比下降 1.5%。季度末客户资产 648 亿美元，环比增长 6.7%。公司将其归因于资金净流入和市价变动，客户资产并不等于公司收入或自有资产。",
+          "match": "对应 TIGR 的上市母公司。用于跟踪业务，未归作董明个人业绩。",
+          "sources": [
+            {
+              "title": "UP Fintech｜2026 年第三季度未经审计业绩，11 月 24 日",
+              "url": "https://ir.itigerup.com/news-releases/news-release-details/fintech-holding-limited-reports-unaudited-third-quarter-2026/"
+            },
+            {
+              "title": "浙大校友参与创办的老虎证券赴美上市",
+              "url": "https://edu.zjol.com.cn/jyjsb/gx/201903/t20190322_9737203.shtml"
+            }
+          ]
         },
+        {
+          "date": "2026-11-24",
+          "kind": "持牌业务",
+          "title": "新加坡监管目录给的是哪家公司、哪种资格",
+          "text": "新加坡金融管理局的机构名录将该主体列为资本市场服务持牌机构，同时列示豁免财务顾问资格。这与集团年报对新加坡主体的叙述相符。",
+          "match": "日期取目录页标记。业务和市场准入按法人及司法辖区分别核验。",
+          "sources": [
+            {
+              "title": "新加坡金融管理局 · 持牌机构名录，Tiger Brokers (Singapore)",
+              "url": "https://eservices.mas.gov.sg/fid/institution/detail/225987-TIGER-BROKERS-"
+            },
+            {
+              "title": "美国 SEC · UP Fintech 2025 年 20-F，新加坡经纪与结算业务",
+              "url": "https://www.sec.gov/Archives/edgar/data/1756699/000119312526174855/tigr-20251231.htm"
+            },
+            {
+              "title": "新加坡会计与企业管理局（ACRA） · 登记表 T，查企业编号 201810449W",
+              "url": "https://data.gov.sg/datasets/d_72f37e5c5d192951ddc5513c2b134482/view"
+            }
+          ]
+        },
+        {
+          "date": "2026-06-02",
+          "kind": "企业披露",
+          "title": "跨境展业的监管与财报披露",
+          "text": "中国证监会 5 月 22 日通报对包括老虎在内的机构作出行政处罚事先告知。上市公司 6 月的季度业绩说明另述若干子公司收到通知及相应财务处理。两处均按文件自身口径列示，未据此认定董明个人受罚。",
+          "match": "对应境内外企业的披露，限定为公司事件。",
+          "sources": [
+            {
+              "title": "中国证监会｜跨境展业案件行政处罚事先告知，2026-05-22",
+              "url": "https://www.csrc.gov.cn/csrc/c100028/c7634330/content.shtml"
+            },
+            {
+              "title": "UP Fintech｜2026 年一季度业绩及监管事项说明",
+              "url": "https://ir.itigerup.com/news-releases/news-release-details/fintech-holding-limited-reports-unaudited-first-quarter-2026"
+            }
+          ]
+        },
+        {
+          "date": "2026-05-22",
+          "kind": "公司结构",
+          "title": "境内技术主体与海外上市公司的两种关系",
+          "text": "天眼查摘要称董明为北京向上融科科技发展有限公司法定代表人，与巫天华共同持股。UP Fintech 2025 年报把这家公司列作可变利益实体（VIE），并追溯到 2014 年的技术研发。境内持股不能折算成董明在美股公司的权益。",
+          "match": "企业全称、老虎证券、巫天华及董明四项信息相符。股东信息按报道时点保留。",
+          "sources": [
+            {
+              "title": "新浪财经转引天眼查｜北京向上融科的股东及法定代表人，2026-05-22",
+              "url": "https://finance.sina.com.cn/7x24/2026-05-22/doc-inhyumqm7637464.shtml"
+            },
+            {
+              "title": "企查查｜老虎证券项目与境内关联公司",
+              "url": "https://top.qcc.com/tc/87d6004c21d3.html"
+            },
+            {
+              "title": "美国 SEC｜UP Fintech 2025 年 20-F，组织结构和历史",
+              "url": "https://www.sec.gov/Archives/edgar/data/1756699/000119312526174855/tigr-20251231.htm"
+            }
+          ]
+        },
+        {
+          "date": "2025 年报",
+          "kind": "子公司权益",
+          "title": "主要子公司附件将新加坡券商的法定权益列为 100%",
+          "text": "集团在 20-F 附件 8.1 的新加坡券商一行列示 100% 法定所有权。正文称该公司是新加坡交易所证券、衍生品市场交易会员，同时是中央托收机构的结算会员与存托代理。",
+          "match": "附件没有逐级列出每个中间持股主体。这里是集团合并范围内权益，未换算成董明个人股份。",
+          "sources": [
+            {
+              "title": "美国 SEC · UP Fintech 2025 年 20-F 附件 8.1，主要子公司及法定权益比例",
+              "url": "https://www.sec.gov/Archives/edgar/data/1756699/000119312526174855/tigr-ex8_1.htm"
+            },
+            {
+              "title": "美国 SEC · UP Fintech 2025 年 20-F，新加坡经纪与结算业务",
+              "url": "https://www.sec.gov/Archives/edgar/data/1756699/000119312526174855/tigr-20251231.htm"
+            }
+          ]
+        },
+        {
+          "date": "2023",
+          "kind": "企业",
+          "title": "新加坡管理层交接",
+          "text": "在 Ian Leong 出任新加坡 CEO 的报道中，董明以集团联合创始人兼副总裁身份评价当地管理层的调整。",
+          "match": "Fintech Singapore 的 Dong Ming 与中文校友报道的姓名、公司、联合创始人角色一致。",
+          "sources": [
+            {
+              "title": "Fintech Singapore｜董明谈新加坡管理层交接，2023 年",
+              "url": "https://fintechnews.sg/78790/wealthtech/xiaomi-backed-tiger-brokers-singapore-names-ian-leong-as-ceo/"
+            },
+            {
+              "title": "浙大校友参与创办的老虎证券赴美上市",
+              "url": "https://edu.zjol.com.cn/jyjsb/gx/201903/t20190322_9737203.shtml"
+            }
+          ]
+        },
+        {
+          "date": "2018-03-27",
+          "kind": "境外主体",
+          "title": "新加坡券商与集团里的其他同名公司如何区分",
+          "text": "ACRA 的 T 表列出该券商编号 201810449W，成立日期为 3 月 27 日，与 UP Fintech 最新年度报告的主要子公司附件一致。",
+          "match": "按完整公司名和成立日匹配，未将较早的另一家新加坡企业混入。",
+          "sources": [
+            {
+              "title": "新加坡会计与企业管理局（ACRA） · 登记表 T，查企业编号 201810449W",
+              "url": "https://data.gov.sg/datasets/d_72f37e5c5d192951ddc5513c2b134482/view"
+            },
+            {
+              "title": "美国 SEC · UP Fintech 2025 年 20-F 附件 8.1，主要子公司及法定权益比例",
+              "url": "https://www.sec.gov/Archives/edgar/data/1756699/000119312526174855/tigr-ex8_1.htm"
+            },
+            {
+              "title": "Licences & Regulations - Tiger Brokers",
+              "url": "https://www.itiger.com/sg/about/license"
+            }
+          ]
+        }
+      ],
+      "sources": [
         {
           "url": "https://www.sohu.com/a/349370962_175828",
           "title": "杭州未来科技城发布的 ITP 20 周年论坛嘉宾介绍"
@@ -99,36 +290,153 @@
       "name": "顾莹樱",
       "kind": "校友报道",
       "status": "人物资料",
-      "summary": "连续创业，从游戏、移动穿搭社区、设计师品牌走到用 AI 辅助服装设计。",
+      "note": "2019 年浙大校报《ITPer 说》署为 2005 级，ITP 旧站招生稿作 04 级。当前按较晚的校报署名检索，只计一人。",
+      "summary": "从网页游戏转向服装行业。她把穿搭社区里反复出现的求购留言变成电商功能，随后创办设计师品牌平台 ICY，再用 iMuse.AI 帮助企业做款式研发。",
       "category": "创业/投资",
       "org": "上海抖忆科技／iMuse.AI",
       "role": "创始人",
       "asof": "2026-04",
-      "education": "2005 级 ITP，见浙大校报本人回顾。",
-      "career": "参与创办泛城科技，2010 年创办启融投资。此后创办穿衣助手和 ICY，后以 iMuse.AI 探索服装设计与企业数字资产。2026 年以抖忆科技创始人身份出席时尚发展大会。",
+      "education": "浙大 ITP 校友。校报署名为 2005 级，早年招生稿标作 04 级。",
+      "career": "早期参与 JJ 新型脱墨剂创业团队。2007 年以合伙创始人身份参加泛城科技，2010 年创办杭州启融投资。2012 年推出穿衣助手，后创办 ICY。2025 年以抖忆科技董事长、iMuse.AI 创始人身份到浙江理工大学讲课，2026 年以创始人身份参加中华美学时尚发展大会。",
       "life": "她说，高中时就想创业，在强化班找到了愿意和她一起讨论、试验想法的同伴。",
+      "caution": "年级有两种校方记录，仍需当年录取表。上海优梦和上海炫时的持股不用于推断上海抖忆的股权。",
       "tag": "国内代表",
+      "revision": "补充核对",
       "rank": 27,
+      "enroll": [
+        {
+          "title": "浙江大学校报 · 2019 年 12 月《ITPer 说》顾莹樱署名",
+          "url": "https://www.zju.edu.cn/2019/1227/c44176a1900441/page.htm"
+        },
+        {
+          "url": "https://web.archive.org/web/20150215220128id_/http://itper.org/index.php/Index/viewPost/id/33",
+          "title": "浙大 ITP 招生原文 · 2013 级招生与历届代表（2015 年网页存档）"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-04-25",
+          "kind": "公开活动",
+          "title": "从减少打样到讨论定制",
+          "text": "年初访谈中，顾莹樱把虚拟研发能否减少款式试错成本作为评价设计软件的标准。4 月在中华美学时尚发展大会谈到定制与文化在设计中的价值。",
+          "match": "2026 年采访和现场报道分别确认项目与公司。",
+          "sources": [
+            {
+              "title": "iMuse.AI 与服装设计行业访谈",
+              "url": "https://eu.36kr.com/en/p/3646630011031426"
+            },
+            {
+              "title": "〖2026中华美学时尚发展大会〗“上海定制”火了！上海抖忆科技有限公司创始人顾莹樱：AI技术的进步可以促进定制行业蓬勃发展_上观新闻",
+              "url": "https://www.shobserver.cn/sgh/detail?id=1740567"
+            },
+            {
+              "title": "〖2026中华美学时尚发展大会〗上海抖忆科技有限公司创始人顾莹樱：AI时代的到来，让文化第一次成为了时尚竞争中非常重要的元素_上观新闻",
+              "url": "https://www.jfdaily.com/sgh/detail?id=1740566"
+            }
+          ]
+        },
+        {
+          "date": "2025-10",
+          "kind": "教育与行业",
+          "title": "AI 设计工具进入服装学院",
+          "text": "浙江理工大学服装学院邀请顾莹樱与艺术与科技、数智时尚设计等专业师生讨论 AI 和服装设计。文汇报介绍过 iMuse 如何利用已有图片帮助设计师快速比较多套方案。",
+          "match": "校方明列上海抖忆科技董事长、iMuse.AI 创始人两项职务。",
+          "sources": [
+            {
+              "title": "浙江理工大学服装学院 · 顾莹樱与数智时尚设计学生交流",
+              "url": "https://fzxy.zstu.edu.cn/info/1042/2365.htm"
+            },
+            {
+              "title": "文汇报 · iMuse.AI 的服装设计场景，2025-05-04",
+              "url": "https://ggw.tongji.edu.cn/index.php?classid=1107&newsid=21106&t=show"
+            }
+          ]
+        },
+        {
+          "date": "2015 至 2020",
+          "kind": "品牌与资本",
+          "title": "穿衣助手和 ICY 的企业联系",
+          "text": "上海优梦对应穿衣助手。2015 年 11 月成立的上海炫时对应 ICY，项目库股东栏中优梦持有炫时 100%。ICY 此后有 2018 年和 2020 年两轮融资记录，均出现复星锐正。",
+          "match": "境内工商股东与融资投资人名单分开展示。项目库未注明股权摘要更新日。",
+          "sources": [
+            {
+              "title": "36氪项目库 · 穿衣助手及上海优梦登记摘要",
+              "url": "https://pitchhub.36kr.com/project/1679675502826245"
+            },
+            {
+              "title": "36氪项目库 · ICY 及上海炫时股东摘要",
+              "url": "https://pitchhub.36kr.com/project/1678213288440834"
+            }
+          ]
+        },
+        {
+          "date": "2012 至 2015",
+          "kind": "产品与融资",
+          "title": "评论区改变了穿衣助手",
+          "text": "团队原想让用户保存和分享穿搭照片。用户最常问的却是哪里能买到，于是团队先做导购，再在 2014 年加入交易功能。2015 年顾莹樱向媒体披露京东、祥峰资本参与数千万美元 B 轮。",
+          "match": "产品取舍来自当事人采访，融资金额使用当时报道的区间。",
+          "sources": [
+            {
+              "title": "中国企业家 · 顾莹樱回顾泛城、启融与穿衣助手的起点",
+              "url": "https://www.jiemian.com/article/429876.html"
+            },
+            {
+              "title": "36氪专访 · 从穿搭社区到交易，京东与祥峰参与 B 轮",
+              "url": "https://www.36kr.com/p/1641993617409"
+            },
+            {
+              "title": "36氪项目库 · 穿衣助手及上海优梦登记摘要",
+              "url": "https://pitchhub.36kr.com/project/1679675502826245"
+            }
+          ]
+        },
+        {
+          "date": "2007 至 2010",
+          "kind": "创业与投资",
+          "title": "在泛城做游戏，离开后看互联网投资",
+          "text": "据上海市政府转载报道，她在浙大读书期间和同学做《魔力学堂》。创业采访将其加入泛城的时间写为 2007 年。2010 年创办启融投资，项目库列有房途信息、阿拉丁信息等投资经历。",
+          "match": "泛城 2006 年已设立，个人加入时间与公司设立日分别记录。投资项目来自人物简介，未见金额或退出文件。",
+          "sources": [
+            {
+              "title": "上海市政府转载解放日报 · 顾莹樱谈网页游戏和设计软件",
+              "url": "https://www.shanghai.gov.cn/nw4411/20250502/6f4637fbeefa4c12b669bf33fab6f5e8.html"
+            },
+            {
+              "title": "中国企业家 · 顾莹樱回顾泛城、启融与穿衣助手的起点",
+              "url": "https://www.jiemian.com/article/429876.html"
+            },
+            {
+              "title": "36氪项目库 · 穿衣助手及上海优梦登记摘要",
+              "url": "https://pitchhub.36kr.com/project/1679675502826245"
+            },
+            {
+              "title": "金页奖会前专访泛城科技副总裁陈艺超_网页游戏_新浪游戏_新浪网",
+              "url": "https://games.sina.com.cn/w/n/2011-02-28/1606478137.shtml"
+            }
+          ]
+        },
+        {
+          "date": "在校期间",
+          "kind": "校友档案",
+          "title": "在网页游戏之前做过什么",
+          "text": "ITP 旧站介绍她参与 JJ 新型脱墨剂创业团队，曾获挑战杯全国银奖和浙江省创业计划竞赛特等奖，也参与《创业成就未来》的编辑。",
+          "match": "旧站和 2019 年校报均把她与泛城联系在一起。两份资料年级相差一年，保留原文出处。",
+          "sources": [
+            {
+              "url": "https://web.archive.org/web/20150215220128id_/http://itper.org/index.php/Index/viewPost/id/33",
+              "title": "浙大 ITP 招生原文 · 2013 级招生与历届代表（2015 年网页存档）"
+            },
+            {
+              "title": "浙江大学校报 · 2019 年 12 月《ITPer 说》顾莹樱署名",
+              "url": "https://www.zju.edu.cn/2019/1227/c44176a1900441/page.htm"
+            }
+          ]
+        }
+      ],
       "sources": [
         {
           "url": "https://edp.zju.edu.cn/news/53",
           "title": "浙江大学管理学院《ITP 创业琅琊榜》"
-        },
-        {
-          "url": "https://www.zju.edu.cn/2019/1227/c44176a1900441/page.htm",
-          "title": "浙江大学校报《ITPer 说》"
-        },
-        {
-          "url": "https://pitchhub.36kr.com/project/1678213288440834",
-          "title": "ICY | 项目信息-36氪"
-        },
-        {
-          "url": "https://eu.36kr.com/en/p/3646630011031426",
-          "title": "iMuse.AI 与服装设计行业访谈"
-        },
-        {
-          "url": "https://www.jfdaily.com/sgh/detail?id=1740566",
-          "title": "上观新闻｜2026 中华美学时尚发展大会"
         }
       ]
     },
@@ -136,23 +444,118 @@
       "name": "蔡肖羽",
       "kind": "校友报道",
       "status": "人物资料",
-      "summary": "浙大校报将其列为嘉锐基金创始人。监管文件可核实其在该私募管理公司的历史职务。",
+      "note": "2019 年浙大校报《ITPer 说》明确列为 2005 级 ITPer、嘉锐基金创始人。",
+      "summary": "校报采访中，他把自己主动向老师申请创业资助的经历视为一次转折。公开基金合同样本、浙江证监局文书和上海金融法院裁定分别能核对他在嘉锐的不同职务。",
       "category": "投资/基金管理",
       "org": "杭州嘉锐基金管理有限公司",
-      "role": "创始人，曾任法定代表人、总经理",
-      "asof": "2021-11",
-      "career": "2019 年以基金创始人身份接受校报采访。2021 年浙江证监局文件将其列为法定代表人、总经理。",
+      "role": "创始人，曾任法定代表人、执行董事和总经理",
+      "asof": "个人职务据 2021 年文书，机构记录至 2022-09",
+      "education": "浙江大学 ITP 2005 级。",
+      "career": "2016 年编号的基金合同样本列蔡肖羽为管理人的法定代表人。2019 年校报采访称其为嘉锐基金创始人。2021 年监管决定列其为总经理，法院文书另列为执行董事。",
       "life": "他在校报中回忆，自己曾主动向老师提交具体计划并获得资助。",
-      "caution": "2021 年 11 月 19 日，浙江证监局因公司委托不具备资格者募集资金、记录保存等问题向蔡肖羽出具警示函。",
-      "rank": 60,
-      "sources": [
+      "caution": "2021 年 11 月 19 日浙江证监局对蔡肖羽采取出具警示函的监督管理措施。2022 年基金业协会公告针对机构的私募基金管理人登记。这两份文件都不能说明其目前职务。",
+      "revision": "补充核对",
+      "rank": 25,
+      "enroll": [
         {
-          "url": "https://www.zju.edu.cn/2019/1227/c44176a1900441/page.htm",
-          "title": "浙江大学校报《ITPer 说》"
+          "title": "浙江大学校报《ITPer 说》",
+          "url": "https://www.zju.edu.cn/2019/1227/c44176a1900441/page.htm"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2022-09-09",
+          "kind": "机构登记",
+          "title": "协会公告将注销私募基金管理人登记",
+          "text": "中基协字〔2022〕422 号称杭州嘉锐等 11 家机构不能持续符合管理人登记要求，协会将注销相应登记，并要求妥善处置在管基金财产。",
+          "match": "该公告指向机构的私募基金管理人登记。企业法人存续和产品清算另需材料，公告未说明与前述个案存在因果关系。",
+          "sources": [
+            {
+              "title": "中国证券投资基金业协会 · 中基协字〔2022〕422 号",
+              "url": "https://www.amac.org.cn/zlgl/ycjy/ycjyjgclgg/202209/t20220909_22321.html"
+            }
+          ]
         },
         {
-          "url": "https://www.csrc.gov.cn/zhejiang/c103952/c1606404/content.shtml",
-          "title": "浙江证监局关于对蔡肖羽出具警示函的决定"
+          "date": "2021-12-24",
+          "kind": "机构诉讼",
+          "title": "一份执行和解后的解除冻结裁定",
+          "text": "上海金融法院文书列杭州嘉锐为申请执行人、蔡肖羽为其法定代表人及执行董事。申请执行内容含约 8,905.88 万元差额补足款及延期利息等。相关当事人提交和解协议后，法院裁定解除对一个账户的冻结。",
+          "match": "仅据该次程序裁定，无法得知和解款实际到账数或最终执行结果。申请金额也不属于蔡肖羽个人。",
+          "sources": [
+            {
+              "title": "上海金融法院（2021）沪74执740号 · 申请人及执行标的",
+              "url": "https://www.hshfy.sh.cn/shfy/web/flws2pdf.jsp?pa=adGFoPaOoMjAyMaOpu6Y3NNa0NzQwusUmd3N4aD0zJndzbGI91rTQ0LLDtqjK6QPdcssPdcssz#page=1"
+            },
+            {
+              "title": "上海金融法院（2021）沪74执740号 · 解除冻结裁定",
+              "url": "https://www.hshfy.sh.cn/shfy/web/flws2pdf.jsp?pa=adGFoPaOoMjAyMaOpu6Y3NNa0NzQwusUmd3N4aD0zJndzbGI91rTQ0LLDtqjK6QPdcssPdcssz#page=2"
+            }
+          ]
+        },
+        {
+          "date": "2021-11-19",
+          "kind": "监管记录",
+          "title": "公司和个人分别收到警示函",
+          "text": "浙江证监局指出公司委托不具备基金销售业务资格的单位或个人募集资金，以及投资者适当性记录等保管问题。个人决定列蔡肖羽为法定代表人、总经理，认定其对上述问题负有主要责任，采取出具警示函的监督管理措施。",
+          "match": "分别核对决定抬头、监管措施、日期和职务。原文没有把问题指向这里列出的合同样本。",
+          "sources": [
+            {
+              "title": "浙江证监局关于对蔡肖羽出具警示函的决定",
+              "url": "https://www.csrc.gov.cn/zhejiang/c103952/c1606404/content.shtml"
+            },
+            {
+              "title": "关于对杭州嘉锐基金管理有限公司采取出具警示函措施的决定_浙江监管局",
+              "url": "https://www.csrc.gov.cn/zhejiang/c103952/c1606377/content.shtml"
+            }
+          ]
+        },
+        {
+          "date": "2019-12-27",
+          "kind": "在校回忆",
+          "title": "申请资助之前，先与老师长谈",
+          "text": "他在浙大校报回忆，授课老师提出愿意资助有具体可行计划的同学。他主动去谈自己的计划，自述最终拿到老师承诺的 10 万元支持。",
+          "match": "校报访谈中的个人回忆。没有据此把老师列作公司的投资人。",
+          "sources": [
+            {
+              "title": "浙江大学校报《ITPer 说》",
+              "url": "https://www.zju.edu.cn/2019/1227/c44176a1900441/page.htm"
+            }
+          ]
+        },
+        {
+          "date": "2017-04-19",
+          "kind": "机构监管",
+          "title": "浙江证监局要求公司改正公开推介行为",
+          "text": "文件提到公司曾在未履行在线特定对象确定程序的情况下展示汇盈 1 号与汇金 1 号的预期收益、标的等信息，要求公司限期整改并提交报告。",
+          "match": "决定对象为公司，日期采用文件落款。",
+          "sources": [
+            {
+              "title": "关于对杭州嘉锐基金管理有限公司采取责令改正监管措施的决定_浙江监管局",
+              "url": "https://www.csrc.gov.cn/zhejiang/c103940/c1577555/content.shtml"
+            }
+          ]
+        },
+        {
+          "date": "2016 年合同样本",
+          "kind": "业务记录",
+          "title": "合同中的受托方和拟投资项目",
+          "text": "嘉泰 601 的公开合同样本将杭州嘉锐列为管理人，包商银行列为托管人，拟以委托贷款方式支持桐庐分水妙笔小镇文创园建设。",
+          "match": "样本第 11 页可核对姓名。合同编号等栏未填，无法证明完成募集、放款或兑付，也没有证据将此基金与下列监管决定相连。",
+          "sources": [
+            {
+              "title": "嘉泰 601 桐庐文创园专项私募基金合同样本 · 管理人、托管人与空白编号，PDF 第 1 页",
+              "url": "https://www.ybycf.com/uploadfile/2016121213045958.pdf#page=1"
+            },
+            {
+              "title": "嘉泰 601 桐庐文创园专项私募基金合同样本 · 管理人的法定代表人，PDF 第 11 页",
+              "url": "https://www.ybycf.com/uploadfile/2016121213045958.pdf#page=11"
+            },
+            {
+              "title": "嘉泰 601 桐庐文创园专项私募基金合同样本 · 合同约定的投资范围，PDF 第 16 页",
+              "url": "https://www.ybycf.com/uploadfile/2016121213045958.pdf#page=16"
+            }
+          ]
         }
       ]
     },
@@ -160,17 +563,61 @@
       "name": "宫广顺",
       "kind": "校友报道",
       "status": "人物资料",
-      "summary": "2019 年浙大新生代校友企业家榜单将其列为准独角兽企业相关的强化班院友。",
+      "note": "据 2019 年 ITP 二十周年报道，校友企业家准独角兽榜中有 2005 级宫广顺。两处报道内容同源。",
+      "summary": "2008 年浙大首届智能汽车竞赛中，电气学院“激流”队列有宫广顺。2019 年的 ITP 二十周年报道把他列在准独角兽企业相关校友中，未给出对应公司。",
       "category": "创业",
-      "role": "2019 年校友榜入选者",
+      "org": "浙江大学电气学院（竞赛时）",
+      "role": "智能汽车“激流”队队员、校友创业榜入选者",
       "asof": "2019-10",
-      "career": "校方转载的周年报道给出了年级和姓名，未在该段列明企业。",
-      "caution": "有同名企业登记，缺少足够的身份关联证据，未归入其履历。",
+      "education": "首届比赛获奖表转载中列为电气学院。2005 级班籍来自周年报道。",
+      "career": "学校档案馆记载，2008 年 4 月在玉泉校区首次用校赛选拔智能汽车全国赛代表队。获奖表转载把宫广顺与斯亚奇、王浩列在第 17 队，仅列参赛奖。",
+      "caution": "未找到把这位校友与具体企业一一对应的完整创业榜或企业家履历。单凭同名、城市和行业仍不能确定身份。",
+      "revision": "补充核对",
       "rank": 60,
-      "sources": [
+      "enroll": [
         {
-          "url": "https://m.thepaper.cn/newsDetail_forward_4823065",
-          "title": "钱江晚报｜ITP 二十周年校友企业家榜单"
+          "title": "钱江晚报 · 2019 年周年活动，2005 级宫广顺",
+          "url": "https://m.thepaper.cn/newsDetail_forward_4791525"
+        },
+        {
+          "title": "钱江晚报｜ITP 二十周年校友企业家榜单",
+          "url": "https://m.thepaper.cn/newsDetail_forward_4823065"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2019-10",
+          "kind": "校友活动",
+          "title": "ITP 二十周年报道点名 2005 级院友",
+          "text": "《钱江晚报》列举准独角兽企业榜单中的章垚鹏、林威、程远、宫广顺等人。该段未逐一对应公司。",
+          "match": "报道明写强化班和年级。",
+          "sources": [
+            {
+              "title": "钱江晚报 · 2019 年周年活动，2005 级宫广顺",
+              "url": "https://m.thepaper.cn/newsDetail_forward_4791525"
+            },
+            {
+              "title": "钱江晚报｜ITP 二十周年校友企业家榜单",
+              "url": "https://m.thepaper.cn/newsDetail_forward_4823065"
+            }
+          ]
+        },
+        {
+          "date": "2008",
+          "kind": "创赛",
+          "title": "激流 · 参赛奖",
+          "text": "浙江大学首届华硕杯大学生智能汽车竞赛，宫广顺列为参赛队员。获奖表转载第 17 项列队员宫广顺、斯亚奇、王浩。 未见代表学校参加全国赛的记录。",
+          "match": "浙大校赛为在校期间，姓名与年级相符。时间由校档案馆核对，名单仅见转载。",
+          "sources": [
+            {
+              "title": "浙大首届智能汽车竞赛获奖表转载 · 第 17 队激流",
+              "url": "https://www.5idoc.com/doc/5a20360134.html"
+            },
+            {
+              "title": "浙江大学档案馆 · 2008 年 4 月 20 日大事记，序号 1521",
+              "url": "https://acv.zju.edu.cn/site/ztby_dsj_view.html?content=&currow=1520&pagesize=10&searchday=&searchmonth=&searchyear="
+            }
+          ]
         }
       ]
     },
@@ -178,15 +625,74 @@
       "name": "杨骥",
       "kind": "校友报道",
       "status": "人物资料",
-      "summary": "研究汽车振动与结构动力学。曾参与发动机冷却模块减振优化研究。",
+      "note": "新南威尔士大学个人页写明浙大机械本科和参加 ITP 的起止时间，按本科入学年归档。",
+      "summary": "早期研究怠速开空调时方向盘为什么会抖。2012 年赴悉尼，研究零件尺寸和材料不完全一致时如何预测振动，2017 年仍以新南威尔士大学为署名单位。",
       "category": "科研",
       "org": "新南威尔士大学振动与声学研究组（曾）",
-      "role": "博士生（历史记录）",
-      "asof": "博士阶段旧页",
+      "role": "振动与声学研究者（历史论文）",
+      "asof": "2017 年 4 月刊期",
       "education": "浙江大学机械工程本科（2005—2009）、硕士（2009—2012），2007—2009 年参加 ITP。后在新南威尔士大学攻读博士。",
-      "career": "曾在联合汽车电子及泛亚汽车技术中心实习。2012 年以第一作者在《浙江大学学报（工学版）》发表发动机冷却模块振动研究。研究组旧页载为博士候选人，后续任职尚未核实。",
-      "rank": 60,
+      "career": "曾在联合汽车电子及泛亚汽车技术中心实习。在浙大与企业工程师合作研究汽车冷却模块的减振。后与 Nicole Kessissoglou 等研究随机动力系统，2014 年起与 Béatrice Faverjon、Herwig Peters 合作，2017 年发表模型降阶研究。",
+      "caution": "课题组旧页的 2015 年是预计完成时间。尚未取得正式毕业记录，不以文章刊期推算本人在读年限或现职。",
+      "revision": "补充核对",
+      "rank": 37,
+      "enroll": [
+        {
+          "url": "https://www.varg.unsw.edu.au/ji.htm",
+          "title": "新南威尔士大学｜Ji Yang 的教育与研究履历"
+        }
+      ],
       "updates": [
+        {
+          "date": "2017-04",
+          "kind": "发表",
+          "title": "从具体车型走向结构的不确定性",
+          "text": "2013 年的会议论文有杨骥和 Nicole Kessissoglou 两人。2014、2015 年的合作团队扩展到四人。2017 年五位作者在 Journal of Vibration and Acoustics 继续研究降低振动计算成本。",
+          "match": "第一作者 Ji Yang 的学校、团队、研究主题在这些出版页间延续。",
+          "sources": [
+            {
+              "title": "澳大利亚声学会 · 2013 年会议论文首页",
+              "url": "https://www.acoustics.asn.au/conference_proceedings/AAS2013/papers/p86.pdf#page=1"
+            },
+            {
+              "title": "Inter-Noise 2014 · 四人合作论文首页",
+              "url": "https://acoustics.asn.au/conference_proceedings/INTERNOISE2014/papers/p115.pdf#page=1"
+            },
+            {
+              "url": "https://doi.org/10.1016/j.piutam.2015.01.017",
+              "title": "Procedia IUTAM 第 13 卷 · 2015 年论文"
+            },
+            {
+              "title": "慕尼黑工业大学科研门户 · 2017 年论文、作者及出版记录",
+              "url": "https://portal.fis.tum.de/en/publications/deterministic-and-stochastic-model-order-reduction-for-vibration-/"
+            },
+            {
+              "url": "https://doi.org/10.1115/1.4035133",
+              "title": "Deterministic and Stochastic Model Order Reduction for Vibration Analyses of Structures With Uncertainties"
+            }
+          ]
+        },
+        {
+          "date": "2013",
+          "kind": "汽车工程",
+          "title": "两篇相近的标题，对应两项研究",
+          "text": "2012 年的文章谈直列四缸发动机，2013 年的文章研究 V6。场景相似，都是汽车怠速开空调后出现振动，车型、作者表和试验对象有别。",
+          "match": "对照两篇摘要和作者单位，两篇都有浙大、泛亚汽车技术中心署名。",
+          "sources": [
+            {
+              "title": "浙江大学学报 · 发动机冷却模块振动优化，2012",
+              "url": "https://www.zjujournals.com/eng/CN/10.3785/j.issn.1008-973X.2012.12.009"
+            },
+            {
+              "title": "振动与冲击 · 第 32 卷第 1 期，论文首页",
+              "url": "https://jvs.sjtu.edu.cn/CN/article/downloadArticleFile.do?attachType=PDF&id=2759#page=1"
+            },
+            {
+              "title": "UNSW 振动与声学研究组 · 杨骥教育经历、实习及早期论文",
+              "url": "https://www.varg.unsw.edu.au/ji.htm"
+            }
+          ]
+        },
         {
           "date": "2012",
           "kind": "论文",
@@ -203,6 +709,208 @@
               "title": "新南威尔士大学｜Ji Yang 的教育与研究履历"
             }
           ]
+        }
+      ]
+    },
+    {
+      "name": "许兴军",
+      "kind": "校友报道",
+      "status": "人物资料",
+      "major": "电气学院 · 系统科学与工程",
+      "note": "《新财富》专访明确提及 2005 年入读浙大电气学院及辅修竺院创新与创业管理强化班。按本科入学年归类。",
+      "summary": "从系统科学与工程转到证券研究，先跟踪智能手机供应链，再看半导体、AI 基础设施和零部件。后来从电子行业首席走向研究机构管理。",
+      "category": "证券研究/机构管理",
+      "org": "广发证券发展研究中心",
+      "role": "总经理，曾任电子行业首席分析师",
+      "asof": "2026-11-26",
+      "education": "2005 年进入浙大电气学院，本科系统科学与工程，辅修 ITP。2009 年保研，获浙江大学系统分析与集成硕士学位。",
+      "career": "2011 年赴上海券商实习。2012 年加入广发证券发展研究中心，2015 年成为首席分析师。2024 年公开评选资料已列其为发展研究中心总经理。2026 年在工业富联峰会讨论 AI 投入和部件供需。",
+      "caution": "履历是券商研究和研究管理，未将所覆盖公司写作其个人投资或被投企业。",
+      "tag": "国内代表",
+      "revision": "新增名录",
+      "rank": 10,
+      "enroll": [
+        {
+          "title": "新财富专访 · 许兴军的浙大经历与行业研究方法，证券时报，2022-11-06",
+          "url": "https://www.stcn.com/article/detail/716550.html"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-11-25",
+          "kind": "荣誉",
+          "title": "获上证最佳分析师评选的研究所负责人奖项",
+          "text": "第八届评选报道列其获“最佳研究所所长”，职务为广发证券发展研究中心总经理。",
+          "match": "授奖日为 11 月 25 日，消息次日发布。团队奖与个人奖分开记录。",
+          "sources": [
+            {
+              "title": "第八届上证最佳分析师评选 · 广发证券发展研究中心，2026-11-26",
+              "url": "https://www.hstong.com/news/detail/26112607462196111"
+            }
+          ]
+        },
+        {
+          "date": "2026-01-22",
+          "kind": "演讲",
+          "title": "在工业富联峰会讨论 AI 基础设施投入",
+          "text": "在 AI 智慧工厂专题中分析产业链资本开支与关键部件供需。",
+          "match": "工业富联会议报道列出讲者、职务与议题，日期为报道日。",
+          "sources": [
+            {
+              "title": "工业富联 · 2026 年度科技创新峰会，2026-01-22",
+              "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-01-22/doc-inhiepst7272167.shtml"
+            }
+          ]
+        },
+        {
+          "date": "2025-09-10",
+          "kind": "行业观察",
+          "title": "参与 AI 产业与科创板讨论",
+          "text": "年初在广发证券产业论坛介绍科技研究与产业协作，9 月在《中国经营报》活动中谈科创板服务硬科技企业的制度变化。",
+          "match": "两场公开活动均使用发展研究中心总经理身份。",
+          "sources": [
+            {
+              "title": "广发证券 2025 年 AI 与产业论坛，2025-02-27",
+              "url": "https://finance.sina.com.cn/roll/2025-02-27/doc-inemwynr3396016.shtml"
+            },
+            {
+              "title": "中国经营报 · 许兴军讨论科创板发展，2025-09-13",
+              "url": "https://finance.sina.com.cn/jjxw/2025-09-13/doc-infqhpwt0250173.shtml"
+            }
+          ]
+        },
+        {
+          "date": "2024-12",
+          "kind": "任职",
+          "title": "发展研究中心总经理",
+          "text": "第四届 21 世纪金牌分析师评选资料将其列为研究中心总经理，并载有年度研究所负责人奖项。",
+          "match": "记录当时公开岗位，不从报道日倒推就任日。",
+          "sources": [
+            {
+              "title": "第四届 21 世纪金牌分析师评选 · 2024 年研究所负责人记录",
+              "url": "https://finance.sina.com.cn/roll/2024-12-13/doc-incziefv5923203.shtml"
+            }
+          ]
+        },
+        {
+          "date": "2021-02-10",
+          "kind": "研报",
+          "title": "通过一笔拟收购观察半导体制造业务",
+          "text": "与王亮、王昭光等署名华润微公告点评，讨论收购重庆华微剩余 47.31% 股权的交易安排与生产经营背景。",
+          "match": "报告首页为交易内容及作者，第 3 页为团队履历。这里列为研究对象。",
+          "sources": [
+            {
+              "title": "广发证券研究报告 · 华润微拟收购重庆华微剩余股权，2021-02-10",
+              "url": "https://www.crmicro.com/dyReport/2025-12-02/3895bf79-91e0-4c64-aa06-b64f9b7b99a1.pdf#page=1"
+            },
+            {
+              "title": "广发证券电子元器件和半导体研究小组 · 作者简历，报告第 3 页",
+              "url": "https://www.crmicro.com/dyReport/2025-12-02/3895bf79-91e0-4c64-aa06-b64f9b7b99a1.pdf#page=3"
+            }
+          ]
+        },
+        {
+          "date": "2015",
+          "kind": "职业",
+          "title": "转任电子行业首席分析师",
+          "text": "从跟踪消费电子产业链起步。采访记录他成为首席分析师的时间，以及此后逐步把研究重心移向半导体的过程。",
+          "match": "专访和研报作者履历交叉核验职能。",
+          "sources": [
+            {
+              "title": "新财富专访 · 许兴军的浙大经历与行业研究方法，证券时报，2022-11-06",
+              "url": "https://www.stcn.com/article/detail/716550.html"
+            },
+            {
+              "title": "广发证券电子元器件和半导体研究小组 · 作者简历，报告第 3 页",
+              "url": "https://www.crmicro.com/dyReport/2025-12-02/3895bf79-91e0-4c64-aa06-b64f9b7b99a1.pdf#page=3"
+            }
+          ]
+        },
+        {
+          "date": "2005 至 2012",
+          "kind": "求学与转行",
+          "title": "校友创业经历引出另一个职业选择",
+          "text": "据本人回忆，创业校友把公司带到交易所的经历让他开始关注资本市场。研究生阶段去上海找券商实习，2012 年进入广发证券。",
+          "match": "本人专访明确 ITP 辅修及专业，券商报告列相同专业和入职年。",
+          "sources": [
+            {
+              "title": "新财富专访 · 许兴军的浙大经历与行业研究方法，证券时报，2022-11-06",
+              "url": "https://www.stcn.com/article/detail/716550.html"
+            },
+            {
+              "title": "广发证券电子元器件和半导体研究小组 · 作者简历，报告第 3 页",
+              "url": "https://www.crmicro.com/dyReport/2025-12-02/3895bf79-91e0-4c64-aa06-b64f9b7b99a1.pdf#page=3"
+            }
+          ]
+        },
+        {
+          "date": "入行第二年",
+          "kind": "访谈",
+          "title": "第一次单独路演前，他向十多位一线人士求证",
+          "text": "为回答机构客户对一家公司的疑问，他找了财务人员、工厂负责人和产业链上下游访谈。路演后客户直接要走了演示材料。这个反馈让他感受到研究可以影响决策。",
+          "match": "个人回忆录于《新财富》专访，未推测客户或所涉股票名称。",
+          "sources": [
+            {
+              "title": "新财富专访 · 许兴军的浙大经历与行业研究方法，证券时报，2022-11-06",
+              "url": "https://www.stcn.com/article/detail/716550.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "柴伟",
+      "kind": "校友活动",
+      "status": "人物资料",
+      "major": "材化（活动原文）",
+      "note": "浙大管理咨询协会 2013 年活动介绍列 05 级材化、ITP 成员，浙大就业服务平台回顾文章印证姓名和工作机构。",
+      "summary": "从材料化工转入德勤审计，再到中金公司做建筑和钢铁行业研究。公开研报把他列为装饰行业专题的联系人。",
+      "category": "金融/行业研究",
+      "org": "中国国际金融有限公司（历史任职）",
+      "role": "曾任建筑、钢铁行业分析师",
+      "asof": "2013-07",
+      "education": "浙江大学 2005 级材化，参加创新与创业管理强化班。",
+      "career": "毕业后入职德勤审计部门。2013 年代表中金公司参加母校的咨询与投行专场，介绍工科转入金融研究的经历。",
+      "caution": "报告只明确列为联系人，不将其升格为第一作者。未确认最新任职。",
+      "revision": "新增名录",
+      "rank": 52,
+      "enroll": [
+        {
+          "title": "浙大管理咨询协会｜五周年投行咨询专场邀请，2013-05-15",
+          "url": "https://groups.google.com/g/sharezju/c/vuENYJ7imVk"
+        },
+        {
+          "title": "浙江大学就业服务平台｜管理咨询协会五周年返校分享回顾",
+          "url": "https://www.career.zju.edu.cn/jyxt/jygz/new/newsDetail.zf?lmtype=2&xwid=76378F4323C45888E055000000000001"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2013-07-17",
+          "kind": "行业研究",
+          "title": "装饰企业的管理能力与成长空间",
+          "text": "中金公司《管理决定成长的空间》讨论装饰行业的管理和增长，首页列柴伟为联系人。此处记录他参与的研究方向。",
+          "match": "同年 5 月的协会邀请、大学活动报道和研报中的姓名、机构与建筑行业方向一致。",
+          "sources": [
+            {
+              "title": "中金公司｜装饰行业专题《管理决定成长的空间》，2013-07-17",
+              "url": "https://www.goldmantis.com/upload/day_130914/201309141222551128.pdf#page=1"
+            },
+            {
+              "title": "浙大管理咨询协会｜五周年投行咨询专场邀请，2013-05-15",
+              "url": "https://groups.google.com/g/sharezju/c/vuENYJ7imVk"
+            },
+            {
+              "title": "浙江大学就业服务平台｜管理咨询协会五周年返校分享回顾",
+              "url": "https://www.career.zju.edu.cn/jyxt/jygz/new/newsDetail.zf?lmtype=2&xwid=76378F4323C45888E055000000000001"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "搜狐证券｜中金公司柴伟的行业研究索引",
+          "url": "https://q.stock.sohu.com/jlp/analyst/info.up?analystCode=303035067"
         }
       ]
     }

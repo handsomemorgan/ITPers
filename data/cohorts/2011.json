@@ -12,14 +12,16 @@
       "status": "人物资料",
       "group": "本科生",
       "major": "外语学院 · 法语",
-      "summary": "曾在校创业，进入香飘飘后从互联网业务转向品牌管理，2026 年 8 月当选副董事长。",
+      "summary": "创业时曾与沈爱翔并列旅居星球第一大股东。进入香飘飘后建设电商渠道并参与即饮产品和独立冲泡咖啡品牌“香咖豹”。2026 年 9 月副董事长任期生效。",
       "category": "企业管理/消费",
       "org": "香飘飘食品股份有限公司",
       "role": "副董事长",
-      "asof": "2026-08",
+      "asof": "2026-11-19",
       "education": "浙大法语专业，辅修创新与创业管理。",
-      "career": "曾联合创办杭州全都来了网络科技有限公司。2016 年负责香飘飘互联网创新中心，2019 年任互联网事业部总经理，2022 年任品牌创新中心总经理。2026 年 8 月由董事会选举为副董事长。",
+      "career": "曾联合创办杭州全都来了网络科技有限公司，担任副董事长。香飘飘年报亦列其在湖州全都来了任职。2016 年 5 月进入香飘飘负责互联网创新中心，2019 年 5 月任互联网事业部总经理，2020 年 5 月起任董事，2022 年 3 月任品牌创新中心总经理。2026 年 8 月董事会选举、9 月章程修订通过后任副董事长。",
+      "caution": "旅居星球、全都来了与香飘飘属不同业务线。前两者用企业信用代码核到名称沿革，持股百分比分别标注披露时点。",
       "tag": "国内代表",
+      "revision": "补充核对",
       "rank": 25,
       "enroll": [
         {
@@ -27,14 +29,105 @@
           "title": "关于公布竺可桢学院创新与创业管理强化班录取名单的通知"
         }
       ],
+      "updates": [
+        {
+          "date": "2026-11-19",
+          "kind": "产品",
+          "title": "咖啡的首版配方为什么被推翻",
+          "text": "据她在上海的分享，团队原先沿用冲泡奶茶思路，预混奶粉和咖啡粉。调研后发现消费者仍把它当奶茶，随即另组咖啡团队，独立使用“香咖豹”品牌。她还参与过 Meco 果汁茶、兰芳园奶茶等产品。",
+          "match": "直接引述其发言的媒体报道。冲泡咖啡业务尚无单列的公司财务数据，未用网店销量估算全渠道营收。",
+          "sources": [
+            {
+              "title": "21 世纪经济报道｜蒋晓莹在上海谈独立冲泡咖啡品牌，2026-11-19",
+              "url": "https://www.stcn.com/article/detail/4342954.html"
+            }
+          ]
+        },
+        {
+          "date": "2026-09-30",
+          "kind": "股权与经营",
+          "title": "个人持股与公司前三季度经营情况",
+          "text": "第三季度末，蒋晓莹直接持香飘飘 1800 万股，占 4.36%，列入一致行动人。公司前三季度营业收入 18.602 亿元、归母净利润 1183.43 万元、扣非归母净亏损 368.95 万元。第三季度单季营收同比下降 10.02%。",
+          "match": "金额与比例取三季报。公司列蒋建琪和陆家华为实际控制人，未将一致行动人全部份额算入她的个人权益。",
+          "sources": [
+            {
+              "title": "香飘飘｜2026 年第三季度报告，业绩与股东表",
+              "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12656128&stockid=603711"
+            },
+            {
+              "title": "香飘飘 2026 年 8 月选举公司副董事长的公告",
+              "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12534781&stockid=603711"
+            }
+          ]
+        },
+        {
+          "date": "2026-09-10",
+          "kind": "任职",
+          "title": "为什么 8 月选举、9 月才正式任职",
+          "text": "8 月 25 日香飘飘董事会通过选举蒋晓莹为副董事长的议案，约定任期自章程修订经股东会通过起算。9 月 10 日临时股东会通过修订。",
+          "match": "将任职公告的生效条件和股东会表决结果逐条对照。",
+          "sources": [
+            {
+              "title": "香飘飘 2026 年 8 月选举公司副董事长的公告",
+              "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12534781&stockid=603711"
+            },
+            {
+              "title": "香飘飘｜2026 年第一次临时股东会决议，9 月 10 日",
+              "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12594869&stockid=603711"
+            },
+            {
+              "title": "21 世纪经济报道｜蒋晓莹在上海谈独立冲泡咖啡品牌，2026-11-19",
+              "url": "https://www.stcn.com/article/detail/4342954.html"
+            }
+          ]
+        },
+        {
+          "date": "2025-12-31",
+          "kind": "任职",
+          "title": "旅居星球、杭州全都来了、湖州全都来了是怎样连起来的",
+          "text": "香飘飘 2025 年年报把湖州全都来了列为原杭州全都来了，并列蒋晓莹副董事长任期自 2016 年 9 月开始。与 2017 申报稿及企业摘要比对，杭州旅居星球与湖州全都来了一致使用信用代码 913301080980658809。",
+          "match": "年报、申报稿、公司登记三处交叉核对。另有名称相近的浙江全都来了文旅产业有限公司，未按同一主体处理。",
+          "sources": [
+            {
+              "title": "香飘飘 2025 年年报｜第 44 页，湖州全都来了原名及副董事长任期",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225260814.PDF#page=44"
+            },
+            {
+              "title": "香飘飘 2017 年申报稿｜第 209 页，旅居星球主体、信用代码及股权表",
+              "url": "https://spdf.askci.com/pdf/%E9%A6%99%E9%A3%98%E9%A3%98%E9%A3%9F%E5%93%81%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8.pdf#page=209"
+            },
+            {
+              "title": "水滴信用｜湖州全都来了工商信息、股东与主要成员",
+              "url": "https://www.shuididp.cn/yp-b75cb2011d4380a32094202e0568f866.html"
+            }
+          ]
+        },
+        {
+          "date": "2017-04",
+          "kind": "历史股权",
+          "title": "旅居星球早期出资人与实际角色",
+          "text": "2017 年申报稿列注册资本 41.0959 万元。沈爱翔和蒋晓莹各出资 13.5 万元，分别占 32.85%，并列第一。杭州华旦投资管理合伙企业占 9.5812%。申报稿同时写明她在日常经营中施加重大影响。",
+          "match": "用企业信用代码末六位 658809 与湖州全都来了的登记摘要核实主体连续性。日期取申报稿版本。",
+          "sources": [
+            {
+              "title": "香飘飘 2017 年申报稿｜第 209 页，旅居星球主体、信用代码及股权表",
+              "url": "https://spdf.askci.com/pdf/%E9%A6%99%E9%A3%98%E9%A3%98%E9%A3%9F%E5%93%81%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8.pdf#page=209"
+            },
+            {
+              "title": "香飘飘 2017 年申报稿｜第 210 页，旅居星球业务及蒋晓莹任职",
+              "url": "https://spdf.askci.com/pdf/%E9%A6%99%E9%A3%98%E9%A3%98%E9%A3%9F%E5%93%81%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8.pdf#page=210"
+            },
+            {
+              "title": "水滴信用｜湖州全都来了工商信息、股东与主要成员",
+              "url": "https://www.shuididp.cn/yp-b75cb2011d4380a32094202e0568f866.html"
+            }
+          ]
+        }
+      ],
       "sources": [
         {
           "url": "https://m.sohu.com/a/942902877_121627717",
           "title": "潮起新生代 | “奶茶姐姐”蒋晓莹：“磕”奶茶长大，要让消费者喝得快乐、健康"
-        },
-        {
-          "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12534781&stockid=603711",
-          "title": "香飘飘 2026 年 8 月选举公司副董事长的公告"
         },
         {
           "url": "https://wap.stockstar.com/detail/AN2026082500042300",
@@ -49,14 +142,17 @@
       "group": "本科生",
       "major": "电气学院 · 电气工程及其自动化",
       "note": "校方录取公告姓名中间字缺失。按同期年级、姓名及后续南洋理工大学访学报道补字，仍待原表复核。",
-      "summary": "在新加坡南洋理工大学电机实验室研究永磁电机设计与分析，尤其关注直接驱动用直线电机。",
+      "summary": "从直驱永磁电机设计走向精密伺服、交通电驱动和机器人关节电机。两项浙大专利均把他列为第一发明人。在南洋理工大学继续与浙大合作者共同发表论文。",
       "category": "科研",
       "org": "南洋理工大学",
       "role": "博士后研究员",
-      "asof": "2026-01-26",
+      "asof": "2026-01 实验室履历，2026-12 期刊记录",
       "education": "2015 年、2020 年分别取得浙江大学电气工程学士、博士学位。",
-      "career": "2020—2022 年在浙江大学电气工程学院做博士后。其后加入南洋理工大学电气与电子工程学院。",
+      "career": "2020—2022 年在浙大电气工程学院做博士后，随后在南洋理工大学电机实验室从事研究。2025 年中科院海西研究院的报告预告介绍其主持过国家自然科学基金青年项目、中国博士后科学基金特别资助和面上资助等项目。",
       "life": "2026 年 1 月接待 ITP 新加坡研学团，结合电机驱动与机器人关节研究讨论成果转化。",
+      "caution": "项目主持和论文专利总数以活动简介为时间点。下列目录逐条列出可定位成果，与作者全量成果有差距。",
+      "tag": "国际学术",
+      "revision": "补充核对",
       "rank": 50,
       "enroll": [
         {
@@ -68,14 +164,101 @@
           "title": "ITP｜对外交流：创路寻径，求索致远"
         }
       ],
+      "updates": [
+        {
+          "date": "2025-12-09",
+          "kind": "研究报告预告",
+          "title": "为什么机器人微电机与增材制造会出现在同一场报告里",
+          "text": "中科院海西研究院泉州中心发布主讲预告。报告涉及机器人关节等微型电驱动装置，讨论复杂部件制造、空间占用和散热约束。主讲人简介披露其精密伺服、交通电驱动和关节电机研究。",
+          "match": "来源是会前预告。不能由此推定报告如期举行、技术量产或某家机器人公司已经采用。",
+          "sources": [
+            {
+              "title": "中科院海西研究院泉州装备制造研究中心 · 沈燚明报告预告及简介",
+              "url": "https://www.casqiem.ac.cn/2025-12/08/article_2025120814054380641.shtml"
+            }
+          ]
+        },
+        {
+          "date": "2025-11—2026-12",
+          "kind": "跨校合作",
+          "title": "在新加坡继续与浙大的电机学者合作",
+          "text": "2025 年 IEEE 工业电子汇刊文章由沈燚明第一署名，作者表同时出现 Qinfen Lu 和 Christopher H. T. Lee。2026 年 12 月能源转换汇刊的论文里，沈燚明和 Qinfen Lu 又列为合作者，方向转到混合永磁材料的电机设计优化。",
+          "match": "保留期刊卷期月份及作者序位，不把全部共同成果归为本人主持。",
+          "sources": [
+            {
+              "url": "https://doi.org/10.1109/tie.2025.3563678",
+              "title": "Design and Evaluation of Dual Excitation Permanent Magnet Linear Machine With Optimal Utilization of Extended Working Harmonics"
+            },
+            {
+              "url": "https://doi.org/10.1109/tec.2026.3718474",
+              "title": "Efficient Design Optimization of Asymmetric V-Shaped IPMSM With Hybrid Permanent Magnets"
+            },
+            {
+              "title": "NTU Motor Lab · Yiming Shen，浙大至南洋理工经历",
+              "url": "https://personal.ntu.edu.sg/chtlee/details-page/details-page-shen-yiming.html"
+            }
+          ]
+        },
+        {
+          "date": "2023-08-04",
+          "kind": "专利权属",
+          "title": "动子自供电专利的权利人为浙江大学",
+          "text": "这一项双励磁源永磁直线电机专利于 2022 年 10 月申请，次年 8 月授权。发明人依次是沈燚明、李焱鑫、卢琴芬、方攸同。",
+          "match": "CN115622301B 与前一件的发明人、权利人均有变化。",
+          "sources": [
+            {
+              "url": "https://patentimages.storage.googleapis.com/4b/57/4e/00475831603172/CN115622301B.pdf#page=1",
+              "title": "国家知识产权局 · 授权公告 CN115622301B"
+            },
+            {
+              "title": "动子可自供电的双励磁源永磁直线电机及其优化设置方法",
+              "url": "https://patents.google.com/patent/CN115622301B/zh"
+            }
+          ]
+        },
+        {
+          "date": "2022-06-24",
+          "kind": "专利权属",
+          "title": "浙江大学和先进电气装备创新中心共同列为权利人",
+          "text": "非对称多谐波励磁永磁直线电机专利于 2021 年 9 月申请，2022 年 6 月授权。沈燚明在第一位，另有曹彦飞、阎彦、史婷娜。",
+          "match": "CN113794350B 首页分别列出发明人和两个权利主体。",
+          "sources": [
+            {
+              "title": "国家知识产权局 · 授权公告 CN113794350B",
+              "url": "https://patentimages.storage.googleapis.com/99/4c/ef/bddc96e7cf749c/CN113794350B.pdf#page=1"
+            },
+            {
+              "title": "一种非对称多谐波励磁的永磁直线电机及其优化设置方法",
+              "url": "https://patents.google.com/patent/CN113794350B/zh"
+            }
+          ]
+        },
+        {
+          "date": "2019—2021",
+          "kind": "学术合作",
+          "title": "与卢琴芬从结构综述走到长行程直驱电机",
+          "text": "2019 年，卢琴芬、沈燚明、叶云岳梳理永磁直线电机的结构与发展。2021 年沈燚明第一署名，与卢琴芬讨论初级励磁型方案在长行程直线运动中的性能和成本。",
+          "match": "早期中文作者表与浙大学院、后续英文合作者和专利发明人相合。综述所列基金不直接算作个人主持。",
+          "sources": [
+            {
+              "title": "国家科技期刊平台 · 永磁直线电动机综述，2019 年第 9 期",
+              "url": "https://opaj.napstic.cn/periodicalArticle/0120190503932881"
+            },
+            {
+              "title": "电工技术学报 · 初级励磁型永磁直线电机综述，2021 年第 11 期",
+              "url": "https://dgjsxb.ces-transaction.com/CN/abstract/abstract7061.shtml"
+            },
+            {
+              "url": "https://doi.org/10.1109/tmag.2019.2899919",
+              "title": "Investigation of a Modular Linear Doubly Salient Machine With Dual-PM in Primary Yoke and Slot Openings"
+            }
+          ]
+        }
+      ],
       "sources": [
         {
           "url": "https://www.sohu.com/a/980184408_121124334",
           "title": "ITP 新加坡研学记录（转载）"
-        },
-        {
-          "url": "https://personal.ntu.edu.sg/chtlee/details-page/details-page-shen-yiming.html",
-          "title": "南洋理工大学电机实验室｜Shen Yiming"
         },
         {
           "url": "http://office.ckc.zju.edu.cn/2012/1121/c54306a1803361/page.htm",
@@ -89,26 +272,18 @@
       "status": "人物资料",
       "group": "本科生",
       "major": "生工食品学院 · 生物系统工程",
-      "summary": "研究农业机器人。曾联合创办深圳千木知微科技，负责果园无人拖拉机智能驾驶系统。",
+      "summary": "从研究采果工人的作业速度，到让无人拖拉机在果树行间行驶，再到记录人的手部动作训练采摘机器人。两件他在公司期间参与申请的专利，后来沿相同路径转到新的申请人。",
       "category": "科研/创业",
       "org": "加州大学戴维斯分校",
-      "role": "助理教授（据个人主页）",
-      "asof": "2026-09",
+      "role": "助理教授（本人主页列示）、千木知微联合创始人",
+      "asof": "2026-09-16 个人主页与文章",
       "education": "2011—2015 年就读浙江大学，获生物系统工程、工商管理（创业管理）双学士学位。2020 年获加州大学戴维斯分校生物系统工程博士学位。",
-      "career": "2020—2021 年在加州大学戴维斯分校从事博士后研究。2021—2023 年在千木知微任智能副总裁。2023 年加入浙大杭州国际科创中心。个人主页列出 2026 年起任加州大学戴维斯分校助理教授，研究农业机械自主导航、果实感知与采摘。",
+      "career": "2020—2021 年在加州大学戴维斯分校做博士后。2021—2023 年参与创办千木知微，担任智能技术负责人，搭建果园无人拖拉机的感知、定位和路径规划系统。2023—2026 年在浙大杭州国际科创中心工作。个人主页列自 2026 年起任加州大学戴维斯分校生物与农业工程系助理教授。",
+      "caution": "新教职据本人主页，未取得校方任命通告。36氪直接显示的股东只有三名，无法据此判断费铮豪是否持股。两件专利的转让属于申请权变更，未见价格与股权交易依据。",
       "tag": "国际学术",
+      "revision": "补充核对",
       "rank": 60,
       "enroll": [
-        {
-          "url": "http://office.ckc.zju.edu.cn/2012/1121/c54306a1803361/page.htm",
-          "title": "关于公布竺可桢学院创新与创业管理强化班录取名单的通知"
-        }
-      ],
-      "sources": [
-        {
-          "url": "https://hic.zju.edu.cn/2023/0904/c72951a2797279/page.htm",
-          "title": "浙江大学杭州国际科创中心｜费铮豪"
-        },
         {
           "url": "http://office.ckc.zju.edu.cn/2012/1121/c54306a1803361/page.htm",
           "title": "关于公布竺可桢学院创新与创业管理强化班录取名单的通知"
@@ -163,6 +338,56 @@
             {
               "url": "https://zhenghaofei.github.io/",
               "title": "Zhenghao Fei｜个人科研主页"
+            }
+          ]
+        },
+        {
+          "date": "2026-07—09",
+          "kind": "研究进展",
+          "title": "从记录人的动作，到分别测试操作策略和视觉识别",
+          "text": "费铮豪、Zenan Sheng、Linsheng Hou 共同开发采摘演示采集装置。项目页展示了 7 月 14 日采集的 100 段验证记录中的一个样例。8 月的两篇技术文章讨论训练和评估操作策略，9 月的文章单独测试了果实图像识别。",
+          "match": "项目页列开发成员，文章署名与个人主页一一对应。图像检测成绩不能直接代表整套机器人的采摘成功率。",
+          "sources": [
+            {
+              "title": "SROI V2 · 共同开发者和验证数据说明",
+              "url": "https://agroboticsresearch.github.io/sroi_v2/"
+            },
+            {
+              "title": "作者原文",
+              "url": "https://huggingface.co/blog/zfff/umi-models"
+            },
+            {
+              "title": "作者原文",
+              "url": "https://huggingface.co/blog/zfff/umi-lerobot"
+            },
+            {
+              "title": "费铮豪 · 视觉语言模型的果实检测评估，2026 年 9 月",
+              "url": "https://zhenghaofei.github.io/blog/fruit-detection-is-solved-by-vlms/"
+            },
+            {
+              "title": "Learning to Pick · arXiv 投稿页及四人署名",
+              "url": "https://arxiv.org/abs/2509.14530"
+            }
+          ]
+        },
+        {
+          "date": "2026-04-14",
+          "kind": "专利授权",
+          "title": "四年前的农地导航申请取得授权",
+          "text": "CN116592881B 出现授权公告。费铮豪与车德梦仍为发明人，申请权此前已转移两次。另一个电动拖拉机申请未见同步授权信息。",
+          "match": "A 文本对应申请公开，B 文本对应授权公告。同一发明按一件处理。",
+          "sources": [
+            {
+              "title": "CN116592881A · 两次 TA01 申请权转移和 GR01 授权公告",
+              "url": "https://patents.google.com/patent/CN116592881A/zh"
+            },
+            {
+              "url": "https://patents.google.com/patent/CN116592881B/zh",
+              "title": "CN116592881B · 2026 年 4 月授权文本"
+            },
+            {
+              "title": "CN115056679A · 发明人、两家原始申请人及两次转移",
+              "url": "https://patents.google.com/patent/CN115056679A/en"
             }
           ]
         },
@@ -269,6 +494,27 @@
           ]
         },
         {
+          "date": "2023-10—2024-07",
+          "kind": "知识产权",
+          "title": "两件不同申请先后转给同一家企业",
+          "text": "可更换电池的电动拖拉机申请由六人署名，原申请人有两家。农地导航由两人署名，原申请人只有千木知微。前者 2023 年 10 月 18 日、后者 12 月 4 日登记转至同一郑州主体。2024 年 7 月 17 日和 18 日，导航和拖拉机又分别登记转至同一青岛主体。",
+          "match": "取法律事件的登记生效日。两条转让路径相同，只能说明申请权流向，未发现股权收购文件。",
+          "sources": [
+            {
+              "title": "CN116592881A · 申请扉页、费铮豪和车德梦的共同署名",
+              "url": "https://patentimages.storage.googleapis.com/72/e0/f8/48952a8f48d958/CN116592881A.pdf#page=1"
+            },
+            {
+              "title": "CN116592881A · 两次 TA01 申请权转移和 GR01 授权公告",
+              "url": "https://patents.google.com/patent/CN116592881A/zh"
+            },
+            {
+              "title": "CN115056679A · 发明人、两家原始申请人及两次转移",
+              "url": "https://patents.google.com/patent/CN115056679A/en"
+            }
+          ]
+        },
+        {
           "date": "2022",
           "kind": "论文",
           "title": "Row-sensing Templates: A Generic 3D Sensor-based Approach to Robot Localization with Respect to Orchard Row Centerlines",
@@ -282,6 +528,40 @@
             {
               "url": "https://zhenghaofei.github.io/",
               "title": "Zhenghao Fei｜个人科研主页"
+            }
+          ]
+        },
+        {
+          "date": "2021-07—2022-02",
+          "kind": "机构融资",
+          "title": "从真格天使轮到金沙江 A 轮",
+          "text": "36氪创投平台分别把两轮融资记在 2021 年 7 月和 2022 年 2 月，均未披露金额。页面显示的股东中有车德梦、GSR 在新加坡的主体和深圳千木智能企业服务合伙企业。",
+          "match": "未给融资估值。页面没有显示完整股东名单，没有把企业服务合伙企业指定为任何个人的代持平台。",
+          "sources": [
+            {
+              "title": "36氪创投平台 · 千木知微融资历史及公开显示的三名股东",
+              "url": "https://pitchhub.36kr.com/project/1678318432072711"
+            },
+            {
+              "title": "浙江大学杭州国际科创中心 · 费铮豪与无人拖拉机系统",
+              "url": "https://hic.zju.edu.cn/2024/0920/c85914a3017870/page.htm"
+            }
+          ]
+        },
+        {
+          "date": "2021—2023",
+          "kind": "创业分工",
+          "title": "在狭窄果园里让拖拉机自己走",
+          "text": "浙大杭州国际科创中心的介绍给出了具体职责。费铮豪作为智能技术负责人搭建无人拖拉机的智能驾驶系统。2022 年 2 月，他与车德梦共同署名的农地导航发明由千木知微提交申请。",
+          "match": "学校指明岗位，专利扉页把人物、公司和同事放在一份文件里。",
+          "sources": [
+            {
+              "title": "浙江大学杭州国际科创中心 · 费铮豪与无人拖拉机系统",
+              "url": "https://hic.zju.edu.cn/2024/0920/c85914a3017870/page.htm"
+            },
+            {
+              "title": "CN116592881A · 申请扉页、费铮豪和车德梦的共同署名",
+              "url": "https://patentimages.storage.googleapis.com/72/e0/f8/48952a8f48d958/CN116592881A.pdf#page=1"
             }
           ]
         },
@@ -318,6 +598,33 @@
               "title": "Zhenghao Fei｜个人科研主页"
             }
           ]
+        },
+        {
+          "date": "2019-12-18",
+          "kind": "境外投资主体",
+          "title": "千木知微股东表中的新加坡公司",
+          "text": "GSR VENTURES VII (SINGAPORE) PTE. LTD. 于 2019 年 12 月 18 日成立，编号 201942765N。ACRA 登记名称与国内公开股东表列名一致。",
+          "match": "登记日比融资轮次早，不能当成投资日期。14.49% 来自国内股东表，ACRA 开放表不载该投资比例或上层合伙人。",
+          "sources": [
+            {
+              "title": "新加坡会计与企业管理局（ACRA） · 登记表 G，查企业编号 201942765N",
+              "url": "https://data.gov.sg/datasets/d_b58303c68e9cf0d2ae93b73ffdbfbfa1/view"
+            },
+            {
+              "title": "36氪创投平台 · 千木知微融资历史及公开显示的三名股东",
+              "url": "https://pitchhub.36kr.com/project/1678318432072711"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://hic.zju.edu.cn/2023/0904/c72951a2797279/page.htm",
+          "title": "浙江大学杭州国际科创中心｜费铮豪"
+        },
+        {
+          "url": "http://office.ckc.zju.edu.cn/2012/1121/c54306a1803361/page.htm",
+          "title": "关于公布竺可桢学院创新与创业管理强化班录取名单的通知"
         }
       ]
     },
@@ -327,26 +634,73 @@
       "status": "人物资料",
       "group": "本科生",
       "major": "信电系 · 信息与通信工程",
-      "summary": "曾在甲骨文和 WhatsApp 工作，2025 年访谈介绍其带队负责数据平台。",
+      "summary": "浙江大学通信工程背景，赴康奈尔学习计算机工程，曾就职于 Oracle、WhatsApp。2025 年谈过带队做数据中台，2026 年接受采访时被介绍为 Meta 软件工程师。",
       "category": "大厂/科技",
-      "org": "Oracle、WhatsApp（曾任）",
-      "role": "数据平台团队负责人（访谈时）",
-      "asof": "2025-04-28",
+      "org": "Meta",
+      "role": "软件工程师（节目介绍）",
+      "asof": "2026-02-28",
       "education": "浙江大学 2011 级通信工程，2015 年赴康奈尔大学学习计算机工程。",
-      "career": "在美国从事科技工作。访谈未说明当时所在的具体公司及职级。",
+      "career": "在浙大参与工业控制回路振荡检测的发明。2015 年起赴美学习和工作。两次中文访谈分别谈到科技公司数据平台团队，以及在美国科技行业工作和选择长期发展地点时的考量。",
       "life": "在校友播客中分享赴美学习工作、硅谷人才流动与人工智能对软件开发岗位的影响。",
-      "rank": 60,
+      "caution": "节目未给出正式职级，亦未交代两次访谈所指的团队是否相同。公司任职以各期节目介绍为准。",
+      "revision": "补充核对",
+      "rank": 35,
       "enroll": [
         {
           "url": "http://office.ckc.zju.edu.cn/2012/1121/c54306a1803361/page.htm",
           "title": "关于公布竺可桢学院创新与创业管理强化班录取名单的通知"
         }
       ],
-      "sources": [
+      "updates": [
         {
-          "url": "https://www.xiaoyuzhoufm.com/episode/680f17c58aed253fa3f55ccc",
-          "title": "Z Talk 第 6 期｜叶泰航访谈"
+          "date": "2026-02-28",
+          "kind": "任职",
+          "title": "以湾区 Meta 软件工程师身份受访",
+          "text": "《求是 56 赫兹》第 5 期从在美学习和就业经历谈起，讨论高校教育与就业市场的衔接。",
+          "match": "两次访谈的中文全名、学校、美国科技公司工作背景相合。",
+          "sources": [
+            {
+              "title": "求是 56 赫兹 · 对话 Meta 软件工程师叶泰航，2026 年 2 月 28 日",
+              "url": "https://www.xiaoyuzhoufm.com/episode/69a26f06de29766da9d84fce"
+            },
+            {
+              "title": "Z Talk 第 6 期｜叶泰航访谈",
+              "url": "https://www.xiaoyuzhoufm.com/episode/680f17c58aed253fa3f55ccc"
+            }
+          ]
         },
+        {
+          "date": "2025-04-28",
+          "kind": "访谈",
+          "title": "从通信工程到数据平台",
+          "text": "Z Talk 介绍其 2011 级通信工程、ITP、康奈尔及 Oracle 和 WhatsApp 经历，提到当时带队从事数据中台工作。",
+          "match": "节目点明班籍和专业。",
+          "sources": [
+            {
+              "title": "Z Talk 第 6 期｜叶泰航访谈",
+              "url": "https://www.xiaoyuzhoufm.com/episode/680f17c58aed253fa3f55ccc"
+            }
+          ]
+        },
+        {
+          "date": "2014-04-29",
+          "kind": "发明",
+          "title": "谢磊、郭子旭、叶泰航和苏宏业共同署名",
+          "text": "浙江大学申请工业控制回路监测发明，2014 年 8 月公开，2017 年 8 月授权。",
+          "match": "发明人全名与信电系同期记录匹配，权利归学校。",
+          "sources": [
+            {
+              "title": "CN103970124B · 浙江大学发明专利授权文本",
+              "url": "https://patents.google.com/patent/CN103970124B/zh"
+            },
+            {
+              "title": "关于美国加州大学伯克利分校UCB2013-2014暑期课程项目的面试通知",
+              "url": "https://ugrs.zju.edu.cn/dwjlfwpt/2013/1206/c42992a1864780/page.htm"
+            }
+          ]
+        }
+      ],
+      "sources": [
         {
           "url": "http://office.ckc.zju.edu.cn/2012/1121/c54306a1803361/page.htm",
           "title": "关于公布竺可桢学院创新与创业管理强化班录取名单的通知"
@@ -416,6 +770,7 @@
       "group": "本科生",
       "major": "电气学院 · 电气工程及其自动化",
       "summary": "名册所列院系或专业为电气学院，电气工程及其自动化。见竺院录取名单，未核实后续经历。",
+      "revision": "补充核对",
       "enroll": [
         {
           "url": "http://office.ckc.zju.edu.cn/2012/1121/c54306a1803361/page.htm",
@@ -651,14 +1006,54 @@
     {
       "name": "谷裴祯",
       "kind": "录取公示",
-      "status": "名单记录",
+      "status": "项目报道",
       "group": "本科生",
       "major": "控制系 · 自动化（控制）",
-      "summary": "名册所列院系或专业为控制系，自动化（控制）。见竺院录取名单，未核实后续经历。",
+      "summary": "2011 级自动化专业。先列入佐治亚理工学院联合博士生项目面试名单。随后，瑞典皇家理工学院“4+2”硕士项目公布录取结果，姓名在第 33 项。",
+      "category": "工科教育／国际交流",
+      "org": "浙大与瑞典皇家理工学院交流项目",
+      "role": "“4+2”硕士项目录取",
+      "asof": "2015-04-23 本科生院公告",
+      "education": "浙江大学控制科学与工程学系，自动化。",
+      "caution": "以项目录取为止，尚未核对注册、学位或后来雇主。",
+      "revision": "补充核对",
+      "rank": 69,
       "enroll": [
         {
           "url": "http://office.ckc.zju.edu.cn/2012/1121/c54306a1803361/page.htm",
           "title": "关于公布竺可桢学院创新与创业管理强化班录取名单的通知"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2015-04-23",
+          "kind": "项目录取",
+          "title": "瑞典皇家理工学院“4+2”硕士项目",
+          "text": "本科生院公布 37 人录取名单，涵盖两类项目。谷裴祯列在“4+2”项目。",
+          "match": "核对专业、年级和面试名单，录取表第 33 项。",
+          "sources": [
+            {
+              "title": "关于公布瑞典皇家理工学院2015年“3+2”“4+2”项目录取同学名单及相关会议通知",
+              "url": "https://ugrs.zju.edu.cn/dwjlfwpt/2015/0423/c42992a1865115/page.htm"
+            },
+            {
+              "title": "关于国家留学基金委-美国佐治亚理工大学联合博士生项目面试的通知",
+              "url": "https://ugrs.zju.edu.cn/dwjlfwpt/2014/1230/c42992a1865036/page.htm"
+            }
+          ]
+        },
+        {
+          "date": "2014-12-30",
+          "kind": "项目选拔",
+          "title": "佐治亚理工学院联合博士生项目面试安排",
+          "text": "本科生院预定于 2015 年 1 月 5 日进行面试，通知列第 19 项，专业为自动化（控制系）。",
+          "match": "姓名、院系、专业及所属年级均与强化班材料一致。通知仅证明列入面试安排。",
+          "sources": [
+            {
+              "title": "关于国家留学基金委-美国佐治亚理工大学联合博士生项目面试的通知",
+              "url": "https://ugrs.zju.edu.cn/dwjlfwpt/2014/1230/c42992a1865036/page.htm"
+            }
+          ]
         }
       ]
     },
@@ -679,14 +1074,54 @@
     {
       "name": "林婷婷",
       "kind": "录取公示",
-      "status": "名单记录",
+      "status": "项目报道",
       "group": "本科生",
       "major": "控制系 · 自动化（控制）",
-      "summary": "名册所列院系或专业为控制系，自动化（控制）。见竺院录取名单，未核实后续经历。",
+      "summary": "2011 级自动化专业。先列入佐治亚理工学院联合博士生项目面试名单。随后，瑞典皇家理工学院“4+2”硕士项目公布录取结果，姓名在第 36 项。",
+      "category": "工科教育／国际交流",
+      "org": "浙大与瑞典皇家理工学院交流项目",
+      "role": "“4+2”硕士项目录取",
+      "asof": "2015-04-23 本科生院公告",
+      "education": "浙江大学控制科学与工程学系，自动化。",
+      "caution": "以项目录取为止，尚未核对注册、学位或后来雇主。",
+      "revision": "补充核对",
+      "rank": 69,
       "enroll": [
         {
           "url": "http://office.ckc.zju.edu.cn/2012/1121/c54306a1803361/page.htm",
           "title": "关于公布竺可桢学院创新与创业管理强化班录取名单的通知"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2015-04-23",
+          "kind": "项目录取",
+          "title": "瑞典皇家理工学院“4+2”硕士项目",
+          "text": "本科生院公布 37 人录取名单，涵盖两类项目。林婷婷列在“4+2”项目。",
+          "match": "核对专业、年级和面试名单，录取表第 36 项。",
+          "sources": [
+            {
+              "title": "关于公布瑞典皇家理工学院2015年“3+2”“4+2”项目录取同学名单及相关会议通知",
+              "url": "https://ugrs.zju.edu.cn/dwjlfwpt/2015/0423/c42992a1865115/page.htm"
+            },
+            {
+              "title": "关于国家留学基金委-美国佐治亚理工大学联合博士生项目面试的通知",
+              "url": "https://ugrs.zju.edu.cn/dwjlfwpt/2014/1230/c42992a1865036/page.htm"
+            }
+          ]
+        },
+        {
+          "date": "2014-12-30",
+          "kind": "项目选拔",
+          "title": "佐治亚理工学院联合博士生项目面试安排",
+          "text": "本科生院预定于 2015 年 1 月 5 日进行面试，通知列第 21 项，专业为自动化（控制系）。",
+          "match": "姓名、院系、专业及所属年级均与强化班材料一致。通知仅证明列入面试安排。",
+          "sources": [
+            {
+              "title": "关于国家留学基金委-美国佐治亚理工大学联合博士生项目面试的通知",
+              "url": "https://ugrs.zju.edu.cn/dwjlfwpt/2014/1230/c42992a1865036/page.htm"
+            }
+          ]
         }
       ]
     },
@@ -749,14 +1184,98 @@
     {
       "name": "周天琪",
       "kind": "录取公示",
-      "status": "名单记录",
+      "status": "人物资料",
       "group": "本科生",
       "major": "农生学院 · 农学",
-      "summary": "名册所列院系或专业为农生学院，农学。见竺院录取名单，未核实后续经历。",
+      "note": "录取表中的 2011 级农学与 Tianqi Zhou 简历的浙大年级、专业、ITP 及活动记录相符。英文资料按多项信息匹配。",
+      "summary": "由农学和生物统计转向 AI 产品。参与设计绘本阅读机器人 Luka 与中文版本 Jibo，曾负责语音交互灯具 LingLight。还曾带队组织 ITP 年会。",
+      "category": "科技/产品设计",
+      "org": "DeepGlint／Ling Technology",
+      "role": "曾任产品经理、用户体验与人机交互设计师",
+      "asof": "2017 年起的作品集，未标后续更新日",
+      "education": "按本人简历，2011 至 2015 年在浙大学习农学，方向为生物统计。2012 至 2015 年就读竺院 ITP。2014 年在剑桥交流创业管理与资本市场。",
+      "career": "曾任 DeepGlint 首席产品经理，负责产品设计，作品集可见 FoveaCam、DeepData。2017 年加入 Ling Technology，负责产品及人机交互设计。",
+      "caution": "职业经历为 Tianqi Zhou 英文自述，借助入学年、主修、ITP 及年会信息匹配。旧简历中的 Present 未推定至今。",
+      "revision": "补充核对",
+      "rank": 41,
       "enroll": [
         {
           "url": "http://office.ckc.zju.edu.cn/2012/1121/c54306a1803361/page.htm",
           "title": "关于公布竺可桢学院创新与创业管理强化班录取名单的通知"
+        },
+        {
+          "title": "Tianqi Zhou 公开简历｜第 1 页，农学、ITP、剑桥及产品分工",
+          "url": "https://tianqi-zhou.github.io/img/resume/v3.2.pdf#page=1"
+        },
+        {
+          "title": "Tianqi Zhou 公开简历｜第 2 页，ITP 年会筹备与创业路演",
+          "url": "https://tianqi-zhou.github.io/img/resume/v3.2.pdf#page=2"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2017-03 至 07",
+          "kind": "产品",
+          "title": "设计 Luka 的跟读反馈与 Jibo 的情绪交互",
+          "text": "作品集与简历列出她在两款家庭机器人上的分工。Luka 可给儿童的跟读提供反馈，Jibo 的交互需要把不同输入与产品表现出的情绪状态相联系。",
+          "match": "按本人作品记录团队中的产品分工。",
+          "sources": [
+            {
+              "title": "Tianqi Zhou 个人作品集｜AI 产品与交互设计",
+              "url": "https://tianqi-zhou.github.io/"
+            },
+            {
+              "title": "Tianqi Zhou 公开简历｜第 1 页，农学、ITP、剑桥及产品分工",
+              "url": "https://tianqi-zhou.github.io/img/resume/v3.2.pdf#page=1"
+            }
+          ]
+        },
+        {
+          "date": "2017",
+          "kind": "产品",
+          "title": "负责带语音交互的卧室灯 LingLight",
+          "text": "在用户研究、市场研究基础上定义产品，担任产品与交互设计负责人。作品集与简历均列 2017 年启动，月份有差异。",
+          "match": "按年份列示，未推断量产规模和持续在职。",
+          "sources": [
+            {
+              "title": "Tianqi Zhou 个人作品集｜AI 产品与交互设计",
+              "url": "https://tianqi-zhou.github.io/"
+            },
+            {
+              "title": "Tianqi Zhou 公开简历｜第 1 页，农学、ITP、剑桥及产品分工",
+              "url": "https://tianqi-zhou.github.io/img/resume/v3.2.pdf#page=1"
+            }
+          ]
+        },
+        {
+          "date": "2014-02 至 03",
+          "kind": "交流",
+          "title": "剑桥的创业管理和资本市场课程",
+          "text": "公开简历把 Chris Lowe 与 Xiaohan Pan 列为导师，另记在商业计划电梯演讲比赛担任组长。",
+          "match": "个人简历第一、二页。参与交流与获得剑桥学位是两种经历。",
+          "sources": [
+            {
+              "title": "Tianqi Zhou 公开简历｜第 1 页，农学、ITP、剑桥及产品分工",
+              "url": "https://tianqi-zhou.github.io/img/resume/v3.2.pdf#page=1"
+            },
+            {
+              "title": "Tianqi Zhou 公开简历｜第 2 页，ITP 年会筹备与创业路演",
+              "url": "https://tianqi-zhou.github.io/img/resume/v3.2.pdf#page=2"
+            }
+          ]
+        },
+        {
+          "date": "2013-08",
+          "kind": "校友活动",
+          "title": "参与组织 ITP 第十五届年会",
+          "text": "个人简历列其为筹备团队负责人，带领约 60 人组织年会，向来自十五个年级的三百多位校友发出邀请。",
+          "match": "活动人数来自本人简历，邀请人数与实际到场人数分开理解。",
+          "sources": [
+            {
+              "title": "Tianqi Zhou 公开简历｜第 2 页，ITP 年会筹备与创业路演",
+              "url": "https://tianqi-zhou.github.io/img/resume/v3.2.pdf#page=2"
+            }
+          ]
         }
       ]
     },
@@ -805,14 +1324,37 @@
     {
       "name": "史超遨",
       "kind": "录取公示",
-      "status": "名单记录",
+      "status": "项目报道",
       "group": "本科生",
       "major": "信电系 · 信息与通信工程",
-      "summary": "名册所列院系或专业为信电系，信息与通信工程。见竺院录取名单，未核实后续经历。",
+      "summary": "史超遨列入国家留学基金委与佐治亚理工学院联合博士生项目的面试安排。浙大本科生院另列其所学专业为信息与通信工程。",
+      "category": "工科教育／国际交流",
+      "org": "浙江大学信息与电子工程学系",
+      "role": "信息与通信工程，国际合作项目选拔",
+      "asof": "2014-12-30 校方通知",
+      "education": "浙江大学信息与电子工程学系，2011 级信息与通信工程。",
+      "caution": "仅确认校方安排面试。未见录取结果，未据此添加海外学位。",
+      "revision": "补充核对",
+      "rank": 70,
       "enroll": [
         {
           "url": "http://office.ckc.zju.edu.cn/2012/1121/c54306a1803361/page.htm",
           "title": "关于公布竺可桢学院创新与创业管理强化班录取名单的通知"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2014-12-30",
+          "kind": "项目选拔",
+          "title": "佐治亚理工学院联合博士生项目面试安排",
+          "text": "本科生院预定于 2015 年 1 月 5 日进行面试，通知列第 27 项，专业为信息与通信工程。",
+          "match": "姓名、院系、专业及所属年级均与强化班材料一致。通知仅证明列入面试安排。",
+          "sources": [
+            {
+              "title": "关于国家留学基金委-美国佐治亚理工大学联合博士生项目面试的通知",
+              "url": "https://ugrs.zju.edu.cn/dwjlfwpt/2014/1230/c42992a1865036/page.htm"
+            }
+          ]
         }
       ]
     },
@@ -833,14 +1375,40 @@
     {
       "name": "沈红",
       "kind": "录取公示",
-      "status": "名单记录",
+      "status": "校友记录",
       "group": "本科生",
       "major": "药学院 · 药学",
-      "summary": "名册所列院系或专业为药学院，药学。见竺院录取名单，未核实后续经历。",
+      "summary": "2011 级药学专业。2014 年先后在英国约克大学寒假交流项目面试和校方推荐申请名单中列名。",
+      "category": "校园交流",
+      "org": "浙江大学药学院",
+      "role": "英国约克大学寒假项目推荐学生",
+      "asof": "2014-11-24",
+      "caution": "推荐申请阶段，不推定已被接收或实际赴英。",
+      "revision": "补充核对",
+      "rank": 79,
       "enroll": [
         {
           "url": "http://office.ckc.zju.edu.cn/2012/1121/c54306a1803361/page.htm",
           "title": "关于公布竺可桢学院创新与创业管理强化班录取名单的通知"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2014-11-12 至 11-24",
+          "kind": "班级记忆",
+          "title": "从约克大学寒假项目面试到校方推荐",
+          "text": "11 月 12 日浙大公布面试名单，11 月 24 日的推荐名单再次列出沈红，项目为 2014 至 2015 学年英国约克大学寒假交流。",
+          "match": "两表的姓名、学院和药学入学年均与班籍对应。只列推荐。",
+          "sources": [
+            {
+              "title": "浙大本科生院 · 2014 年 11 月寒假交流面试名单",
+              "url": "https://ugrs.zju.edu.cn/dwjlfwpt/2014/1112/c42992a1864995/page.htm"
+            },
+            {
+              "title": "浙大本科生院 · 2014 年 11 月推荐参加寒假交流名单",
+              "url": "https://ugrs.zju.edu.cn/dwjlfwpt/2014/1124/c42992a1865004/page.htm"
+            }
+          ]
         }
       ]
     },

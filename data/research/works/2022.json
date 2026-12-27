@@ -1,0 +1,118 @@
+[
+  {
+    "id": "2022-熊周智",
+    "date": "2025-05-16",
+    "online": "",
+    "print": "2025-05-16",
+    "doi": "10.1109/cieec64805.2025.11116541",
+    "url": "https://doi.org/10.1109/cieec64805.2025.11116541",
+    "orcid": "",
+    "title": "Coordinated Peak Shaving Strategy Using Mixed V1G and V2G Electric Vehicles",
+    "author": "Zhouzhi Xiong",
+    "position": 4,
+    "total": 6,
+    "journal": "2025 IEEE 8th International Electrical and Energy Conference (CIEEC)",
+    "type": "会议论文",
+    "why": "熊周智与徐舒琪同列浙大参赛表和发明人栏。论文还可对应褚玘铖、金谦豪、郭宸旭及耿光超。",
+    "sources": [
+      {
+        "title": "Lab 203 · Zhouzhi Xiong 的协同削峰文献与共同作者",
+        "url": "https://www.powerhpc.net/zh/authors/zhouzhi-xiong/"
+      },
+      {
+        "title": "CN120773605A · 浙大电动汽车调度发明申请，发明人名单及日期",
+        "url": "https://patents.google.com/patent/CN120773605A/zh"
+      },
+      {
+        "title": "浙大计算机学院 · 省赛分工、试点与导师（转载）",
+        "url": "https://www.sohu.com/a/897958416_121123685"
+      }
+    ]
+  },
+  {
+    "id": "2022-熊周智",
+    "date": "2026-11-09",
+    "online": "2026-11-09",
+    "print": "2026-11-10",
+    "doi": "10.1145/3767308.3836001",
+    "url": "https://doi.org/10.1145/3767308.3836001",
+    "orcid": "0009-0004-7891-1645",
+    "title": "DenseScout: Algorithm-System Co-design for Budgeted Tiny Object Selection on Edge Platforms",
+    "author": "Zhouzhi Xiong",
+    "position": 1,
+    "total": 6,
+    "journal": "Proceedings of the 34th ACM International Conference on Multimedia",
+    "type": "会议论文",
+    "why": "两名作者、浙江大学署名和合作时间与先前充电调度论文相符。跨领域匹配以组合署名为据。",
+    "sources": [
+      {
+        "title": "DenseScout · arXiv 预印本与版本记录",
+        "url": "https://arxiv.org/abs/2604.25300"
+      },
+      {
+        "url": "https://doi.org/10.1109/cieec64805.2025.11116541",
+        "title": "IEEE CIEEC 2025 · 两类电动汽车协同削峰"
+      }
+    ]
+  },
+  {
+    "id": "2022-陈伊朵",
+    "date": "2023-03-03",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://www.zju.edu.cn/2023/0303/c74880a2723505/pagem.htm",
+    "orcid": "",
+    "title": "宝藏老师的思政课",
+    "author": "陈伊朵",
+    "position": 3,
+    "total": 3,
+    "journal": "浙江大学报",
+    "type": "采访报道",
+    "why": "学生记者栏直接列名，专业及日期和传媒学院在校记录相合。",
+    "sources": [
+      {
+        "title": "浙江省教育厅 · 2023 年第九届省赛 · PDF 第 2 页，序号 5 Tremor颤魔科技",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/b3eb0892477045789f80db524e3b5a7d.pdf#page=2"
+      },
+      {
+        "title": "浙大校报 · 学生记者陈伊朵等三人，2023-03-03",
+        "url": "https://www.zju.edu.cn/2023/0303/c74880a2723505/pagem.htm"
+      },
+      {
+        "title": "浙大校报 · 陈伊朵等六人联合采访，2023-03-10",
+        "url": "https://www.zju.edu.cn/2023/0310/c74980a2726776/page.htm"
+      }
+    ]
+  },
+  {
+    "id": "2022-陈伊朵",
+    "date": "2023-03-10",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://www.zju.edu.cn/2023/0310/c74980a2726776/page.htm",
+    "orcid": "",
+    "title": "《流浪地球2》进浙大！郭帆现场点燃科幻热情",
+    "author": "陈伊朵",
+    "position": 1,
+    "total": 6,
+    "journal": "浙江大学报",
+    "type": "采访报道",
+    "why": "学生记者栏直接列名，专业及日期和传媒学院在校记录相合。",
+    "sources": [
+      {
+        "title": "浙江省教育厅 · 2023 年第九届省赛 · PDF 第 2 页，序号 5 Tremor颤魔科技",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/b3eb0892477045789f80db524e3b5a7d.pdf#page=2"
+      },
+      {
+        "title": "浙大校报 · 学生记者陈伊朵等三人，2023-03-03",
+        "url": "https://www.zju.edu.cn/2023/0303/c74880a2723505/pagem.htm"
+      },
+      {
+        "title": "浙大校报 · 陈伊朵等六人联合采访，2023-03-10",
+        "url": "https://www.zju.edu.cn/2023/0310/c74980a2726776/page.htm"
+      }
+    ]
+  }
+]

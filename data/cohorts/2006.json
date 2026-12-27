@@ -12,11 +12,130 @@
       "status": "校友记录",
       "major": "新闻学",
       "note": "本科生院文件列明主修新闻学、所在班级为创新与创业管理强化班。按本科入学年归为2006级。",
-      "summary": "本科生院文件列明主修新闻学、所在班级为创新与创业管理强化班。按本科入学年归为2006级。",
+      "summary": "2010 届浙大竺可桢特优荣誉证书获授者。全校名单 28 人，其中创新与创业管理强化班单列 1 人，为新闻学专业的严力。",
+      "education": "浙江大学新闻学，2010 届。获浙江大学竺可桢特优荣誉证书。",
+      "revision": "补充核对",
       "enroll": [
         {
           "url": "https://ugrs.zju.edu.cn/_upload/article/files/37/67/5a9d8aea4d9a958e0c1727d38c8c/c54967d5-f165-4170-8746-d8acf0d1d0bf.pdf#page=3",
           "title": "浙大本发〔2010〕18号｜2010届竺可桢特优荣誉证书"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2010-07-08",
+          "kind": "学业荣誉",
+          "title": "竺可桢特优荣誉证书",
+          "text": "本科生院综合评审学业、科研与创新能力后公布 28 人名单。附件第 26 项把新闻学和创新与创业管理强化班列在同一行。",
+          "match": "核对文件正文、附件和印发日期。",
+          "sources": [
+            {
+              "title": "浙大本发〔2010〕18号｜2010届竺可桢特优荣誉证书",
+              "url": "https://ugrs.zju.edu.cn/_upload/article/files/37/67/5a9d8aea4d9a958e0c1727d38c8c/c54967d5-f165-4170-8746-d8acf0d1d0bf.pdf#page=3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "王思蒙",
+      "kind": "校友活动",
+      "status": "人物资料",
+      "major": "计算机",
+      "note": "同场活动介绍列 06 级计算机、梅尔顿基金会及 ITP 成员。浙大就业服务平台会后报道与智利专访交叉印证。",
+      "summary": "从浙大计算机到巴西麦肯锡，后在 99 和滴滴智利负责运营与管理。2026 年 8 月，他代表 99 与巴西租车公司 Movida 签署司机租赁合作。",
+      "category": "企业管理/国际业务",
+      "org": "滴滴巴西平台 99",
+      "role": "巴西 99 负责人",
+      "asof": "2026-08",
+      "education": "浙江大学 2006 级计算机，竺可桢学院 ITP 成员。校友活动介绍和智利专访均提到本科阶段赴巴西交流。",
+      "career": "曾在巴西从事管理咨询，后任 99 运营负责人。2019 年 9 月出任滴滴智利总经理。2025 年以巴西平台 99 负责人身份讨论出行和外卖业务，2026 年继续推进司机车辆供给合作。",
+      "life": "学生时期参加梅尔顿基金会，获 Ivey 可口可乐案例比赛冠军、欧莱雅工业设计比赛亚军。早年在巴西的交换经历后来延续成当地咨询和出行业务。",
+      "tag": "国际业务",
+      "revision": "新增名录",
+      "rank": 2,
+      "enroll": [
+        {
+          "title": "浙大管理咨询协会｜五周年投行咨询专场邀请，2013-05-15",
+          "url": "https://groups.google.com/g/sharezju/c/vuENYJ7imVk"
+        },
+        {
+          "title": "浙江大学就业服务平台｜管理咨询协会五周年返校分享回顾",
+          "url": "https://www.career.zju.edu.cn/jyxt/jygz/new/newsDetail.zf?lmtype=2&xwid=76378F4323C45888E055000000000001"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-08-04",
+          "kind": "商业合作",
+          "title": "99 与 Movida 共同提供司机租车方案",
+          "text": "王思蒙与 Movida 首席执行官 Gustavo Moscatelli 签署合作协议，计划向巴西网约车司机提供含新能源车的优惠租赁方案。双方提出未来三年至少覆盖 5 万名司机，这是目标数。",
+          "match": "人民网列明签字双方和日期，新华社葡语报道交叉确认合作内容。",
+          "sources": [
+            {
+              "title": "人民网｜99 负责人王思蒙与 Movida 签约，2026-08-06",
+              "url": "https://finance.people.com.cn/BIG5/n1/2026/0806/c1004-40775139.html"
+            },
+            {
+              "title": "新华社葡语版｜巴西 99 与 Movida 扩大合作，2026-08-10",
+              "url": "https://portuguese.xinhuanet.com/20260810/7d0551e2d76d4e62a0d1a80383ec71ba/c.html"
+            }
+          ]
+        },
+        {
+          "date": "2025-12-05",
+          "kind": "企业",
+          "title": "巴西出行平台如何重新进入外卖市场",
+          "text": "王思蒙在中外媒体访谈中谈到 99 的出行规模和 99Food 重返巴西。出行业务累积的用户、司机和本地经验，能否转化为餐饮商户与配送供给，是两种业务衔接的难题。",
+          "match": "财新使用王思蒙中文名和 99 负责人头衔，VEJA 列 Simeng Wang，对应同一平台。",
+          "sources": [
+            {
+              "title": "财新｜巴西出行平台 99 负责人王思蒙专访，2025-12-05",
+              "url": "https://m.caixin.com/m/2025-12-05/102389976.html"
+            },
+            {
+              "title": "巴西 VEJA｜Simeng Wang 谈 99Food 再入外卖市场",
+              "url": "https://veja.abril.com.br/economia/a-99food-traz-o-ganha-ganha-ganha-para-o-delivery-diz-ceo-da-99/"
+            }
+          ]
+        },
+        {
+          "date": "2019-09",
+          "kind": "职业记录",
+          "title": "从巴西 99 运营到滴滴智利总经理",
+          "text": "据智利财经媒体专访，王思蒙在浙大读计算机时于 2009 年赴巴西，曾在巴西麦肯锡工作六年，后做 99 运营管理，2019 年 9 月接任滴滴智利总经理。",
+          "match": "Simeng Wang 的浙大专业、赴巴西经历、麦肯锡任职与 2013 年校友介绍逐项相符。",
+          "sources": [
+            {
+              "title": "智利 Diario Financiero｜滴滴智利负责人 Simeng Wang 专访",
+              "url": "https://www.df.cl/empresas/actualidad/gerente-general-de-didi-en-chile-estoy-orgulloso-de-lo-que-ha-hecho"
+            },
+            {
+              "title": "浙大管理咨询协会｜五周年投行咨询专场邀请，2013-05-15",
+              "url": "https://groups.google.com/g/sharezju/c/vuENYJ7imVk"
+            },
+            {
+              "title": "浙江大学就业服务平台｜管理咨询协会五周年返校分享回顾",
+              "url": "https://www.career.zju.edu.cn/jyxt/jygz/new/newsDetail.zf?lmtype=2&xwid=76378F4323C45888E055000000000001"
+            }
+          ]
+        },
+        {
+          "date": "2013-05-18",
+          "kind": "校友活动",
+          "title": "管理咨询协会五周年返校分享",
+          "text": "回校介绍麦肯锡的咨询业务。同场有曾在德勤审计、后转做建筑钢铁研究的柴伟。",
+          "match": "邀请逐人写明年级、专业、ITP 经历与所在机构，校方发布会后回顾。",
+          "sources": [
+            {
+              "title": "浙大管理咨询协会｜五周年投行咨询专场邀请，2013-05-15",
+              "url": "https://groups.google.com/g/sharezju/c/vuENYJ7imVk"
+            },
+            {
+              "title": "浙江大学就业服务平台｜管理咨询协会五周年返校分享回顾",
+              "url": "https://www.career.zju.edu.cn/jyxt/jygz/new/newsDetail.zf?lmtype=2&xwid=76378F4323C45888E055000000000001"
+            }
+          ]
         }
       ]
     }

@@ -1,0 +1,988 @@
+[
+  {
+    "id": "2019-阳月",
+    "date": "2026-04-13",
+    "online": "2026-04-13",
+    "print": "2026-04-13",
+    "doi": "10.1145/3772318.3790675",
+    "url": "https://doi.org/10.1145/3772318.3790675",
+    "orcid": "0000-0002-1771-8057",
+    "title": "MagFace: Interference-Resistant Facial Gesture Recognition System on Cycling Glasses with Low-Power Magnetic Sensing",
+    "author": "Yue Yang",
+    "position": 10,
+    "total": 13,
+    "journal": "Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems",
+    "type": "会议论文",
+    "why": "中英文履历、MIT 身份与本人逐项列出的论文均能对应。按作者标识和姓名收录。",
+    "sources": [
+      {
+        "title": "阳月个人履历 · 实验室、学术报告、获奖与出版物",
+        "url": "https://yueyang.design/about/"
+      },
+      {
+        "title": "MIT Media Lab 有形媒体组 · 博士后 Yue Yang",
+        "url": "https://tangible.media.mit.edu/person/yue-yang/"
+      }
+    ]
+  },
+  {
+    "id": "2019-阳月",
+    "date": "2026-03-07",
+    "online": "2026-03-07",
+    "print": "2026-03-08",
+    "doi": "10.1145/3731459.3779044",
+    "url": "https://doi.org/10.1145/3731459.3779044",
+    "orcid": "0000-0002-1771-8057",
+    "title": "Rapid Prototyping of Shape-Morphing Fabrics through Parametric Design",
+    "author": "Yue Yang",
+    "position": 3,
+    "total": 4,
+    "journal": "Proceedings of the Twentieth International Conference on Tangible, Embedded, and Embodied Interaction",
+    "type": "会议论文",
+    "why": "中英文履历、MIT 身份与本人逐项列出的论文均能对应。按作者标识和姓名收录。",
+    "sources": [
+      {
+        "title": "阳月个人履历 · 实验室、学术报告、获奖与出版物",
+        "url": "https://yueyang.design/about/"
+      },
+      {
+        "title": "MIT Media Lab 有形媒体组 · 博士后 Yue Yang",
+        "url": "https://tangible.media.mit.edu/person/yue-yang/"
+      }
+    ]
+  },
+  {
+    "id": "2019-阳月",
+    "date": "2025-09-27",
+    "online": "2025-09-27",
+    "print": "2025-09-28",
+    "doi": "10.1145/3746058.3758387",
+    "url": "https://doi.org/10.1145/3746058.3758387",
+    "orcid": "0000-0002-1771-8057",
+    "title": "Dancing with Inflatables: Design Bistable Inflatable Wearables for Choreographic Tools",
+    "author": "Yue Yang",
+    "position": 3,
+    "total": 5,
+    "journal": "Adjunct Proceedings of the 38th Annual ACM Symposium on User Interface Software and Technology",
+    "type": "会议扩展摘要／附刊",
+    "why": "中英文履历、MIT 身份与本人逐项列出的论文均能对应。按作者标识和姓名收录。",
+    "sources": [
+      {
+        "title": "阳月个人履历 · 实验室、学术报告、获奖与出版物",
+        "url": "https://yueyang.design/about/"
+      },
+      {
+        "title": "MIT Media Lab 有形媒体组 · 博士后 Yue Yang",
+        "url": "https://tangible.media.mit.edu/person/yue-yang/"
+      }
+    ]
+  },
+  {
+    "id": "2019-阳月",
+    "date": "2025-09-27",
+    "online": "2025-09-27",
+    "print": "2025-09-28",
+    "doi": "10.1145/3746058.3759003",
+    "url": "https://doi.org/10.1145/3746058.3759003",
+    "orcid": "0000-0002-1771-8057",
+    "title": "PeelFab: Designing 3D Printed Peelable Structures for 3D Masking",
+    "author": "Yue Yang",
+    "position": 3,
+    "total": 7,
+    "journal": "Adjunct Proceedings of the 38th Annual ACM Symposium on User Interface Software and Technology",
+    "type": "会议扩展摘要／附刊",
+    "why": "中英文履历、MIT 身份与本人逐项列出的论文均能对应。按作者标识和姓名收录。",
+    "sources": [
+      {
+        "title": "阳月个人履历 · 实验室、学术报告、获奖与出版物",
+        "url": "https://yueyang.design/about/"
+      },
+      {
+        "title": "MIT Media Lab 有形媒体组 · 博士后 Yue Yang",
+        "url": "https://tangible.media.mit.edu/person/yue-yang/"
+      }
+    ]
+  },
+  {
+    "id": "2019-阳月",
+    "date": "2025-09-27",
+    "online": "2025-09-27",
+    "print": "2025-09-28",
+    "doi": "10.1145/3746059.3747766",
+    "url": "https://doi.org/10.1145/3746059.3747766",
+    "orcid": "0000-0002-1771-8057",
+    "title": "KiriInflate: Fabricating Cross-Scale Inflatables with Large Contraction and Tunable Stretchability for Tangible Interaction",
+    "author": "Yue Yang",
+    "position": 1,
+    "total": 9,
+    "journal": "Proceedings of the 38th Annual ACM Symposium on User Interface Software and Technology",
+    "type": "会议论文",
+    "why": "中英文履历、MIT 身份与本人逐项列出的论文均能对应。按作者标识和姓名收录。",
+    "sources": [
+      {
+        "title": "阳月个人履历 · 实验室、学术报告、获奖与出版物",
+        "url": "https://yueyang.design/about/"
+      },
+      {
+        "title": "MIT Media Lab 有形媒体组 · 博士后 Yue Yang",
+        "url": "https://tangible.media.mit.edu/person/yue-yang/"
+      }
+    ]
+  },
+  {
+    "id": "2019-阳月",
+    "date": "2025-07-04",
+    "online": "2025-07-04",
+    "print": "2025-07-05",
+    "doi": "10.1145/3715336.3735720",
+    "url": "https://doi.org/10.1145/3715336.3735720",
+    "orcid": "0000-0002-1771-8057",
+    "title": "A Card-based Co-Design Toolkit for Exploring Smart Material Applications with Multiple Stakeholders: A Case Study on Automotive Interior Design",
+    "author": "Yue Yang",
+    "position": 10,
+    "total": 14,
+    "journal": "Proceedings of the 2025 ACM Designing Interactive Systems Conference",
+    "type": "会议论文",
+    "why": "中英文履历、MIT 身份与本人逐项列出的论文均能对应。按作者标识和姓名收录。",
+    "sources": [
+      {
+        "title": "阳月个人履历 · 实验室、学术报告、获奖与出版物",
+        "url": "https://yueyang.design/about/"
+      },
+      {
+        "title": "MIT Media Lab 有形媒体组 · 博士后 Yue Yang",
+        "url": "https://tangible.media.mit.edu/person/yue-yang/"
+      }
+    ]
+  },
+  {
+    "id": "2019-阳月",
+    "date": "2025-04-25",
+    "online": "2025-04-25",
+    "print": "2025-04-26",
+    "doi": "10.1145/3706598.3714304",
+    "url": "https://doi.org/10.1145/3706598.3714304",
+    "orcid": "0000-0002-1771-8057",
+    "title": "TH-Wood: Developing Thermo-Hygro-Coordinating Driven Wood Actuators to Enhance Human-Nature Interaction",
+    "author": "Yue Yang",
+    "position": 9,
+    "total": 12,
+    "journal": "Proceedings of the 2025 CHI Conference on Human Factors in Computing Systems",
+    "type": "会议论文",
+    "why": "中英文履历、MIT 身份与本人逐项列出的论文均能对应。按作者标识和姓名收录。",
+    "sources": [
+      {
+        "title": "阳月个人履历 · 实验室、学术报告、获奖与出版物",
+        "url": "https://yueyang.design/about/"
+      },
+      {
+        "title": "MIT Media Lab 有形媒体组 · 博士后 Yue Yang",
+        "url": "https://tangible.media.mit.edu/person/yue-yang/"
+      }
+    ]
+  },
+  {
+    "id": "2019-阳月",
+    "date": "2025-04-25",
+    "online": "2025-04-25",
+    "print": "2025-04-26",
+    "doi": "10.1145/3706598.3714165",
+    "url": "https://doi.org/10.1145/3706598.3714165",
+    "orcid": "0000-0002-1771-8057",
+    "title": "BioTube: Designing and Fabricating Biodegradable Hollow Tubular Devices Through Progressive Crosslinking Alginate",
+    "author": "Yue Yang",
+    "position": 5,
+    "total": 6,
+    "journal": "Proceedings of the 2025 CHI Conference on Human Factors in Computing Systems",
+    "type": "会议论文",
+    "why": "中英文履历、MIT 身份与本人逐项列出的论文均能对应。按作者标识和姓名收录。",
+    "sources": [
+      {
+        "title": "阳月个人履历 · 实验室、学术报告、获奖与出版物",
+        "url": "https://yueyang.design/about/"
+      },
+      {
+        "title": "MIT Media Lab 有形媒体组 · 博士后 Yue Yang",
+        "url": "https://tangible.media.mit.edu/person/yue-yang/"
+      }
+    ]
+  },
+  {
+    "id": "2019-阳月",
+    "date": "2024-12-02",
+    "online": "2024-12-02",
+    "print": "2025-08-03",
+    "doi": "10.1080/10447318.2024.2427407",
+    "url": "https://doi.org/10.1080/10447318.2024.2427407",
+    "orcid": "0000-0002-1771-8057",
+    "title": "Play With Morphing Food: Supporting Children-Food Interaction With an Interactive Cooking Toolkit",
+    "author": "Yue Yang",
+    "position": 8,
+    "total": 12,
+    "journal": "International Journal of Human–Computer Interaction",
+    "type": "期刊论文",
+    "why": "中英文履历、MIT 身份与本人逐项列出的论文均能对应。按作者标识和姓名收录。",
+    "sources": [
+      {
+        "title": "阳月个人履历 · 实验室、学术报告、获奖与出版物",
+        "url": "https://yueyang.design/about/"
+      },
+      {
+        "title": "MIT Media Lab 有形媒体组 · 博士后 Yue Yang",
+        "url": "https://tangible.media.mit.edu/person/yue-yang/"
+      }
+    ]
+  },
+  {
+    "id": "2019-阳月",
+    "date": "2024-10-13",
+    "online": "2024-10-13",
+    "print": "2024-10-13",
+    "doi": "10.1145/3672539.3686351",
+    "url": "https://doi.org/10.1145/3672539.3686351",
+    "orcid": "0000-0002-1771-8057",
+    "title": "Large Language Model Agents Enabled Generative Design of Fluidic Computation Interfaces",
+    "author": "Yue Yang",
+    "position": 4,
+    "total": 7,
+    "journal": "The 37th Annual ACM Symposium on User Interface Software and Technology",
+    "type": "会议论文",
+    "why": "中英文履历、MIT 身份与本人逐项列出的论文均能对应。按作者标识和姓名收录。",
+    "sources": [
+      {
+        "title": "阳月个人履历 · 实验室、学术报告、获奖与出版物",
+        "url": "https://yueyang.design/about/"
+      },
+      {
+        "title": "MIT Media Lab 有形媒体组 · 博士后 Yue Yang",
+        "url": "https://tangible.media.mit.edu/person/yue-yang/"
+      }
+    ]
+  },
+  {
+    "id": "2019-阳月",
+    "date": "2024-10-11",
+    "online": "2024-10-11",
+    "print": "2024-10-13",
+    "doi": "10.1145/3654777.3676464",
+    "url": "https://doi.org/10.1145/3654777.3676464",
+    "orcid": "0000-0002-1771-8057",
+    "title": "Degrade to Function: Towards Eco-friendly Morphing Devices that Function Through Programmed Sequential Degradation",
+    "author": "Yue Yang",
+    "position": 6,
+    "total": 8,
+    "journal": "Proceedings of the 37th Annual ACM Symposium on User Interface Software and Technology",
+    "type": "会议论文",
+    "why": "中英文履历、MIT 身份与本人逐项列出的论文均能对应。按作者标识和姓名收录。",
+    "sources": [
+      {
+        "title": "阳月个人履历 · 实验室、学术报告、获奖与出版物",
+        "url": "https://yueyang.design/about/"
+      },
+      {
+        "title": "MIT Media Lab 有形媒体组 · 博士后 Yue Yang",
+        "url": "https://tangible.media.mit.edu/person/yue-yang/"
+      }
+    ]
+  },
+  {
+    "id": "2019-阳月",
+    "date": "2024-05-11",
+    "online": "2024-05-11",
+    "print": "2024-05-11",
+    "doi": "10.1145/3613904.3642759",
+    "url": "https://doi.org/10.1145/3613904.3642759",
+    "orcid": "0000-0002-1771-8057",
+    "title": "IntelliTex: Fabricating Low-cost and Washable Functional Textiles using A Double-coating Process",
+    "author": "Yue Yang",
+    "position": 4,
+    "total": 8,
+    "journal": "Proceedings of the CHI Conference on Human Factors in Computing Systems",
+    "type": "会议论文",
+    "why": "中英文履历、MIT 身份与本人逐项列出的论文均能对应。按作者标识和姓名收录。",
+    "sources": [
+      {
+        "title": "阳月个人履历 · 实验室、学术报告、获奖与出版物",
+        "url": "https://yueyang.design/about/"
+      },
+      {
+        "title": "MIT Media Lab 有形媒体组 · 博士后 Yue Yang",
+        "url": "https://tangible.media.mit.edu/person/yue-yang/"
+      }
+    ]
+  },
+  {
+    "id": "2019-阳月",
+    "date": "2024-05-11",
+    "online": "2024-05-11",
+    "print": "2024-05-11",
+    "doi": "10.1145/3613904.3642933",
+    "url": "https://doi.org/10.1145/3613904.3642933",
+    "orcid": "0000-0002-1771-8057",
+    "title": "SnapInflatables: Designing Inflatables with Snap-through Instability for Responsive Interaction",
+    "author": "Yue Yang",
+    "position": 1,
+    "total": 17,
+    "journal": "Proceedings of the CHI Conference on Human Factors in Computing Systems",
+    "type": "会议论文",
+    "why": "中英文履历、MIT 身份与本人逐项列出的论文均能对应。按作者标识和姓名收录。",
+    "sources": [
+      {
+        "title": "阳月个人履历 · 实验室、学术报告、获奖与出版物",
+        "url": "https://yueyang.design/about/"
+      },
+      {
+        "title": "MIT Media Lab 有形媒体组 · 博士后 Yue Yang",
+        "url": "https://tangible.media.mit.edu/person/yue-yang/"
+      }
+    ]
+  },
+  {
+    "id": "2019-阳月",
+    "date": "2024-05-11",
+    "online": "2024-05-11",
+    "print": "2024-05-11",
+    "doi": "10.1145/3613905.3651052",
+    "url": "https://doi.org/10.1145/3613905.3651052",
+    "orcid": "0000-0002-1771-8057",
+    "title": "HydroSkin: Rapid Prototyping On-Skin Interfaces via Low-Cost Hydrographic Printing",
+    "author": "Yue Yang",
+    "position": 5,
+    "total": 10,
+    "journal": "Extended Abstracts of the CHI Conference on Human Factors in Computing Systems",
+    "type": "会议扩展摘要／附刊",
+    "why": "中英文履历、MIT 身份与本人逐项列出的论文均能对应。按作者标识和姓名收录。",
+    "sources": [
+      {
+        "title": "阳月个人履历 · 实验室、学术报告、获奖与出版物",
+        "url": "https://yueyang.design/about/"
+      },
+      {
+        "title": "MIT Media Lab 有形媒体组 · 博士后 Yue Yang",
+        "url": "https://tangible.media.mit.edu/person/yue-yang/"
+      }
+    ]
+  },
+  {
+    "id": "2019-阳月",
+    "date": "2023-06-19",
+    "online": "2023-06-19",
+    "print": "2023-06-19",
+    "doi": "10.1145/3585088.3593900",
+    "url": "https://doi.org/10.1145/3585088.3593900",
+    "orcid": "0000-0002-1771-8057",
+    "title": "MagneChase: Create Chasing-Capturing Interactions Using Magnetic Potential Barrier for Tangible Games",
+    "author": "Yue Yang",
+    "position": 2,
+    "total": 10,
+    "journal": "Proceedings of the 22nd Annual ACM Interaction Design and Children Conference",
+    "type": "会议论文",
+    "why": "中英文履历、MIT 身份与本人逐项列出的论文均能对应。按作者标识和姓名收录。",
+    "sources": [
+      {
+        "title": "阳月个人履历 · 实验室、学术报告、获奖与出版物",
+        "url": "https://yueyang.design/about/"
+      },
+      {
+        "title": "MIT Media Lab 有形媒体组 · 博士后 Yue Yang",
+        "url": "https://tangible.media.mit.edu/person/yue-yang/"
+      }
+    ]
+  },
+  {
+    "id": "2019-阳月",
+    "date": "2023-06-19",
+    "online": "2023-06-19",
+    "print": "2023-06-19",
+    "doi": "10.1145/3585088.3593883",
+    "url": "https://doi.org/10.1145/3585088.3593883",
+    "orcid": "0000-0002-1771-8057",
+    "title": "EdibleToy: Empowering Children to Create Their Own Meals with a DIY Wafer Paper Kit",
+    "author": "Yue Yang",
+    "position": 4,
+    "total": 10,
+    "journal": "Proceedings of the 22nd Annual ACM Interaction Design and Children Conference",
+    "type": "会议论文",
+    "why": "中英文履历、MIT 身份与本人逐项列出的论文均能对应。按作者标识和姓名收录。",
+    "sources": [
+      {
+        "title": "阳月个人履历 · 实验室、学术报告、获奖与出版物",
+        "url": "https://yueyang.design/about/"
+      },
+      {
+        "title": "MIT Media Lab 有形媒体组 · 博士后 Yue Yang",
+        "url": "https://tangible.media.mit.edu/person/yue-yang/"
+      }
+    ]
+  },
+  {
+    "id": "2019-阳月",
+    "date": "2023-04-19",
+    "online": "2023-04-19",
+    "print": "2023-04-19",
+    "doi": "10.1145/3544549.3583938",
+    "url": "https://doi.org/10.1145/3544549.3583938",
+    "orcid": "0000-0002-1771-8057",
+    "title": "Blow Molding Artifacts with PneuFab Method",
+    "author": "Yue Yang",
+    "position": 8,
+    "total": 12,
+    "journal": "Extended Abstracts of the 2023 CHI Conference on Human Factors in Computing Systems",
+    "type": "会议扩展摘要／附刊",
+    "why": "中英文履历、MIT 身份与本人逐项列出的论文均能对应。按作者标识和姓名收录。",
+    "sources": [
+      {
+        "title": "阳月个人履历 · 实验室、学术报告、获奖与出版物",
+        "url": "https://yueyang.design/about/"
+      },
+      {
+        "title": "MIT Media Lab 有形媒体组 · 博士后 Yue Yang",
+        "url": "https://tangible.media.mit.edu/person/yue-yang/"
+      }
+    ]
+  },
+  {
+    "id": "2019-阳月",
+    "date": "2023-04-19",
+    "online": "2023-04-19",
+    "print": "2023-04-19",
+    "doi": "10.1145/3544548.3581471",
+    "url": "https://doi.org/10.1145/3544548.3581471",
+    "orcid": "0000-0002-1771-8057",
+    "title": "E-Orthosis: Augmenting Off-the-Shelf Orthoses with Electronics",
+    "author": "Yue Yang",
+    "position": 1,
+    "total": 12,
+    "journal": "Proceedings of the 2023 CHI Conference on Human Factors in Computing Systems",
+    "type": "会议论文",
+    "why": "中英文履历、MIT 身份与本人逐项列出的论文均能对应。按作者标识和姓名收录。",
+    "sources": [
+      {
+        "title": "阳月个人履历 · 实验室、学术报告、获奖与出版物",
+        "url": "https://yueyang.design/about/"
+      },
+      {
+        "title": "MIT Media Lab 有形媒体组 · 博士后 Yue Yang",
+        "url": "https://tangible.media.mit.edu/person/yue-yang/"
+      }
+    ]
+  },
+  {
+    "id": "2019-阳月",
+    "date": "2023-04-19",
+    "online": "2023-04-19",
+    "print": "2023-04-19",
+    "doi": "10.1145/3544548.3580923",
+    "url": "https://doi.org/10.1145/3544548.3580923",
+    "orcid": "0000-0002-1771-8057",
+    "title": "PneuFab: Designing Low-Cost 3D-Printed Inflatable Structures for Blow Molding Artifacts",
+    "author": "Yue Yang",
+    "position": 8,
+    "total": 12,
+    "journal": "Proceedings of the 2023 CHI Conference on Human Factors in Computing Systems",
+    "type": "会议论文",
+    "why": "中英文履历、MIT 身份与本人逐项列出的论文均能对应。按作者标识和姓名收录。",
+    "sources": [
+      {
+        "title": "阳月个人履历 · 实验室、学术报告、获奖与出版物",
+        "url": "https://yueyang.design/about/"
+      },
+      {
+        "title": "MIT Media Lab 有形媒体组 · 博士后 Yue Yang",
+        "url": "https://tangible.media.mit.edu/person/yue-yang/"
+      }
+    ]
+  },
+  {
+    "id": "2019-阳月",
+    "date": "2023-04-19",
+    "online": "2023-04-19",
+    "print": "2023-04-19",
+    "doi": "10.1145/3544548.3581440",
+    "url": "https://doi.org/10.1145/3544548.3581440",
+    "orcid": "0000-0002-1771-8057",
+    "title": "All-in-One Print: Designing and 3D Printing Dynamic Objects Using Kinematic Mechanism Without Assembly",
+    "author": "Yue Yang",
+    "position": 7,
+    "total": 11,
+    "journal": "Proceedings of the 2023 CHI Conference on Human Factors in Computing Systems",
+    "type": "会议论文",
+    "why": "中英文履历、MIT 身份与本人逐项列出的论文均能对应。按作者标识和姓名收录。",
+    "sources": [
+      {
+        "title": "阳月个人履历 · 实验室、学术报告、获奖与出版物",
+        "url": "https://yueyang.design/about/"
+      },
+      {
+        "title": "MIT Media Lab 有形媒体组 · 博士后 Yue Yang",
+        "url": "https://tangible.media.mit.edu/person/yue-yang/"
+      }
+    ]
+  },
+  {
+    "id": "2019-阳月",
+    "date": "2023-03-27",
+    "online": "2023-03-28",
+    "print": "2023-03-27",
+    "doi": "10.1145/3580806",
+    "url": "https://doi.org/10.1145/3580806",
+    "orcid": "0000-0002-1771-8057",
+    "title": "ThermoFit",
+    "author": "Yue Yang",
+    "position": 2,
+    "total": 15,
+    "journal": "Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies",
+    "type": "期刊论文",
+    "why": "中英文履历、MIT 身份与本人逐项列出的论文均能对应。按作者标识和姓名收录。",
+    "sources": [
+      {
+        "title": "阳月个人履历 · 实验室、学术报告、获奖与出版物",
+        "url": "https://yueyang.design/about/"
+      },
+      {
+        "title": "MIT Media Lab 有形媒体组 · 博士后 Yue Yang",
+        "url": "https://tangible.media.mit.edu/person/yue-yang/"
+      }
+    ]
+  },
+  {
+    "id": "2019-阳月",
+    "date": "2023-02-15",
+    "online": "2023-02-15",
+    "print": "2023-02-16",
+    "doi": "10.1038/s41586-022-05656-3",
+    "url": "https://doi.org/10.1038/s41586-022-05656-3",
+    "orcid": "0000-0002-1771-8057",
+    "title": "Autonomous self-burying seed carriers for aerial seeding",
+    "author": "Yue Yang",
+    "position": 5,
+    "total": 12,
+    "journal": "Nature",
+    "type": "期刊论文",
+    "why": "中英文履历、MIT 身份与本人逐项列出的论文均能对应。按作者标识和姓名收录。",
+    "sources": [
+      {
+        "title": "阳月个人履历 · 实验室、学术报告、获奖与出版物",
+        "url": "https://yueyang.design/about/"
+      },
+      {
+        "title": "MIT Media Lab 有形媒体组 · 博士后 Yue Yang",
+        "url": "https://tangible.media.mit.edu/person/yue-yang/"
+      }
+    ]
+  },
+  {
+    "id": "2019-陈航宇",
+    "date": "2025-02",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://epjournal.csee.org.cn/zh/article/doi/10.19421/j.cnki.1006-6357.2025.06.006/",
+    "orcid": "",
+    "title": "基于动态虚拟阻抗的虚拟同步机阻尼增强控制",
+    "author": "陈航宇",
+    "position": 1,
+    "total": 6,
+    "journal": "高电压技术 51(2), 570–580",
+    "type": "期刊论文 · 引文核对",
+    "why": "两份学术期刊的参考文献分别提供完整姓名及中英文对照和页码。链接指向引用文献，未作全文审读。",
+    "sources": [
+      {
+        "title": "中英文题录对照 · 参考文献 16，陈航宇、庄可好等",
+        "url": "https://epjournal.csee.org.cn/zh/article/doi/10.19805/j.cnki.jcspe.2025.250326/"
+      },
+      {
+        "title": "CSEE JPES · 2026 年 1 月，第 55 页作者简介",
+        "url": "https://epjournal.csee.org.cn/rc-pub/front/front-article/download/152885413/lowqualitypdf/Synthesis%20of%20Dynamic%20Virtual%20Impedance%20for%20Grid-Forming%20Converters%20to%20Improve%20Self-Stability%20and%20Stabilizing%20Ability.pdf#page=12"
+      }
+    ]
+  },
+  {
+    "id": "2019-陈航宇",
+    "date": "2025",
+    "online": "",
+    "print": "",
+    "doi": "10.7500/AEPS20240512001",
+    "url": "https://coaa.istic.ac.cn/openjournal/periodicalArticle/0120250403607572",
+    "orcid": "",
+    "title": "对偶视角下基于特征子系统的跟网/构网互联系统强度评估",
+    "author": "陈航宇",
+    "position": 4,
+    "total": 7,
+    "journal": "电力系统自动化 2025 年第 7 期，103–114",
+    "type": "期刊论文",
+    "why": "中文署名、单位与庄可好、辛焕海等合作者可由期刊平台和英文作者简介相互验证。",
+    "sources": [
+      {
+        "title": "CSEE JPES · 2026 年 1 月，第 55 页作者简介",
+        "url": "https://epjournal.csee.org.cn/rc-pub/front/front-article/download/152885413/lowqualitypdf/Synthesis%20of%20Dynamic%20Virtual%20Impedance%20for%20Grid-Forming%20Converters%20to%20Improve%20Self-Stability%20and%20Stabilizing%20Ability.pdf#page=12"
+      },
+      {
+        "title": "国家科技期刊平台",
+        "url": "https://opaj.napstic.cn/periodical/1055?activeIssue=007&activeYear=2025&prePage=1"
+      }
+    ]
+  },
+  {
+    "id": "2019-陈航宇",
+    "date": "2026-01",
+    "online": "",
+    "print": "",
+    "doi": "10.17775/CSEEJPES.2025.05550",
+    "url": "https://epjournal.csee.org.cn/rc-pub/front/front-article/download/152885413/lowqualitypdf/Synthesis%20of%20Dynamic%20Virtual%20Impedance%20for%20Grid-Forming%20Converters%20to%20Improve%20Self-Stability%20and%20Stabilizing%20Ability.pdf#page=1",
+    "orcid": "",
+    "title": "Synthesis of Dynamic Virtual Impedance for Grid-forming Converters to Improve Self-stability and Stabilizing Ability",
+    "author": "Hangyu Chen",
+    "position": 1,
+    "total": 6,
+    "journal": "CSEE Journal of Power and Energy Systems 12(1), 44–55",
+    "type": "期刊论文",
+    "why": "第一作者简介确认学位时间、院系和研究方向，中文参考文献提供姓名对照。",
+    "sources": [
+      {
+        "title": "CSEE JPES · 2026 年 1 月，第 55 页作者简介",
+        "url": "https://epjournal.csee.org.cn/rc-pub/front/front-article/download/152885413/lowqualitypdf/Synthesis%20of%20Dynamic%20Virtual%20Impedance%20for%20Grid-Forming%20Converters%20to%20Improve%20Self-Stability%20and%20Stabilizing%20Ability.pdf#page=12"
+      },
+      {
+        "title": "中英文题录对照 · 参考文献 16，陈航宇、庄可好等",
+        "url": "https://epjournal.csee.org.cn/zh/article/doi/10.19805/j.cnki.jcspe.2025.250326/"
+      }
+    ]
+  },
+  {
+    "id": "2019-陈航宇",
+    "date": "2026-07",
+    "online": "",
+    "print": "2026-07",
+    "doi": "10.1109/tste.2026.3662898",
+    "url": "https://doi.org/10.1109/tste.2026.3662898",
+    "orcid": "",
+    "title": "Quantitative Parameter Conditions for Stability and Coupling in GFM–GFL Converter Hybrid Systems From a Small-Signal Synchronous Perspective",
+    "author": "Hangyu Chen",
+    "position": 3,
+    "total": 4,
+    "journal": "IEEE Transactions on Sustainable Energy",
+    "type": "期刊论文",
+    "why": "英文作者、浙大电气单位或其共同作者，与中英文全文简介、同一研究主题交叉核对。",
+    "sources": [
+      {
+        "title": "CSEE JPES · 2026 年 1 月，第 55 页作者简介",
+        "url": "https://epjournal.csee.org.cn/rc-pub/front/front-article/download/152885413/lowqualitypdf/Synthesis%20of%20Dynamic%20Virtual%20Impedance%20for%20Grid-Forming%20Converters%20to%20Improve%20Self-Stability%20and%20Stabilizing%20Ability.pdf#page=12"
+      },
+      {
+        "title": "中英文题录对照 · 参考文献 16，陈航宇、庄可好等",
+        "url": "https://epjournal.csee.org.cn/zh/article/doi/10.19805/j.cnki.jcspe.2025.250326/"
+      },
+      {
+        "title": "国家科技期刊平台 · 《电力系统自动化》跟网与构网系统强度研究",
+        "url": "https://coaa.istic.ac.cn/openjournal/periodicalArticle/0120250403607572"
+      }
+    ]
+  },
+  {
+    "id": "2019-陈航宇",
+    "date": "2026-04",
+    "online": "",
+    "print": "2026-04",
+    "doi": "10.1109/tste.2025.3632336",
+    "url": "https://doi.org/10.1109/tste.2025.3632336",
+    "orcid": "",
+    "title": "Small-Signal Stability Assessment and Enhancement of Grid-Following/Grid-Forming Hybrid Systems Based on Voltage and Current Strength",
+    "author": "Hangyu Chen",
+    "position": 2,
+    "total": 7,
+    "journal": "IEEE Transactions on Sustainable Energy",
+    "type": "期刊论文",
+    "why": "英文作者、浙大电气单位或其共同作者，与中英文全文简介、同一研究主题交叉核对。",
+    "sources": [
+      {
+        "title": "CSEE JPES · 2026 年 1 月，第 55 页作者简介",
+        "url": "https://epjournal.csee.org.cn/rc-pub/front/front-article/download/152885413/lowqualitypdf/Synthesis%20of%20Dynamic%20Virtual%20Impedance%20for%20Grid-Forming%20Converters%20to%20Improve%20Self-Stability%20and%20Stabilizing%20Ability.pdf#page=12"
+      },
+      {
+        "title": "中英文题录对照 · 参考文献 16，陈航宇、庄可好等",
+        "url": "https://epjournal.csee.org.cn/zh/article/doi/10.19805/j.cnki.jcspe.2025.250326/"
+      },
+      {
+        "title": "国家科技期刊平台 · 《电力系统自动化》跟网与构网系统强度研究",
+        "url": "https://coaa.istic.ac.cn/openjournal/periodicalArticle/0120250403607572"
+      }
+    ]
+  },
+  {
+    "id": "2019-陈航宇",
+    "date": "2026-07",
+    "online": "",
+    "print": "2026-07",
+    "doi": "10.1109/pesgm58988.2026.11693307",
+    "url": "https://doi.org/10.1109/pesgm58988.2026.11693307",
+    "orcid": "",
+    "title": "Small-Signal Stability Analysis and Circulating Currents Suppression of Grid-Forming Converter Cluster Delivery Systems",
+    "author": "Hangyu Chen",
+    "position": 1,
+    "total": 6,
+    "journal": "2026 IEEE Power & Energy Society General Meeting (PESGM)",
+    "type": "会议论文",
+    "why": "英文作者、浙大电气单位或其共同作者，与中英文全文简介、同一研究主题交叉核对。",
+    "sources": [
+      {
+        "title": "CSEE JPES · 2026 年 1 月，第 55 页作者简介",
+        "url": "https://epjournal.csee.org.cn/rc-pub/front/front-article/download/152885413/lowqualitypdf/Synthesis%20of%20Dynamic%20Virtual%20Impedance%20for%20Grid-Forming%20Converters%20to%20Improve%20Self-Stability%20and%20Stabilizing%20Ability.pdf#page=12"
+      },
+      {
+        "title": "中英文题录对照 · 参考文献 16，陈航宇、庄可好等",
+        "url": "https://epjournal.csee.org.cn/zh/article/doi/10.19805/j.cnki.jcspe.2025.250326/"
+      },
+      {
+        "title": "国家科技期刊平台 · 《电力系统自动化》跟网与构网系统强度研究",
+        "url": "https://coaa.istic.ac.cn/openjournal/periodicalArticle/0120250403607572"
+      }
+    ]
+  },
+  {
+    "id": "2019-陈航宇",
+    "date": "2025-12-12",
+    "online": "",
+    "print": "2025-12-12",
+    "doi": "10.1109/icsge68440.2025.11441750",
+    "url": "https://doi.org/10.1109/icsge68440.2025.11441750",
+    "orcid": "",
+    "title": "R-Passivity: A Novel Decentralized Stability Condition for Multi-Converter Power Systems",
+    "author": "Hangyu Chen",
+    "position": 5,
+    "total": 6,
+    "journal": "2025 International Conference on Smart Grid and Energy (ICSGE)",
+    "type": "会议论文",
+    "why": "英文作者、浙大电气单位或其共同作者，与中英文全文简介、同一研究主题交叉核对。",
+    "sources": [
+      {
+        "title": "CSEE JPES · 2026 年 1 月，第 55 页作者简介",
+        "url": "https://epjournal.csee.org.cn/rc-pub/front/front-article/download/152885413/lowqualitypdf/Synthesis%20of%20Dynamic%20Virtual%20Impedance%20for%20Grid-Forming%20Converters%20to%20Improve%20Self-Stability%20and%20Stabilizing%20Ability.pdf#page=12"
+      },
+      {
+        "title": "中英文题录对照 · 参考文献 16，陈航宇、庄可好等",
+        "url": "https://epjournal.csee.org.cn/zh/article/doi/10.19805/j.cnki.jcspe.2025.250326/"
+      },
+      {
+        "title": "国家科技期刊平台 · 《电力系统自动化》跟网与构网系统强度研究",
+        "url": "https://coaa.istic.ac.cn/openjournal/periodicalArticle/0120250403607572"
+      }
+    ]
+  },
+  {
+    "id": "2019-陈航宇",
+    "date": "2025-12-12",
+    "online": "",
+    "print": "2025-12-12",
+    "doi": "10.1109/icsge68440.2025.11441674",
+    "url": "https://doi.org/10.1109/icsge68440.2025.11441674",
+    "orcid": "",
+    "title": "Configuration of Grid-Forming Energy Storage in Renewable Energy Power System",
+    "author": "Hangyu Chen",
+    "position": 6,
+    "total": 6,
+    "journal": "2025 International Conference on Smart Grid and Energy (ICSGE)",
+    "type": "会议论文",
+    "why": "英文作者、浙大电气单位或其共同作者，与中英文全文简介、同一研究主题交叉核对。",
+    "sources": [
+      {
+        "title": "CSEE JPES · 2026 年 1 月，第 55 页作者简介",
+        "url": "https://epjournal.csee.org.cn/rc-pub/front/front-article/download/152885413/lowqualitypdf/Synthesis%20of%20Dynamic%20Virtual%20Impedance%20for%20Grid-Forming%20Converters%20to%20Improve%20Self-Stability%20and%20Stabilizing%20Ability.pdf#page=12"
+      },
+      {
+        "title": "中英文题录对照 · 参考文献 16，陈航宇、庄可好等",
+        "url": "https://epjournal.csee.org.cn/zh/article/doi/10.19805/j.cnki.jcspe.2025.250326/"
+      },
+      {
+        "title": "国家科技期刊平台 · 《电力系统自动化》跟网与构网系统强度研究",
+        "url": "https://coaa.istic.ac.cn/openjournal/periodicalArticle/0120250403607572"
+      }
+    ]
+  },
+  {
+    "id": "2019-陈航宇",
+    "date": "2025-07-27",
+    "online": "",
+    "print": "2025-07-27",
+    "doi": "10.1109/pesgm52009.2025.11225682",
+    "url": "https://doi.org/10.1109/pesgm52009.2025.11225682",
+    "orcid": "",
+    "title": "On the Evaluation of Frequency-Forming and Voltage-Forming Capabilities of Power Converters",
+    "author": "Hangyu Chen",
+    "position": 3,
+    "total": 6,
+    "journal": "2025 IEEE Power &amp; Energy Society General Meeting (PESGM)",
+    "type": "会议论文",
+    "why": "英文作者、浙大电气单位或其共同作者，与中英文全文简介、同一研究主题交叉核对。",
+    "sources": [
+      {
+        "title": "CSEE JPES · 2026 年 1 月，第 55 页作者简介",
+        "url": "https://epjournal.csee.org.cn/rc-pub/front/front-article/download/152885413/lowqualitypdf/Synthesis%20of%20Dynamic%20Virtual%20Impedance%20for%20Grid-Forming%20Converters%20to%20Improve%20Self-Stability%20and%20Stabilizing%20Ability.pdf#page=12"
+      },
+      {
+        "title": "中英文题录对照 · 参考文献 16，陈航宇、庄可好等",
+        "url": "https://epjournal.csee.org.cn/zh/article/doi/10.19805/j.cnki.jcspe.2025.250326/"
+      },
+      {
+        "title": "国家科技期刊平台 · 《电力系统自动化》跟网与构网系统强度研究",
+        "url": "https://coaa.istic.ac.cn/openjournal/periodicalArticle/0120250403607572"
+      }
+    ]
+  },
+  {
+    "id": "2019-陈航宇",
+    "date": "2025-07-27",
+    "online": "",
+    "print": "2025-07-27",
+    "doi": "10.1109/pesgm52009.2025.11225509",
+    "url": "https://doi.org/10.1109/pesgm52009.2025.11225509",
+    "orcid": "",
+    "title": "Small-Signal Stability Analysis of Grid-Following/ Grid-Forming Hybrid Systems Based on Voltage and Current Strength",
+    "author": "Hangyu Chen",
+    "position": 3,
+    "total": 6,
+    "journal": "2025 IEEE Power &amp; Energy Society General Meeting (PESGM)",
+    "type": "会议论文",
+    "why": "英文作者、浙大电气单位或其共同作者，与中英文全文简介、同一研究主题交叉核对。",
+    "sources": [
+      {
+        "title": "CSEE JPES · 2026 年 1 月，第 55 页作者简介",
+        "url": "https://epjournal.csee.org.cn/rc-pub/front/front-article/download/152885413/lowqualitypdf/Synthesis%20of%20Dynamic%20Virtual%20Impedance%20for%20Grid-Forming%20Converters%20to%20Improve%20Self-Stability%20and%20Stabilizing%20Ability.pdf#page=12"
+      },
+      {
+        "title": "中英文题录对照 · 参考文献 16，陈航宇、庄可好等",
+        "url": "https://epjournal.csee.org.cn/zh/article/doi/10.19805/j.cnki.jcspe.2025.250326/"
+      },
+      {
+        "title": "国家科技期刊平台 · 《电力系统自动化》跟网与构网系统强度研究",
+        "url": "https://coaa.istic.ac.cn/openjournal/periodicalArticle/0120250403607572"
+      }
+    ]
+  },
+  {
+    "id": "2019-陈航宇",
+    "date": "2025-08-23",
+    "online": "",
+    "print": "2025-08-23",
+    "doi": "10.1109/zpec67225.2025.11212892",
+    "url": "https://doi.org/10.1109/zpec67225.2025.11212892",
+    "orcid": "",
+    "title": "Selecting Locations and Capacities for Grid-forming Converters to Enhance Stability and Performance of Grid-forming/Grid-following Hybrid Systems",
+    "author": "Hangyu Chen",
+    "position": 4,
+    "total": 8,
+    "journal": "2025 Zhejiang Power Electronics Conference (ZPEC)",
+    "type": "会议论文",
+    "why": "英文作者、浙大电气单位或其共同作者，与中英文全文简介、同一研究主题交叉核对。",
+    "sources": [
+      {
+        "title": "CSEE JPES · 2026 年 1 月，第 55 页作者简介",
+        "url": "https://epjournal.csee.org.cn/rc-pub/front/front-article/download/152885413/lowqualitypdf/Synthesis%20of%20Dynamic%20Virtual%20Impedance%20for%20Grid-Forming%20Converters%20to%20Improve%20Self-Stability%20and%20Stabilizing%20Ability.pdf#page=12"
+      },
+      {
+        "title": "中英文题录对照 · 参考文献 16，陈航宇、庄可好等",
+        "url": "https://epjournal.csee.org.cn/zh/article/doi/10.19805/j.cnki.jcspe.2025.250326/"
+      },
+      {
+        "title": "国家科技期刊平台 · 《电力系统自动化》跟网与构网系统强度研究",
+        "url": "https://coaa.istic.ac.cn/openjournal/periodicalArticle/0120250403607572"
+      }
+    ]
+  },
+  {
+    "id": "2019-陈珂涵",
+    "date": "2025-04-27",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://www.sohu.com/a/889652973_121124018",
+    "orcid": "",
+    "title": "我院教师金行征导演纪录电影《绿色之道》圆满杀青",
+    "author": "陈珂涵",
+    "position": 1,
+    "total": 2,
+    "journal": "学院活动报道（转载）",
+    "type": "署名文章",
+    "why": "文末文字署名。",
+    "sources": [
+      {
+        "url": "https://new.ccsper.com/alumni/profiles?cohort=13&take=24",
+        "title": "晨兴文化中国人才计划 · 第十三期学员公开自述"
+      }
+    ]
+  },
+  {
+    "id": "2019-陈旻",
+    "date": "2022-12-09",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://patentimages.storage.googleapis.com/6a/02/10/31e06abe3d8d11/CN113503991B.pdf#page=1",
+    "orcid": "",
+    "title": "一种基于多巴胺修饰聚吡咯导电水凝胶的高灵敏度压阻传感器及其制备方法",
+    "author": "陈旻",
+    "position": 6,
+    "total": 8,
+    "journal": "浙江大学 · CN113503991B",
+    "type": "发明专利",
+    "why": "浙大同届材料学院名单与共同署名人闫祺珑可交叉核对。",
+    "sources": [
+      {
+        "title": "浙大材料学院 · 2021 年度科研项目结题答辩第 1 组",
+        "url": "https://mse.zju.edu.cn/2022/0511/c57179a2540934/pagem.htm"
+      }
+    ]
+  },
+  {
+    "id": "2019-章易博",
+    "date": "2021-09-30",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://www.zju.edu.cn/2021/0930/c63133a2426918/pagem.htm",
+    "orcid": "",
+    "title": "重走延安路，浙大学子不忘报国赤子心",
+    "author": "章易博",
+    "position": 1,
+    "total": 2,
+    "journal": "浙江大学",
+    "type": "通讯员署名",
+    "why": "报道末尾与郑润兴共同署名。",
+    "sources": [
+      {
+        "title": "浙江大学 · 章易博、郑润兴署名的暑期实践报道，2021-09-30",
+        "url": "https://www.zju.edu.cn/2021/0930/c63133a2426918/pagem.htm"
+      },
+      {
+        "title": "浙大本科招生办 · 2019 年三位一体录取名单，环境工程",
+        "url": "https://zdzsc.zju.edu.cn/2019/0624/c87333a1272666/page.htm"
+      }
+    ]
+  },
+  {
+    "id": "2019-章易博",
+    "date": "2024-09",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://jglobal.jst.go.jp/detail?JGLOBAL_ID=202402230098156004",
+    "orcid": "",
+    "title": "城镇污水处理厂碳排放核算与基于BioWin的减污降碳模拟",
+    "author": "章易博",
+    "position": 1,
+    "total": 5,
+    "journal": "环境科学学报 44(9), 427–438",
+    "type": "期刊论文",
+    "why": "中文引文写出章易博、柴文波、王长智，英文题录的首位作者 Zhang Yibo 标注浙大环资学院及复旦环境系。",
+    "sources": [
+      {
+        "title": "《环境科学研究》2025 年第 10 期，PDF 第 9 页参考文献第 25 条，中文题名和作者",
+        "url": "https://www.hjkxyj.org.cn/cn/article/pdf/preview/10.13198/j.issn.1001-6929.2025.08.12.pdf#page=9"
+      },
+      {
+        "title": "日本科学技术振兴机构 J-GLOBAL · 万方题录和摘要，5 位作者与单位",
+        "url": "https://jglobal.jst.go.jp/detail?JGLOBAL_ID=202402230098156004"
+      }
+    ]
+  }
+]

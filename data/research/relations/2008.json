@@ -1,0 +1,634 @@
+[
+  {
+    "id": "2008-张岳",
+    "other": "",
+    "date": "工商摘要未标变更日",
+    "a": "张岳",
+    "relation": "认缴 604.568 万元",
+    "b": "杭州不等食品科技有限公司",
+    "text": "36氪列 52.57%，动脉网列 50.99%。两数均为页面快照，并非经确认的当前比例。",
+    "level": "口径差异",
+    "sources": [
+      {
+        "title": "36氪项目库｜不等食品的融资历史与工商摘要",
+        "url": "https://pitchhub.36kr.com/project/1678238533039107"
+      },
+      {
+        "title": "动脉网企业库｜不等食品注册资本、股东及认缴额",
+        "url": "https://www.vbdata.cn/comp/67275cb798cd40f608217795e74bb91b"
+      }
+    ]
+  },
+  {
+    "id": "2008-张岳",
+    "other": "",
+    "date": "工商摘要未标变更日",
+    "a": "湖州不等股权投资合伙企业（有限合伙）",
+    "relation": "认缴 131.952 万元",
+    "b": "杭州不等食品科技有限公司",
+    "text": "36氪列 11.47%，动脉网列 11.13%。未把合伙企业所持份额并入创始人个人持股。",
+    "level": "口径差异",
+    "sources": [
+      {
+        "title": "36氪项目库｜不等食品的融资历史与工商摘要",
+        "url": "https://pitchhub.36kr.com/project/1678238533039107"
+      },
+      {
+        "title": "动脉网企业库｜不等食品注册资本、股东及认缴额",
+        "url": "https://www.vbdata.cn/comp/67275cb798cd40f608217795e74bb91b"
+      }
+    ]
+  },
+  {
+    "id": "2008-唐凡森",
+    "other": "2003-梅杰",
+    "date": "2017—2019 年履历",
+    "a": "唐凡森",
+    "relation": "共同项目",
+    "b": "梅杰 · 杰竞科技／小麦助教",
+    "text": "企业招募资料将唐凡森列入管理团队，本人以 COO 身份受访。项目资料将梅杰列为杰竞科技董事长。未把同一项目的任职关系扩大到 PandaABC 或其他创业公司。",
+    "level": "交叉核对",
+    "sources": [
+      {
+        "title": "新浪教育｜小麦助教 COO 唐凡森访谈",
+        "url": "https://edu.sina.cn/2019-12-05/detail-iihnzhfz3873324.d.html?vt=4"
+      },
+      {
+        "title": "杭州杰竞科技招聘页｜小麦助教的产品线与唐凡森履历",
+        "url": "https://m.zhipin.com/companys/b74d03c40ed2c1e01nx50tg~.html"
+      },
+      {
+        "title": "小麦助教 | 项目信息-36氪",
+        "url": "https://pitchhub.36kr.com/project/1678405613728771"
+      }
+    ]
+  },
+  {
+    "id": "2008-王竞凡",
+    "other": "",
+    "date": "2020 年起披露",
+    "a": "王竞凡",
+    "relation": "董事",
+    "b": "金大地新能源（天津）集团股份有限公司",
+    "text": "新三板代码 837466。后续一届任期按 2021 年报列至 2024-10-08。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "大地能源 2020 年报 · 董事任期",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN202104221487095512_1.pdf#page=33"
+      },
+      {
+        "title": "大地能源 2021 年报 · 董事任期及领薪栏",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN202204201560487366_1.pdf#page=29"
+      }
+    ]
+  },
+  {
+    "id": "2008-王竞凡",
+    "other": "",
+    "date": "2020-12-09",
+    "a": "大地能源",
+    "relation": "拟转让 15% 权益",
+    "b": "天津惠记大地投资有限公司",
+    "text": "该权益对应认缴 3,300 万元，已实缴 480 万元。王竞凡以关联董事身份回避。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "大地能源 2020-041 公告 · 交易标的、认缴和实缴",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN202012101438687751_1.pdf#page=1"
+      },
+      {
+        "title": "大地能源 2020-041 公告 · 董事会回避表决",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN202012101438687751_1.pdf#page=3"
+      }
+    ]
+  },
+  {
+    "id": "2008-王竞凡",
+    "other": "",
+    "date": "2021-01-15 收款",
+    "a": "斯坦电子科技发展（天津）有限公司",
+    "relation": "受让 15% 权益",
+    "b": "天津惠记大地投资有限公司",
+    "text": "定价 480 万元。关联交易公告列受让人与出让人受同一控制，后一年报记载已收转让款。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "大地能源 2020-041 公告 · 交易对方及同一控制关系",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN202012101438687751_1.pdf#page=4"
+      },
+      {
+        "title": "大地能源 2021 年报 · 长期股权投资处置与收款日期",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN202204201560487366_1.pdf#page=102"
+      },
+      {
+        "title": "大地能源 2020-041 公告 · 交易标的、认缴和实缴",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN202012101438687751_1.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "2008-王竞凡",
+    "other": "",
+    "date": "2023-11",
+    "a": "非夕科技",
+    "relation": "签署战略合作协议",
+    "b": "立中集团、长城精工",
+    "text": "王竞凡以创新研究业务中心负责人身份参加。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "非夕官网 · 第八届中国制造强国论坛及合作协议，2023-11",
+        "url": "https://flexiv.cn/news/seminar_and_agrrement_signing"
+      }
+    ]
+  },
+  {
+    "id": "2008-王竞凡",
+    "other": "",
+    "date": "2024-02-21 申请",
+    "a": "王竞凡",
+    "relation": "发明人之一",
+    "b": "上海非夕机器人科技有限公司",
+    "text": "专利权人为公司，授权公告号 CN223044279U。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "国家知识产权局 · 打磨装置实用新型 CN223044279U",
+        "url": "https://patentimages.storage.googleapis.com/d6/21/7a/2fb78c4685bac7/CN223044279U.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "2008-王竞凡",
+    "other": "",
+    "date": "2026-05-30",
+    "a": "王竞凡",
+    "relation": "商业发展负责人",
+    "b": "京东集团智能机器人业务部",
+    "text": "按近期公开采访和会议议程。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "2025 世界机器人大会 · 王竞凡，京东集团智能机器人业务部",
+        "url": "https://www.worldrobotconference.com/static/upload/file/20260608/1780899026975341.pdf#page=117"
+      },
+      {
+        "title": "FAIR plus 2026 议程 · 京东零售机器人业务分工，2026-04-15",
+        "url": "https://fairplus.cn/activity/%E5%9C%BA%E6%99%AF%E4%B8%BA%E9%94%9A%EF%BC%8C%E7%94%9F%E6%80%81%E5%85%B1%E8%B5%A2%EF%BC%9A%E5%BC%80%E5%90%AF%E6%9C%BA%E5%99%A8-%E4%BA%BA%E4%BA%A7%E4%B8%9A%E8%90%BD%E5%9C%B0%E6%96%B0%E7%BA%AA%E5%85%83/"
+      },
+      {
+        "title": "今晚报 · 京东智能机器人业务部王竞凡谈电池、售后与数据，2026-05-30",
+        "url": "https://jinwanbaoepaper.enorth.com.cn/jwb/h5/html5/2026-05/30/content_87647_3486178.htm"
+      }
+    ]
+  },
+  {
+    "id": "2008-杨立中",
+    "other": "2008-唐凡森",
+    "date": "2011 至 2014",
+    "a": "杨立中",
+    "relation": "同队并共同署名发明申请",
+    "b": "唐凡森",
+    "text": "节能减排校赛一等奖与 CN102392777A 同时留有姓名。该项申请后来视为撤回。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙江大学本科生院 · 2011 年节能减排竞赛成绩，第 4、6 项",
+        "url": "https://ugrs.zju.edu.cn/2011/0531/c1299a156549/page.htm"
+      },
+      {
+        "title": "CN102392777A · 用于高层建筑排水系统的发电装置",
+        "url": "https://patents.google.com/patent/CN102392777A/de"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN102392777A/en#legalEvents",
+        "title": "CN102392777A · 法律事件 WD01，2014 年 4 月 2 日"
+      }
+    ]
+  },
+  {
+    "id": "2008-杨立中",
+    "other": "2008-薛耀",
+    "date": "2011 至 2014",
+    "a": "杨立中",
+    "relation": "同队并共同署名发明申请",
+    "b": "薛耀",
+    "text": "节能减排校赛一等奖与 CN102392777A 同时留有姓名。该项申请后来视为撤回。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙江大学本科生院 · 2011 年节能减排竞赛成绩，第 4、6 项",
+        "url": "https://ugrs.zju.edu.cn/2011/0531/c1299a156549/page.htm"
+      },
+      {
+        "title": "CN102392777A · 用于高层建筑排水系统的发电装置",
+        "url": "https://patents.google.com/patent/CN102392777A/de"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN102392777A/en#legalEvents",
+        "title": "CN102392777A · 法律事件 WD01，2014 年 4 月 2 日"
+      }
+    ]
+  },
+  {
+    "id": "2008-薛耀",
+    "other": "2008-唐凡森",
+    "date": "2011 至 2014",
+    "a": "薛耀",
+    "relation": "同队并共同署名发明申请",
+    "b": "唐凡森",
+    "text": "节能减排校赛一等奖与 CN102392777A 同时留有姓名。该项申请后来视为撤回。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙江大学本科生院 · 2011 年节能减排竞赛成绩，第 4、6 项",
+        "url": "https://ugrs.zju.edu.cn/2011/0531/c1299a156549/page.htm"
+      },
+      {
+        "title": "CN102392777A · 用于高层建筑排水系统的发电装置",
+        "url": "https://patents.google.com/patent/CN102392777A/de"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN102392777A/en#legalEvents",
+        "title": "CN102392777A · 法律事件 WD01，2014 年 4 月 2 日"
+      }
+    ]
+  },
+  {
+    "id": "2008-薛耀",
+    "other": "",
+    "date": "2020 年设立记录",
+    "a": "薛耀",
+    "relation": "创始人，项目库列法定代表人",
+    "b": "深圳未来脑律科技有限公司",
+    "text": "法定代表人和持股为不同字段，现时个人持股比例待核。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "未来脑律 · 创始人薛耀的教育与创业履历",
+        "url": "https://www.mybrainclos.com/newsinfo/6841567.html"
+      },
+      {
+        "title": "南方+ · 薛耀的双学位、留学及未来脑律，2025-03-16",
+        "url": "https://static.nfnews.com/content/202503/16/c11087665.html?enterColumnId=3829"
+      },
+      {
+        "title": "投资界项目页 · 未来脑律的主体与多轮融资记录",
+        "url": "https://m.pedaily.cn/vc/company/657181.html"
+      }
+    ]
+  },
+  {
+    "id": "2008-薛耀",
+    "other": "",
+    "date": "2022-04",
+    "a": "嘉程资本、奇绩创坛",
+    "relation": "天使轮投资记录",
+    "b": "深圳未来脑律科技有限公司",
+    "text": "金额只披露概数。",
+    "level": "项目库",
+    "sources": [
+      {
+        "title": "36氪项目库 · 未来脑律，含 2026 年融资",
+        "url": "https://pitchhub.36kr.com/project/2080180328486661"
+      },
+      {
+        "title": "未来脑律 - 公司详情 - 融资历史 - innoHere英诺嘿呀",
+        "url": "https://www.innohere.com/ir/118872/finance.html"
+      }
+    ]
+  },
+  {
+    "id": "2008-薛耀",
+    "other": "",
+    "date": "2026-01",
+    "a": "讯飞创投、正轩投资、明荟致远投资",
+    "relation": "Pre-A 轮投资记录",
+    "b": "深圳未来脑律科技有限公司",
+    "text": "截至所引报道未披露比例。",
+    "level": "媒体披露",
+    "sources": [
+      {
+        "title": "证券之星 · 据天眼查披露的 Pre-A 轮，2026 年 1 月",
+        "url": "https://stock.stockstar.com/RB2026012900036825.shtml"
+      },
+      {
+        "title": "投资界项目页 · 未来脑律的主体与多轮融资记录",
+        "url": "https://m.pedaily.cn/vc/company/657181.html"
+      }
+    ]
+  },
+  {
+    "id": "2008-薛耀",
+    "other": "",
+    "date": "2023-05-05",
+    "a": "武汉明享、明德生物、君联资本",
+    "relation": "分别认缴 450 万、350 万、200 万元",
+    "b": "明熙创业投资管理（武汉）有限公司",
+    "text": "管理人设立时合计 1,000 万元，分别占 45%、35%、20%。管理人编码 P1074546。只解释投资机构的发起背景。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "36氪机构库 · 明熙资本的发起方",
+        "url": "https://pitchhub.36kr.com/organization/2352310512239751"
+      },
+      {
+        "title": "明德生物 2023-024 · 设立主体、统一社会信用代码及管理人编码",
+        "url": "https://static.cninfo.com.cn/finalpage/2023-05-05/1216747037.PDF#page=1"
+      },
+      {
+        "title": "明德生物 2023-024 · 基金管理人登记和认缴表，第 1–2 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2023-05-05/1216747037.PDF#page=2"
+      }
+    ]
+  },
+  {
+    "id": "2008-薛耀",
+    "other": "",
+    "date": "2025 年协议",
+    "a": "明熙创业投资管理（武汉）有限公司",
+    "relation": "普通合伙人，出资 500 万元",
+    "b": "武汉市明君合纵创业投资基金合伙企业（有限合伙）",
+    "text": "该只基金规模变为 59,500 万元。没有材料证明它就是认购未来脑律的载体，不能从管理人向项目计算间接股比。",
+    "level": "机构背景",
+    "sources": [
+      {
+        "title": "明德生物 2025 年进展公告 · 基金普通合伙人和认缴额",
+        "url": "https://static.cninfo.com.cn/finalpage/2025-07-08/1224090666.PDF#page=5"
+      },
+      {
+        "title": "明德生物 2026 年 4 月进展公告 · 明君合纵的规模变化",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225259094.PDF#page=2"
+      }
+    ]
+  },
+  {
+    "id": "2008-俞立颖",
+    "other": "",
+    "date": "2014-06-01",
+    "a": "俞立颖",
+    "relation": "创享论坛列名分享",
+    "b": "ITP 十五周年年会",
+    "text": "日程列出的主题为“浙大好工作”。日程证明受邀安排，未据此推断实际到场或业务合作。",
+    "level": "直载",
+    "sources": [
+      {
+        "url": "https://web.archive.org/web/20160802220109id_/http://itper.org/index.php/Index/viewPost/id/27",
+        "title": "强化班十五周年年会日程 · 2014 年 6 月 1 日创享论坛"
+      }
+    ]
+  },
+  {
+    "id": "2008-林清豹",
+    "other": "",
+    "date": "在潘哒之前",
+    "a": "林清豹",
+    "relation": "担任财务绩效管理总监",
+    "b": "百威英博啤酒亚太区",
+    "text": "公司个人履历所列。学院另记毕业时的管培生身份。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "杭州潘哒教育科技 · 企业介绍与三位高管的 ITP 履历",
+        "url": "https://m.zhipin.com/companys/00f116bafad0fe1e1nN83dm9E1Y~.html"
+      },
+      {
+        "title": "浙大材料系 · 2012 届优秀毕业生交流，林清豹的升学与就业经历",
+        "url": "https://mse.zju.edu.cn/2012/0411/c51062a1632016/page.htm"
+      }
+    ]
+  },
+  {
+    "id": "2008-林清豹",
+    "other": "2003-梅杰",
+    "date": "教育创业",
+    "a": "林清豹",
+    "relation": "与梅杰参与创办",
+    "b": "小麦助教",
+    "text": "团队材料给出两人身份。任职与个人股权分别记录。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "杭州潘哒教育科技 · 企业介绍与三位高管的 ITP 履历",
+        "url": "https://m.zhipin.com/companys/00f116bafad0fe1e1nN83dm9E1Y~.html"
+      },
+      {
+        "title": "36氪项目库 · 小麦助教与杰竞科技出资人",
+        "url": "https://pitchhub.36kr.com/project/1678405613728771"
+      }
+    ]
+  },
+  {
+    "id": "2008-赵融融",
+    "other": "",
+    "date": "创业期资料",
+    "a": "赵融融",
+    "relation": "联合创始人",
+    "b": "杭州六木信息科技有限公司",
+    "text": "团队介绍中的角色，与出资表分别记录。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "企名片 · 六木科技联合创始团队与注册资本",
+        "url": "https://s.qimingpian.com/company?id=75fea5f315c35bb3b41f210a3e66bff3"
+      },
+      {
+        "title": "36氪创投平台 · 六木科技融资和股东表（展开查看更多）",
+        "url": "https://pitchhub.36kr.com/project/1678299842442244"
+      }
+    ]
+  },
+  {
+    "id": "2008-赵融融",
+    "other": "",
+    "date": "创业期资料",
+    "a": "方惠",
+    "relation": "联合创始人、CEO",
+    "b": "杭州六木信息科技有限公司",
+    "text": "团队介绍中的角色，与出资表分别记录。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "企名片 · 六木科技联合创始团队与注册资本",
+        "url": "https://s.qimingpian.com/company?id=75fea5f315c35bb3b41f210a3e66bff3"
+      },
+      {
+        "title": "36氪创投平台 · 六木科技融资和股东表（展开查看更多）",
+        "url": "https://pitchhub.36kr.com/project/1678299842442244"
+      }
+    ]
+  },
+  {
+    "id": "2008-赵融融",
+    "other": "",
+    "date": "创业期资料",
+    "a": "杨狄",
+    "relation": "联合创始人",
+    "b": "杭州六木信息科技有限公司",
+    "text": "团队介绍中的角色，与出资表分别记录。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "企名片 · 六木科技联合创始团队与注册资本",
+        "url": "https://s.qimingpian.com/company?id=75fea5f315c35bb3b41f210a3e66bff3"
+      },
+      {
+        "title": "36氪创投平台 · 六木科技融资和股东表（展开查看更多）",
+        "url": "https://pitchhub.36kr.com/project/1678299842442244"
+      }
+    ]
+  },
+  {
+    "id": "2008-赵融融",
+    "other": "",
+    "date": "创业期资料",
+    "a": "邬金鑫",
+    "relation": "联合创始人",
+    "b": "杭州六木信息科技有限公司",
+    "text": "团队介绍中的角色，与出资表分别记录。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "企名片 · 六木科技联合创始团队与注册资本",
+        "url": "https://s.qimingpian.com/company?id=75fea5f315c35bb3b41f210a3e66bff3"
+      },
+      {
+        "title": "36氪创投平台 · 六木科技融资和股东表（展开查看更多）",
+        "url": "https://pitchhub.36kr.com/project/1678299842442244"
+      }
+    ]
+  },
+  {
+    "id": "2008-赵融融",
+    "other": "",
+    "date": "2015-05",
+    "a": "帮实资本",
+    "relation": "天使轮投资",
+    "b": "杭州六木信息科技有限公司",
+    "text": "按融资报道的品牌名登记。未将其直接等同于出资表中的任一有限合伙。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "36氪创投平台 · 六木科技融资和股东表（展开查看更多）",
+        "url": "https://pitchhub.36kr.com/project/1678299842442244"
+      }
+    ]
+  },
+  {
+    "id": "2008-连宗祝",
+    "other": "",
+    "date": "2020、2024",
+    "a": "连宗祝",
+    "relation": "先后被列为董事长助理、总经理",
+    "b": "深圳市卓弘新城实业有限公司",
+    "text": "仅确定两个报道时点。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "商会活动记录 · 2020 年 12 月深圳横岗支行开业仪式",
+        "url": "https://www.chaoqing.org/Wap/News/Show-5430.html"
+      },
+      {
+        "title": "深圳新闻网 · 龙岗区民营经济代表致信企业同事，2024 年 9 月",
+        "url": "https://www.sznews.com/news/content/2024-09/30/content_31247936.htm?v=pc"
+      }
+    ]
+  },
+  {
+    "id": "2008-连宗祝",
+    "other": "",
+    "date": "2024-12-11",
+    "a": "连宗祝",
+    "relation": "与朱佐承、朱佐昆共同接待母校",
+    "b": "深圳市卓弘投资有限公司",
+    "text": "同在一个管理团队。未据此推定股权关系。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "深圳实验学校 · 走访卓弘投资和卓弘星辰，2025 年 1 月",
+        "url": "https://www.szsy.cn/syqtxy/11295.html"
+      }
+    ]
+  },
+  {
+    "id": "2008-连宗祝",
+    "other": "",
+    "date": "2023-11-02",
+    "a": "深圳市卓弘新城实业有限公司",
+    "relation": "提交地铁连通工程申请",
+    "b": "卓弘星辰花园",
+    "text": "工程征询意见所列申请主体，不等同于个人承包或项目最终竣工。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "深圳市城管和综合执法局 · 卓弘星辰花园连通永湖站工程征询意见",
+        "url": "https://cgj.sz.gov.cn/zwgk/xmgs/content/post_10929649.html"
+      }
+    ]
+  },
+  {
+    "id": "2008-方辉",
+    "other": "",
+    "date": "官网历史资料",
+    "a": "方辉",
+    "relation": "企导项目组负责人",
+    "b": "强化班企业家导师项目组",
+    "text": "学生项目组的历史职务，未列具体起止。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "强化班官网存档 · 企业家导师项目组与同学会，含三人署名",
+        "url": "https://web.archive.org/web/20160803174128id_/http://itper.org/index.php/Index/viewPost/id/4"
+      }
+    ]
+  },
+  {
+    "id": "2008-刘程",
+    "other": "",
+    "date": "官网历史资料",
+    "a": "刘程",
+    "relation": "同学会项目组负责人",
+    "b": "强化班同学会",
+    "text": "学生项目组的历史职务，未列具体起止。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "强化班官网存档 · 企业家导师项目组与同学会，含三人署名",
+        "url": "https://web.archive.org/web/20160803174128id_/http://itper.org/index.php/Index/viewPost/id/4"
+      }
+    ]
+  },
+  {
+    "id": "2008-刘程",
+    "other": "2007-秦旭斌",
+    "date": "在校期间",
+    "a": "刘程",
+    "relation": "分属同学会项目组和秘书处",
+    "b": "秦旭斌",
+    "text": "刘程署 08 级项目组负责人，秦旭斌署 07 级秘书处负责人。原文没有给出任期是否重叠。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "强化班官网存档 · 企业家导师项目组与同学会，含三人署名",
+        "url": "https://web.archive.org/web/20160803174128id_/http://itper.org/index.php/Index/viewPost/id/4"
+      }
+    ]
+  },
+  {
+    "id": "2008-郭煜晨",
+    "other": "",
+    "date": "2011-04-03",
+    "a": "郭煜晨",
+    "relation": "同队获校赛三等奖",
+    "b": "庄孟杰、吴蓉",
+    "text": "三名同学并列，未推定队长或个人解题分工。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙大本科生院 · 2011 年程序设计竞赛，获奖名单第 31 组",
+        "url": "https://ugrs.zju.edu.cn/2011/0601/c1299a156552/page.htm"
+      }
+    ]
+  }
+]

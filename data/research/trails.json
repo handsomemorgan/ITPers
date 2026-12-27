@@ -1,0 +1,6478 @@
+[
+  {
+    "id": "2002-章垚鹏",
+    "other": "",
+    "holder": "杭州凡声科技有限公司",
+    "date": "2020-01 报道",
+    "firm": "多保鱼保险经纪有限公司",
+    "steps": [
+      {
+        "a": "杭州凡声科技有限公司",
+        "b": "广州匠心投资控股有限公司",
+        "part": 100,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 1.0,
+        "running": 1.0,
+        "sources": [
+          {
+            "title": "每日经济新闻 · 2019 年的工商变更及凡声科技行政处罚，2020-01-15",
+            "url": "https://www.nbd.com.cn/articles/2020-01-15/1400829.html"
+          },
+          {
+            "title": "中新经纬 · 凡声科技与广州匠心的全资关系，2020-01-14",
+            "url": "https://www.jwview.com/jingwei/html/m/01-14/288180.shtml"
+          }
+        ]
+      },
+      {
+        "a": "广州匠心投资控股有限公司",
+        "b": "多保鱼保险经纪有限公司",
+        "part": 100,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 1.0,
+        "running": 1.0,
+        "sources": [
+          {
+            "title": "每日经济新闻 · 2019 年的工商变更及凡声科技行政处罚，2020-01-15",
+            "url": "https://www.nbd.com.cn/articles/2020-01-15/1400829.html"
+          },
+          {
+            "title": "中新经纬 · 凡声科技与广州匠心的全资关系，2020-01-14",
+            "url": "https://www.jwview.com/jingwei/html/m/01-14/288180.shtml"
+          }
+        ]
+      }
+    ],
+    "pct": 1.0,
+    "note": "两层全资关系来自 2020 年报道中转载的企业登记。未将更新时间不明的个人持股与这两层相乘。",
+    "kind": "历史折算",
+    "group": "",
+    "sources": [
+      {
+        "title": "每日经济新闻 · 2019 年的工商变更及凡声科技行政处罚，2020-01-15",
+        "url": "https://www.nbd.com.cn/articles/2020-01-15/1400829.html"
+      },
+      {
+        "title": "中新经纬 · 凡声科技与广州匠心的全资关系，2020-01-14",
+        "url": "https://www.jwview.com/jingwei/html/m/01-14/288180.shtml"
+      }
+    ]
+  },
+  {
+    "id": "2001-陈艺超",
+    "other": "",
+    "holder": "广发证券股份有限公司",
+    "date": "美盛文化 2016-02 报告",
+    "firm": "上海游戏多网络科技股份有限公司",
+    "steps": [
+      {
+        "a": "广发证券股份有限公司",
+        "b": "广发乾和投资有限公司",
+        "part": 100,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 1.0,
+        "running": 1.0,
+        "sources": [
+          {
+            "title": "美盛文化融资可行性报告 · 盛资与广发乾和的出资来源",
+            "url": "https://static.cninfo.com.cn/finalpage/2016-02-04/1201970337.PDF#page=41"
+          }
+        ]
+      },
+      {
+        "a": "广发乾和投资有限公司",
+        "b": "上海游嘉股权投资基金合伙企业（有限合伙）",
+        "part": 20000,
+        "total": 80010,
+        "unit": "万元",
+        "pct": 0.2499687539057618,
+        "running": 0.2499687539057618,
+        "sources": [
+          {
+            "title": "美盛文化融资可行性报告 · 游嘉四名合伙人",
+            "url": "https://static.cninfo.com.cn/finalpage/2016-02-04/1201970337.PDF#page=40"
+          }
+        ]
+      },
+      {
+        "a": "上海游嘉股权投资基金合伙企业（有限合伙）",
+        "b": "上海游戏多网络科技股份有限公司",
+        "part": 24.3,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.243,
+        "running": 0.06074240719910011,
+        "sources": [
+          {
+            "title": "美盛文化融资可行性报告 · 游嘉所持游戏多股权",
+            "url": "https://static.cninfo.com.cn/finalpage/2016-02-04/1201970337.PDF#page=42"
+          }
+        ]
+      }
+    ],
+    "pct": 0.06074240719910011,
+    "note": "按同一份报告的比例与基金实缴额逐层折算。合伙协议可能另定收益分配，不能代替表决权比例或最新登记。",
+    "kind": "历史折算",
+    "group": "",
+    "sources": [
+      {
+        "title": "美盛文化融资可行性报告 · 盛资与广发乾和的出资来源",
+        "url": "https://static.cninfo.com.cn/finalpage/2016-02-04/1201970337.PDF#page=41"
+      },
+      {
+        "title": "美盛文化融资可行性报告 · 游嘉四名合伙人",
+        "url": "https://static.cninfo.com.cn/finalpage/2016-02-04/1201970337.PDF#page=40"
+      },
+      {
+        "title": "美盛文化融资可行性报告 · 游嘉所持游戏多股权",
+        "url": "https://static.cninfo.com.cn/finalpage/2016-02-04/1201970337.PDF#page=42"
+      }
+    ]
+  },
+  {
+    "id": "2001-陈艺超",
+    "other": "",
+    "holder": "上海盛大网络发展有限公司",
+    "date": "美盛文化 2016-02 报告",
+    "firm": "上海游戏多网络科技股份有限公司",
+    "steps": [
+      {
+        "a": "上海盛大网络发展有限公司",
+        "b": "上海盛资股权投资合伙企业（有限合伙）",
+        "part": 99.98,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.9998,
+        "running": 0.9998,
+        "sources": [
+          {
+            "title": "美盛文化融资可行性报告 · 盛资与广发乾和的出资来源",
+            "url": "https://static.cninfo.com.cn/finalpage/2016-02-04/1201970337.PDF#page=41"
+          }
+        ]
+      },
+      {
+        "a": "上海盛资股权投资合伙企业（有限合伙）",
+        "b": "上海游嘉股权投资基金合伙企业（有限合伙）",
+        "part": 50000,
+        "total": 80010,
+        "unit": "万元",
+        "pct": 0.6249218847644045,
+        "running": 0.6247969003874516,
+        "sources": [
+          {
+            "title": "美盛文化融资可行性报告 · 游嘉四名合伙人",
+            "url": "https://static.cninfo.com.cn/finalpage/2016-02-04/1201970337.PDF#page=40"
+          }
+        ]
+      },
+      {
+        "a": "上海游嘉股权投资基金合伙企业（有限合伙）",
+        "b": "上海游戏多网络科技股份有限公司",
+        "part": 24.3,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.243,
+        "running": 0.15182564679415073,
+        "sources": [
+          {
+            "title": "美盛文化融资可行性报告 · 游嘉所持游戏多股权",
+            "url": "https://static.cninfo.com.cn/finalpage/2016-02-04/1201970337.PDF#page=42"
+          }
+        ]
+      }
+    ],
+    "pct": 0.15182564679415073,
+    "note": "按同一份报告的比例与基金实缴额逐层折算。合伙协议可能另定收益分配，不能代替表决权比例或最新登记。",
+    "kind": "历史折算",
+    "group": "盛大网络经游嘉的三条路径",
+    "sources": [
+      {
+        "title": "美盛文化融资可行性报告 · 盛资与广发乾和的出资来源",
+        "url": "https://static.cninfo.com.cn/finalpage/2016-02-04/1201970337.PDF#page=41"
+      },
+      {
+        "title": "美盛文化融资可行性报告 · 游嘉四名合伙人",
+        "url": "https://static.cninfo.com.cn/finalpage/2016-02-04/1201970337.PDF#page=40"
+      },
+      {
+        "title": "美盛文化融资可行性报告 · 游嘉所持游戏多股权",
+        "url": "https://static.cninfo.com.cn/finalpage/2016-02-04/1201970337.PDF#page=42"
+      }
+    ]
+  },
+  {
+    "id": "2001-陈艺超",
+    "other": "",
+    "holder": "上海盛大网络发展有限公司",
+    "date": "美盛文化 2016-02 报告",
+    "firm": "上海游戏多网络科技股份有限公司",
+    "steps": [
+      {
+        "a": "上海盛大网络发展有限公司",
+        "b": "上海鼎冠股权投资管理有限公司",
+        "part": 100,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 1.0,
+        "running": 1.0,
+        "sources": [
+          {
+            "title": "美盛文化融资可行性报告 · 游嘉四名合伙人",
+            "url": "https://static.cninfo.com.cn/finalpage/2016-02-04/1201970337.PDF#page=40"
+          }
+        ]
+      },
+      {
+        "a": "上海鼎冠股权投资管理有限公司",
+        "b": "上海盛资股权投资合伙企业（有限合伙）",
+        "part": 0.02,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.0002,
+        "running": 0.0002,
+        "sources": [
+          {
+            "title": "美盛文化融资可行性报告 · 盛资与广发乾和的出资来源",
+            "url": "https://static.cninfo.com.cn/finalpage/2016-02-04/1201970337.PDF#page=41"
+          }
+        ]
+      },
+      {
+        "a": "上海盛资股权投资合伙企业（有限合伙）",
+        "b": "上海游嘉股权投资基金合伙企业（有限合伙）",
+        "part": 50000,
+        "total": 80010,
+        "unit": "万元",
+        "pct": 0.6249218847644045,
+        "running": 0.00012498437695288088,
+        "sources": [
+          {
+            "title": "美盛文化融资可行性报告 · 游嘉四名合伙人",
+            "url": "https://static.cninfo.com.cn/finalpage/2016-02-04/1201970337.PDF#page=40"
+          }
+        ]
+      },
+      {
+        "a": "上海游嘉股权投资基金合伙企业（有限合伙）",
+        "b": "上海游戏多网络科技股份有限公司",
+        "part": 24.3,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.243,
+        "running": 3.0371203599550055e-05,
+        "sources": [
+          {
+            "title": "美盛文化融资可行性报告 · 游嘉所持游戏多股权",
+            "url": "https://static.cninfo.com.cn/finalpage/2016-02-04/1201970337.PDF#page=42"
+          }
+        ]
+      }
+    ],
+    "pct": 3.0371203599550055e-05,
+    "note": "按同一份报告的比例与基金实缴额逐层折算。合伙协议可能另定收益分配，不能代替表决权比例或最新登记。",
+    "kind": "历史折算",
+    "group": "盛大网络经游嘉的三条路径",
+    "sources": [
+      {
+        "title": "美盛文化融资可行性报告 · 游嘉四名合伙人",
+        "url": "https://static.cninfo.com.cn/finalpage/2016-02-04/1201970337.PDF#page=40"
+      },
+      {
+        "title": "美盛文化融资可行性报告 · 盛资与广发乾和的出资来源",
+        "url": "https://static.cninfo.com.cn/finalpage/2016-02-04/1201970337.PDF#page=41"
+      },
+      {
+        "title": "美盛文化融资可行性报告 · 游嘉所持游戏多股权",
+        "url": "https://static.cninfo.com.cn/finalpage/2016-02-04/1201970337.PDF#page=42"
+      }
+    ]
+  },
+  {
+    "id": "2001-陈艺超",
+    "other": "",
+    "holder": "上海盛大网络发展有限公司",
+    "date": "美盛文化 2016-02 报告",
+    "firm": "上海游戏多网络科技股份有限公司",
+    "steps": [
+      {
+        "a": "上海盛大网络发展有限公司",
+        "b": "上海鼎冠股权投资管理有限公司",
+        "part": 100,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 1.0,
+        "running": 1.0,
+        "sources": [
+          {
+            "title": "美盛文化融资可行性报告 · 游嘉四名合伙人",
+            "url": "https://static.cninfo.com.cn/finalpage/2016-02-04/1201970337.PDF#page=40"
+          }
+        ]
+      },
+      {
+        "a": "上海鼎冠股权投资管理有限公司",
+        "b": "上海游嘉股权投资基金合伙企业（有限合伙）",
+        "part": 10,
+        "total": 80010,
+        "unit": "万元",
+        "pct": 0.00012498437695288088,
+        "running": 0.00012498437695288088,
+        "sources": [
+          {
+            "title": "美盛文化融资可行性报告 · 游嘉四名合伙人",
+            "url": "https://static.cninfo.com.cn/finalpage/2016-02-04/1201970337.PDF#page=40"
+          }
+        ]
+      },
+      {
+        "a": "上海游嘉股权投资基金合伙企业（有限合伙）",
+        "b": "上海游戏多网络科技股份有限公司",
+        "part": 24.3,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.243,
+        "running": 3.0371203599550055e-05,
+        "sources": [
+          {
+            "title": "美盛文化融资可行性报告 · 游嘉所持游戏多股权",
+            "url": "https://static.cninfo.com.cn/finalpage/2016-02-04/1201970337.PDF#page=42"
+          }
+        ]
+      }
+    ],
+    "pct": 3.0371203599550055e-05,
+    "note": "按同一份报告的比例与基金实缴额逐层折算。合伙协议可能另定收益分配，不能代替表决权比例或最新登记。",
+    "kind": "历史折算",
+    "group": "盛大网络经游嘉的三条路径",
+    "sources": [
+      {
+        "title": "美盛文化融资可行性报告 · 游嘉四名合伙人",
+        "url": "https://static.cninfo.com.cn/finalpage/2016-02-04/1201970337.PDF#page=40"
+      },
+      {
+        "title": "美盛文化融资可行性报告 · 游嘉所持游戏多股权",
+        "url": "https://static.cninfo.com.cn/finalpage/2016-02-04/1201970337.PDF#page=42"
+      }
+    ]
+  },
+  {
+    "id": "2001-陈艺超",
+    "other": "",
+    "holder": "北京华山弘业股权投资基金（有限合伙）",
+    "date": "美盛文化 2016-02 报告",
+    "firm": "上海游戏多网络科技股份有限公司",
+    "steps": [
+      {
+        "a": "北京华山弘业股权投资基金（有限合伙）",
+        "b": "上海游嘉股权投资基金合伙企业（有限合伙）",
+        "part": 10000,
+        "total": 80010,
+        "unit": "万元",
+        "pct": 0.1249843769528809,
+        "running": 0.1249843769528809,
+        "sources": [
+          {
+            "title": "美盛文化融资可行性报告 · 游嘉四名合伙人",
+            "url": "https://static.cninfo.com.cn/finalpage/2016-02-04/1201970337.PDF#page=40"
+          }
+        ]
+      },
+      {
+        "a": "上海游嘉股权投资基金合伙企业（有限合伙）",
+        "b": "上海游戏多网络科技股份有限公司",
+        "part": 24.3,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.243,
+        "running": 0.030371203599550055,
+        "sources": [
+          {
+            "title": "美盛文化融资可行性报告 · 游嘉所持游戏多股权",
+            "url": "https://static.cninfo.com.cn/finalpage/2016-02-04/1201970337.PDF#page=42"
+          }
+        ]
+      }
+    ],
+    "pct": 0.030371203599550055,
+    "note": "按同一份报告的比例与基金实缴额逐层折算。合伙协议可能另定收益分配，不能代替表决权比例或最新登记。",
+    "kind": "历史折算",
+    "group": "",
+    "sources": [
+      {
+        "title": "美盛文化融资可行性报告 · 游嘉四名合伙人",
+        "url": "https://static.cninfo.com.cn/finalpage/2016-02-04/1201970337.PDF#page=40"
+      },
+      {
+        "title": "美盛文化融资可行性报告 · 游嘉所持游戏多股权",
+        "url": "https://static.cninfo.com.cn/finalpage/2016-02-04/1201970337.PDF#page=42"
+      }
+    ]
+  },
+  {
+    "id": "2005-顾莹樱",
+    "other": "2005-顾莹樱",
+    "holder": "顾莹樱",
+    "date": "两页未标更新日",
+    "firm": "上海炫时国际贸易有限公司",
+    "steps": [
+      {
+        "a": "顾莹樱",
+        "b": "上海优梦信息科技有限公司",
+        "part": 100,
+        "total": 131.5789,
+        "unit": "万元",
+        "pct": 0.7600002736000985,
+        "running": 0.7600002736000985,
+        "sources": [
+          {
+            "title": "36氪项目库 · 穿衣助手及上海优梦登记摘要",
+            "url": "https://pitchhub.36kr.com/project/1679675502826245"
+          }
+        ]
+      },
+      {
+        "a": "上海优梦信息科技有限公司",
+        "b": "上海炫时国际贸易有限公司",
+        "part": 100,
+        "total": 100,
+        "unit": "万元",
+        "pct": 1.0,
+        "running": 0.7600002736000985,
+        "sources": [
+          {
+            "title": "36氪项目库 · ICY 及上海炫时股东摘要",
+            "url": "https://pitchhub.36kr.com/project/1678213288440834"
+          }
+        ]
+      }
+    ],
+    "pct": 0.7600002736000985,
+    "note": "两张项目页无法保证同日，假设同时有效时折算。仅用于展示出资路径，不代表最新受益权。",
+    "kind": "条件折算",
+    "group": "",
+    "sources": [
+      {
+        "title": "36氪项目库 · 穿衣助手及上海优梦登记摘要",
+        "url": "https://pitchhub.36kr.com/project/1679675502826245"
+      },
+      {
+        "title": "36氪项目库 · ICY 及上海炫时股东摘要",
+        "url": "https://pitchhub.36kr.com/project/1678213288440834"
+      }
+    ]
+  },
+  {
+    "id": "2005-顾莹樱",
+    "other": "",
+    "holder": "苏州华映文化产业投资企业（有限合伙）",
+    "date": "两页未标更新日",
+    "firm": "上海炫时国际贸易有限公司",
+    "steps": [
+      {
+        "a": "苏州华映文化产业投资企业（有限合伙）",
+        "b": "上海优梦信息科技有限公司",
+        "part": 15.7895,
+        "total": 131.5789,
+        "unit": "万元",
+        "pct": 0.12000024320008755,
+        "running": 0.12000024320008755,
+        "sources": [
+          {
+            "title": "36氪项目库 · 穿衣助手及上海优梦登记摘要",
+            "url": "https://pitchhub.36kr.com/project/1679675502826245"
+          }
+        ]
+      },
+      {
+        "a": "上海优梦信息科技有限公司",
+        "b": "上海炫时国际贸易有限公司",
+        "part": 100,
+        "total": 100,
+        "unit": "万元",
+        "pct": 1.0,
+        "running": 0.12000024320008755,
+        "sources": [
+          {
+            "title": "36氪项目库 · ICY 及上海炫时股东摘要",
+            "url": "https://pitchhub.36kr.com/project/1678213288440834"
+          }
+        ]
+      }
+    ],
+    "pct": 0.12000024320008755,
+    "note": "两张项目页无法保证同日，假设同时有效时折算。仅用于展示出资路径，不代表最新受益权。",
+    "kind": "条件折算",
+    "group": "",
+    "sources": [
+      {
+        "title": "36氪项目库 · 穿衣助手及上海优梦登记摘要",
+        "url": "https://pitchhub.36kr.com/project/1679675502826245"
+      },
+      {
+        "title": "36氪项目库 · ICY 及上海炫时股东摘要",
+        "url": "https://pitchhub.36kr.com/project/1678213288440834"
+      }
+    ]
+  },
+  {
+    "id": "2005-顾莹樱",
+    "other": "",
+    "holder": "无锡华映文化产业投资企业（有限合伙）",
+    "date": "两页未标更新日",
+    "firm": "上海炫时国际贸易有限公司",
+    "steps": [
+      {
+        "a": "无锡华映文化产业投资企业（有限合伙）",
+        "b": "上海优梦信息科技有限公司",
+        "part": 15.7894,
+        "total": 131.5789,
+        "unit": "万元",
+        "pct": 0.11999948319981395,
+        "running": 0.11999948319981395,
+        "sources": [
+          {
+            "title": "36氪项目库 · 穿衣助手及上海优梦登记摘要",
+            "url": "https://pitchhub.36kr.com/project/1679675502826245"
+          }
+        ]
+      },
+      {
+        "a": "上海优梦信息科技有限公司",
+        "b": "上海炫时国际贸易有限公司",
+        "part": 100,
+        "total": 100,
+        "unit": "万元",
+        "pct": 1.0,
+        "running": 0.11999948319981395,
+        "sources": [
+          {
+            "title": "36氪项目库 · ICY 及上海炫时股东摘要",
+            "url": "https://pitchhub.36kr.com/project/1678213288440834"
+          }
+        ]
+      }
+    ],
+    "pct": 0.11999948319981395,
+    "note": "两张项目页无法保证同日，假设同时有效时折算。仅用于展示出资路径，不代表最新受益权。",
+    "kind": "条件折算",
+    "group": "",
+    "sources": [
+      {
+        "title": "36氪项目库 · 穿衣助手及上海优梦登记摘要",
+        "url": "https://pitchhub.36kr.com/project/1679675502826245"
+      },
+      {
+        "title": "36氪项目库 · ICY 及上海炫时股东摘要",
+        "url": "https://pitchhub.36kr.com/project/1678213288440834"
+      }
+    ]
+  },
+  {
+    "id": "2017-安超颖",
+    "other": "",
+    "holder": "杭州文化投资发展有限公司",
+    "date": "2026-11 公告与登记摘要",
+    "firm": "杭州喜牛文化有限公司",
+    "steps": [
+      {
+        "a": "杭州文化投资发展有限公司",
+        "b": "杭州闻悦企业发展有限公司",
+        "part": 100,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 1.0,
+        "running": 1.0,
+        "sources": [
+          {
+            "title": "华数传媒 2026-053 · 闻悦的控股股东与投资定位",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-11-26/1225687514.PDF#page=3"
+          }
+        ]
+      },
+      {
+        "a": "杭州闻悦企业发展有限公司",
+        "b": "杭州喜牛文化有限公司",
+        "part": 52,
+        "total": 200,
+        "unit": "万元",
+        "pct": 0.26,
+        "running": 0.26,
+        "sources": [
+          {
+            "title": "36氪项目库 · 喜牛文化三个出资人",
+            "url": "https://pitchhub.36kr.com/project/2316553981692420"
+          },
+          {
+            "url": "https://m.shuidi.cn/company-1372b3391bb465c2894b18923f46584f.html",
+            "title": "水滴信用 · 杭州喜牛文化登记资本及出资人，核准日 2025-03-18"
+          }
+        ]
+      }
+    ],
+    "pct": 0.26,
+    "note": "上下层披露时点不同。两笔认缴为 52 万元和 50 万元，文投官网也列为控股子公司。",
+    "kind": "交叉核对",
+    "group": "杭州文投经两家子公司投资喜牛",
+    "sources": [
+      {
+        "title": "华数传媒 2026-053 · 闻悦的控股股东与投资定位",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-11-26/1225687514.PDF#page=3"
+      },
+      {
+        "title": "36氪项目库 · 喜牛文化三个出资人",
+        "url": "https://pitchhub.36kr.com/project/2316553981692420"
+      },
+      {
+        "url": "https://m.shuidi.cn/company-1372b3391bb465c2894b18923f46584f.html",
+        "title": "水滴信用 · 杭州喜牛文化登记资本及出资人，核准日 2025-03-18"
+      }
+    ]
+  },
+  {
+    "id": "2017-安超颖",
+    "other": "",
+    "holder": "杭州文化投资发展有限公司",
+    "date": "2026-11 公告与登记摘要",
+    "firm": "杭州喜牛文化有限公司",
+    "steps": [
+      {
+        "a": "杭州文化投资发展有限公司",
+        "b": "杭州文化创意产业创业投资管理有限公司",
+        "part": 100,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 1.0,
+        "running": 1.0,
+        "sources": [
+          {
+            "title": "华数传媒 2026-053 · 杭州文创投资的控股股东",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-11-26/1225687514.PDF#page=4"
+          }
+        ]
+      },
+      {
+        "a": "杭州文化创意产业创业投资管理有限公司",
+        "b": "杭州喜牛文化有限公司",
+        "part": 50,
+        "total": 200,
+        "unit": "万元",
+        "pct": 0.25,
+        "running": 0.25,
+        "sources": [
+          {
+            "title": "36氪项目库 · 喜牛文化三个出资人",
+            "url": "https://pitchhub.36kr.com/project/2316553981692420"
+          },
+          {
+            "title": "水滴信用 · 杭州文创投资直接股东及其对喜牛的投资",
+            "url": "https://m.shuidi.cn/company-a910b743af452199c9824e64e096e8cb.html"
+          }
+        ]
+      }
+    ],
+    "pct": 0.25,
+    "note": "上下层披露时点不同。两笔认缴为 52 万元和 50 万元，文投官网也列为控股子公司。",
+    "kind": "交叉核对",
+    "group": "杭州文投经两家子公司投资喜牛",
+    "sources": [
+      {
+        "title": "华数传媒 2026-053 · 杭州文创投资的控股股东",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-11-26/1225687514.PDF#page=4"
+      },
+      {
+        "title": "36氪项目库 · 喜牛文化三个出资人",
+        "url": "https://pitchhub.36kr.com/project/2316553981692420"
+      },
+      {
+        "title": "水滴信用 · 杭州文创投资直接股东及其对喜牛的投资",
+        "url": "https://m.shuidi.cn/company-a910b743af452199c9824e64e096e8cb.html"
+      }
+    ]
+  },
+  {
+    "id": "1999-方毅",
+    "other": "1999-方毅",
+    "holder": "方毅",
+    "date": "2026 年募集说明书",
+    "firm": "杭州每回互动数采科技有限公司",
+    "steps": [
+      {
+        "a": "方毅",
+        "b": "浙江每日向善科技有限公司",
+        "part": 51,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.51,
+        "running": 0.51,
+        "sources": [
+          {
+            "title": "每日互动募集说明书｜第 72 页，方毅控制的其他企业",
+            "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-07-08/f241b1a0-1c15-4c61-8a80-1afcacf4021f.PDF#page=72"
+          },
+          {
+            "title": "每日互动 2026 年 2 月关联交易公告｜第 5 页，每日向善股权",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-02-09/1224973990.PDF#page=5"
+          }
+        ]
+      },
+      {
+        "a": "浙江每日向善科技有限公司",
+        "b": "杭州每回互动数采科技有限公司",
+        "part": 100,
+        "total": 500,
+        "unit": "万元",
+        "pct": 0.2,
+        "running": 0.102,
+        "sources": [
+          {
+            "title": "每日互动募集说明书｜第 69 页，每回互动基本情况及前两家股东",
+            "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-07-08/f241b1a0-1c15-4c61-8a80-1afcacf4021f.PDF#page=69"
+          },
+          {
+            "title": "每日互动募集说明书｜第 70 页，其余四家股东与设立目的",
+            "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-07-08/f241b1a0-1c15-4c61-8a80-1afcacf4021f.PDF#page=70"
+          }
+        ]
+      }
+    ],
+    "pct": 0.102,
+    "note": "仅沿非上市主体每日向善一条路径。上层以 3 月末披露并有 2 月公告印证，下层为 4 月后披露，未计经上市公司路径，未假设创始人享有全部权益。",
+    "kind": "跨期路径示意",
+    "group": "",
+    "sources": [
+      {
+        "title": "每日互动募集说明书｜第 72 页，方毅控制的其他企业",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-07-08/f241b1a0-1c15-4c61-8a80-1afcacf4021f.PDF#page=72"
+      },
+      {
+        "title": "每日互动 2026 年 2 月关联交易公告｜第 5 页，每日向善股权",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-02-09/1224973990.PDF#page=5"
+      },
+      {
+        "title": "每日互动募集说明书｜第 69 页，每回互动基本情况及前两家股东",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-07-08/f241b1a0-1c15-4c61-8a80-1afcacf4021f.PDF#page=69"
+      },
+      {
+        "title": "每日互动募集说明书｜第 70 页，其余四家股东与设立目的",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-07-08/f241b1a0-1c15-4c61-8a80-1afcacf4021f.PDF#page=70"
+      }
+    ]
+  },
+  {
+    "id": "1999-方毅",
+    "other": "",
+    "holder": "每日互动股份有限公司",
+    "date": "2026 年募集说明书",
+    "firm": "杭州每回互动数采科技有限公司",
+    "steps": [
+      {
+        "a": "每日互动股份有限公司",
+        "b": "杭州独角兽科技有限公司",
+        "part": 100,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 1.0,
+        "running": 1.0,
+        "sources": [
+          {
+            "title": "每日互动募集说明书｜第 15 页，杭州独角兽的全资子公司性质",
+            "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-07-08/f241b1a0-1c15-4c61-8a80-1afcacf4021f.PDF#page=15"
+          }
+        ]
+      },
+      {
+        "a": "杭州独角兽科技有限公司",
+        "b": "杭州每回互动数采科技有限公司",
+        "part": 100,
+        "total": 500,
+        "unit": "万元",
+        "pct": 0.2,
+        "running": 0.2,
+        "sources": [
+          {
+            "title": "每日互动募集说明书｜第 69 页，每回互动基本情况及前两家股东",
+            "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-07-08/f241b1a0-1c15-4c61-8a80-1afcacf4021f.PDF#page=69"
+          },
+          {
+            "title": "每日互动募集说明书｜第 70 页，其余四家股东与设立目的",
+            "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-07-08/f241b1a0-1c15-4c61-8a80-1afcacf4021f.PDF#page=70"
+          }
+        ]
+      }
+    ],
+    "pct": 0.2,
+    "note": "上市公司通过全资子公司认缴。另有半年报长期股权投资记录。",
+    "kind": "法人持股",
+    "group": "",
+    "sources": [
+      {
+        "title": "每日互动募集说明书｜第 15 页，杭州独角兽的全资子公司性质",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-07-08/f241b1a0-1c15-4c61-8a80-1afcacf4021f.PDF#page=15"
+      },
+      {
+        "title": "每日互动募集说明书｜第 69 页，每回互动基本情况及前两家股东",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-07-08/f241b1a0-1c15-4c61-8a80-1afcacf4021f.PDF#page=69"
+      },
+      {
+        "title": "每日互动募集说明书｜第 70 页，其余四家股东与设立目的",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-07-08/f241b1a0-1c15-4c61-8a80-1afcacf4021f.PDF#page=70"
+      }
+    ]
+  },
+  {
+    "id": "2018-叶逸昱",
+    "other": "",
+    "holder": "天津市依依卫生用品股份有限公司",
+    "date": "2025-10-27",
+    "firm": "杭州高爷家有好多猫宠物食品有限责任公司",
+    "steps": [
+      {
+        "a": "天津市依依卫生用品股份有限公司",
+        "b": "宿迁拓博资产管理合伙企业（有限合伙）",
+        "part": 3000,
+        "total": 10000,
+        "unit": "万元认缴",
+        "pct": 0.3,
+        "running": 0.3,
+        "sources": [
+          {
+            "title": "巨潮资讯 · 依依股份 2025-10-27 重组预案，PDF 第 47 页，宿迁拓博出资表",
+            "url": "https://static.cninfo.com.cn/finalpage/2025-10-27/1224735503.PDF#page=47"
+          }
+        ]
+      },
+      {
+        "a": "宿迁拓博资产管理合伙企业（有限合伙）",
+        "b": "杭州高爷家有好多猫宠物食品有限责任公司",
+        "part": 8.13,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.0813,
+        "running": 0.02439,
+        "sources": [
+          {
+            "title": "巨潮资讯 · 依依股份 2025-10-27 重组预案，PDF 第 53 页，十九名股东及比例",
+            "url": "https://static.cninfo.com.cn/finalpage/2025-10-27/1224735503.PDF#page=53"
+          }
+        ]
+      }
+    ],
+    "pct": 0.02439,
+    "note": "按基金认缴和项目股权比例折算约 2.439%。2026 年 2 月公司只确认仍通过基金持股，未重报精确比例。收益分配与投票权另定。",
+    "kind": "基金认缴折算",
+    "group": "",
+    "sources": [
+      {
+        "title": "巨潮资讯 · 依依股份 2025-10-27 重组预案，PDF 第 47 页，宿迁拓博出资表",
+        "url": "https://static.cninfo.com.cn/finalpage/2025-10-27/1224735503.PDF#page=47"
+      },
+      {
+        "title": "巨潮资讯 · 依依股份 2025-10-27 重组预案，PDF 第 53 页，十九名股东及比例",
+        "url": "https://static.cninfo.com.cn/finalpage/2025-10-27/1224735503.PDF#page=53"
+      }
+    ]
+  },
+  {
+    "id": "2018-叶逸昱",
+    "other": "",
+    "holder": "烟台中宠食品股份有限公司",
+    "date": "2025-10-27",
+    "firm": "杭州高爷家有好多猫宠物食品有限责任公司",
+    "steps": [
+      {
+        "a": "烟台中宠食品股份有限公司",
+        "b": "樟树市众鑫金鼎投资管理中心（有限合伙）",
+        "part": 98,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.98,
+        "running": 0.98,
+        "sources": [
+          {
+            "title": "巨潮资讯 · 依依股份 2025-10-27 重组预案，PDF 第 49 页，众鑫金鼎与小伙伴产权图",
+            "url": "https://static.cninfo.com.cn/finalpage/2025-10-27/1224735503.PDF#page=49"
+          }
+        ]
+      },
+      {
+        "a": "樟树市众鑫金鼎投资管理中心（有限合伙）",
+        "b": "杭州高爷家有好多猫宠物食品有限责任公司",
+        "part": 4.38,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.0438,
+        "running": 0.042924,
+        "sources": [
+          {
+            "title": "巨潮资讯 · 依依股份 2025-10-27 重组预案，PDF 第 53 页，十九名股东及比例",
+            "url": "https://static.cninfo.com.cn/finalpage/2025-10-27/1224735503.PDF#page=53"
+          }
+        ]
+      }
+    ],
+    "pct": 0.042924,
+    "note": "图中 GP 为北京方圆金鼎。按份额乘积估计的经济敞口，不代表控制高爷家或基金。",
+    "kind": "基金份额折算",
+    "group": "",
+    "sources": [
+      {
+        "title": "巨潮资讯 · 依依股份 2025-10-27 重组预案，PDF 第 49 页，众鑫金鼎与小伙伴产权图",
+        "url": "https://static.cninfo.com.cn/finalpage/2025-10-27/1224735503.PDF#page=49"
+      },
+      {
+        "title": "巨潮资讯 · 依依股份 2025-10-27 重组预案，PDF 第 53 页，十九名股东及比例",
+        "url": "https://static.cninfo.com.cn/finalpage/2025-10-27/1224735503.PDF#page=53"
+      }
+    ]
+  },
+  {
+    "id": "2010-易昊翔",
+    "other": "2010-易昊翔",
+    "holder": "易昊翔",
+    "date": "2026-12 摘要",
+    "firm": "杭州回车电子科技有限公司",
+    "steps": [
+      {
+        "a": "易昊翔",
+        "b": "杭州昊瞳企业管理合伙企业（有限合伙）",
+        "part": 53.9926,
+        "total": 100,
+        "unit": "份额百分点",
+        "pct": 0.539926,
+        "running": 0.539926,
+        "sources": [
+          {
+            "title": "水滴信用｜杭州昊瞳的合伙份额与对外投资",
+            "url": "https://m.shuidi.cn/company-e7edb84fe084ebf669a629ea275f9b02.html"
+          }
+        ]
+      },
+      {
+        "a": "杭州昊瞳企业管理合伙企业（有限合伙）",
+        "b": "杭州回车电子科技有限公司",
+        "part": 28.7399,
+        "total": 100,
+        "unit": "股权百分点",
+        "pct": 0.287399,
+        "running": 0.155174192474,
+        "sources": [
+          {
+            "title": "水滴信用｜杭州昊瞳的合伙份额与对外投资",
+            "url": "https://m.shuidi.cn/company-e7edb84fe084ebf669a629ea275f9b02.html"
+          },
+          {
+            "title": "水滴信用｜回车电子的股东与认缴额",
+            "url": "https://m.shuidi.cn/company-54004700f5f45a7afd2dbb692c732e62.html"
+          },
+          {
+            "title": "回车科技 | 项目信息-36氪",
+            "url": "https://pitchhub.36kr.com/project/1713072203344389"
+          }
+        ]
+      }
+    ],
+    "pct": 0.155174192474,
+    "note": "平台登记比例相乘。未见完整的直接股东、分配条款或表决安排，只跟踪昊瞳路径。",
+    "kind": "局部持股折算",
+    "group": "",
+    "sources": [
+      {
+        "title": "水滴信用｜杭州昊瞳的合伙份额与对外投资",
+        "url": "https://m.shuidi.cn/company-e7edb84fe084ebf669a629ea275f9b02.html"
+      },
+      {
+        "title": "水滴信用｜回车电子的股东与认缴额",
+        "url": "https://m.shuidi.cn/company-54004700f5f45a7afd2dbb692c732e62.html"
+      },
+      {
+        "title": "回车科技 | 项目信息-36氪",
+        "url": "https://pitchhub.36kr.com/project/1713072203344389"
+      }
+    ]
+  },
+  {
+    "id": "2010-易昊翔",
+    "other": "2010-易昊翔",
+    "holder": "易昊翔",
+    "date": "2026 年分项披露",
+    "firm": "杭州每回互动数采科技有限公司",
+    "steps": [
+      {
+        "a": "易昊翔",
+        "b": "杭州昊瞳企业管理合伙企业（有限合伙）",
+        "part": 53.9926,
+        "total": 100,
+        "unit": "份额百分点",
+        "pct": 0.539926,
+        "running": 0.539926,
+        "sources": [
+          {
+            "title": "水滴信用｜杭州昊瞳的合伙份额与对外投资",
+            "url": "https://m.shuidi.cn/company-e7edb84fe084ebf669a629ea275f9b02.html"
+          }
+        ]
+      },
+      {
+        "a": "杭州昊瞳企业管理合伙企业（有限合伙）",
+        "b": "杭州回车电子科技有限公司",
+        "part": 28.7399,
+        "total": 100,
+        "unit": "股权百分点",
+        "pct": 0.287399,
+        "running": 0.155174192474,
+        "sources": [
+          {
+            "title": "水滴信用｜杭州昊瞳的合伙份额与对外投资",
+            "url": "https://m.shuidi.cn/company-e7edb84fe084ebf669a629ea275f9b02.html"
+          },
+          {
+            "title": "水滴信用｜回车电子的股东与认缴额",
+            "url": "https://m.shuidi.cn/company-54004700f5f45a7afd2dbb692c732e62.html"
+          },
+          {
+            "title": "回车科技 | 项目信息-36氪",
+            "url": "https://pitchhub.36kr.com/project/1713072203344389"
+          }
+        ]
+      },
+      {
+        "a": "杭州回车电子科技有限公司",
+        "b": "杭州每回互动数采科技有限公司",
+        "part": 100,
+        "total": 500,
+        "unit": "万元",
+        "pct": 0.2,
+        "running": 0.0310348384948,
+        "sources": [
+          {
+            "title": "每日互动募集说明书｜第 69 页，每回互动基本情况及前两家股东",
+            "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-07-08/f241b1a0-1c15-4c61-8a80-1afcacf4021f.PDF#page=69"
+          },
+          {
+            "title": "每日互动募集说明书｜第 70 页，其余四家股东与设立目的",
+            "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-07-08/f241b1a0-1c15-4c61-8a80-1afcacf4021f.PDF#page=70"
+          }
+        ]
+      }
+    ],
+    "pct": 0.0310348384948,
+    "note": "上市公司发行文件与企业登记页不是同日截面。以三层结构未变为假设，末端为认缴出资，不作为个人现持股份结论。",
+    "kind": "不同日期路径示例",
+    "group": "",
+    "sources": [
+      {
+        "title": "水滴信用｜杭州昊瞳的合伙份额与对外投资",
+        "url": "https://m.shuidi.cn/company-e7edb84fe084ebf669a629ea275f9b02.html"
+      },
+      {
+        "title": "水滴信用｜回车电子的股东与认缴额",
+        "url": "https://m.shuidi.cn/company-54004700f5f45a7afd2dbb692c732e62.html"
+      },
+      {
+        "title": "回车科技 | 项目信息-36氪",
+        "url": "https://pitchhub.36kr.com/project/1713072203344389"
+      },
+      {
+        "title": "每日互动募集说明书｜第 69 页，每回互动基本情况及前两家股东",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-07-08/f241b1a0-1c15-4c61-8a80-1afcacf4021f.PDF#page=69"
+      },
+      {
+        "title": "每日互动募集说明书｜第 70 页，其余四家股东与设立目的",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-07-08/f241b1a0-1c15-4c61-8a80-1afcacf4021f.PDF#page=70"
+      }
+    ]
+  },
+  {
+    "id": "2012-许旸洋",
+    "other": "",
+    "holder": "初心资本投资管理有限公司",
+    "date": "2025-12 至 2026-08",
+    "firm": "宇树科技股份有限公司",
+    "steps": [
+      {
+        "a": "初心资本投资管理有限公司",
+        "b": "杭州初者心宇企业管理咨询合伙企业（有限合伙）",
+        "part": 10,
+        "total": 4431.6458,
+        "unit": "万元",
+        "pct": 0.0022564980260832215,
+        "running": 0.0022564980260832215,
+        "sources": [
+          {
+            "title": "宇树科技发行版招股书 · 杭州初心出资人及持股",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-08-14/1225472621.PDF#page=369"
+          },
+          {
+            "title": "宇树科技发行版招股书 · 杭州初心合伙人份额",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-08-14/1225472621.PDF#page=370"
+          }
+        ]
+      },
+      {
+        "a": "杭州初者心宇企业管理咨询合伙企业（有限合伙）",
+        "b": "宇树科技股份有限公司",
+        "part": 222.2388,
+        "total": 40446.434,
+        "unit": "万股",
+        "pct": 0.0054946450903434405,
+        "running": 1.239865580038784e-05,
+        "sources": [
+          {
+            "title": "宇树科技发行版招股书 · 发行前后广州初心及杭州初心持股",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-08-14/1225472621.PDF#page=77"
+          },
+          {
+            "title": "宇树科技发行版招股书 · 潍坊初心持股和发行股本",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-08-14/1225472621.PDF#page=78"
+          },
+          {
+            "title": "宇树科技发行版招股书 · 三家机构的一致行动关系",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-08-14/1225472621.PDF#page=82"
+          },
+          {
+            "title": "宇树科技发行版招股书 · 股东全称及潍坊初心更名",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-08-14/1225472621.PDF#page=13"
+          },
+          {
+            "title": "上交所 · 宇树科技 8 月 19 日上市交易",
+            "url": "https://www.sse.com.cn/disclosure/announcement/listing/ipo/c/c_20260818_10829204.shtml"
+          }
+        ]
+      }
+    ],
+    "pct": 1.239865580038784e-05,
+    "note": "取招股书列示的 2025 年末平台份额和发行后股本，假定合伙比例稳定。三条路径共同拆解杭州初心同一笔股票，不与直接持股重复相加。",
+    "kind": "机构份额折算",
+    "group": "",
+    "sources": [
+      {
+        "title": "宇树科技发行版招股书 · 杭州初心出资人及持股",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-14/1225472621.PDF#page=369"
+      },
+      {
+        "title": "宇树科技发行版招股书 · 杭州初心合伙人份额",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-14/1225472621.PDF#page=370"
+      },
+      {
+        "title": "宇树科技发行版招股书 · 发行前后广州初心及杭州初心持股",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-14/1225472621.PDF#page=77"
+      },
+      {
+        "title": "宇树科技发行版招股书 · 潍坊初心持股和发行股本",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-14/1225472621.PDF#page=78"
+      },
+      {
+        "title": "宇树科技发行版招股书 · 三家机构的一致行动关系",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-14/1225472621.PDF#page=82"
+      },
+      {
+        "title": "宇树科技发行版招股书 · 股东全称及潍坊初心更名",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-14/1225472621.PDF#page=13"
+      },
+      {
+        "title": "上交所 · 宇树科技 8 月 19 日上市交易",
+        "url": "https://www.sse.com.cn/disclosure/announcement/listing/ipo/c/c_20260818_10829204.shtml"
+      }
+    ]
+  },
+  {
+    "id": "2012-许旸洋",
+    "other": "",
+    "holder": "嘉兴初者宇心创业投资合伙企业（有限合伙）",
+    "date": "2025-12 至 2026-08",
+    "firm": "宇树科技股份有限公司",
+    "steps": [
+      {
+        "a": "嘉兴初者宇心创业投资合伙企业（有限合伙）",
+        "b": "杭州初者心宇企业管理咨询合伙企业（有限合伙）",
+        "part": 2421.6458,
+        "total": 4431.6458,
+        "unit": "万元",
+        "pct": 0.5464438967572725,
+        "running": 0.5464438967572725,
+        "sources": [
+          {
+            "title": "宇树科技发行版招股书 · 杭州初心出资人及持股",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-08-14/1225472621.PDF#page=369"
+          },
+          {
+            "title": "宇树科技发行版招股书 · 杭州初心合伙人份额",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-08-14/1225472621.PDF#page=370"
+          }
+        ]
+      },
+      {
+        "a": "杭州初者心宇企业管理咨询合伙企业（有限合伙）",
+        "b": "宇树科技股份有限公司",
+        "part": 222.2388,
+        "total": 40446.434,
+        "unit": "万股",
+        "pct": 0.0054946450903434405,
+        "running": 0.003002515274465485,
+        "sources": [
+          {
+            "title": "宇树科技发行版招股书 · 发行前后广州初心及杭州初心持股",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-08-14/1225472621.PDF#page=77"
+          },
+          {
+            "title": "宇树科技发行版招股书 · 潍坊初心持股和发行股本",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-08-14/1225472621.PDF#page=78"
+          },
+          {
+            "title": "宇树科技发行版招股书 · 三家机构的一致行动关系",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-08-14/1225472621.PDF#page=82"
+          },
+          {
+            "title": "宇树科技发行版招股书 · 股东全称及潍坊初心更名",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-08-14/1225472621.PDF#page=13"
+          },
+          {
+            "title": "上交所 · 宇树科技 8 月 19 日上市交易",
+            "url": "https://www.sse.com.cn/disclosure/announcement/listing/ipo/c/c_20260818_10829204.shtml"
+          }
+        ]
+      }
+    ],
+    "pct": 0.003002515274465485,
+    "note": "取招股书列示的 2025 年末平台份额和发行后股本，假定合伙比例稳定。三条路径共同拆解杭州初心同一笔股票，不与直接持股重复相加。",
+    "kind": "机构份额折算",
+    "group": "",
+    "sources": [
+      {
+        "title": "宇树科技发行版招股书 · 杭州初心出资人及持股",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-14/1225472621.PDF#page=369"
+      },
+      {
+        "title": "宇树科技发行版招股书 · 杭州初心合伙人份额",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-14/1225472621.PDF#page=370"
+      },
+      {
+        "title": "宇树科技发行版招股书 · 发行前后广州初心及杭州初心持股",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-14/1225472621.PDF#page=77"
+      },
+      {
+        "title": "宇树科技发行版招股书 · 潍坊初心持股和发行股本",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-14/1225472621.PDF#page=78"
+      },
+      {
+        "title": "宇树科技发行版招股书 · 三家机构的一致行动关系",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-14/1225472621.PDF#page=82"
+      },
+      {
+        "title": "宇树科技发行版招股书 · 股东全称及潍坊初心更名",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-14/1225472621.PDF#page=13"
+      },
+      {
+        "title": "上交所 · 宇树科技 8 月 19 日上市交易",
+        "url": "https://www.sse.com.cn/disclosure/announcement/listing/ipo/c/c_20260818_10829204.shtml"
+      }
+    ]
+  },
+  {
+    "id": "2012-许旸洋",
+    "other": "",
+    "holder": "厦门建发新兴灵机投资合伙企业（有限合伙）",
+    "date": "2025-12 至 2026-08",
+    "firm": "宇树科技股份有限公司",
+    "steps": [
+      {
+        "a": "厦门建发新兴灵机投资合伙企业（有限合伙）",
+        "b": "杭州初者心宇企业管理咨询合伙企业（有限合伙）",
+        "part": 2000,
+        "total": 4431.6458,
+        "unit": "万元",
+        "pct": 0.45129960521664436,
+        "running": 0.45129960521664436,
+        "sources": [
+          {
+            "title": "宇树科技发行版招股书 · 杭州初心出资人及持股",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-08-14/1225472621.PDF#page=369"
+          },
+          {
+            "title": "宇树科技发行版招股书 · 杭州初心合伙人份额",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-08-14/1225472621.PDF#page=370"
+          }
+        ]
+      },
+      {
+        "a": "杭州初者心宇企业管理咨询合伙企业（有限合伙）",
+        "b": "宇树科技股份有限公司",
+        "part": 222.2388,
+        "total": 40446.434,
+        "unit": "万股",
+        "pct": 0.0054946450903434405,
+        "running": 0.0024797311600775677,
+        "sources": [
+          {
+            "title": "宇树科技发行版招股书 · 发行前后广州初心及杭州初心持股",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-08-14/1225472621.PDF#page=77"
+          },
+          {
+            "title": "宇树科技发行版招股书 · 潍坊初心持股和发行股本",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-08-14/1225472621.PDF#page=78"
+          },
+          {
+            "title": "宇树科技发行版招股书 · 三家机构的一致行动关系",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-08-14/1225472621.PDF#page=82"
+          },
+          {
+            "title": "宇树科技发行版招股书 · 股东全称及潍坊初心更名",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-08-14/1225472621.PDF#page=13"
+          },
+          {
+            "title": "上交所 · 宇树科技 8 月 19 日上市交易",
+            "url": "https://www.sse.com.cn/disclosure/announcement/listing/ipo/c/c_20260818_10829204.shtml"
+          }
+        ]
+      }
+    ],
+    "pct": 0.0024797311600775677,
+    "note": "取招股书列示的 2025 年末平台份额和发行后股本，假定合伙比例稳定。三条路径共同拆解杭州初心同一笔股票，不与直接持股重复相加。",
+    "kind": "机构份额折算",
+    "group": "",
+    "sources": [
+      {
+        "title": "宇树科技发行版招股书 · 杭州初心出资人及持股",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-14/1225472621.PDF#page=369"
+      },
+      {
+        "title": "宇树科技发行版招股书 · 杭州初心合伙人份额",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-14/1225472621.PDF#page=370"
+      },
+      {
+        "title": "宇树科技发行版招股书 · 发行前后广州初心及杭州初心持股",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-14/1225472621.PDF#page=77"
+      },
+      {
+        "title": "宇树科技发行版招股书 · 潍坊初心持股和发行股本",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-14/1225472621.PDF#page=78"
+      },
+      {
+        "title": "宇树科技发行版招股书 · 三家机构的一致行动关系",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-14/1225472621.PDF#page=82"
+      },
+      {
+        "title": "宇树科技发行版招股书 · 股东全称及潍坊初心更名",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-14/1225472621.PDF#page=13"
+      },
+      {
+        "title": "上交所 · 宇树科技 8 月 19 日上市交易",
+        "url": "https://www.sse.com.cn/disclosure/announcement/listing/ipo/c/c_20260818_10829204.shtml"
+      }
+    ]
+  },
+  {
+    "id": "2001-边宇",
+    "other": "",
+    "holder": "章袁远",
+    "date": "2026-06-30",
+    "firm": "浙江天洁环境科技股份有限公司",
+    "steps": [
+      {
+        "a": "章袁远",
+        "b": "诸暨市科源企业管理有限公司",
+        "part": 99,
+        "total": 100,
+        "unit": "股权百分点",
+        "pct": 0.99,
+        "running": 0.99,
+        "sources": [
+          {
+            "title": "天洁环境2026 年中报 · 科源企业权益",
+            "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0918/2026091800605.pdf#page=38"
+          }
+        ]
+      },
+      {
+        "a": "诸暨市科源企业管理有限公司",
+        "b": "天洁集团有限公司",
+        "part": 35.92,
+        "total": 100,
+        "unit": "股权百分点",
+        "pct": 0.3592,
+        "running": 0.355608,
+        "sources": [
+          {
+            "title": "天洁环境2026 年中报 · 科源企业权益",
+            "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0918/2026091800605.pdf#page=38"
+          },
+          {
+            "title": "天洁环境2026 年中报 · 受控法团附注",
+            "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0918/2026091800605.pdf#page=50"
+          }
+        ]
+      },
+      {
+        "a": "天洁集团有限公司",
+        "b": "浙江天洁环境科技股份有限公司",
+        "part": 43200350,
+        "total": 135000000,
+        "unit": "股",
+        "pct": 0.3200025925925926,
+        "running": 0.11379548194666667,
+        "sources": [
+          {
+            "title": "天洁环境2026 年中报 · 已发行股本",
+            "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0918/2026091800605.pdf#page=20"
+          },
+          {
+            "title": "天洁环境2026 年中报 · 行业协会、学历与控股股东身份",
+            "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0918/2026091800605.pdf#page=37"
+          },
+          {
+            "title": "天洁环境2026 年中报 · 持股及受控法团",
+            "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0918/2026091800605.pdf#page=49"
+          },
+          {
+            "title": "天洁环境2026 年中报 · 受控法团附注",
+            "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0918/2026091800605.pdf#page=50"
+          },
+          {
+            "title": "天洁环境 · 6 月 8 日通函中的股权结构",
+            "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0608/2026060800164_c.pdf#page=60"
+          }
+        ]
+      }
+    ],
+    "pct": 0.11379548194666667,
+    "note": "仅为解释同一集团的另一条持股路径。章袁远为关联企业董事，未据此认定班籍。",
+    "kind": "机构上层股比折算",
+    "group": "",
+    "sources": [
+      {
+        "title": "天洁环境2026 年中报 · 科源企业权益",
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0918/2026091800605.pdf#page=38"
+      },
+      {
+        "title": "天洁环境2026 年中报 · 受控法团附注",
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0918/2026091800605.pdf#page=50"
+      },
+      {
+        "title": "天洁环境2026 年中报 · 已发行股本",
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0918/2026091800605.pdf#page=20"
+      },
+      {
+        "title": "天洁环境2026 年中报 · 行业协会、学历与控股股东身份",
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0918/2026091800605.pdf#page=37"
+      },
+      {
+        "title": "天洁环境2026 年中报 · 持股及受控法团",
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0918/2026091800605.pdf#page=49"
+      },
+      {
+        "title": "天洁环境 · 6 月 8 日通函中的股权结构",
+        "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0608/2026060800164_c.pdf#page=60"
+      }
+    ]
+  },
+  {
+    "id": "2002-徐岚",
+    "other": "",
+    "holder": "国泰海通证券股份有限公司",
+    "date": "2026-04 发行时",
+    "firm": "深圳大普微电子股份有限公司",
+    "steps": [
+      {
+        "a": "国泰海通证券股份有限公司",
+        "b": "国泰君安证裕投资有限公司",
+        "part": 100,
+        "total": 100,
+        "unit": "股权百分点",
+        "pct": 1.0,
+        "running": 1.0,
+        "sources": [
+          {
+            "title": "大普微招股书 · 参与战略配售子公司基本资料",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-04-10/1225088883.PDF#page=30"
+          }
+        ]
+      },
+      {
+        "a": "国泰君安证裕投资有限公司",
+        "b": "深圳大普微电子股份有限公司",
+        "part": 1308649,
+        "total": 436216360,
+        "unit": "股",
+        "pct": 0.002999999816604769,
+        "running": 0.002999999816604769,
+        "sources": [
+          {
+            "title": "大普微招股书 · 发行后股本",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-04-10/1225088883.PDF#page=26"
+          },
+          {
+            "title": "大普微招股书 · 获配股数和价款",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-04-10/1225088883.PDF#page=28"
+          },
+          {
+            "title": "大普微招股书 · 参与战略配售子公司基本资料",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-04-10/1225088883.PDF#page=30"
+          }
+        ]
+      }
+    ],
+    "pct": 0.002999999816604769,
+    "note": "原子公司在 6 月 30 日被吸收合并，历史路径仅回溯到上市券商，不归属经营人员。",
+    "kind": "历史跟投",
+    "group": "",
+    "sources": [
+      {
+        "title": "大普微招股书 · 参与战略配售子公司基本资料",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-04-10/1225088883.PDF#page=30"
+      },
+      {
+        "title": "大普微招股书 · 发行后股本",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-04-10/1225088883.PDF#page=26"
+      },
+      {
+        "title": "大普微招股书 · 获配股数和价款",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-04-10/1225088883.PDF#page=28"
+      }
+    ]
+  },
+  {
+    "id": "1997-杜江华",
+    "other": "",
+    "holder": "朱世会",
+    "date": "2026 年分项披露",
+    "firm": "杭州艾想科技有限公司",
+    "steps": [
+      {
+        "a": "朱世会",
+        "b": "先导科技集团有限公司",
+        "part": 99.98,
+        "total": 100,
+        "unit": "股权百分点",
+        "pct": 0.9998,
+        "running": 0.9998,
+        "sources": [
+          {
+            "title": "先导基电收购报告书摘要 · 先导科技集团股权",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-03-21/1225023141.PDF#page=6"
+          }
+        ]
+      },
+      {
+        "a": "先导科技集团有限公司",
+        "b": "杭州艾想科技有限公司",
+        "part": 20,
+        "total": 100,
+        "unit": "股权百分点",
+        "pct": 0.2,
+        "running": 0.19996,
+        "sources": [
+          {
+            "title": "英诺嘿呀 · 杭州艾想科技企业架构和高管表",
+            "url": "https://www.innohere.com/ir/136123/frame.html"
+          }
+        ]
+      }
+    ],
+    "pct": 0.19996,
+    "note": "上层来自 2026 年 3 月收购报告书摘要，底层来自平台查阅页。假定两段比例不变，仅解释先导集团的历史投资路径。",
+    "kind": "跨来源比例示例",
+    "group": "",
+    "sources": [
+      {
+        "title": "先导基电收购报告书摘要 · 先导科技集团股权",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-03-21/1225023141.PDF#page=6"
+      },
+      {
+        "title": "英诺嘿呀 · 杭州艾想科技企业架构和高管表",
+        "url": "https://www.innohere.com/ir/136123/frame.html"
+      }
+    ]
+  },
+  {
+    "id": "2001-张利江",
+    "other": "",
+    "holder": "每日互动股份有限公司",
+    "date": "2026-03-31",
+    "firm": "浙江有数数字科技有限公司",
+    "steps": [
+      {
+        "a": "每日互动股份有限公司",
+        "b": "杭州独角兽科技有限公司",
+        "part": 100,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 1.0,
+        "running": 1.0,
+        "sources": [
+          {
+            "title": "每日互动发行修订稿 · 杭州独角兽、浙江有数的定义",
+            "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-07-08/f241b1a0-1c15-4c61-8a80-1afcacf4021f.PDF#page=15"
+          }
+        ]
+      },
+      {
+        "a": "杭州独角兽科技有限公司",
+        "b": "浙江有数数字科技有限公司",
+        "part": 8.67,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.0867,
+        "running": 0.0867,
+        "sources": [
+          {
+            "title": "每日互动发行修订稿 · 2026 年 3 月末长期股权投资表",
+            "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-07-08/f241b1a0-1c15-4c61-8a80-1afcacf4021f.PDF#page=53"
+          }
+        ]
+      }
+    ],
+    "pct": 0.0867,
+    "note": "披露中的比例由 8.67% 变为 10.35%，增加 1.68 个百分点。未在两张表中发现变动原因，未假设为新增出资、股份受让或被投公司减资。",
+    "kind": "公司间接持股",
+    "group": "每日互动与有数",
+    "sources": [
+      {
+        "title": "每日互动发行修订稿 · 杭州独角兽、浙江有数的定义",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-07-08/f241b1a0-1c15-4c61-8a80-1afcacf4021f.PDF#page=15"
+      },
+      {
+        "title": "每日互动发行修订稿 · 2026 年 3 月末长期股权投资表",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-07-08/f241b1a0-1c15-4c61-8a80-1afcacf4021f.PDF#page=53"
+      }
+    ]
+  },
+  {
+    "id": "2001-张利江",
+    "other": "",
+    "holder": "每日互动股份有限公司",
+    "date": "2026-09-30",
+    "firm": "浙江有数数字科技有限公司",
+    "steps": [
+      {
+        "a": "每日互动股份有限公司",
+        "b": "杭州独角兽科技有限公司",
+        "part": 100,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 1.0,
+        "running": 1.0,
+        "sources": [
+          {
+            "title": "每日互动发行注册稿 · 杭州独角兽、浙江有数的定义",
+            "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-10-27/f8f19001-c4a8-414e-82aa-54e68a8618e2.PDF#page=15"
+          }
+        ]
+      },
+      {
+        "a": "杭州独角兽科技有限公司",
+        "b": "浙江有数数字科技有限公司",
+        "part": 10.35,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.1035,
+        "running": 0.1035,
+        "sources": [
+          {
+            "title": "每日互动发行注册稿 · 长期股权投资表的期末日期",
+            "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-10-27/f8f19001-c4a8-414e-82aa-54e68a8618e2.PDF#page=53"
+          },
+          {
+            "title": "每日互动发行注册稿 · 第 54 页第一项，2026 年 9 月末比例",
+            "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-10-27/f8f19001-c4a8-414e-82aa-54e68a8618e2.PDF#page=54"
+          }
+        ]
+      }
+    ],
+    "pct": 0.1035,
+    "note": "披露中的比例由 8.67% 变为 10.35%，增加 1.68 个百分点。未在两张表中发现变动原因，未假设为新增出资、股份受让或被投公司减资。",
+    "kind": "公司间接持股",
+    "group": "每日互动与有数",
+    "sources": [
+      {
+        "title": "每日互动发行注册稿 · 杭州独角兽、浙江有数的定义",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-10-27/f8f19001-c4a8-414e-82aa-54e68a8618e2.PDF#page=15"
+      },
+      {
+        "title": "每日互动发行注册稿 · 长期股权投资表的期末日期",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-10-27/f8f19001-c4a8-414e-82aa-54e68a8618e2.PDF#page=53"
+      },
+      {
+        "title": "每日互动发行注册稿 · 第 54 页第一项，2026 年 9 月末比例",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-10-27/f8f19001-c4a8-414e-82aa-54e68a8618e2.PDF#page=54"
+      }
+    ]
+  },
+  {
+    "id": "2014-胡宸瀚",
+    "other": "2014-胡宸瀚",
+    "holder": "胡宸瀚",
+    "date": "2026-12 查阅",
+    "firm": "杭州反身网络科技有限公司",
+    "steps": [
+      {
+        "a": "胡宸瀚",
+        "b": "苏州反身镜象文化创意有限公司",
+        "part": 236.9493,
+        "total": 769.2778,
+        "unit": "万元",
+        "pct": 0.30801525794712914,
+        "running": 0.30801525794712914,
+        "sources": [
+          {
+            "title": "水滴信用 · 苏州反身镜象，登记、股东摘要与对外投资",
+            "url": "https://m.shuidi.cn/company-6b1a5b2966ba92321e8eedfac82d7a01.html"
+          }
+        ]
+      },
+      {
+        "a": "苏州反身镜象文化创意有限公司",
+        "b": "杭州反身网络科技有限公司",
+        "part": 705.626,
+        "total": 705.626,
+        "unit": "万元",
+        "pct": 1.0,
+        "running": 0.30801525794712914,
+        "sources": [
+          {
+            "title": "水滴信用 · 苏州反身镜象，登记、股东摘要与对外投资",
+            "url": "https://m.shuidi.cn/company-6b1a5b2966ba92321e8eedfac82d7a01.html"
+          },
+          {
+            "title": "水滴信用 · 杭州反身网络，股东、任职和对外投资",
+            "url": "https://m.shuidi.cn/company-290bca4d8f38b56d6477fe725a4b11bf.html"
+          }
+        ]
+      }
+    ],
+    "pct": 0.30801525794712914,
+    "note": "按登记摘要中的认缴来源串联。苏州、浙江两主体在平台显示吊销未注销。不同企业的比例不能相加。",
+    "kind": "登记资料折算",
+    "group": "反身网络",
+    "sources": [
+      {
+        "title": "水滴信用 · 苏州反身镜象，登记、股东摘要与对外投资",
+        "url": "https://m.shuidi.cn/company-6b1a5b2966ba92321e8eedfac82d7a01.html"
+      },
+      {
+        "title": "水滴信用 · 杭州反身网络，股东、任职和对外投资",
+        "url": "https://m.shuidi.cn/company-290bca4d8f38b56d6477fe725a4b11bf.html"
+      }
+    ]
+  },
+  {
+    "id": "2014-胡宸瀚",
+    "other": "2014-胡宸瀚",
+    "holder": "胡宸瀚",
+    "date": "2026-12 查阅",
+    "firm": "浙江反身映象文化创意有限公司",
+    "steps": [
+      {
+        "a": "胡宸瀚",
+        "b": "苏州反身镜象文化创意有限公司",
+        "part": 236.9493,
+        "total": 769.2778,
+        "unit": "万元",
+        "pct": 0.30801525794712914,
+        "running": 0.30801525794712914,
+        "sources": [
+          {
+            "title": "水滴信用 · 苏州反身镜象，登记、股东摘要与对外投资",
+            "url": "https://m.shuidi.cn/company-6b1a5b2966ba92321e8eedfac82d7a01.html"
+          }
+        ]
+      },
+      {
+        "a": "苏州反身镜象文化创意有限公司",
+        "b": "杭州反身网络科技有限公司",
+        "part": 705.626,
+        "total": 705.626,
+        "unit": "万元",
+        "pct": 1.0,
+        "running": 0.30801525794712914,
+        "sources": [
+          {
+            "title": "水滴信用 · 苏州反身镜象，登记、股东摘要与对外投资",
+            "url": "https://m.shuidi.cn/company-6b1a5b2966ba92321e8eedfac82d7a01.html"
+          },
+          {
+            "title": "水滴信用 · 杭州反身网络，股东、任职和对外投资",
+            "url": "https://m.shuidi.cn/company-290bca4d8f38b56d6477fe725a4b11bf.html"
+          }
+        ]
+      },
+      {
+        "a": "杭州反身网络科技有限公司",
+        "b": "浙江反身映象文化创意有限公司",
+        "part": 2000,
+        "total": 2000,
+        "unit": "万元",
+        "pct": 1.0,
+        "running": 0.30801525794712914,
+        "sources": [
+          {
+            "title": "水滴信用 · 杭州反身网络，股东、任职和对外投资",
+            "url": "https://m.shuidi.cn/company-290bca4d8f38b56d6477fe725a4b11bf.html"
+          },
+          {
+            "title": "水滴信用 · 浙江反身映象，股东与登记状态",
+            "url": "https://m.shuidi.cn/company-396a09b7deb68479105c0b31a7f53d01.html"
+          }
+        ]
+      }
+    ],
+    "pct": 0.30801525794712914,
+    "note": "按登记摘要中的认缴来源串联。苏州、浙江两主体在平台显示吊销未注销。不同企业的比例不能相加。",
+    "kind": "登记资料折算",
+    "group": "反身网络",
+    "sources": [
+      {
+        "title": "水滴信用 · 苏州反身镜象，登记、股东摘要与对外投资",
+        "url": "https://m.shuidi.cn/company-6b1a5b2966ba92321e8eedfac82d7a01.html"
+      },
+      {
+        "title": "水滴信用 · 杭州反身网络，股东、任职和对外投资",
+        "url": "https://m.shuidi.cn/company-290bca4d8f38b56d6477fe725a4b11bf.html"
+      },
+      {
+        "title": "水滴信用 · 浙江反身映象，股东与登记状态",
+        "url": "https://m.shuidi.cn/company-396a09b7deb68479105c0b31a7f53d01.html"
+      }
+    ]
+  },
+  {
+    "id": "2000-求非曲",
+    "other": "",
+    "holder": "浙江金固股份有限公司",
+    "date": "2020-11",
+    "firm": "杭州金小桔新能源科技有限公司",
+    "steps": [
+      {
+        "a": "浙江金固股份有限公司",
+        "b": "特维轮网络科技（杭州）有限公司",
+        "part": 100,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 1.0,
+        "running": 1.0,
+        "sources": [
+          {
+            "title": "金固 2020-062 · 金小桔完成设立，两方各出 110 万元",
+            "url": "https://notice.10jqka.com.cn/api/pdf/91e713e910bc6f58.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "a": "特维轮网络科技（杭州）有限公司",
+        "b": "杭州金小桔新能源科技有限公司",
+        "part": 110,
+        "total": 220,
+        "unit": "万元",
+        "pct": 0.5,
+        "running": 0.5,
+        "sources": [
+          {
+            "title": "金固 2020-062 · 金小桔完成设立，两方各出 110 万元",
+            "url": "https://notice.10jqka.com.cn/api/pdf/91e713e910bc6f58.pdf#page=1"
+          }
+        ]
+      }
+    ],
+    "pct": 0.5,
+    "note": "初始结构。重要事项共同决定。",
+    "kind": "历史折算",
+    "group": "",
+    "sources": [
+      {
+        "title": "金固 2020-062 · 金小桔完成设立，两方各出 110 万元",
+        "url": "https://notice.10jqka.com.cn/api/pdf/91e713e910bc6f58.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "2000-求非曲",
+    "other": "",
+    "holder": "北京小桔新能源汽车科技有限公司",
+    "date": "2020-11",
+    "firm": "杭州金小桔新能源科技有限公司",
+    "steps": [
+      {
+        "a": "北京小桔新能源汽车科技有限公司",
+        "b": "福州汇桔新能源科技有限公司",
+        "part": 100,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 1.0,
+        "running": 1.0,
+        "sources": [
+          {
+            "title": "金固 2020-048 · 第 2 页，福州汇桔的上层股东及拟投场站",
+            "url": "https://static.cninfo.com.cn/finalpage/2020-09-26/1208497117.PDF#page=2"
+          }
+        ]
+      },
+      {
+        "a": "福州汇桔新能源科技有限公司",
+        "b": "杭州金小桔新能源科技有限公司",
+        "part": 110,
+        "total": 220,
+        "unit": "万元",
+        "pct": 0.5,
+        "running": 0.5,
+        "sources": [
+          {
+            "title": "金固 2020-062 · 金小桔完成设立，两方各出 110 万元",
+            "url": "https://notice.10jqka.com.cn/api/pdf/91e713e910bc6f58.pdf#page=1"
+          }
+        ]
+      }
+    ],
+    "pct": 0.5,
+    "note": "初始结构。重要事项共同决定。",
+    "kind": "历史折算",
+    "group": "",
+    "sources": [
+      {
+        "title": "金固 2020-048 · 第 2 页，福州汇桔的上层股东及拟投场站",
+        "url": "https://static.cninfo.com.cn/finalpage/2020-09-26/1208497117.PDF#page=2"
+      },
+      {
+        "title": "金固 2020-062 · 金小桔完成设立，两方各出 110 万元",
+        "url": "https://notice.10jqka.com.cn/api/pdf/91e713e910bc6f58.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "2000-求非曲",
+    "other": "",
+    "holder": "福建星云电子股份有限公司",
+    "date": "2023-11",
+    "firm": "杭州金木吉新能源科技合伙企业（有限合伙）",
+    "steps": [
+      {
+        "a": "福建星云电子股份有限公司",
+        "b": "福州兴星投资发展有限公司",
+        "part": 100,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 1.0,
+        "running": 1.0,
+        "sources": [
+          {
+            "title": "星云股份补充法律意见书（三） · 第 4 页，福州兴星的母公司",
+            "url": "https://reportdocs.static.szse.cn/UpFiles/rasinfodisc1/202311/RAS_202311_BC9CF7CD40144DFFAD3CD007C90DEB9B.pdf#page=4"
+          }
+        ]
+      },
+      {
+        "a": "福州兴星投资发展有限公司",
+        "b": "杭州金木吉新能源科技合伙企业（有限合伙）",
+        "part": 5,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.05,
+        "running": 0.05,
+        "sources": [
+          {
+            "title": "星云股份补充法律意见书（三） · 第 5 页，金木吉财产份额",
+            "url": "https://reportdocs.static.szse.cn/UpFiles/rasinfodisc1/202311/RAS_202311_BC9CF7CD40144DFFAD3CD007C90DEB9B.pdf#page=5"
+          }
+        ]
+      }
+    ],
+    "pct": 0.05,
+    "note": "按法律意见书的财产份额折算。与设立时点分开。",
+    "kind": "历史折算",
+    "group": "",
+    "sources": [
+      {
+        "title": "星云股份补充法律意见书（三） · 第 4 页，福州兴星的母公司",
+        "url": "https://reportdocs.static.szse.cn/UpFiles/rasinfodisc1/202311/RAS_202311_BC9CF7CD40144DFFAD3CD007C90DEB9B.pdf#page=4"
+      },
+      {
+        "title": "星云股份补充法律意见书（三） · 第 5 页，金木吉财产份额",
+        "url": "https://reportdocs.static.szse.cn/UpFiles/rasinfodisc1/202311/RAS_202311_BC9CF7CD40144DFFAD3CD007C90DEB9B.pdf#page=5"
+      }
+    ]
+  },
+  {
+    "id": "1998-周万欢",
+    "other": "",
+    "holder": "珠海华发集团有限公司",
+    "date": "2023-12-31",
+    "firm": "珠海华发实体产业研究院有限公司",
+    "steps": [
+      {
+        "a": "珠海华发集团有限公司",
+        "b": "珠海华发科技产业集团有限公司",
+        "part": 88.46,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.8846,
+        "running": 0.8846,
+        "sources": [
+          {
+            "title": "华发集团 2023 年合并报表 · 第 99 项华发科技直接权益",
+            "url": "https://www.sse.com.cn/disclosure/bond/announcement/company/c/new/2024-04-30/163044_20240430_YHJ4.pdf#page=57"
+          }
+        ]
+      },
+      {
+        "a": "珠海华发科技产业集团有限公司",
+        "b": "珠海华发实体产业研究院有限公司",
+        "part": 100,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 1.0,
+        "running": 0.8846,
+        "sources": [
+          {
+            "title": "华发科技产业集团 2023 年审计报告 · 子公司第 14 项",
+            "url": "https://qxb-pdf-osscache.qixin.com/AnBaseinfo/6d219d4716bf16bd26ec23694e936011.pdf#page=65"
+          },
+          {
+            "title": "华发集团 2023 年合并报表 · 第 169 项研究院间接权益",
+            "url": "https://www.sse.com.cn/disclosure/bond/announcement/company/c/new/2024-04-30/163044_20240430_YHJ4.pdf#page=60"
+          }
+        ]
+      }
+    ],
+    "pct": 0.8846,
+    "note": "与同年集团合并表第 169 项的间接股比相符。研究院是后续专利共同权利人，未据此认定发明人持股。",
+    "kind": "历史折算",
+    "group": "",
+    "sources": [
+      {
+        "title": "华发集团 2023 年合并报表 · 第 99 项华发科技直接权益",
+        "url": "https://www.sse.com.cn/disclosure/bond/announcement/company/c/new/2024-04-30/163044_20240430_YHJ4.pdf#page=57"
+      },
+      {
+        "title": "华发科技产业集团 2023 年审计报告 · 子公司第 14 项",
+        "url": "https://qxb-pdf-osscache.qixin.com/AnBaseinfo/6d219d4716bf16bd26ec23694e936011.pdf#page=65"
+      },
+      {
+        "title": "华发集团 2023 年合并报表 · 第 169 项研究院间接权益",
+        "url": "https://www.sse.com.cn/disclosure/bond/announcement/company/c/new/2024-04-30/163044_20240430_YHJ4.pdf#page=60"
+      }
+    ]
+  },
+  {
+    "id": "2000-张新觉",
+    "other": "",
+    "holder": "通联资本管理有限公司",
+    "date": "2011-02-23",
+    "firm": "浙江海利得新材料股份有限公司",
+    "steps": [
+      {
+        "a": "通联资本管理有限公司",
+        "b": "通联创业投资股份有限公司",
+        "part": 25000,
+        "total": 30000,
+        "unit": "万股",
+        "pct": 0.8333333333333334,
+        "running": 0.8333333333333334,
+        "sources": [
+          {
+            "title": "民生证券 · 北斗星通收购项目独立财务顾问报告，通联创投沿革",
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN201502100008350722_1.pdf#page=67"
+          },
+          {
+            "title": "国浩律师 · 南通锻压 IPO 补充法律意见书，通联创投关联方",
+            "url": "https://static.cninfo.com.cn/finalpage/2011-12-09/60303045.PDF#page=16"
+          }
+        ]
+      },
+      {
+        "a": "通联创业投资股份有限公司",
+        "b": "浙江海利得新材料股份有限公司",
+        "part": 5440,
+        "total": 25000,
+        "unit": "万股",
+        "pct": 0.2176,
+        "running": 0.18133333333333335,
+        "sources": [
+          {
+            "title": "海利得 2011-011 号公告 · 两次股东名册和增发数",
+            "url": "https://epaper.stcn.com/paper/zqsb/page/1/2011-03-30/D013/4431301427624939.pdf#page=1"
+          },
+          {
+            "title": "海利得 · 发行情况报告书，董事签名及第四节前十名股东",
+            "url": "https://vip.stock.finance.sina.com.cn/corp/view/vISSUE_MarketBulletinDetail.php?id=686183&stockid=002206"
+          }
+        ]
+      }
+    ],
+    "pct": 0.18133333333333335,
+    "note": "按股东历史沿革与发行前后两张股东表相乘。仅表示机构沿该路径的间接经济比例，与董事个人无关。",
+    "kind": "历史折算",
+    "group": "",
+    "sources": [
+      {
+        "title": "民生证券 · 北斗星通收购项目独立财务顾问报告，通联创投沿革",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201502100008350722_1.pdf#page=67"
+      },
+      {
+        "title": "国浩律师 · 南通锻压 IPO 补充法律意见书，通联创投关联方",
+        "url": "https://static.cninfo.com.cn/finalpage/2011-12-09/60303045.PDF#page=16"
+      },
+      {
+        "title": "海利得 2011-011 号公告 · 两次股东名册和增发数",
+        "url": "https://epaper.stcn.com/paper/zqsb/page/1/2011-03-30/D013/4431301427624939.pdf#page=1"
+      },
+      {
+        "title": "海利得 · 发行情况报告书，董事签名及第四节前十名股东",
+        "url": "https://vip.stock.finance.sina.com.cn/corp/view/vISSUE_MarketBulletinDetail.php?id=686183&stockid=002206"
+      }
+    ]
+  },
+  {
+    "id": "2000-张新觉",
+    "other": "",
+    "holder": "通联资本管理有限公司",
+    "date": "2011-03-24",
+    "firm": "浙江海利得新材料股份有限公司",
+    "steps": [
+      {
+        "a": "通联资本管理有限公司",
+        "b": "通联创业投资股份有限公司",
+        "part": 25000,
+        "total": 30000,
+        "unit": "万股",
+        "pct": 0.8333333333333334,
+        "running": 0.8333333333333334,
+        "sources": [
+          {
+            "title": "民生证券 · 北斗星通收购项目独立财务顾问报告，通联创投沿革",
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN201502100008350722_1.pdf#page=67"
+          },
+          {
+            "title": "国浩律师 · 南通锻压 IPO 补充法律意见书，通联创投关联方",
+            "url": "https://static.cninfo.com.cn/finalpage/2011-12-09/60303045.PDF#page=16"
+          }
+        ]
+      },
+      {
+        "a": "通联创业投资股份有限公司",
+        "b": "浙江海利得新材料股份有限公司",
+        "part": 5440,
+        "total": 29838.7,
+        "unit": "万股",
+        "pct": 0.18231357264223977,
+        "running": 0.1519279772018665,
+        "sources": [
+          {
+            "title": "海利得 2011-011 号公告 · 两次股东名册和增发数",
+            "url": "https://epaper.stcn.com/paper/zqsb/page/1/2011-03-30/D013/4431301427624939.pdf#page=1"
+          },
+          {
+            "title": "海利得 · 发行情况报告书，董事签名及第四节前十名股东",
+            "url": "https://vip.stock.finance.sina.com.cn/corp/view/vISSUE_MarketBulletinDetail.php?id=686183&stockid=002206"
+          }
+        ]
+      }
+    ],
+    "pct": 0.1519279772018665,
+    "note": "按股东历史沿革与发行前后两张股东表相乘。仅表示机构沿该路径的间接经济比例，与董事个人无关。",
+    "kind": "历史折算",
+    "group": "",
+    "sources": [
+      {
+        "title": "民生证券 · 北斗星通收购项目独立财务顾问报告，通联创投沿革",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201502100008350722_1.pdf#page=67"
+      },
+      {
+        "title": "国浩律师 · 南通锻压 IPO 补充法律意见书，通联创投关联方",
+        "url": "https://static.cninfo.com.cn/finalpage/2011-12-09/60303045.PDF#page=16"
+      },
+      {
+        "title": "海利得 2011-011 号公告 · 两次股东名册和增发数",
+        "url": "https://epaper.stcn.com/paper/zqsb/page/1/2011-03-30/D013/4431301427624939.pdf#page=1"
+      },
+      {
+        "title": "海利得 · 发行情况报告书，董事签名及第四节前十名股东",
+        "url": "https://vip.stock.finance.sina.com.cn/corp/view/vISSUE_MarketBulletinDetail.php?id=686183&stockid=002206"
+      }
+    ]
+  },
+  {
+    "id": "1999-陈世长",
+    "other": "",
+    "holder": "中国华润有限公司",
+    "date": "2025-12-31",
+    "firm": "广东华润银行股份有限公司",
+    "steps": [
+      {
+        "a": "中国华润有限公司",
+        "b": "华润股份有限公司",
+        "part": 99.9961,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.999961,
+        "running": 0.999961,
+        "sources": [
+          {
+            "title": "广东华润银行 2025 年报 · 实际控制关系图，第 65 页",
+            "url": "https://www.chinamoney.com.cn/dqs/cm-s-notice-query/fileDownLoad.do?mode=open&contentId=3334051&priority=0#page=65"
+          },
+          {
+            "title": "华润医药商业集团 2025 年公司债年报 · 产权图，第 10 页",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225275027.PDF#page=10"
+          }
+        ]
+      },
+      {
+        "a": "华润股份有限公司",
+        "b": "广东华润银行股份有限公司",
+        "part": 4246800000,
+        "total": 8533269667,
+        "unit": "股",
+        "pct": 0.4976755881070177,
+        "running": 0.4976561787590815,
+        "sources": [
+          {
+            "title": "广东华润银行 2025 年报 · 股东名册及更名说明，第 62 页",
+            "url": "https://www.chinamoney.com.cn/dqs/cm-s-notice-query/fileDownLoad.do?mode=open&contentId=3334051&priority=0#page=62"
+          },
+          {
+            "title": "广东华润银行 2025 年报 · 合并资产负债表，第 70 页",
+            "url": "https://www.chinamoney.com.cn/dqs/cm-s-notice-query/fileDownLoad.do?mode=open&contentId=3334051&priority=0#page=70"
+          }
+        ]
+      }
+    ],
+    "pct": 0.4976561787590815,
+    "note": "两条上游路径汇入同一笔华润股份持有的银行股权。合计受末层 49.7676% 约束，不能再叠加华润股份的直接持股。",
+    "kind": "机构折算",
+    "group": "中国华润至广东华润银行",
+    "sources": [
+      {
+        "title": "广东华润银行 2025 年报 · 实际控制关系图，第 65 页",
+        "url": "https://www.chinamoney.com.cn/dqs/cm-s-notice-query/fileDownLoad.do?mode=open&contentId=3334051&priority=0#page=65"
+      },
+      {
+        "title": "华润医药商业集团 2025 年公司债年报 · 产权图，第 10 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225275027.PDF#page=10"
+      },
+      {
+        "title": "广东华润银行 2025 年报 · 股东名册及更名说明，第 62 页",
+        "url": "https://www.chinamoney.com.cn/dqs/cm-s-notice-query/fileDownLoad.do?mode=open&contentId=3334051&priority=0#page=62"
+      },
+      {
+        "title": "广东华润银行 2025 年报 · 合并资产负债表，第 70 页",
+        "url": "https://www.chinamoney.com.cn/dqs/cm-s-notice-query/fileDownLoad.do?mode=open&contentId=3334051&priority=0#page=70"
+      }
+    ]
+  },
+  {
+    "id": "1999-陈世长",
+    "other": "",
+    "holder": "中国华润有限公司",
+    "date": "2025-12-31",
+    "firm": "广东华润银行股份有限公司",
+    "steps": [
+      {
+        "a": "中国华润有限公司",
+        "b": "华润国际招标有限公司",
+        "part": 100,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 1.0,
+        "running": 1.0,
+        "sources": [
+          {
+            "title": "华润医药商业集团 2025 年公司债年报 · 产权图，第 10 页",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225275027.PDF#page=10"
+          }
+        ]
+      },
+      {
+        "a": "华润国际招标有限公司",
+        "b": "华润股份有限公司",
+        "part": 0.0039,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 3.9e-05,
+        "running": 3.9e-05,
+        "sources": [
+          {
+            "title": "华润医药商业集团 2025 年公司债年报 · 产权图，第 10 页",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225275027.PDF#page=10"
+          },
+          {
+            "title": "联合资信 · 华润股份股东及控制关系，第 8 页",
+            "url": "https://www.lhratings.com/uploads/file/20261116/g4de023885a.pdf#page=8"
+          }
+        ]
+      },
+      {
+        "a": "华润股份有限公司",
+        "b": "广东华润银行股份有限公司",
+        "part": 4246800000,
+        "total": 8533269667,
+        "unit": "股",
+        "pct": 0.4976755881070177,
+        "running": 1.940934793617369e-05,
+        "sources": [
+          {
+            "title": "广东华润银行 2025 年报 · 股东名册及更名说明，第 62 页",
+            "url": "https://www.chinamoney.com.cn/dqs/cm-s-notice-query/fileDownLoad.do?mode=open&contentId=3334051&priority=0#page=62"
+          },
+          {
+            "title": "广东华润银行 2025 年报 · 合并资产负债表，第 70 页",
+            "url": "https://www.chinamoney.com.cn/dqs/cm-s-notice-query/fileDownLoad.do?mode=open&contentId=3334051&priority=0#page=70"
+          }
+        ]
+      }
+    ],
+    "pct": 1.940934793617369e-05,
+    "note": "两条上游路径汇入同一笔华润股份持有的银行股权。合计受末层 49.7676% 约束，不能再叠加华润股份的直接持股。",
+    "kind": "机构折算",
+    "group": "中国华润至广东华润银行",
+    "sources": [
+      {
+        "title": "华润医药商业集团 2025 年公司债年报 · 产权图，第 10 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225275027.PDF#page=10"
+      },
+      {
+        "title": "联合资信 · 华润股份股东及控制关系，第 8 页",
+        "url": "https://www.lhratings.com/uploads/file/20261116/g4de023885a.pdf#page=8"
+      },
+      {
+        "title": "广东华润银行 2025 年报 · 股东名册及更名说明，第 62 页",
+        "url": "https://www.chinamoney.com.cn/dqs/cm-s-notice-query/fileDownLoad.do?mode=open&contentId=3334051&priority=0#page=62"
+      },
+      {
+        "title": "广东华润银行 2025 年报 · 合并资产负债表，第 70 页",
+        "url": "https://www.chinamoney.com.cn/dqs/cm-s-notice-query/fileDownLoad.do?mode=open&contentId=3334051&priority=0#page=70"
+      }
+    ]
+  },
+  {
+    "id": "2015-方彦彬",
+    "other": "2015-方彦彬",
+    "holder": "方彦彬",
+    "date": "注销前历史结构",
+    "firm": "杭州行止数据科技有限公司",
+    "steps": [
+      {
+        "a": "方彦彬",
+        "b": "飞米光年（北京）科技有限公司",
+        "part": 60,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.6,
+        "running": 0.6,
+        "sources": [
+          {
+            "title": "上交所 · 天元法律意见书及补充核查 · 飞米光年与杭州行止注销记录，PDF 第 92 页",
+            "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202011/000589_20201118_FYIB.pdf#page=92"
+          }
+        ]
+      },
+      {
+        "a": "飞米光年（北京）科技有限公司",
+        "b": "杭州行止数据科技有限公司",
+        "part": 100,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 1.0,
+        "running": 0.6,
+        "sources": [
+          {
+            "title": "上交所 · 天元法律意见书及补充核查 · 飞米光年与杭州行止注销记录，PDF 第 92 页",
+            "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202011/000589_20201118_FYIB.pdf#page=92"
+          },
+          {
+            "title": "海天瑞声正式招股书 · 杭州云深处、飞米光年等历史关联方，PDF 第 276 页",
+            "url": "https://static.cninfo.com.cn/finalpage/2021-08-09/1210701086.PDF#page=276"
+          }
+        ]
+      }
+    ],
+    "pct": 0.6,
+    "note": "律师按历史关联方列示，母子公司均已注销。未披露两个主体股权变更及清算的完整时间表。",
+    "kind": "历史折算",
+    "group": "",
+    "sources": [
+      {
+        "title": "上交所 · 天元法律意见书及补充核查 · 飞米光年与杭州行止注销记录，PDF 第 92 页",
+        "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202011/000589_20201118_FYIB.pdf#page=92"
+      },
+      {
+        "title": "海天瑞声正式招股书 · 杭州云深处、飞米光年等历史关联方，PDF 第 276 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2021-08-09/1210701086.PDF#page=276"
+      }
+    ]
+  },
+  {
+    "id": "2015-方彦彬",
+    "other": "2015-方彦彬",
+    "holder": "方彦彬",
+    "date": "2020-06 申报稿",
+    "firm": "北京海天瑞声科技股份有限公司",
+    "steps": [
+      {
+        "a": "方彦彬",
+        "b": "杭州平仲投资有限公司",
+        "part": 1.25,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.0125,
+        "running": 0.0125,
+        "sources": [
+          {
+            "title": "海天瑞声 2020 年 6 月申报稿 · 方彦彬间接持股的四层结构，PDF 第 65 页",
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN202006221386592039_1.pdf#page=65"
+          }
+        ]
+      },
+      {
+        "a": "杭州平仲投资有限公司",
+        "b": "浙江银杏谷投资有限公司",
+        "part": 37.04,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.3704,
+        "running": 0.00463,
+        "sources": [
+          {
+            "title": "海天瑞声 2020 年 6 月申报稿 · 方彦彬间接持股的四层结构，PDF 第 65 页",
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN202006221386592039_1.pdf#page=65"
+          }
+        ]
+      },
+      {
+        "a": "浙江银杏谷投资有限公司",
+        "b": "杭州银杏数股权投资合伙企业（有限合伙）",
+        "part": 2.57,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.0257,
+        "running": 0.000118991,
+        "sources": [
+          {
+            "title": "海天瑞声 2020 年 6 月申报稿 · 方彦彬间接持股的四层结构，PDF 第 65 页",
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN202006221386592039_1.pdf#page=65"
+          }
+        ]
+      },
+      {
+        "a": "杭州银杏数股权投资合伙企业（有限合伙）",
+        "b": "北京海天瑞声科技股份有限公司",
+        "part": 1.66,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.0166,
+        "running": 1.9752506e-06,
+        "sources": [
+          {
+            "title": "海天瑞声 2020 年 6 月申报稿 · 杭州银杏数入股，PDF 第 37 页",
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN202006221386592039_1.pdf#page=37"
+          },
+          {
+            "title": "海天瑞声 2020 年 6 月申报稿 · 方彦彬间接持股的四层结构，PDF 第 65 页",
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN202006221386592039_1.pdf#page=65"
+          }
+        ]
+      }
+    ],
+    "pct": 1.9752506e-06,
+    "note": "四个披露百分比连乘，按出资比例约 0.0001975%。合伙协议可能另有分配安排。正式招股书已不列该个人路径。",
+    "kind": "历史折算",
+    "group": "",
+    "sources": [
+      {
+        "title": "海天瑞声 2020 年 6 月申报稿 · 方彦彬间接持股的四层结构，PDF 第 65 页",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN202006221386592039_1.pdf#page=65"
+      },
+      {
+        "title": "海天瑞声 2020 年 6 月申报稿 · 杭州银杏数入股，PDF 第 37 页",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN202006221386592039_1.pdf#page=37"
+      }
+    ]
+  },
+  {
+    "id": "2015-方彦彬",
+    "other": "",
+    "holder": "浙江银杏谷投资有限公司",
+    "date": "2026-09-28 申报稿",
+    "firm": "云深处科技股份有限公司",
+    "steps": [
+      {
+        "a": "浙江银杏谷投资有限公司",
+        "b": "杭州云栖创投股权投资合伙企业（有限合伙）",
+        "part": 1000,
+        "total": 87000,
+        "unit": "万元出资",
+        "pct": 0.011494252873563218,
+        "running": 0.011494252873563218,
+        "sources": [
+          {
+            "title": "云深处 2026-09-28 申报稿 · 云栖创投与云杏智创，PDF 第 56 页",
+            "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202609/002190_20260928_NSDJ.pdf#page=56"
+          },
+          {
+            "title": "云深处 2026-09-28 申报稿 · 银杏谷出资及云栖创投全称，PDF 第 57 页",
+            "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202609/002190_20260928_NSDJ.pdf#page=57"
+          }
+        ]
+      },
+      {
+        "a": "杭州云栖创投股权投资合伙企业（有限合伙）",
+        "b": "云深处科技股份有限公司",
+        "part": 2043.56,
+        "total": 37800,
+        "unit": "万股",
+        "pct": 0.05406243386243386,
+        "running": 0.0006214072857751019,
+        "sources": [
+          {
+            "title": "云深处 2026-09-28 申报稿 · 本次发行前总股本，PDF 第 59 页",
+            "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202609/002190_20260928_NSDJ.pdf#page=59"
+          },
+          {
+            "title": "云深处 2026-09-28 申报稿 · 创始人、云栖创投、云杏智创，PDF 第 65 页",
+            "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202609/002190_20260928_NSDJ.pdf#page=65"
+          }
+        ]
+      }
+    ],
+    "pct": 0.0006214072857751019,
+    "note": "每一行仅按该基金出资比例折算，不含管理费、绩效报酬与其他投资，不能据此判断基金管理人实际收益。",
+    "kind": "出资折算",
+    "group": "",
+    "sources": [
+      {
+        "title": "云深处 2026-09-28 申报稿 · 云栖创投与云杏智创，PDF 第 56 页",
+        "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202609/002190_20260928_NSDJ.pdf#page=56"
+      },
+      {
+        "title": "云深处 2026-09-28 申报稿 · 银杏谷出资及云栖创投全称，PDF 第 57 页",
+        "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202609/002190_20260928_NSDJ.pdf#page=57"
+      },
+      {
+        "title": "云深处 2026-09-28 申报稿 · 本次发行前总股本，PDF 第 59 页",
+        "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202609/002190_20260928_NSDJ.pdf#page=59"
+      },
+      {
+        "title": "云深处 2026-09-28 申报稿 · 创始人、云栖创投、云杏智创，PDF 第 65 页",
+        "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202609/002190_20260928_NSDJ.pdf#page=65"
+      }
+    ]
+  },
+  {
+    "id": "2015-方彦彬",
+    "other": "",
+    "holder": "浙江银杏谷投资有限公司",
+    "date": "2026-09-28 申报稿",
+    "firm": "云深处科技股份有限公司",
+    "steps": [
+      {
+        "a": "浙江银杏谷投资有限公司",
+        "b": "杭州云杏智创业投资合伙企业（有限合伙）",
+        "part": 1,
+        "total": 5501,
+        "unit": "万元出资",
+        "pct": 0.00018178512997636792,
+        "running": 0.00018178512997636792,
+        "sources": [
+          {
+            "title": "云深处 2026-09-28 申报稿 · 云栖创投与云杏智创，PDF 第 56 页",
+            "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202609/002190_20260928_NSDJ.pdf#page=56"
+          },
+          {
+            "title": "云深处 2026-09-28 申报稿 · 银杏谷出资及云栖创投全称，PDF 第 57 页",
+            "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202609/002190_20260928_NSDJ.pdf#page=57"
+          },
+          {
+            "title": "云深处 2026-09-28 申报稿 · 云杏智创合伙人，PDF 第 58 页",
+            "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202609/002190_20260928_NSDJ.pdf#page=58"
+          }
+        ]
+      },
+      {
+        "a": "杭州云杏智创业投资合伙企业（有限合伙）",
+        "b": "云深处科技股份有限公司",
+        "part": 114.89,
+        "total": 37800,
+        "unit": "万股",
+        "pct": 0.0030394179894179894,
+        "running": 5.525209942588601e-07,
+        "sources": [
+          {
+            "title": "云深处 2026-09-28 申报稿 · 本次发行前总股本，PDF 第 59 页",
+            "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202609/002190_20260928_NSDJ.pdf#page=59"
+          },
+          {
+            "title": "云深处 2026-09-28 申报稿 · 创始人、云栖创投、云杏智创，PDF 第 65 页",
+            "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202609/002190_20260928_NSDJ.pdf#page=65"
+          }
+        ]
+      }
+    ],
+    "pct": 5.525209942588601e-07,
+    "note": "每一行仅按该基金出资比例折算，不含管理费、绩效报酬与其他投资，不能据此判断基金管理人实际收益。",
+    "kind": "出资折算",
+    "group": "",
+    "sources": [
+      {
+        "title": "云深处 2026-09-28 申报稿 · 云栖创投与云杏智创，PDF 第 56 页",
+        "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202609/002190_20260928_NSDJ.pdf#page=56"
+      },
+      {
+        "title": "云深处 2026-09-28 申报稿 · 银杏谷出资及云栖创投全称，PDF 第 57 页",
+        "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202609/002190_20260928_NSDJ.pdf#page=57"
+      },
+      {
+        "title": "云深处 2026-09-28 申报稿 · 云杏智创合伙人，PDF 第 58 页",
+        "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202609/002190_20260928_NSDJ.pdf#page=58"
+      },
+      {
+        "title": "云深处 2026-09-28 申报稿 · 本次发行前总股本，PDF 第 59 页",
+        "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202609/002190_20260928_NSDJ.pdf#page=59"
+      },
+      {
+        "title": "云深处 2026-09-28 申报稿 · 创始人、云栖创投、云杏智创，PDF 第 65 页",
+        "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202609/002190_20260928_NSDJ.pdf#page=65"
+      }
+    ]
+  },
+  {
+    "id": "2015-林文丰",
+    "other": "",
+    "holder": "杭州道生投资管理有限公司",
+    "date": "2026-09-28 申报稿",
+    "firm": "云深处科技股份有限公司",
+    "steps": [
+      {
+        "a": "杭州道生投资管理有限公司",
+        "b": "杭州道生一股权投资基金合伙企业（有限合伙）",
+        "part": 9.41,
+        "total": 2000,
+        "unit": "万元出资",
+        "pct": 0.004705,
+        "running": 0.004705,
+        "sources": [
+          {
+            "title": "云深处 2026-09-28 申报稿 · 道生一基本情况，PDF 第 351 页",
+            "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202609/002190_20260928_NSDJ.pdf#page=351"
+          },
+          {
+            "title": "云深处 2026-09-28 申报稿 · 道生一出资明细，PDF 第 352 页",
+            "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202609/002190_20260928_NSDJ.pdf#page=352"
+          }
+        ]
+      },
+      {
+        "a": "杭州道生一股权投资基金合伙企业（有限合伙）",
+        "b": "云深处科技股份有限公司",
+        "part": 172.34,
+        "total": 37800,
+        "unit": "万股",
+        "pct": 0.004559259259259259,
+        "running": 2.1451314814814813e-05,
+        "sources": [
+          {
+            "title": "云深处 2026-09-28 申报稿 · 本次发行前总股本，PDF 第 59 页",
+            "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202609/002190_20260928_NSDJ.pdf#page=59"
+          },
+          {
+            "title": "云深处 2026-09-28 申报稿 · 两家道生基金及一致行动安排，PDF 第 66 页",
+            "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202609/002190_20260928_NSDJ.pdf#page=66"
+          }
+        ]
+      }
+    ],
+    "pct": 2.1451314814814813e-05,
+    "note": "每一行仅按该基金出资比例折算，不含管理费、绩效报酬与其他投资，不能据此判断基金管理人实际收益。",
+    "kind": "出资折算",
+    "group": "",
+    "sources": [
+      {
+        "title": "云深处 2026-09-28 申报稿 · 道生一基本情况，PDF 第 351 页",
+        "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202609/002190_20260928_NSDJ.pdf#page=351"
+      },
+      {
+        "title": "云深处 2026-09-28 申报稿 · 道生一出资明细，PDF 第 352 页",
+        "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202609/002190_20260928_NSDJ.pdf#page=352"
+      },
+      {
+        "title": "云深处 2026-09-28 申报稿 · 本次发行前总股本，PDF 第 59 页",
+        "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202609/002190_20260928_NSDJ.pdf#page=59"
+      },
+      {
+        "title": "云深处 2026-09-28 申报稿 · 两家道生基金及一致行动安排，PDF 第 66 页",
+        "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202609/002190_20260928_NSDJ.pdf#page=66"
+      }
+    ]
+  },
+  {
+    "id": "2015-方彦彬",
+    "other": "",
+    "holder": "朱秋国",
+    "date": "2026-09-28 申报稿",
+    "firm": "云深处科技股份有限公司",
+    "steps": [
+      {
+        "a": "朱秋国",
+        "b": "杭州空见投资管理合伙企业（有限合伙）",
+        "part": 4.72,
+        "total": 147.44,
+        "unit": "万元出资",
+        "pct": 0.032013022246337494,
+        "running": 0.032013022246337494,
+        "sources": [
+          {
+            "title": "云深处 2026-09-28 申报稿 · 杭州空见出资明细，PDF 第 51 页",
+            "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202609/002190_20260928_NSDJ.pdf#page=51"
+          }
+        ]
+      },
+      {
+        "a": "杭州空见投资管理合伙企业（有限合伙）",
+        "b": "云深处科技股份有限公司",
+        "part": 3867.19,
+        "total": 37800,
+        "unit": "万股",
+        "pct": 0.10230661375661376,
+        "running": 0.0032751439021379337,
+        "sources": [
+          {
+            "title": "云深处 2026-09-28 申报稿 · 本次发行前总股本，PDF 第 59 页",
+            "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202609/002190_20260928_NSDJ.pdf#page=59"
+          },
+          {
+            "title": "云深处 2026-09-28 申报稿 · 创始人、云栖创投、云杏智创，PDF 第 65 页",
+            "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202609/002190_20260928_NSDJ.pdf#page=65"
+          }
+        ]
+      }
+    ],
+    "pct": 0.0032751439021379337,
+    "note": "云深处创始人间接持股，三条路径折算合计约 1.974%。加直接持股约 17.59%，与申报稿第 77 页相符。披露精度会产生尾差。",
+    "kind": "平台折算",
+    "group": "朱秋国经员工平台持有云深处",
+    "sources": [
+      {
+        "title": "云深处 2026-09-28 申报稿 · 杭州空见出资明细，PDF 第 51 页",
+        "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202609/002190_20260928_NSDJ.pdf#page=51"
+      },
+      {
+        "title": "云深处 2026-09-28 申报稿 · 本次发行前总股本，PDF 第 59 页",
+        "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202609/002190_20260928_NSDJ.pdf#page=59"
+      },
+      {
+        "title": "云深处 2026-09-28 申报稿 · 创始人、云栖创投、云杏智创，PDF 第 65 页",
+        "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202609/002190_20260928_NSDJ.pdf#page=65"
+      }
+    ]
+  },
+  {
+    "id": "2015-方彦彬",
+    "other": "",
+    "holder": "朱秋国",
+    "date": "2026-09-28 申报稿",
+    "firm": "云深处科技股份有限公司",
+    "steps": [
+      {
+        "a": "朱秋国",
+        "b": "杭州空睿管理咨询合伙企业（有限合伙）",
+        "part": 19.07,
+        "total": 55.87,
+        "unit": "万元出资",
+        "pct": 0.34132808304993734,
+        "running": 0.34132808304993734,
+        "sources": [
+          {
+            "title": "云深处 2026-09-28 申报稿 · 员工激励平台内部出资，PDF 第 79 页",
+            "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202609/002190_20260928_NSDJ.pdf#page=79"
+          }
+        ]
+      },
+      {
+        "a": "杭州空睿管理咨询合伙企业（有限合伙）",
+        "b": "杭州空见投资管理合伙企业（有限合伙）",
+        "part": 25.67,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.2567,
+        "running": 0.08761891891891892,
+        "sources": [
+          {
+            "title": "云深处 2026-09-28 申报稿 · 穿透至员工持股平台的股权图，PDF 第 48 页",
+            "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202609/002190_20260928_NSDJ.pdf#page=48"
+          }
+        ]
+      },
+      {
+        "a": "杭州空见投资管理合伙企业（有限合伙）",
+        "b": "云深处科技股份有限公司",
+        "part": 3867.19,
+        "total": 37800,
+        "unit": "万股",
+        "pct": 0.10230661375661376,
+        "running": 0.008963994895609896,
+        "sources": [
+          {
+            "title": "云深处 2026-09-28 申报稿 · 本次发行前总股本，PDF 第 59 页",
+            "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202609/002190_20260928_NSDJ.pdf#page=59"
+          },
+          {
+            "title": "云深处 2026-09-28 申报稿 · 创始人、云栖创投、云杏智创，PDF 第 65 页",
+            "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202609/002190_20260928_NSDJ.pdf#page=65"
+          }
+        ]
+      }
+    ],
+    "pct": 0.008963994895609896,
+    "note": "云深处创始人间接持股，三条路径折算合计约 1.974%。加直接持股约 17.59%，与申报稿第 77 页相符。披露精度会产生尾差。",
+    "kind": "平台折算",
+    "group": "朱秋国经员工平台持有云深处",
+    "sources": [
+      {
+        "title": "云深处 2026-09-28 申报稿 · 员工激励平台内部出资，PDF 第 79 页",
+        "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202609/002190_20260928_NSDJ.pdf#page=79"
+      },
+      {
+        "title": "云深处 2026-09-28 申报稿 · 穿透至员工持股平台的股权图，PDF 第 48 页",
+        "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202609/002190_20260928_NSDJ.pdf#page=48"
+      },
+      {
+        "title": "云深处 2026-09-28 申报稿 · 本次发行前总股本，PDF 第 59 页",
+        "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202609/002190_20260928_NSDJ.pdf#page=59"
+      },
+      {
+        "title": "云深处 2026-09-28 申报稿 · 创始人、云栖创投、云杏智创，PDF 第 65 页",
+        "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202609/002190_20260928_NSDJ.pdf#page=65"
+      }
+    ]
+  },
+  {
+    "id": "2015-方彦彬",
+    "other": "",
+    "holder": "朱秋国",
+    "date": "2026-09-28 申报稿",
+    "firm": "云深处科技股份有限公司",
+    "steps": [
+      {
+        "a": "朱秋国",
+        "b": "杭州空行管理咨询合伙企业（有限合伙）",
+        "part": 16.6,
+        "total": 51.65,
+        "unit": "万元出资",
+        "pct": 0.3213939980638916,
+        "running": 0.3213939980638916,
+        "sources": [
+          {
+            "title": "云深处 2026-09-28 申报稿 · 员工激励平台内部出资，PDF 第 79 页",
+            "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202609/002190_20260928_NSDJ.pdf#page=79"
+          }
+        ]
+      },
+      {
+        "a": "杭州空行管理咨询合伙企业（有限合伙）",
+        "b": "杭州空见投资管理合伙企业（有限合伙）",
+        "part": 22.81,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.2281,
+        "running": 0.07330997095837367,
+        "sources": [
+          {
+            "title": "云深处 2026-09-28 申报稿 · 穿透至员工持股平台的股权图，PDF 第 48 页",
+            "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202609/002190_20260928_NSDJ.pdf#page=48"
+          }
+        ]
+      },
+      {
+        "a": "杭州空见投资管理合伙企业（有限合伙）",
+        "b": "云深处科技股份有限公司",
+        "part": 3867.19,
+        "total": 37800,
+        "unit": "万股",
+        "pct": 0.10230661375661376,
+        "running": 0.007500094883346907,
+        "sources": [
+          {
+            "title": "云深处 2026-09-28 申报稿 · 本次发行前总股本，PDF 第 59 页",
+            "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202609/002190_20260928_NSDJ.pdf#page=59"
+          },
+          {
+            "title": "云深处 2026-09-28 申报稿 · 创始人、云栖创投、云杏智创，PDF 第 65 页",
+            "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202609/002190_20260928_NSDJ.pdf#page=65"
+          }
+        ]
+      }
+    ],
+    "pct": 0.007500094883346907,
+    "note": "云深处创始人间接持股，三条路径折算合计约 1.974%。加直接持股约 17.59%，与申报稿第 77 页相符。披露精度会产生尾差。",
+    "kind": "平台折算",
+    "group": "朱秋国经员工平台持有云深处",
+    "sources": [
+      {
+        "title": "云深处 2026-09-28 申报稿 · 员工激励平台内部出资，PDF 第 79 页",
+        "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202609/002190_20260928_NSDJ.pdf#page=79"
+      },
+      {
+        "title": "云深处 2026-09-28 申报稿 · 穿透至员工持股平台的股权图，PDF 第 48 页",
+        "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202609/002190_20260928_NSDJ.pdf#page=48"
+      },
+      {
+        "title": "云深处 2026-09-28 申报稿 · 本次发行前总股本，PDF 第 59 页",
+        "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202609/002190_20260928_NSDJ.pdf#page=59"
+      },
+      {
+        "title": "云深处 2026-09-28 申报稿 · 创始人、云栖创投、云杏智创，PDF 第 65 页",
+        "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202609/002190_20260928_NSDJ.pdf#page=65"
+      }
+    ]
+  },
+  {
+    "id": "2018-金圣涵",
+    "other": "",
+    "holder": "浙江大学创新技术研究院有限公司",
+    "date": "2023-03 招股书，发行前",
+    "firm": "日联科技集团股份有限公司",
+    "steps": [
+      {
+        "a": "浙江大学创新技术研究院有限公司",
+        "b": "苏州金沙江联合二期股权投资合伙企业（有限合伙）",
+        "part": 1000,
+        "total": 69000,
+        "unit": "万元认缴",
+        "pct": 0.014492753623188406,
+        "running": 0.014492753623188406,
+        "sources": [
+          {
+            "title": "日联科技招股书 · 基金全部合伙人及认缴明细，PDF 第 62 页",
+            "url": "https://static.cninfo.com.cn/finalpage/2023-03-28/1216236962.PDF#page=62"
+          }
+        ]
+      },
+      {
+        "a": "苏州金沙江联合二期股权投资合伙企业（有限合伙）",
+        "b": "日联科技集团股份有限公司",
+        "part": 5403500,
+        "total": 59554100,
+        "unit": "股",
+        "pct": 0.0907326279802734,
+        "running": 0.001314965622902513,
+        "sources": [
+          {
+            "title": "日联科技招股书 · 发行前后股本，PDF 第 69 页",
+            "url": "https://static.cninfo.com.cn/finalpage/2023-03-28/1216236962.PDF#page=69"
+          },
+          {
+            "title": "日联科技招股书 · 发行前后股份明细，PDF 第 70 页",
+            "url": "https://static.cninfo.com.cn/finalpage/2023-03-28/1216236962.PDF#page=70"
+          }
+        ]
+      }
+    ],
+    "pct": 0.001314965622902513,
+    "note": "按发行前的认缴出资和股票数量折算。未考虑分配顺序、费用、超额收益及后续变更。",
+    "kind": "历史折算",
+    "group": "",
+    "sources": [
+      {
+        "title": "日联科技招股书 · 基金全部合伙人及认缴明细，PDF 第 62 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2023-03-28/1216236962.PDF#page=62"
+      },
+      {
+        "title": "日联科技招股书 · 发行前后股本，PDF 第 69 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2023-03-28/1216236962.PDF#page=69"
+      },
+      {
+        "title": "日联科技招股书 · 发行前后股份明细，PDF 第 70 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2023-03-28/1216236962.PDF#page=70"
+      }
+    ]
+  },
+  {
+    "id": "2018-金圣涵",
+    "other": "",
+    "holder": "宁波梅山保税港区金沙江联合投资管理合伙企业（有限合伙）",
+    "date": "2023-03 招股书，发行前",
+    "firm": "日联科技集团股份有限公司",
+    "steps": [
+      {
+        "a": "宁波梅山保税港区金沙江联合投资管理合伙企业（有限合伙）",
+        "b": "苏州金沙江联合二期股权投资合伙企业（有限合伙）",
+        "part": 1100,
+        "total": 69000,
+        "unit": "万元认缴",
+        "pct": 0.015942028985507246,
+        "running": 0.015942028985507246,
+        "sources": [
+          {
+            "title": "日联科技招股书 · 基金全部合伙人及认缴明细，PDF 第 62 页",
+            "url": "https://static.cninfo.com.cn/finalpage/2023-03-28/1216236962.PDF#page=62"
+          }
+        ]
+      },
+      {
+        "a": "苏州金沙江联合二期股权投资合伙企业（有限合伙）",
+        "b": "日联科技集团股份有限公司",
+        "part": 5403500,
+        "total": 59554100,
+        "unit": "股",
+        "pct": 0.0907326279802734,
+        "running": 0.0014464621851927643,
+        "sources": [
+          {
+            "title": "日联科技招股书 · 发行前后股本，PDF 第 69 页",
+            "url": "https://static.cninfo.com.cn/finalpage/2023-03-28/1216236962.PDF#page=69"
+          },
+          {
+            "title": "日联科技招股书 · 发行前后股份明细，PDF 第 70 页",
+            "url": "https://static.cninfo.com.cn/finalpage/2023-03-28/1216236962.PDF#page=70"
+          }
+        ]
+      }
+    ],
+    "pct": 0.0014464621851927643,
+    "note": "按发行前的认缴出资和股票数量折算。未考虑分配顺序、费用、超额收益及后续变更。",
+    "kind": "历史折算",
+    "group": "",
+    "sources": [
+      {
+        "title": "日联科技招股书 · 基金全部合伙人及认缴明细，PDF 第 62 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2023-03-28/1216236962.PDF#page=62"
+      },
+      {
+        "title": "日联科技招股书 · 发行前后股本，PDF 第 69 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2023-03-28/1216236962.PDF#page=69"
+      },
+      {
+        "title": "日联科技招股书 · 发行前后股份明细，PDF 第 70 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2023-03-28/1216236962.PDF#page=70"
+      }
+    ]
+  },
+  {
+    "id": "2018-胡黎",
+    "other": "",
+    "holder": "上海智达商投资管理合伙企业（有限合伙）",
+    "date": "按挂牌前及上下游摘要推演",
+    "firm": "长沙中科联安科技有限公司",
+    "steps": [
+      {
+        "a": "上海智达商投资管理合伙企业（有限合伙）",
+        "b": "云智视像科技（上海）有限公司",
+        "part": 2870,
+        "total": 10000,
+        "unit": "万元",
+        "pct": 0.287,
+        "running": 0.287,
+        "sources": [
+          {
+            "title": "水滴信用 · 云智视像股东与对外投资",
+            "url": "https://m.shuidi.cn/company-e2dda1f0f5d456c29064603643afc81b.html"
+          }
+        ]
+      },
+      {
+        "a": "云智视像科技（上海）有限公司",
+        "b": "杭州中科云智科技有限公司",
+        "part": 1900,
+        "total": 2000,
+        "unit": "万元",
+        "pct": 0.95,
+        "running": 0.27265,
+        "sources": [
+          {
+            "title": "水滴信用 · 云智视像股东与对外投资",
+            "url": "https://m.shuidi.cn/company-e2dda1f0f5d456c29064603643afc81b.html"
+          },
+          {
+            "title": "杭州采招网 · 项目编号、股东和 2026 年 11 月 6 日至 12 月 3 日披露期",
+            "url": "https://3301.bidcenter.com.cn/bidinfo-9-a0f73512c37219a90e3b565d85f40c13c1aac27d32d006a7.html"
+          }
+        ]
+      },
+      {
+        "a": "杭州中科云智科技有限公司",
+        "b": "长沙中科联安科技有限公司",
+        "part": 300,
+        "total": 1000,
+        "unit": "万元",
+        "pct": 0.3,
+        "running": 0.081795,
+        "sources": [
+          {
+            "title": "水滴信用 · 中科云智董监高、注册资本、股东及对外投资",
+            "url": "https://m.shuidi.cn/company-9a82d29b96033ceca42ef106050a9301.html"
+          },
+          {
+            "title": "水滴信用 · 长沙中科联安科技有限公司",
+            "url": "https://m.shuidi.cn/company-cac1037a2f15d220122fd9c5c4b0f301.html"
+          }
+        ]
+      }
+    ],
+    "pct": 0.081795,
+    "note": "由不同主体登记快照推演，非同一时点实益持股认定。董事胡黎不在出资计算中。",
+    "kind": "三层折算",
+    "group": "",
+    "sources": [
+      {
+        "title": "水滴信用 · 云智视像股东与对外投资",
+        "url": "https://m.shuidi.cn/company-e2dda1f0f5d456c29064603643afc81b.html"
+      },
+      {
+        "title": "杭州采招网 · 项目编号、股东和 2026 年 11 月 6 日至 12 月 3 日披露期",
+        "url": "https://3301.bidcenter.com.cn/bidinfo-9-a0f73512c37219a90e3b565d85f40c13c1aac27d32d006a7.html"
+      },
+      {
+        "title": "水滴信用 · 中科云智董监高、注册资本、股东及对外投资",
+        "url": "https://m.shuidi.cn/company-9a82d29b96033ceca42ef106050a9301.html"
+      },
+      {
+        "title": "水滴信用 · 长沙中科联安科技有限公司",
+        "url": "https://m.shuidi.cn/company-cac1037a2f15d220122fd9c5c4b0f301.html"
+      }
+    ]
+  },
+  {
+    "id": "2018-胡黎",
+    "other": "",
+    "holder": "陈军",
+    "date": "按挂牌前及上下游摘要推演",
+    "firm": "长沙中科联安科技有限公司",
+    "steps": [
+      {
+        "a": "陈军",
+        "b": "云智视像科技（上海）有限公司",
+        "part": 2488,
+        "total": 10000,
+        "unit": "万元",
+        "pct": 0.2488,
+        "running": 0.2488,
+        "sources": [
+          {
+            "title": "水滴信用 · 云智视像股东与对外投资",
+            "url": "https://m.shuidi.cn/company-e2dda1f0f5d456c29064603643afc81b.html"
+          }
+        ]
+      },
+      {
+        "a": "云智视像科技（上海）有限公司",
+        "b": "杭州中科云智科技有限公司",
+        "part": 1900,
+        "total": 2000,
+        "unit": "万元",
+        "pct": 0.95,
+        "running": 0.23636,
+        "sources": [
+          {
+            "title": "水滴信用 · 云智视像股东与对外投资",
+            "url": "https://m.shuidi.cn/company-e2dda1f0f5d456c29064603643afc81b.html"
+          },
+          {
+            "title": "杭州采招网 · 项目编号、股东和 2026 年 11 月 6 日至 12 月 3 日披露期",
+            "url": "https://3301.bidcenter.com.cn/bidinfo-9-a0f73512c37219a90e3b565d85f40c13c1aac27d32d006a7.html"
+          }
+        ]
+      },
+      {
+        "a": "杭州中科云智科技有限公司",
+        "b": "长沙中科联安科技有限公司",
+        "part": 300,
+        "total": 1000,
+        "unit": "万元",
+        "pct": 0.3,
+        "running": 0.070908,
+        "sources": [
+          {
+            "title": "水滴信用 · 中科云智董监高、注册资本、股东及对外投资",
+            "url": "https://m.shuidi.cn/company-9a82d29b96033ceca42ef106050a9301.html"
+          },
+          {
+            "title": "水滴信用 · 长沙中科联安科技有限公司",
+            "url": "https://m.shuidi.cn/company-cac1037a2f15d220122fd9c5c4b0f301.html"
+          }
+        ]
+      }
+    ],
+    "pct": 0.070908,
+    "note": "由不同主体登记快照推演，非同一时点实益持股认定。董事胡黎不在出资计算中。",
+    "kind": "三层折算",
+    "group": "",
+    "sources": [
+      {
+        "title": "水滴信用 · 云智视像股东与对外投资",
+        "url": "https://m.shuidi.cn/company-e2dda1f0f5d456c29064603643afc81b.html"
+      },
+      {
+        "title": "杭州采招网 · 项目编号、股东和 2026 年 11 月 6 日至 12 月 3 日披露期",
+        "url": "https://3301.bidcenter.com.cn/bidinfo-9-a0f73512c37219a90e3b565d85f40c13c1aac27d32d006a7.html"
+      },
+      {
+        "title": "水滴信用 · 中科云智董监高、注册资本、股东及对外投资",
+        "url": "https://m.shuidi.cn/company-9a82d29b96033ceca42ef106050a9301.html"
+      },
+      {
+        "title": "水滴信用 · 长沙中科联安科技有限公司",
+        "url": "https://m.shuidi.cn/company-cac1037a2f15d220122fd9c5c4b0f301.html"
+      }
+    ]
+  },
+  {
+    "id": "2018-胡黎",
+    "other": "",
+    "holder": "中科计算技术创新研究院",
+    "date": "仅示挂牌前路径",
+    "firm": "长沙中科联安科技有限公司",
+    "steps": [
+      {
+        "a": "中科计算技术创新研究院",
+        "b": "杭州中科领睿信息科技发展有限公司",
+        "part": 10000,
+        "total": 10000,
+        "unit": "万元",
+        "pct": 1.0,
+        "running": 1.0,
+        "sources": [
+          {
+            "title": "水滴信用 · 中科领睿及其上层股东",
+            "url": "https://m.shuidi.cn/company-ae24b690cc83f796715e5121d7433001.html"
+          },
+          {
+            "title": "水滴信用 · 中科计算技术创新研究院",
+            "url": "https://m.shuidi.cn/company-c0dd2e6901fa26853b6ace89afe37401.html"
+          }
+        ]
+      },
+      {
+        "a": "杭州中科领睿信息科技发展有限公司",
+        "b": "杭州中科云智科技有限公司",
+        "part": 100,
+        "total": 2000,
+        "unit": "万元",
+        "pct": 0.05,
+        "running": 0.05,
+        "sources": [
+          {
+            "title": "水滴信用 · 中科云智董监高、注册资本、股东及对外投资",
+            "url": "https://m.shuidi.cn/company-9a82d29b96033ceca42ef106050a9301.html"
+          },
+          {
+            "title": "水滴信用 · 中科领睿及其上层股东",
+            "url": "https://m.shuidi.cn/company-ae24b690cc83f796715e5121d7433001.html"
+          },
+          {
+            "title": "杭州采招网 · 项目编号、股东和 2026 年 11 月 6 日至 12 月 3 日披露期",
+            "url": "https://3301.bidcenter.com.cn/bidinfo-9-a0f73512c37219a90e3b565d85f40c13c1aac27d32d006a7.html"
+          }
+        ]
+      },
+      {
+        "a": "杭州中科云智科技有限公司",
+        "b": "长沙中科联安科技有限公司",
+        "part": 300,
+        "total": 1000,
+        "unit": "万元",
+        "pct": 0.3,
+        "running": 0.015,
+        "sources": [
+          {
+            "title": "水滴信用 · 中科云智董监高、注册资本、股东及对外投资",
+            "url": "https://m.shuidi.cn/company-9a82d29b96033ceca42ef106050a9301.html"
+          },
+          {
+            "title": "水滴信用 · 长沙中科联安科技有限公司",
+            "url": "https://m.shuidi.cn/company-cac1037a2f15d220122fd9c5c4b0f301.html"
+          }
+        ]
+      }
+    ],
+    "pct": 0.015,
+    "note": "5% 少数股权随后出现公开成交信息，仅作旧结构演算。",
+    "kind": "三层折算",
+    "group": "",
+    "sources": [
+      {
+        "title": "水滴信用 · 中科领睿及其上层股东",
+        "url": "https://m.shuidi.cn/company-ae24b690cc83f796715e5121d7433001.html"
+      },
+      {
+        "title": "水滴信用 · 中科计算技术创新研究院",
+        "url": "https://m.shuidi.cn/company-c0dd2e6901fa26853b6ace89afe37401.html"
+      },
+      {
+        "title": "水滴信用 · 中科云智董监高、注册资本、股东及对外投资",
+        "url": "https://m.shuidi.cn/company-9a82d29b96033ceca42ef106050a9301.html"
+      },
+      {
+        "title": "杭州采招网 · 项目编号、股东和 2026 年 11 月 6 日至 12 月 3 日披露期",
+        "url": "https://3301.bidcenter.com.cn/bidinfo-9-a0f73512c37219a90e3b565d85f40c13c1aac27d32d006a7.html"
+      },
+      {
+        "title": "水滴信用 · 长沙中科联安科技有限公司",
+        "url": "https://m.shuidi.cn/company-cac1037a2f15d220122fd9c5c4b0f301.html"
+      }
+    ]
+  },
+  {
+    "id": "2017-钱强",
+    "other": "",
+    "holder": "杭州瑞德设计股份有限公司",
+    "date": "2026-06-30",
+    "firm": "杭州熊爪电子商务有限公司",
+    "steps": [
+      {
+        "a": "杭州瑞德设计股份有限公司",
+        "b": "杭州熊爪科技有限公司",
+        "part": 20,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.2,
+        "running": 0.2,
+        "sources": [
+          {
+            "title": "瑞德设计 2026 年半年报 · 其他关联方，PDF 第 81 页",
+            "url": "https://file.finance.sina.com.cn/211.154.219.97%3A9494/MRGG/SBGG/2026/2026-8/2026-08-27/12555056.PDF#page=81"
+          }
+        ]
+      },
+      {
+        "a": "杭州熊爪科技有限公司",
+        "b": "杭州熊爪电子商务有限公司",
+        "part": 100,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 1.0,
+        "running": 0.2,
+        "sources": [
+          {
+            "title": "瑞德设计 2026 年半年报 · 其他关联方，PDF 第 81 页",
+            "url": "https://file.finance.sina.com.cn/211.154.219.97%3A9494/MRGG/SBGG/2026/2026-8/2026-08-27/12555056.PDF#page=81"
+          }
+        ]
+      }
+    ],
+    "pct": 0.2,
+    "note": "半年报同页确认两段关系。按股比连乘为间接 20%，不代表单独控制或股权的市场估价。",
+    "kind": "历史折算",
+    "group": "",
+    "sources": [
+      {
+        "title": "瑞德设计 2026 年半年报 · 其他关联方，PDF 第 81 页",
+        "url": "https://file.finance.sina.com.cn/211.154.219.97%3A9494/MRGG/SBGG/2026/2026-8/2026-08-27/12555056.PDF#page=81"
+      }
+    ]
+  },
+  {
+    "id": "2017-钱强",
+    "other": "2017-钱强",
+    "holder": "钱强",
+    "date": "项目库与 2018 年公告对照",
+    "firm": "杭州熊爪电子商务有限公司",
+    "steps": [
+      {
+        "a": "钱强",
+        "b": "杭州熊爪科技有限公司",
+        "part": 800,
+        "total": 1000,
+        "unit": "万元人民币",
+        "pct": 0.8,
+        "running": 0.8,
+        "sources": [
+          {
+            "title": "36氪项目库 · 熊爪科技、两名股东及认缴额",
+            "url": "https://pitchhub.36kr.com/project/1678561556509704"
+          },
+          {
+            "title": "瑞德设计 2018-036 关联交易公告 · 实际控制人及母子公司关系，PDF 第 2 页",
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN201811151246142477_1.pdf#page=2"
+          }
+        ]
+      },
+      {
+        "a": "杭州熊爪科技有限公司",
+        "b": "杭州熊爪电子商务有限公司",
+        "part": 100,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 1.0,
+        "running": 0.8,
+        "sources": [
+          {
+            "title": "瑞德设计 2018-036 关联交易公告 · 实际控制人及母子公司关系，PDF 第 2 页",
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN201811151246142477_1.pdf#page=2"
+          }
+        ]
+      }
+    ],
+    "pct": 0.8,
+    "note": "个人直接出资额来自未标持股日期的项目库。另一层按公告的全资关系，算得 80% 为条件推算，不能作为当前实益持股。",
+    "kind": "跨源估算",
+    "group": "",
+    "sources": [
+      {
+        "title": "36氪项目库 · 熊爪科技、两名股东及认缴额",
+        "url": "https://pitchhub.36kr.com/project/1678561556509704"
+      },
+      {
+        "title": "瑞德设计 2018-036 关联交易公告 · 实际控制人及母子公司关系，PDF 第 2 页",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201811151246142477_1.pdf#page=2"
+      }
+    ]
+  },
+  {
+    "id": "2016-叶睿智",
+    "other": "",
+    "holder": "麻亚炜",
+    "date": "2015-12-31",
+    "firm": "杭州微著网络有限公司",
+    "steps": [
+      {
+        "a": "麻亚炜",
+        "b": "浙江新通出入境服务有限公司",
+        "part": 25,
+        "total": 100,
+        "unit": "万元人民币",
+        "pct": 0.25,
+        "running": 0.25,
+        "sources": [
+          {
+            "title": "天健 · 新通出入境股东的实收资本，PDF 第 32 页",
+            "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=32"
+          },
+          {
+            "title": "君合 · 新通出入境沿革及七名股东，PDF 第 61 页",
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=61"
+          }
+        ]
+      },
+      {
+        "a": "浙江新通出入境服务有限公司",
+        "b": "杭州微著网络有限公司",
+        "part": 10.435,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.10435,
+        "running": 0.0260875,
+        "sources": [
+          {
+            "title": "天健 · 新通入股协议、付款及董事会代表，PDF 第 44 页",
+            "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=44"
+          }
+        ]
+      }
+    ],
+    "pct": 0.0260875,
+    "note": "直接持有新通出入境的部分，与经新通国际持有的部分互不重叠。两条路径可在同一期相加，不能再叠加中间主体的持股比例。",
+    "kind": "历史折算",
+    "group": "麻亚炜经新通出入境两条路径至微著（2015-12-31）",
+    "sources": [
+      {
+        "title": "天健 · 新通出入境股东的实收资本，PDF 第 32 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=32"
+      },
+      {
+        "title": "君合 · 新通出入境沿革及七名股东，PDF 第 61 页",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=61"
+      },
+      {
+        "title": "天健 · 新通入股协议、付款及董事会代表，PDF 第 44 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=44"
+      }
+    ]
+  },
+  {
+    "id": "2016-叶睿智",
+    "other": "",
+    "holder": "麻亚炜",
+    "date": "2015-12-31",
+    "firm": "杭州微著网络有限公司",
+    "steps": [
+      {
+        "a": "麻亚炜",
+        "b": "浙江新通国际合作有限公司",
+        "part": 296.28,
+        "total": 1200,
+        "unit": "万元人民币",
+        "pct": 0.2469,
+        "running": 0.2469,
+        "sources": [
+          {
+            "title": "君合 · 交易方简称与主体全称，PDF 第 5 页",
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=5"
+          },
+          {
+            "title": "君合 · 2015 年 12 月 30 日变更及股权表头，PDF 第 58 页",
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=58"
+          },
+          {
+            "title": "君合 · 新通国际出资比例，PDF 第 59 页",
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=59"
+          }
+        ]
+      },
+      {
+        "a": "浙江新通国际合作有限公司",
+        "b": "浙江新通出入境服务有限公司",
+        "part": 40,
+        "total": 100,
+        "unit": "万元人民币",
+        "pct": 0.4,
+        "running": 0.09876,
+        "sources": [
+          {
+            "title": "君合 · 新通出入境沿革及七名股东，PDF 第 61 页",
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=61"
+          },
+          {
+            "title": "天健 · 新通出入境股东的实收资本，PDF 第 32 页",
+            "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=32"
+          }
+        ]
+      },
+      {
+        "a": "浙江新通出入境服务有限公司",
+        "b": "杭州微著网络有限公司",
+        "part": 10.435,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.10435,
+        "running": 0.010305606,
+        "sources": [
+          {
+            "title": "天健 · 新通入股协议、付款及董事会代表，PDF 第 44 页",
+            "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=44"
+          }
+        ]
+      }
+    ],
+    "pct": 0.010305606,
+    "note": "直接持有新通出入境的部分，与经新通国际持有的部分互不重叠。两条路径可在同一期相加，不能再叠加中间主体的持股比例。",
+    "kind": "历史折算",
+    "group": "麻亚炜经新通出入境两条路径至微著（2015-12-31）",
+    "sources": [
+      {
+        "title": "君合 · 交易方简称与主体全称，PDF 第 5 页",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=5"
+      },
+      {
+        "title": "君合 · 2015 年 12 月 30 日变更及股权表头，PDF 第 58 页",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=58"
+      },
+      {
+        "title": "君合 · 新通国际出资比例，PDF 第 59 页",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=59"
+      },
+      {
+        "title": "君合 · 新通出入境沿革及七名股东，PDF 第 61 页",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=61"
+      },
+      {
+        "title": "天健 · 新通出入境股东的实收资本，PDF 第 32 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=32"
+      },
+      {
+        "title": "天健 · 新通入股协议、付款及董事会代表，PDF 第 44 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=44"
+      }
+    ]
+  },
+  {
+    "id": "2016-叶睿智",
+    "other": "",
+    "holder": "滕文峥",
+    "date": "2015-12-31",
+    "firm": "杭州微著网络有限公司",
+    "steps": [
+      {
+        "a": "滕文峥",
+        "b": "浙江新通出入境服务有限公司",
+        "part": 5,
+        "total": 100,
+        "unit": "万元人民币",
+        "pct": 0.05,
+        "running": 0.05,
+        "sources": [
+          {
+            "title": "天健 · 新通出入境股东的实收资本，PDF 第 32 页",
+            "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=32"
+          },
+          {
+            "title": "君合 · 新通出入境沿革及七名股东，PDF 第 61 页",
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=61"
+          }
+        ]
+      },
+      {
+        "a": "浙江新通出入境服务有限公司",
+        "b": "杭州微著网络有限公司",
+        "part": 10.435,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.10435,
+        "running": 0.0052175,
+        "sources": [
+          {
+            "title": "天健 · 新通入股协议、付款及董事会代表，PDF 第 44 页",
+            "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=44"
+          }
+        ]
+      }
+    ],
+    "pct": 0.0052175,
+    "note": "直接持有新通出入境的部分，与经新通国际持有的部分互不重叠。两条路径可在同一期相加，不能再叠加中间主体的持股比例。",
+    "kind": "历史折算",
+    "group": "滕文峥经新通出入境两条路径至微著（2015-12-31）",
+    "sources": [
+      {
+        "title": "天健 · 新通出入境股东的实收资本，PDF 第 32 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=32"
+      },
+      {
+        "title": "君合 · 新通出入境沿革及七名股东，PDF 第 61 页",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=61"
+      },
+      {
+        "title": "天健 · 新通入股协议、付款及董事会代表，PDF 第 44 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=44"
+      }
+    ]
+  },
+  {
+    "id": "2016-叶睿智",
+    "other": "",
+    "holder": "滕文峥",
+    "date": "2015-12-31",
+    "firm": "杭州微著网络有限公司",
+    "steps": [
+      {
+        "a": "滕文峥",
+        "b": "浙江新通国际合作有限公司",
+        "part": 58.2,
+        "total": 1200,
+        "unit": "万元人民币",
+        "pct": 0.0485,
+        "running": 0.0485,
+        "sources": [
+          {
+            "title": "君合 · 交易方简称与主体全称，PDF 第 5 页",
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=5"
+          },
+          {
+            "title": "君合 · 2015 年 12 月 30 日变更及股权表头，PDF 第 58 页",
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=58"
+          },
+          {
+            "title": "君合 · 新通国际出资比例，PDF 第 59 页",
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=59"
+          }
+        ]
+      },
+      {
+        "a": "浙江新通国际合作有限公司",
+        "b": "浙江新通出入境服务有限公司",
+        "part": 40,
+        "total": 100,
+        "unit": "万元人民币",
+        "pct": 0.4,
+        "running": 0.0194,
+        "sources": [
+          {
+            "title": "君合 · 新通出入境沿革及七名股东，PDF 第 61 页",
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=61"
+          },
+          {
+            "title": "天健 · 新通出入境股东的实收资本，PDF 第 32 页",
+            "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=32"
+          }
+        ]
+      },
+      {
+        "a": "浙江新通出入境服务有限公司",
+        "b": "杭州微著网络有限公司",
+        "part": 10.435,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.10435,
+        "running": 0.00202439,
+        "sources": [
+          {
+            "title": "天健 · 新通入股协议、付款及董事会代表，PDF 第 44 页",
+            "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=44"
+          }
+        ]
+      }
+    ],
+    "pct": 0.00202439,
+    "note": "直接持有新通出入境的部分，与经新通国际持有的部分互不重叠。两条路径可在同一期相加，不能再叠加中间主体的持股比例。",
+    "kind": "历史折算",
+    "group": "滕文峥经新通出入境两条路径至微著（2015-12-31）",
+    "sources": [
+      {
+        "title": "君合 · 交易方简称与主体全称，PDF 第 5 页",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=5"
+      },
+      {
+        "title": "君合 · 2015 年 12 月 30 日变更及股权表头，PDF 第 58 页",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=58"
+      },
+      {
+        "title": "君合 · 新通国际出资比例，PDF 第 59 页",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=59"
+      },
+      {
+        "title": "君合 · 新通出入境沿革及七名股东，PDF 第 61 页",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=61"
+      },
+      {
+        "title": "天健 · 新通出入境股东的实收资本，PDF 第 32 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=32"
+      },
+      {
+        "title": "天健 · 新通入股协议、付款及董事会代表，PDF 第 44 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=44"
+      }
+    ]
+  },
+  {
+    "id": "2016-叶睿智",
+    "other": "",
+    "holder": "王秋琴",
+    "date": "2015-12-31",
+    "firm": "杭州微著网络有限公司",
+    "steps": [
+      {
+        "a": "王秋琴",
+        "b": "浙江新通出入境服务有限公司",
+        "part": 5,
+        "total": 100,
+        "unit": "万元人民币",
+        "pct": 0.05,
+        "running": 0.05,
+        "sources": [
+          {
+            "title": "天健 · 新通出入境股东的实收资本，PDF 第 32 页",
+            "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=32"
+          },
+          {
+            "title": "君合 · 新通出入境沿革及七名股东，PDF 第 61 页",
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=61"
+          }
+        ]
+      },
+      {
+        "a": "浙江新通出入境服务有限公司",
+        "b": "杭州微著网络有限公司",
+        "part": 10.435,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.10435,
+        "running": 0.0052175,
+        "sources": [
+          {
+            "title": "天健 · 新通入股协议、付款及董事会代表，PDF 第 44 页",
+            "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=44"
+          }
+        ]
+      }
+    ],
+    "pct": 0.0052175,
+    "note": "直接持有新通出入境的部分，与经新通国际持有的部分互不重叠。两条路径可在同一期相加，不能再叠加中间主体的持股比例。",
+    "kind": "历史折算",
+    "group": "王秋琴经新通出入境两条路径至微著（2015-12-31）",
+    "sources": [
+      {
+        "title": "天健 · 新通出入境股东的实收资本，PDF 第 32 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=32"
+      },
+      {
+        "title": "君合 · 新通出入境沿革及七名股东，PDF 第 61 页",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=61"
+      },
+      {
+        "title": "天健 · 新通入股协议、付款及董事会代表，PDF 第 44 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=44"
+      }
+    ]
+  },
+  {
+    "id": "2016-叶睿智",
+    "other": "",
+    "holder": "王秋琴",
+    "date": "2015-12-31",
+    "firm": "杭州微著网络有限公司",
+    "steps": [
+      {
+        "a": "王秋琴",
+        "b": "浙江新通国际合作有限公司",
+        "part": 58.2,
+        "total": 1200,
+        "unit": "万元人民币",
+        "pct": 0.0485,
+        "running": 0.0485,
+        "sources": [
+          {
+            "title": "君合 · 交易方简称与主体全称，PDF 第 5 页",
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=5"
+          },
+          {
+            "title": "君合 · 2015 年 12 月 30 日变更及股权表头，PDF 第 58 页",
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=58"
+          },
+          {
+            "title": "君合 · 新通国际出资比例，PDF 第 59 页",
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=59"
+          }
+        ]
+      },
+      {
+        "a": "浙江新通国际合作有限公司",
+        "b": "浙江新通出入境服务有限公司",
+        "part": 40,
+        "total": 100,
+        "unit": "万元人民币",
+        "pct": 0.4,
+        "running": 0.0194,
+        "sources": [
+          {
+            "title": "君合 · 新通出入境沿革及七名股东，PDF 第 61 页",
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=61"
+          },
+          {
+            "title": "天健 · 新通出入境股东的实收资本，PDF 第 32 页",
+            "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=32"
+          }
+        ]
+      },
+      {
+        "a": "浙江新通出入境服务有限公司",
+        "b": "杭州微著网络有限公司",
+        "part": 10.435,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.10435,
+        "running": 0.00202439,
+        "sources": [
+          {
+            "title": "天健 · 新通入股协议、付款及董事会代表，PDF 第 44 页",
+            "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=44"
+          }
+        ]
+      }
+    ],
+    "pct": 0.00202439,
+    "note": "直接持有新通出入境的部分，与经新通国际持有的部分互不重叠。两条路径可在同一期相加，不能再叠加中间主体的持股比例。",
+    "kind": "历史折算",
+    "group": "王秋琴经新通出入境两条路径至微著（2015-12-31）",
+    "sources": [
+      {
+        "title": "君合 · 交易方简称与主体全称，PDF 第 5 页",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=5"
+      },
+      {
+        "title": "君合 · 2015 年 12 月 30 日变更及股权表头，PDF 第 58 页",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=58"
+      },
+      {
+        "title": "君合 · 新通国际出资比例，PDF 第 59 页",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=59"
+      },
+      {
+        "title": "君合 · 新通出入境沿革及七名股东，PDF 第 61 页",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=61"
+      },
+      {
+        "title": "天健 · 新通出入境股东的实收资本，PDF 第 32 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=32"
+      },
+      {
+        "title": "天健 · 新通入股协议、付款及董事会代表，PDF 第 44 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=44"
+      }
+    ]
+  },
+  {
+    "id": "2016-叶睿智",
+    "other": "",
+    "holder": "吴凡",
+    "date": "2015-12-31",
+    "firm": "杭州微著网络有限公司",
+    "steps": [
+      {
+        "a": "吴凡",
+        "b": "浙江新通出入境服务有限公司",
+        "part": 10,
+        "total": 100,
+        "unit": "万元人民币",
+        "pct": 0.1,
+        "running": 0.1,
+        "sources": [
+          {
+            "title": "天健 · 新通出入境股东的实收资本，PDF 第 32 页",
+            "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=32"
+          },
+          {
+            "title": "君合 · 新通出入境沿革及七名股东，PDF 第 61 页",
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=61"
+          }
+        ]
+      },
+      {
+        "a": "浙江新通出入境服务有限公司",
+        "b": "杭州微著网络有限公司",
+        "part": 10.435,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.10435,
+        "running": 0.010435,
+        "sources": [
+          {
+            "title": "天健 · 新通入股协议、付款及董事会代表，PDF 第 44 页",
+            "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=44"
+          }
+        ]
+      }
+    ],
+    "pct": 0.010435,
+    "note": "直接持有新通出入境的部分，与经新通国际持有的部分互不重叠。两条路径可在同一期相加，不能再叠加中间主体的持股比例。",
+    "kind": "历史折算",
+    "group": "吴凡经新通出入境两条路径至微著（2015-12-31）",
+    "sources": [
+      {
+        "title": "天健 · 新通出入境股东的实收资本，PDF 第 32 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=32"
+      },
+      {
+        "title": "君合 · 新通出入境沿革及七名股东，PDF 第 61 页",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=61"
+      },
+      {
+        "title": "天健 · 新通入股协议、付款及董事会代表，PDF 第 44 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=44"
+      }
+    ]
+  },
+  {
+    "id": "2016-叶睿智",
+    "other": "",
+    "holder": "吴凡",
+    "date": "2015-12-31",
+    "firm": "杭州微著网络有限公司",
+    "steps": [
+      {
+        "a": "吴凡",
+        "b": "浙江新通国际合作有限公司",
+        "part": 58.2,
+        "total": 1200,
+        "unit": "万元人民币",
+        "pct": 0.0485,
+        "running": 0.0485,
+        "sources": [
+          {
+            "title": "君合 · 交易方简称与主体全称，PDF 第 5 页",
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=5"
+          },
+          {
+            "title": "君合 · 2015 年 12 月 30 日变更及股权表头，PDF 第 58 页",
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=58"
+          },
+          {
+            "title": "君合 · 新通国际出资比例，PDF 第 59 页",
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=59"
+          }
+        ]
+      },
+      {
+        "a": "浙江新通国际合作有限公司",
+        "b": "浙江新通出入境服务有限公司",
+        "part": 40,
+        "total": 100,
+        "unit": "万元人民币",
+        "pct": 0.4,
+        "running": 0.0194,
+        "sources": [
+          {
+            "title": "君合 · 新通出入境沿革及七名股东，PDF 第 61 页",
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=61"
+          },
+          {
+            "title": "天健 · 新通出入境股东的实收资本，PDF 第 32 页",
+            "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=32"
+          }
+        ]
+      },
+      {
+        "a": "浙江新通出入境服务有限公司",
+        "b": "杭州微著网络有限公司",
+        "part": 10.435,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.10435,
+        "running": 0.00202439,
+        "sources": [
+          {
+            "title": "天健 · 新通入股协议、付款及董事会代表，PDF 第 44 页",
+            "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=44"
+          }
+        ]
+      }
+    ],
+    "pct": 0.00202439,
+    "note": "直接持有新通出入境的部分，与经新通国际持有的部分互不重叠。两条路径可在同一期相加，不能再叠加中间主体的持股比例。",
+    "kind": "历史折算",
+    "group": "吴凡经新通出入境两条路径至微著（2015-12-31）",
+    "sources": [
+      {
+        "title": "君合 · 交易方简称与主体全称，PDF 第 5 页",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=5"
+      },
+      {
+        "title": "君合 · 2015 年 12 月 30 日变更及股权表头，PDF 第 58 页",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=58"
+      },
+      {
+        "title": "君合 · 新通国际出资比例，PDF 第 59 页",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=59"
+      },
+      {
+        "title": "君合 · 新通出入境沿革及七名股东，PDF 第 61 页",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=61"
+      },
+      {
+        "title": "天健 · 新通出入境股东的实收资本，PDF 第 32 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=32"
+      },
+      {
+        "title": "天健 · 新通入股协议、付款及董事会代表，PDF 第 44 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=44"
+      }
+    ]
+  },
+  {
+    "id": "2016-叶睿智",
+    "other": "",
+    "holder": "宋绍丽",
+    "date": "2015-12-31",
+    "firm": "杭州微著网络有限公司",
+    "steps": [
+      {
+        "a": "宋绍丽",
+        "b": "浙江新通出入境服务有限公司",
+        "part": 5,
+        "total": 100,
+        "unit": "万元人民币",
+        "pct": 0.05,
+        "running": 0.05,
+        "sources": [
+          {
+            "title": "天健 · 新通出入境股东的实收资本，PDF 第 32 页",
+            "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=32"
+          },
+          {
+            "title": "君合 · 新通出入境沿革及七名股东，PDF 第 61 页",
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=61"
+          }
+        ]
+      },
+      {
+        "a": "浙江新通出入境服务有限公司",
+        "b": "杭州微著网络有限公司",
+        "part": 10.435,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.10435,
+        "running": 0.0052175,
+        "sources": [
+          {
+            "title": "天健 · 新通入股协议、付款及董事会代表，PDF 第 44 页",
+            "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=44"
+          }
+        ]
+      }
+    ],
+    "pct": 0.0052175,
+    "note": "直接持有新通出入境的部分，与经新通国际持有的部分互不重叠。两条路径可在同一期相加，不能再叠加中间主体的持股比例。",
+    "kind": "历史折算",
+    "group": "宋绍丽经新通出入境两条路径至微著（2015-12-31）",
+    "sources": [
+      {
+        "title": "天健 · 新通出入境股东的实收资本，PDF 第 32 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=32"
+      },
+      {
+        "title": "君合 · 新通出入境沿革及七名股东，PDF 第 61 页",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=61"
+      },
+      {
+        "title": "天健 · 新通入股协议、付款及董事会代表，PDF 第 44 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=44"
+      }
+    ]
+  },
+  {
+    "id": "2016-叶睿智",
+    "other": "",
+    "holder": "宋绍丽",
+    "date": "2015-12-31",
+    "firm": "杭州微著网络有限公司",
+    "steps": [
+      {
+        "a": "宋绍丽",
+        "b": "浙江新通国际合作有限公司",
+        "part": 11.28,
+        "total": 1200,
+        "unit": "万元人民币",
+        "pct": 0.0094,
+        "running": 0.0094,
+        "sources": [
+          {
+            "title": "君合 · 交易方简称与主体全称，PDF 第 5 页",
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=5"
+          },
+          {
+            "title": "君合 · 2015 年 12 月 30 日变更及股权表头，PDF 第 58 页",
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=58"
+          },
+          {
+            "title": "君合 · 新通国际出资比例，PDF 第 59 页",
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=59"
+          }
+        ]
+      },
+      {
+        "a": "浙江新通国际合作有限公司",
+        "b": "浙江新通出入境服务有限公司",
+        "part": 40,
+        "total": 100,
+        "unit": "万元人民币",
+        "pct": 0.4,
+        "running": 0.00376,
+        "sources": [
+          {
+            "title": "君合 · 新通出入境沿革及七名股东，PDF 第 61 页",
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=61"
+          },
+          {
+            "title": "天健 · 新通出入境股东的实收资本，PDF 第 32 页",
+            "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=32"
+          }
+        ]
+      },
+      {
+        "a": "浙江新通出入境服务有限公司",
+        "b": "杭州微著网络有限公司",
+        "part": 10.435,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.10435,
+        "running": 0.000392356,
+        "sources": [
+          {
+            "title": "天健 · 新通入股协议、付款及董事会代表，PDF 第 44 页",
+            "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=44"
+          }
+        ]
+      }
+    ],
+    "pct": 0.000392356,
+    "note": "直接持有新通出入境的部分，与经新通国际持有的部分互不重叠。两条路径可在同一期相加，不能再叠加中间主体的持股比例。",
+    "kind": "历史折算",
+    "group": "宋绍丽经新通出入境两条路径至微著（2015-12-31）",
+    "sources": [
+      {
+        "title": "君合 · 交易方简称与主体全称，PDF 第 5 页",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=5"
+      },
+      {
+        "title": "君合 · 2015 年 12 月 30 日变更及股权表头，PDF 第 58 页",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=58"
+      },
+      {
+        "title": "君合 · 新通国际出资比例，PDF 第 59 页",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=59"
+      },
+      {
+        "title": "君合 · 新通出入境沿革及七名股东，PDF 第 61 页",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=61"
+      },
+      {
+        "title": "天健 · 新通出入境股东的实收资本，PDF 第 32 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=32"
+      },
+      {
+        "title": "天健 · 新通入股协议、付款及董事会代表，PDF 第 44 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=44"
+      }
+    ]
+  },
+  {
+    "id": "2016-叶睿智",
+    "other": "",
+    "holder": "麻亚炜",
+    "date": "2016-04",
+    "firm": "杭州微著网络有限公司",
+    "steps": [
+      {
+        "a": "麻亚炜",
+        "b": "浙江新通出入境服务有限公司",
+        "part": 25,
+        "total": 100,
+        "unit": "万元人民币",
+        "pct": 0.25,
+        "running": 0.25,
+        "sources": [
+          {
+            "title": "天健 · 新通出入境股东的实收资本，PDF 第 32 页",
+            "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=32"
+          },
+          {
+            "title": "君合 · 新通出入境沿革及七名股东，PDF 第 61 页",
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=61"
+          }
+        ]
+      },
+      {
+        "a": "浙江新通出入境服务有限公司",
+        "b": "杭州微著网络有限公司",
+        "part": 12.035,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.12035,
+        "running": 0.0300875,
+        "sources": [
+          {
+            "title": "天健 · 资产负债表日后事项，叶睿智转让老股，PDF 第 48 页",
+            "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=48"
+          },
+          {
+            "title": "君合 · 微著工商注册号、法定代表人和 12.035% 股比，PDF 第 73 页",
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=73"
+          }
+        ]
+      }
+    ],
+    "pct": 0.0300875,
+    "note": "直接持有新通出入境的部分，与经新通国际持有的部分互不重叠。两条路径可在同一期相加，不能再叠加中间主体的持股比例。",
+    "kind": "历史折算",
+    "group": "麻亚炜经新通出入境两条路径至微著（2016-04）",
+    "sources": [
+      {
+        "title": "天健 · 新通出入境股东的实收资本，PDF 第 32 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=32"
+      },
+      {
+        "title": "君合 · 新通出入境沿革及七名股东，PDF 第 61 页",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=61"
+      },
+      {
+        "title": "天健 · 资产负债表日后事项，叶睿智转让老股，PDF 第 48 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=48"
+      },
+      {
+        "title": "君合 · 微著工商注册号、法定代表人和 12.035% 股比，PDF 第 73 页",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=73"
+      }
+    ]
+  },
+  {
+    "id": "2016-叶睿智",
+    "other": "",
+    "holder": "麻亚炜",
+    "date": "2016-04",
+    "firm": "杭州微著网络有限公司",
+    "steps": [
+      {
+        "a": "麻亚炜",
+        "b": "浙江新通国际合作有限公司",
+        "part": 296.28,
+        "total": 1200,
+        "unit": "万元人民币",
+        "pct": 0.2469,
+        "running": 0.2469,
+        "sources": [
+          {
+            "title": "君合 · 交易方简称与主体全称，PDF 第 5 页",
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=5"
+          },
+          {
+            "title": "君合 · 2015 年 12 月 30 日变更及股权表头，PDF 第 58 页",
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=58"
+          },
+          {
+            "title": "君合 · 新通国际出资比例，PDF 第 59 页",
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=59"
+          }
+        ]
+      },
+      {
+        "a": "浙江新通国际合作有限公司",
+        "b": "浙江新通出入境服务有限公司",
+        "part": 40,
+        "total": 100,
+        "unit": "万元人民币",
+        "pct": 0.4,
+        "running": 0.09876,
+        "sources": [
+          {
+            "title": "君合 · 新通出入境沿革及七名股东，PDF 第 61 页",
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=61"
+          },
+          {
+            "title": "天健 · 新通出入境股东的实收资本，PDF 第 32 页",
+            "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=32"
+          }
+        ]
+      },
+      {
+        "a": "浙江新通出入境服务有限公司",
+        "b": "杭州微著网络有限公司",
+        "part": 12.035,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.12035,
+        "running": 0.011885766,
+        "sources": [
+          {
+            "title": "天健 · 资产负债表日后事项，叶睿智转让老股，PDF 第 48 页",
+            "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=48"
+          },
+          {
+            "title": "君合 · 微著工商注册号、法定代表人和 12.035% 股比，PDF 第 73 页",
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=73"
+          }
+        ]
+      }
+    ],
+    "pct": 0.011885766,
+    "note": "直接持有新通出入境的部分，与经新通国际持有的部分互不重叠。两条路径可在同一期相加，不能再叠加中间主体的持股比例。",
+    "kind": "历史折算",
+    "group": "麻亚炜经新通出入境两条路径至微著（2016-04）",
+    "sources": [
+      {
+        "title": "君合 · 交易方简称与主体全称，PDF 第 5 页",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=5"
+      },
+      {
+        "title": "君合 · 2015 年 12 月 30 日变更及股权表头，PDF 第 58 页",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=58"
+      },
+      {
+        "title": "君合 · 新通国际出资比例，PDF 第 59 页",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=59"
+      },
+      {
+        "title": "君合 · 新通出入境沿革及七名股东，PDF 第 61 页",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=61"
+      },
+      {
+        "title": "天健 · 新通出入境股东的实收资本，PDF 第 32 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=32"
+      },
+      {
+        "title": "天健 · 资产负债表日后事项，叶睿智转让老股，PDF 第 48 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=48"
+      },
+      {
+        "title": "君合 · 微著工商注册号、法定代表人和 12.035% 股比，PDF 第 73 页",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=73"
+      }
+    ]
+  },
+  {
+    "id": "2016-叶睿智",
+    "other": "",
+    "holder": "滕文峥",
+    "date": "2016-04",
+    "firm": "杭州微著网络有限公司",
+    "steps": [
+      {
+        "a": "滕文峥",
+        "b": "浙江新通出入境服务有限公司",
+        "part": 5,
+        "total": 100,
+        "unit": "万元人民币",
+        "pct": 0.05,
+        "running": 0.05,
+        "sources": [
+          {
+            "title": "天健 · 新通出入境股东的实收资本，PDF 第 32 页",
+            "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=32"
+          },
+          {
+            "title": "君合 · 新通出入境沿革及七名股东，PDF 第 61 页",
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=61"
+          }
+        ]
+      },
+      {
+        "a": "浙江新通出入境服务有限公司",
+        "b": "杭州微著网络有限公司",
+        "part": 12.035,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.12035,
+        "running": 0.0060175,
+        "sources": [
+          {
+            "title": "天健 · 资产负债表日后事项，叶睿智转让老股，PDF 第 48 页",
+            "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=48"
+          },
+          {
+            "title": "君合 · 微著工商注册号、法定代表人和 12.035% 股比，PDF 第 73 页",
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=73"
+          }
+        ]
+      }
+    ],
+    "pct": 0.0060175,
+    "note": "直接持有新通出入境的部分，与经新通国际持有的部分互不重叠。两条路径可在同一期相加，不能再叠加中间主体的持股比例。",
+    "kind": "历史折算",
+    "group": "滕文峥经新通出入境两条路径至微著（2016-04）",
+    "sources": [
+      {
+        "title": "天健 · 新通出入境股东的实收资本，PDF 第 32 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=32"
+      },
+      {
+        "title": "君合 · 新通出入境沿革及七名股东，PDF 第 61 页",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=61"
+      },
+      {
+        "title": "天健 · 资产负债表日后事项，叶睿智转让老股，PDF 第 48 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=48"
+      },
+      {
+        "title": "君合 · 微著工商注册号、法定代表人和 12.035% 股比，PDF 第 73 页",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=73"
+      }
+    ]
+  },
+  {
+    "id": "2016-叶睿智",
+    "other": "",
+    "holder": "滕文峥",
+    "date": "2016-04",
+    "firm": "杭州微著网络有限公司",
+    "steps": [
+      {
+        "a": "滕文峥",
+        "b": "浙江新通国际合作有限公司",
+        "part": 58.2,
+        "total": 1200,
+        "unit": "万元人民币",
+        "pct": 0.0485,
+        "running": 0.0485,
+        "sources": [
+          {
+            "title": "君合 · 交易方简称与主体全称，PDF 第 5 页",
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=5"
+          },
+          {
+            "title": "君合 · 2015 年 12 月 30 日变更及股权表头，PDF 第 58 页",
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=58"
+          },
+          {
+            "title": "君合 · 新通国际出资比例，PDF 第 59 页",
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=59"
+          }
+        ]
+      },
+      {
+        "a": "浙江新通国际合作有限公司",
+        "b": "浙江新通出入境服务有限公司",
+        "part": 40,
+        "total": 100,
+        "unit": "万元人民币",
+        "pct": 0.4,
+        "running": 0.0194,
+        "sources": [
+          {
+            "title": "君合 · 新通出入境沿革及七名股东，PDF 第 61 页",
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=61"
+          },
+          {
+            "title": "天健 · 新通出入境股东的实收资本，PDF 第 32 页",
+            "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=32"
+          }
+        ]
+      },
+      {
+        "a": "浙江新通出入境服务有限公司",
+        "b": "杭州微著网络有限公司",
+        "part": 12.035,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.12035,
+        "running": 0.00233479,
+        "sources": [
+          {
+            "title": "天健 · 资产负债表日后事项，叶睿智转让老股，PDF 第 48 页",
+            "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=48"
+          },
+          {
+            "title": "君合 · 微著工商注册号、法定代表人和 12.035% 股比，PDF 第 73 页",
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=73"
+          }
+        ]
+      }
+    ],
+    "pct": 0.00233479,
+    "note": "直接持有新通出入境的部分，与经新通国际持有的部分互不重叠。两条路径可在同一期相加，不能再叠加中间主体的持股比例。",
+    "kind": "历史折算",
+    "group": "滕文峥经新通出入境两条路径至微著（2016-04）",
+    "sources": [
+      {
+        "title": "君合 · 交易方简称与主体全称，PDF 第 5 页",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=5"
+      },
+      {
+        "title": "君合 · 2015 年 12 月 30 日变更及股权表头，PDF 第 58 页",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=58"
+      },
+      {
+        "title": "君合 · 新通国际出资比例，PDF 第 59 页",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=59"
+      },
+      {
+        "title": "君合 · 新通出入境沿革及七名股东，PDF 第 61 页",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=61"
+      },
+      {
+        "title": "天健 · 新通出入境股东的实收资本，PDF 第 32 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=32"
+      },
+      {
+        "title": "天健 · 资产负债表日后事项，叶睿智转让老股，PDF 第 48 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=48"
+      },
+      {
+        "title": "君合 · 微著工商注册号、法定代表人和 12.035% 股比，PDF 第 73 页",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=73"
+      }
+    ]
+  },
+  {
+    "id": "2016-叶睿智",
+    "other": "",
+    "holder": "王秋琴",
+    "date": "2016-04",
+    "firm": "杭州微著网络有限公司",
+    "steps": [
+      {
+        "a": "王秋琴",
+        "b": "浙江新通出入境服务有限公司",
+        "part": 5,
+        "total": 100,
+        "unit": "万元人民币",
+        "pct": 0.05,
+        "running": 0.05,
+        "sources": [
+          {
+            "title": "天健 · 新通出入境股东的实收资本，PDF 第 32 页",
+            "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=32"
+          },
+          {
+            "title": "君合 · 新通出入境沿革及七名股东，PDF 第 61 页",
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=61"
+          }
+        ]
+      },
+      {
+        "a": "浙江新通出入境服务有限公司",
+        "b": "杭州微著网络有限公司",
+        "part": 12.035,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.12035,
+        "running": 0.0060175,
+        "sources": [
+          {
+            "title": "天健 · 资产负债表日后事项，叶睿智转让老股，PDF 第 48 页",
+            "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=48"
+          },
+          {
+            "title": "君合 · 微著工商注册号、法定代表人和 12.035% 股比，PDF 第 73 页",
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=73"
+          }
+        ]
+      }
+    ],
+    "pct": 0.0060175,
+    "note": "直接持有新通出入境的部分，与经新通国际持有的部分互不重叠。两条路径可在同一期相加，不能再叠加中间主体的持股比例。",
+    "kind": "历史折算",
+    "group": "王秋琴经新通出入境两条路径至微著（2016-04）",
+    "sources": [
+      {
+        "title": "天健 · 新通出入境股东的实收资本，PDF 第 32 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=32"
+      },
+      {
+        "title": "君合 · 新通出入境沿革及七名股东，PDF 第 61 页",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=61"
+      },
+      {
+        "title": "天健 · 资产负债表日后事项，叶睿智转让老股，PDF 第 48 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=48"
+      },
+      {
+        "title": "君合 · 微著工商注册号、法定代表人和 12.035% 股比，PDF 第 73 页",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=73"
+      }
+    ]
+  },
+  {
+    "id": "2016-叶睿智",
+    "other": "",
+    "holder": "王秋琴",
+    "date": "2016-04",
+    "firm": "杭州微著网络有限公司",
+    "steps": [
+      {
+        "a": "王秋琴",
+        "b": "浙江新通国际合作有限公司",
+        "part": 58.2,
+        "total": 1200,
+        "unit": "万元人民币",
+        "pct": 0.0485,
+        "running": 0.0485,
+        "sources": [
+          {
+            "title": "君合 · 交易方简称与主体全称，PDF 第 5 页",
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=5"
+          },
+          {
+            "title": "君合 · 2015 年 12 月 30 日变更及股权表头，PDF 第 58 页",
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=58"
+          },
+          {
+            "title": "君合 · 新通国际出资比例，PDF 第 59 页",
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=59"
+          }
+        ]
+      },
+      {
+        "a": "浙江新通国际合作有限公司",
+        "b": "浙江新通出入境服务有限公司",
+        "part": 40,
+        "total": 100,
+        "unit": "万元人民币",
+        "pct": 0.4,
+        "running": 0.0194,
+        "sources": [
+          {
+            "title": "君合 · 新通出入境沿革及七名股东，PDF 第 61 页",
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=61"
+          },
+          {
+            "title": "天健 · 新通出入境股东的实收资本，PDF 第 32 页",
+            "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=32"
+          }
+        ]
+      },
+      {
+        "a": "浙江新通出入境服务有限公司",
+        "b": "杭州微著网络有限公司",
+        "part": 12.035,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.12035,
+        "running": 0.00233479,
+        "sources": [
+          {
+            "title": "天健 · 资产负债表日后事项，叶睿智转让老股，PDF 第 48 页",
+            "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=48"
+          },
+          {
+            "title": "君合 · 微著工商注册号、法定代表人和 12.035% 股比，PDF 第 73 页",
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=73"
+          }
+        ]
+      }
+    ],
+    "pct": 0.00233479,
+    "note": "直接持有新通出入境的部分，与经新通国际持有的部分互不重叠。两条路径可在同一期相加，不能再叠加中间主体的持股比例。",
+    "kind": "历史折算",
+    "group": "王秋琴经新通出入境两条路径至微著（2016-04）",
+    "sources": [
+      {
+        "title": "君合 · 交易方简称与主体全称，PDF 第 5 页",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=5"
+      },
+      {
+        "title": "君合 · 2015 年 12 月 30 日变更及股权表头，PDF 第 58 页",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=58"
+      },
+      {
+        "title": "君合 · 新通国际出资比例，PDF 第 59 页",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=59"
+      },
+      {
+        "title": "君合 · 新通出入境沿革及七名股东，PDF 第 61 页",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=61"
+      },
+      {
+        "title": "天健 · 新通出入境股东的实收资本，PDF 第 32 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=32"
+      },
+      {
+        "title": "天健 · 资产负债表日后事项，叶睿智转让老股，PDF 第 48 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=48"
+      },
+      {
+        "title": "君合 · 微著工商注册号、法定代表人和 12.035% 股比，PDF 第 73 页",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=73"
+      }
+    ]
+  },
+  {
+    "id": "2016-叶睿智",
+    "other": "",
+    "holder": "吴凡",
+    "date": "2016-04",
+    "firm": "杭州微著网络有限公司",
+    "steps": [
+      {
+        "a": "吴凡",
+        "b": "浙江新通出入境服务有限公司",
+        "part": 10,
+        "total": 100,
+        "unit": "万元人民币",
+        "pct": 0.1,
+        "running": 0.1,
+        "sources": [
+          {
+            "title": "天健 · 新通出入境股东的实收资本，PDF 第 32 页",
+            "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=32"
+          },
+          {
+            "title": "君合 · 新通出入境沿革及七名股东，PDF 第 61 页",
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=61"
+          }
+        ]
+      },
+      {
+        "a": "浙江新通出入境服务有限公司",
+        "b": "杭州微著网络有限公司",
+        "part": 12.035,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.12035,
+        "running": 0.012035,
+        "sources": [
+          {
+            "title": "天健 · 资产负债表日后事项，叶睿智转让老股，PDF 第 48 页",
+            "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=48"
+          },
+          {
+            "title": "君合 · 微著工商注册号、法定代表人和 12.035% 股比，PDF 第 73 页",
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=73"
+          }
+        ]
+      }
+    ],
+    "pct": 0.012035,
+    "note": "直接持有新通出入境的部分，与经新通国际持有的部分互不重叠。两条路径可在同一期相加，不能再叠加中间主体的持股比例。",
+    "kind": "历史折算",
+    "group": "吴凡经新通出入境两条路径至微著（2016-04）",
+    "sources": [
+      {
+        "title": "天健 · 新通出入境股东的实收资本，PDF 第 32 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=32"
+      },
+      {
+        "title": "君合 · 新通出入境沿革及七名股东，PDF 第 61 页",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=61"
+      },
+      {
+        "title": "天健 · 资产负债表日后事项，叶睿智转让老股，PDF 第 48 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=48"
+      },
+      {
+        "title": "君合 · 微著工商注册号、法定代表人和 12.035% 股比，PDF 第 73 页",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=73"
+      }
+    ]
+  },
+  {
+    "id": "2016-叶睿智",
+    "other": "",
+    "holder": "吴凡",
+    "date": "2016-04",
+    "firm": "杭州微著网络有限公司",
+    "steps": [
+      {
+        "a": "吴凡",
+        "b": "浙江新通国际合作有限公司",
+        "part": 58.2,
+        "total": 1200,
+        "unit": "万元人民币",
+        "pct": 0.0485,
+        "running": 0.0485,
+        "sources": [
+          {
+            "title": "君合 · 交易方简称与主体全称，PDF 第 5 页",
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=5"
+          },
+          {
+            "title": "君合 · 2015 年 12 月 30 日变更及股权表头，PDF 第 58 页",
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=58"
+          },
+          {
+            "title": "君合 · 新通国际出资比例，PDF 第 59 页",
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=59"
+          }
+        ]
+      },
+      {
+        "a": "浙江新通国际合作有限公司",
+        "b": "浙江新通出入境服务有限公司",
+        "part": 40,
+        "total": 100,
+        "unit": "万元人民币",
+        "pct": 0.4,
+        "running": 0.0194,
+        "sources": [
+          {
+            "title": "君合 · 新通出入境沿革及七名股东，PDF 第 61 页",
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=61"
+          },
+          {
+            "title": "天健 · 新通出入境股东的实收资本，PDF 第 32 页",
+            "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=32"
+          }
+        ]
+      },
+      {
+        "a": "浙江新通出入境服务有限公司",
+        "b": "杭州微著网络有限公司",
+        "part": 12.035,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.12035,
+        "running": 0.00233479,
+        "sources": [
+          {
+            "title": "天健 · 资产负债表日后事项，叶睿智转让老股，PDF 第 48 页",
+            "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=48"
+          },
+          {
+            "title": "君合 · 微著工商注册号、法定代表人和 12.035% 股比，PDF 第 73 页",
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=73"
+          }
+        ]
+      }
+    ],
+    "pct": 0.00233479,
+    "note": "直接持有新通出入境的部分，与经新通国际持有的部分互不重叠。两条路径可在同一期相加，不能再叠加中间主体的持股比例。",
+    "kind": "历史折算",
+    "group": "吴凡经新通出入境两条路径至微著（2016-04）",
+    "sources": [
+      {
+        "title": "君合 · 交易方简称与主体全称，PDF 第 5 页",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=5"
+      },
+      {
+        "title": "君合 · 2015 年 12 月 30 日变更及股权表头，PDF 第 58 页",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=58"
+      },
+      {
+        "title": "君合 · 新通国际出资比例，PDF 第 59 页",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=59"
+      },
+      {
+        "title": "君合 · 新通出入境沿革及七名股东，PDF 第 61 页",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=61"
+      },
+      {
+        "title": "天健 · 新通出入境股东的实收资本，PDF 第 32 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=32"
+      },
+      {
+        "title": "天健 · 资产负债表日后事项，叶睿智转让老股，PDF 第 48 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=48"
+      },
+      {
+        "title": "君合 · 微著工商注册号、法定代表人和 12.035% 股比，PDF 第 73 页",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=73"
+      }
+    ]
+  },
+  {
+    "id": "2016-叶睿智",
+    "other": "",
+    "holder": "宋绍丽",
+    "date": "2016-04",
+    "firm": "杭州微著网络有限公司",
+    "steps": [
+      {
+        "a": "宋绍丽",
+        "b": "浙江新通出入境服务有限公司",
+        "part": 5,
+        "total": 100,
+        "unit": "万元人民币",
+        "pct": 0.05,
+        "running": 0.05,
+        "sources": [
+          {
+            "title": "天健 · 新通出入境股东的实收资本，PDF 第 32 页",
+            "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=32"
+          },
+          {
+            "title": "君合 · 新通出入境沿革及七名股东，PDF 第 61 页",
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=61"
+          }
+        ]
+      },
+      {
+        "a": "浙江新通出入境服务有限公司",
+        "b": "杭州微著网络有限公司",
+        "part": 12.035,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.12035,
+        "running": 0.0060175,
+        "sources": [
+          {
+            "title": "天健 · 资产负债表日后事项，叶睿智转让老股，PDF 第 48 页",
+            "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=48"
+          },
+          {
+            "title": "君合 · 微著工商注册号、法定代表人和 12.035% 股比，PDF 第 73 页",
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=73"
+          }
+        ]
+      }
+    ],
+    "pct": 0.0060175,
+    "note": "直接持有新通出入境的部分，与经新通国际持有的部分互不重叠。两条路径可在同一期相加，不能再叠加中间主体的持股比例。",
+    "kind": "历史折算",
+    "group": "宋绍丽经新通出入境两条路径至微著（2016-04）",
+    "sources": [
+      {
+        "title": "天健 · 新通出入境股东的实收资本，PDF 第 32 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=32"
+      },
+      {
+        "title": "君合 · 新通出入境沿革及七名股东，PDF 第 61 页",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=61"
+      },
+      {
+        "title": "天健 · 资产负债表日后事项，叶睿智转让老股，PDF 第 48 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=48"
+      },
+      {
+        "title": "君合 · 微著工商注册号、法定代表人和 12.035% 股比，PDF 第 73 页",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=73"
+      }
+    ]
+  },
+  {
+    "id": "2016-叶睿智",
+    "other": "",
+    "holder": "宋绍丽",
+    "date": "2016-04",
+    "firm": "杭州微著网络有限公司",
+    "steps": [
+      {
+        "a": "宋绍丽",
+        "b": "浙江新通国际合作有限公司",
+        "part": 11.28,
+        "total": 1200,
+        "unit": "万元人民币",
+        "pct": 0.0094,
+        "running": 0.0094,
+        "sources": [
+          {
+            "title": "君合 · 交易方简称与主体全称，PDF 第 5 页",
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=5"
+          },
+          {
+            "title": "君合 · 2015 年 12 月 30 日变更及股权表头，PDF 第 58 页",
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=58"
+          },
+          {
+            "title": "君合 · 新通国际出资比例，PDF 第 59 页",
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=59"
+          }
+        ]
+      },
+      {
+        "a": "浙江新通国际合作有限公司",
+        "b": "浙江新通出入境服务有限公司",
+        "part": 40,
+        "total": 100,
+        "unit": "万元人民币",
+        "pct": 0.4,
+        "running": 0.00376,
+        "sources": [
+          {
+            "title": "君合 · 新通出入境沿革及七名股东，PDF 第 61 页",
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=61"
+          },
+          {
+            "title": "天健 · 新通出入境股东的实收资本，PDF 第 32 页",
+            "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=32"
+          }
+        ]
+      },
+      {
+        "a": "浙江新通出入境服务有限公司",
+        "b": "杭州微著网络有限公司",
+        "part": 12.035,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.12035,
+        "running": 0.000452516,
+        "sources": [
+          {
+            "title": "天健 · 资产负债表日后事项，叶睿智转让老股，PDF 第 48 页",
+            "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=48"
+          },
+          {
+            "title": "君合 · 微著工商注册号、法定代表人和 12.035% 股比，PDF 第 73 页",
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=73"
+          }
+        ]
+      }
+    ],
+    "pct": 0.000452516,
+    "note": "直接持有新通出入境的部分，与经新通国际持有的部分互不重叠。两条路径可在同一期相加，不能再叠加中间主体的持股比例。",
+    "kind": "历史折算",
+    "group": "宋绍丽经新通出入境两条路径至微著（2016-04）",
+    "sources": [
+      {
+        "title": "君合 · 交易方简称与主体全称，PDF 第 5 页",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=5"
+      },
+      {
+        "title": "君合 · 2015 年 12 月 30 日变更及股权表头，PDF 第 58 页",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=58"
+      },
+      {
+        "title": "君合 · 新通国际出资比例，PDF 第 59 页",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=59"
+      },
+      {
+        "title": "君合 · 新通出入境沿革及七名股东，PDF 第 61 页",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=61"
+      },
+      {
+        "title": "天健 · 新通出入境股东的实收资本，PDF 第 32 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=32"
+      },
+      {
+        "title": "天健 · 资产负债表日后事项，叶睿智转让老股，PDF 第 48 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2016-04-13/1202170289.PDF#page=48"
+      },
+      {
+        "title": "君合 · 微著工商注册号、法定代表人和 12.035% 股比，PDF 第 73 页",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201604120014330491_1.pdf#page=73"
+      }
+    ]
+  },
+  {
+    "id": "2014-李颖翀",
+    "other": "2014-李颖翀",
+    "holder": "李颖翀",
+    "date": "2026-12 公开页截面",
+    "firm": "浙江可计算开店科技有限公司",
+    "steps": [
+      {
+        "a": "李颖翀",
+        "b": "杭州可计算开店科技有限公司",
+        "part": 35.0382,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.350382,
+        "running": 0.350382,
+        "sources": [
+          {
+            "title": "水滴信用 · 杭州可计算开店科技有限公司，登记及股东摘要",
+            "url": "https://m.shuidi.cn/company-bce97c2b3c5dce6b993cbd3595e63601.html"
+          }
+        ]
+      },
+      {
+        "a": "杭州可计算开店科技有限公司",
+        "b": "浙江可计算开店科技有限公司",
+        "part": 85,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.85,
+        "running": 0.2978247,
+        "sources": [
+          {
+            "title": "水滴信用 · 浙江可计算开店科技有限公司，登记及股东摘要",
+            "url": "https://m.shuidi.cn/company-39aa337e8efbfbfe25c26b632fcacd01.html"
+          }
+        ]
+      }
+    ],
+    "pct": 0.2978247,
+    "note": "按不同机构 2026 年公开页面所列比例相乘，既不是同日股东底册，也不反映一致行动、特殊分配或实际控制。",
+    "kind": "登记比例折算",
+    "group": "",
+    "sources": [
+      {
+        "title": "水滴信用 · 杭州可计算开店科技有限公司，登记及股东摘要",
+        "url": "https://m.shuidi.cn/company-bce97c2b3c5dce6b993cbd3595e63601.html"
+      },
+      {
+        "title": "水滴信用 · 浙江可计算开店科技有限公司，登记及股东摘要",
+        "url": "https://m.shuidi.cn/company-39aa337e8efbfbfe25c26b632fcacd01.html"
+      }
+    ]
+  },
+  {
+    "id": "2014-李颖翀",
+    "other": "2014-李颖翀",
+    "holder": "李颖翀",
+    "date": "2026-12 公开页截面",
+    "firm": "杭州宇宙覆盖科技有限公司",
+    "steps": [
+      {
+        "a": "李颖翀",
+        "b": "杭州可计算开店科技有限公司",
+        "part": 35.0382,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.350382,
+        "running": 0.350382,
+        "sources": [
+          {
+            "title": "水滴信用 · 杭州可计算开店科技有限公司，登记及股东摘要",
+            "url": "https://m.shuidi.cn/company-bce97c2b3c5dce6b993cbd3595e63601.html"
+          }
+        ]
+      },
+      {
+        "a": "杭州可计算开店科技有限公司",
+        "b": "杭州宇宙覆盖科技有限公司",
+        "part": 100,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 1.0,
+        "running": 0.350382,
+        "sources": [
+          {
+            "title": "水滴信用 · 杭州宇宙覆盖科技有限公司，登记及股东摘要",
+            "url": "https://m.shuidi.cn/company-73b057dbdafce1f730dcec48ad1f5b01.html"
+          },
+          {
+            "title": "水滴信用 · 杭州可计算开店科技有限公司，登记及股东摘要",
+            "url": "https://m.shuidi.cn/company-bce97c2b3c5dce6b993cbd3595e63601.html"
+          }
+        ]
+      }
+    ],
+    "pct": 0.350382,
+    "note": "按不同机构 2026 年公开页面所列比例相乘，既不是同日股东底册，也不反映一致行动、特殊分配或实际控制。",
+    "kind": "登记比例折算",
+    "group": "",
+    "sources": [
+      {
+        "title": "水滴信用 · 杭州可计算开店科技有限公司，登记及股东摘要",
+        "url": "https://m.shuidi.cn/company-bce97c2b3c5dce6b993cbd3595e63601.html"
+      },
+      {
+        "title": "水滴信用 · 杭州宇宙覆盖科技有限公司，登记及股东摘要",
+        "url": "https://m.shuidi.cn/company-73b057dbdafce1f730dcec48ad1f5b01.html"
+      }
+    ]
+  },
+  {
+    "id": "2014-李颖翀",
+    "other": "2014-李颖翀",
+    "holder": "李颖翀",
+    "date": "2026-12 公开页截面",
+    "firm": "杭州摆客科技有限公司",
+    "steps": [
+      {
+        "a": "李颖翀",
+        "b": "杭州可计算开店科技有限公司",
+        "part": 35.0382,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.350382,
+        "running": 0.350382,
+        "sources": [
+          {
+            "title": "水滴信用 · 杭州可计算开店科技有限公司，登记及股东摘要",
+            "url": "https://m.shuidi.cn/company-bce97c2b3c5dce6b993cbd3595e63601.html"
+          }
+        ]
+      },
+      {
+        "a": "杭州可计算开店科技有限公司",
+        "b": "浙江可计算开店科技有限公司",
+        "part": 85,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.85,
+        "running": 0.2978247,
+        "sources": [
+          {
+            "title": "水滴信用 · 浙江可计算开店科技有限公司，登记及股东摘要",
+            "url": "https://m.shuidi.cn/company-39aa337e8efbfbfe25c26b632fcacd01.html"
+          }
+        ]
+      },
+      {
+        "a": "浙江可计算开店科技有限公司",
+        "b": "杭州摆客科技有限公司",
+        "part": 100,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 1.0,
+        "running": 0.2978247,
+        "sources": [
+          {
+            "title": "水滴信用 · 杭州摆客科技有限公司，登记及股东摘要",
+            "url": "https://m.shuidi.cn/company-fbf00df00e29926cffccd08130b76e33.html"
+          },
+          {
+            "title": "水滴信用 · 浙江可计算开店科技有限公司，登记及股东摘要",
+            "url": "https://m.shuidi.cn/company-39aa337e8efbfbfe25c26b632fcacd01.html"
+          }
+        ]
+      }
+    ],
+    "pct": 0.2978247,
+    "note": "按不同机构 2026 年公开页面所列比例相乘，既不是同日股东底册，也不反映一致行动、特殊分配或实际控制。",
+    "kind": "登记比例折算",
+    "group": "",
+    "sources": [
+      {
+        "title": "水滴信用 · 杭州可计算开店科技有限公司，登记及股东摘要",
+        "url": "https://m.shuidi.cn/company-bce97c2b3c5dce6b993cbd3595e63601.html"
+      },
+      {
+        "title": "水滴信用 · 浙江可计算开店科技有限公司，登记及股东摘要",
+        "url": "https://m.shuidi.cn/company-39aa337e8efbfbfe25c26b632fcacd01.html"
+      },
+      {
+        "title": "水滴信用 · 杭州摆客科技有限公司，登记及股东摘要",
+        "url": "https://m.shuidi.cn/company-fbf00df00e29926cffccd08130b76e33.html"
+      }
+    ]
+  },
+  {
+    "id": "2014-李颖翀",
+    "other": "2014-李颖翀",
+    "holder": "李颖翀",
+    "date": "2026-12 公开页截面",
+    "firm": "安吉千城万店零售有限公司",
+    "steps": [
+      {
+        "a": "李颖翀",
+        "b": "杭州可计算开店科技有限公司",
+        "part": 35.0382,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.350382,
+        "running": 0.350382,
+        "sources": [
+          {
+            "title": "水滴信用 · 杭州可计算开店科技有限公司，登记及股东摘要",
+            "url": "https://m.shuidi.cn/company-bce97c2b3c5dce6b993cbd3595e63601.html"
+          }
+        ]
+      },
+      {
+        "a": "杭州可计算开店科技有限公司",
+        "b": "浙江可计算开店科技有限公司",
+        "part": 85,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.85,
+        "running": 0.2978247,
+        "sources": [
+          {
+            "title": "水滴信用 · 浙江可计算开店科技有限公司，登记及股东摘要",
+            "url": "https://m.shuidi.cn/company-39aa337e8efbfbfe25c26b632fcacd01.html"
+          }
+        ]
+      },
+      {
+        "a": "浙江可计算开店科技有限公司",
+        "b": "杭州摆客科技有限公司",
+        "part": 100,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 1.0,
+        "running": 0.2978247,
+        "sources": [
+          {
+            "title": "水滴信用 · 杭州摆客科技有限公司，登记及股东摘要",
+            "url": "https://m.shuidi.cn/company-fbf00df00e29926cffccd08130b76e33.html"
+          },
+          {
+            "title": "水滴信用 · 浙江可计算开店科技有限公司，登记及股东摘要",
+            "url": "https://m.shuidi.cn/company-39aa337e8efbfbfe25c26b632fcacd01.html"
+          }
+        ]
+      },
+      {
+        "a": "杭州摆客科技有限公司",
+        "b": "安吉千城万店零售有限公司",
+        "part": 100,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 1.0,
+        "running": 0.2978247,
+        "sources": [
+          {
+            "title": "水滴信用 · 安吉千城万店零售有限公司，登记及股东摘要",
+            "url": "https://m.shuidi.cn/company-e7fb55b58f5c58c696b0b9cc8a155401.html"
+          },
+          {
+            "title": "水滴信用 · 杭州摆客科技有限公司，登记及股东摘要",
+            "url": "https://m.shuidi.cn/company-fbf00df00e29926cffccd08130b76e33.html"
+          }
+        ]
+      }
+    ],
+    "pct": 0.2978247,
+    "note": "按不同机构 2026 年公开页面所列比例相乘，既不是同日股东底册，也不反映一致行动、特殊分配或实际控制。",
+    "kind": "登记比例折算",
+    "group": "",
+    "sources": [
+      {
+        "title": "水滴信用 · 杭州可计算开店科技有限公司，登记及股东摘要",
+        "url": "https://m.shuidi.cn/company-bce97c2b3c5dce6b993cbd3595e63601.html"
+      },
+      {
+        "title": "水滴信用 · 浙江可计算开店科技有限公司，登记及股东摘要",
+        "url": "https://m.shuidi.cn/company-39aa337e8efbfbfe25c26b632fcacd01.html"
+      },
+      {
+        "title": "水滴信用 · 杭州摆客科技有限公司，登记及股东摘要",
+        "url": "https://m.shuidi.cn/company-fbf00df00e29926cffccd08130b76e33.html"
+      },
+      {
+        "title": "水滴信用 · 安吉千城万店零售有限公司，登记及股东摘要",
+        "url": "https://m.shuidi.cn/company-e7fb55b58f5c58c696b0b9cc8a155401.html"
+      }
+    ]
+  },
+  {
+    "id": "2014-李颖翀",
+    "other": "2014-李颖翀",
+    "holder": "李颖翀",
+    "date": "2026-12 公开页截面",
+    "firm": "杭州万一商业管理有限公司",
+    "steps": [
+      {
+        "a": "李颖翀",
+        "b": "杭州可计算开店科技有限公司",
+        "part": 35.0382,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.350382,
+        "running": 0.350382,
+        "sources": [
+          {
+            "title": "水滴信用 · 杭州可计算开店科技有限公司，登记及股东摘要",
+            "url": "https://m.shuidi.cn/company-bce97c2b3c5dce6b993cbd3595e63601.html"
+          }
+        ]
+      },
+      {
+        "a": "杭州可计算开店科技有限公司",
+        "b": "浙江可计算开店科技有限公司",
+        "part": 85,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.85,
+        "running": 0.2978247,
+        "sources": [
+          {
+            "title": "水滴信用 · 浙江可计算开店科技有限公司，登记及股东摘要",
+            "url": "https://m.shuidi.cn/company-39aa337e8efbfbfe25c26b632fcacd01.html"
+          }
+        ]
+      },
+      {
+        "a": "浙江可计算开店科技有限公司",
+        "b": "杭州万一商业管理有限公司",
+        "part": 93.9901,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.939901,
+        "running": 0.2799257333547,
+        "sources": [
+          {
+            "title": "水滴信用 · 杭州万一商业管理有限公司，登记及股东摘要",
+            "url": "https://m.shuidi.cn/company-6b1133b5cf85f1dc4b8bc647ec584574.html"
+          },
+          {
+            "title": "水滴信用 · 浙江可计算开店科技有限公司，登记及股东摘要",
+            "url": "https://m.shuidi.cn/company-39aa337e8efbfbfe25c26b632fcacd01.html"
+          }
+        ]
+      }
+    ],
+    "pct": 0.2799257333547,
+    "note": "按不同机构 2026 年公开页面所列比例相乘，既不是同日股东底册，也不反映一致行动、特殊分配或实际控制。",
+    "kind": "登记比例折算",
+    "group": "李颖翀经两条路径至杭州万一商业管理有限公司",
+    "sources": [
+      {
+        "title": "水滴信用 · 杭州可计算开店科技有限公司，登记及股东摘要",
+        "url": "https://m.shuidi.cn/company-bce97c2b3c5dce6b993cbd3595e63601.html"
+      },
+      {
+        "title": "水滴信用 · 浙江可计算开店科技有限公司，登记及股东摘要",
+        "url": "https://m.shuidi.cn/company-39aa337e8efbfbfe25c26b632fcacd01.html"
+      },
+      {
+        "title": "水滴信用 · 杭州万一商业管理有限公司，登记及股东摘要",
+        "url": "https://m.shuidi.cn/company-6b1133b5cf85f1dc4b8bc647ec584574.html"
+      }
+    ]
+  },
+  {
+    "id": "2014-李颖翀",
+    "other": "2014-李颖翀",
+    "holder": "李颖翀",
+    "date": "2026-12 公开页截面",
+    "firm": "杭州万一商业管理有限公司",
+    "steps": [
+      {
+        "a": "李颖翀",
+        "b": "杭州覆盖宇宙网络科技合伙企业（有限合伙）",
+        "part": 40,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.4,
+        "running": 0.4,
+        "sources": [
+          {
+            "title": "水滴信用 · 杭州覆盖宇宙网络科技合伙企业（有限合伙），登记及股东摘要",
+            "url": "https://m.shuidi.cn/company-8fce275383a5c16b4caa00c16d209801.html"
+          }
+        ]
+      },
+      {
+        "a": "杭州覆盖宇宙网络科技合伙企业（有限合伙）",
+        "b": "杭州万一商业管理有限公司",
+        "part": 6.0099,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.060099,
+        "running": 0.0240396,
+        "sources": [
+          {
+            "title": "水滴信用 · 杭州万一商业管理有限公司，登记及股东摘要",
+            "url": "https://m.shuidi.cn/company-6b1133b5cf85f1dc4b8bc647ec584574.html"
+          },
+          {
+            "title": "水滴信用 · 杭州覆盖宇宙网络科技合伙企业（有限合伙），登记及股东摘要",
+            "url": "https://m.shuidi.cn/company-8fce275383a5c16b4caa00c16d209801.html"
+          }
+        ]
+      }
+    ],
+    "pct": 0.0240396,
+    "note": "按不同机构 2026 年公开页面所列比例相乘，既不是同日股东底册，也不反映一致行动、特殊分配或实际控制。按合伙出资比例测算，未见具体利润分配条款。",
+    "kind": "登记比例折算",
+    "group": "李颖翀经两条路径至杭州万一商业管理有限公司",
+    "sources": [
+      {
+        "title": "水滴信用 · 杭州覆盖宇宙网络科技合伙企业（有限合伙），登记及股东摘要",
+        "url": "https://m.shuidi.cn/company-8fce275383a5c16b4caa00c16d209801.html"
+      },
+      {
+        "title": "水滴信用 · 杭州万一商业管理有限公司，登记及股东摘要",
+        "url": "https://m.shuidi.cn/company-6b1133b5cf85f1dc4b8bc647ec584574.html"
+      }
+    ]
+  },
+  {
+    "id": "2014-李颖翀",
+    "other": "2014-李颖翀",
+    "holder": "李颖翀",
+    "date": "2026-12 公开页截面",
+    "firm": "杭州卷石商业管理有限公司",
+    "steps": [
+      {
+        "a": "李颖翀",
+        "b": "杭州可计算开店科技有限公司",
+        "part": 35.0382,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.350382,
+        "running": 0.350382,
+        "sources": [
+          {
+            "title": "水滴信用 · 杭州可计算开店科技有限公司，登记及股东摘要",
+            "url": "https://m.shuidi.cn/company-bce97c2b3c5dce6b993cbd3595e63601.html"
+          }
+        ]
+      },
+      {
+        "a": "杭州可计算开店科技有限公司",
+        "b": "浙江可计算开店科技有限公司",
+        "part": 85,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.85,
+        "running": 0.2978247,
+        "sources": [
+          {
+            "title": "水滴信用 · 浙江可计算开店科技有限公司，登记及股东摘要",
+            "url": "https://m.shuidi.cn/company-39aa337e8efbfbfe25c26b632fcacd01.html"
+          }
+        ]
+      },
+      {
+        "a": "浙江可计算开店科技有限公司",
+        "b": "杭州万一商业管理有限公司",
+        "part": 93.9901,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.939901,
+        "running": 0.2799257333547,
+        "sources": [
+          {
+            "title": "水滴信用 · 杭州万一商业管理有限公司，登记及股东摘要",
+            "url": "https://m.shuidi.cn/company-6b1133b5cf85f1dc4b8bc647ec584574.html"
+          },
+          {
+            "title": "水滴信用 · 浙江可计算开店科技有限公司，登记及股东摘要",
+            "url": "https://m.shuidi.cn/company-39aa337e8efbfbfe25c26b632fcacd01.html"
+          }
+        ]
+      },
+      {
+        "a": "杭州万一商业管理有限公司",
+        "b": "杭州卷石商业管理有限公司",
+        "part": 40,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.4,
+        "running": 0.11197029334188,
+        "sources": [
+          {
+            "title": "水滴信用 · 杭州卷石商业管理有限公司，登记及股东摘要",
+            "url": "https://m.shuidi.cn/company-3cf18903fe670638bb5852e68ebe8b01.html"
+          }
+        ]
+      }
+    ],
+    "pct": 0.11197029334188,
+    "note": "按不同机构 2026 年公开页面所列比例相乘，既不是同日股东底册，也不反映一致行动、特殊分配或实际控制。",
+    "kind": "登记比例折算",
+    "group": "李颖翀经两条路径至杭州卷石商业管理有限公司",
+    "sources": [
+      {
+        "title": "水滴信用 · 杭州可计算开店科技有限公司，登记及股东摘要",
+        "url": "https://m.shuidi.cn/company-bce97c2b3c5dce6b993cbd3595e63601.html"
+      },
+      {
+        "title": "水滴信用 · 浙江可计算开店科技有限公司，登记及股东摘要",
+        "url": "https://m.shuidi.cn/company-39aa337e8efbfbfe25c26b632fcacd01.html"
+      },
+      {
+        "title": "水滴信用 · 杭州万一商业管理有限公司，登记及股东摘要",
+        "url": "https://m.shuidi.cn/company-6b1133b5cf85f1dc4b8bc647ec584574.html"
+      },
+      {
+        "title": "水滴信用 · 杭州卷石商业管理有限公司，登记及股东摘要",
+        "url": "https://m.shuidi.cn/company-3cf18903fe670638bb5852e68ebe8b01.html"
+      }
+    ]
+  },
+  {
+    "id": "2014-李颖翀",
+    "other": "2014-李颖翀",
+    "holder": "李颖翀",
+    "date": "2026-12 公开页截面",
+    "firm": "杭州卷石商业管理有限公司",
+    "steps": [
+      {
+        "a": "李颖翀",
+        "b": "杭州覆盖宇宙网络科技合伙企业（有限合伙）",
+        "part": 40,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.4,
+        "running": 0.4,
+        "sources": [
+          {
+            "title": "水滴信用 · 杭州覆盖宇宙网络科技合伙企业（有限合伙），登记及股东摘要",
+            "url": "https://m.shuidi.cn/company-8fce275383a5c16b4caa00c16d209801.html"
+          }
+        ]
+      },
+      {
+        "a": "杭州覆盖宇宙网络科技合伙企业（有限合伙）",
+        "b": "杭州万一商业管理有限公司",
+        "part": 6.0099,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.060099,
+        "running": 0.0240396,
+        "sources": [
+          {
+            "title": "水滴信用 · 杭州万一商业管理有限公司，登记及股东摘要",
+            "url": "https://m.shuidi.cn/company-6b1133b5cf85f1dc4b8bc647ec584574.html"
+          },
+          {
+            "title": "水滴信用 · 杭州覆盖宇宙网络科技合伙企业（有限合伙），登记及股东摘要",
+            "url": "https://m.shuidi.cn/company-8fce275383a5c16b4caa00c16d209801.html"
+          }
+        ]
+      },
+      {
+        "a": "杭州万一商业管理有限公司",
+        "b": "杭州卷石商业管理有限公司",
+        "part": 40,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.4,
+        "running": 0.00961584,
+        "sources": [
+          {
+            "title": "水滴信用 · 杭州卷石商业管理有限公司，登记及股东摘要",
+            "url": "https://m.shuidi.cn/company-3cf18903fe670638bb5852e68ebe8b01.html"
+          }
+        ]
+      }
+    ],
+    "pct": 0.00961584,
+    "note": "按不同机构 2026 年公开页面所列比例相乘，既不是同日股东底册，也不反映一致行动、特殊分配或实际控制。按合伙出资比例测算，未见具体利润分配条款。",
+    "kind": "登记比例折算",
+    "group": "李颖翀经两条路径至杭州卷石商业管理有限公司",
+    "sources": [
+      {
+        "title": "水滴信用 · 杭州覆盖宇宙网络科技合伙企业（有限合伙），登记及股东摘要",
+        "url": "https://m.shuidi.cn/company-8fce275383a5c16b4caa00c16d209801.html"
+      },
+      {
+        "title": "水滴信用 · 杭州万一商业管理有限公司，登记及股东摘要",
+        "url": "https://m.shuidi.cn/company-6b1133b5cf85f1dc4b8bc647ec584574.html"
+      },
+      {
+        "title": "水滴信用 · 杭州卷石商业管理有限公司，登记及股东摘要",
+        "url": "https://m.shuidi.cn/company-3cf18903fe670638bb5852e68ebe8b01.html"
+      }
+    ]
+  },
+  {
+    "id": "2014-李颖翀",
+    "other": "",
+    "holder": "杭州市拱墅区财政局",
+    "date": "2026-12 公开页截面",
+    "firm": "浙江可计算开店科技有限公司",
+    "steps": [
+      {
+        "a": "杭州市拱墅区财政局",
+        "b": "杭州市拱墅区国有资本控股集团有限公司",
+        "part": 100,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 1.0,
+        "running": 1.0,
+        "sources": [
+          {
+            "title": "水滴信用 · 杭州市拱墅区国有资本控股集团有限公司，登记及股东摘要",
+            "url": "https://m.shuidi.cn/company-a23fb741542318ba388e648cd3fa752a.html"
+          }
+        ]
+      },
+      {
+        "a": "杭州市拱墅区国有资本控股集团有限公司",
+        "b": "杭州市拱墅区国有投资集团有限公司",
+        "part": 100,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 1.0,
+        "running": 1.0,
+        "sources": [
+          {
+            "title": "水滴信用 · 杭州市拱墅区国有投资集团有限公司，登记及股东摘要",
+            "url": "https://m.shuidi.cn/company-03d5dc16c8df027b2aa4361d43a0c425.html"
+          }
+        ]
+      },
+      {
+        "a": "杭州市拱墅区国有投资集团有限公司",
+        "b": "杭州拱墅国投产业发展有限公司",
+        "part": 100,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 1.0,
+        "running": 1.0,
+        "sources": [
+          {
+            "title": "水滴信用 · 杭州拱墅国投产业发展有限公司，登记及股东摘要",
+            "url": "https://m.shuidi.cn/company-490f5f541f7b4fb53a0c8d9c4ccc1ac4.html"
+          }
+        ]
+      },
+      {
+        "a": "杭州拱墅国投产业发展有限公司",
+        "b": "杭州拱墅产业基金有限公司",
+        "part": 100,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 1.0,
+        "running": 1.0,
+        "sources": [
+          {
+            "title": "水滴信用 · 杭州拱墅产业基金有限公司，登记及股东摘要",
+            "url": "https://m.shuidi.cn/company-56b51a75b45de2c18603af4ebd95624a.html"
+          }
+        ]
+      },
+      {
+        "a": "杭州拱墅产业基金有限公司",
+        "b": "浙江可计算开店科技有限公司",
+        "part": 6.6667,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.066667,
+        "running": 0.066667,
+        "sources": [
+          {
+            "title": "水滴信用 · 浙江可计算开店科技有限公司，登记及股东摘要",
+            "url": "https://m.shuidi.cn/company-39aa337e8efbfbfe25c26b632fcacd01.html"
+          }
+        ]
+      }
+    ],
+    "pct": 0.066667,
+    "note": "出资路径仅解释公告中的产业基金来自哪一层。登记比例不代表财政局对具体项目直接持股或参与经营。",
+    "kind": "登记比例折算",
+    "group": "",
+    "sources": [
+      {
+        "title": "水滴信用 · 杭州市拱墅区国有资本控股集团有限公司，登记及股东摘要",
+        "url": "https://m.shuidi.cn/company-a23fb741542318ba388e648cd3fa752a.html"
+      },
+      {
+        "title": "水滴信用 · 杭州市拱墅区国有投资集团有限公司，登记及股东摘要",
+        "url": "https://m.shuidi.cn/company-03d5dc16c8df027b2aa4361d43a0c425.html"
+      },
+      {
+        "title": "水滴信用 · 杭州拱墅国投产业发展有限公司，登记及股东摘要",
+        "url": "https://m.shuidi.cn/company-490f5f541f7b4fb53a0c8d9c4ccc1ac4.html"
+      },
+      {
+        "title": "水滴信用 · 杭州拱墅产业基金有限公司，登记及股东摘要",
+        "url": "https://m.shuidi.cn/company-56b51a75b45de2c18603af4ebd95624a.html"
+      },
+      {
+        "title": "水滴信用 · 浙江可计算开店科技有限公司，登记及股东摘要",
+        "url": "https://m.shuidi.cn/company-39aa337e8efbfbfe25c26b632fcacd01.html"
+      }
+    ]
+  },
+  {
+    "id": "2014-李颖翀",
+    "other": "",
+    "holder": "招商局集团有限公司",
+    "date": "2026-12 公开页截面",
+    "firm": "杭州可计算开店科技有限公司",
+    "steps": [
+      {
+        "a": "招商局集团有限公司",
+        "b": "招商局创新科技（集团）有限公司",
+        "part": 100,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 1.0,
+        "running": 1.0,
+        "sources": [
+          {
+            "title": "水滴信用 · 招商局创新科技（集团）有限公司，登记及股东摘要",
+            "url": "https://m.shuidi.cn/company-2a4bb873557c199dde2afba1b312ac01.html"
+          }
+        ]
+      },
+      {
+        "a": "招商局创新科技（集团）有限公司",
+        "b": "深圳市招投控股有限责任公司",
+        "part": 100,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 1.0,
+        "running": 1.0,
+        "sources": [
+          {
+            "title": "水滴信用 · 深圳市招投控股有限责任公司，登记及股东摘要",
+            "url": "https://m.shuidi.cn/company-d20a74752de32c360b13bb64a0e29101.html"
+          }
+        ]
+      },
+      {
+        "a": "深圳市招投控股有限责任公司",
+        "b": "深圳市招控投资有限责任公司",
+        "part": 100,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 1.0,
+        "running": 1.0,
+        "sources": [
+          {
+            "title": "水滴信用 · 深圳市招控投资有限责任公司，登记及股东摘要",
+            "url": "https://m.shuidi.cn/company-822794b5bf690b6ffb8c665d67896501.html"
+          }
+        ]
+      },
+      {
+        "a": "深圳市招控投资有限责任公司",
+        "b": "深圳市招商局创新投资基金中心（有限合伙）",
+        "part": 99.9,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.999,
+        "running": 0.999,
+        "sources": [
+          {
+            "title": "水滴信用 · 深圳市招商局创新投资基金中心（有限合伙），登记及股东摘要",
+            "url": "https://m.shuidi.cn/company-e061aef7fa4e91ce781514d7c753a1d8.html"
+          }
+        ]
+      },
+      {
+        "a": "深圳市招商局创新投资基金中心（有限合伙）",
+        "b": "杭州可计算开店科技有限公司",
+        "part": 14.273,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.14273,
+        "running": 0.14258727,
+        "sources": [
+          {
+            "title": "水滴信用 · 杭州可计算开店科技有限公司，登记及股东摘要",
+            "url": "https://m.shuidi.cn/company-bce97c2b3c5dce6b993cbd3595e63601.html"
+          }
+        ]
+      }
+    ],
+    "pct": 0.14258727,
+    "note": "两条分支回到同一基金。采用合伙出资占比，不能代替管理费、业绩报酬或投资分配条款。",
+    "kind": "登记比例折算",
+    "group": "招商局集团经两名基金出资人至杭州可计算",
+    "sources": [
+      {
+        "title": "水滴信用 · 招商局创新科技（集团）有限公司，登记及股东摘要",
+        "url": "https://m.shuidi.cn/company-2a4bb873557c199dde2afba1b312ac01.html"
+      },
+      {
+        "title": "水滴信用 · 深圳市招投控股有限责任公司，登记及股东摘要",
+        "url": "https://m.shuidi.cn/company-d20a74752de32c360b13bb64a0e29101.html"
+      },
+      {
+        "title": "水滴信用 · 深圳市招控投资有限责任公司，登记及股东摘要",
+        "url": "https://m.shuidi.cn/company-822794b5bf690b6ffb8c665d67896501.html"
+      },
+      {
+        "title": "水滴信用 · 深圳市招商局创新投资基金中心（有限合伙），登记及股东摘要",
+        "url": "https://m.shuidi.cn/company-e061aef7fa4e91ce781514d7c753a1d8.html"
+      },
+      {
+        "title": "水滴信用 · 杭州可计算开店科技有限公司，登记及股东摘要",
+        "url": "https://m.shuidi.cn/company-bce97c2b3c5dce6b993cbd3595e63601.html"
+      }
+    ]
+  },
+  {
+    "id": "2014-李颖翀",
+    "other": "",
+    "holder": "招商局集团有限公司",
+    "date": "2026-12 公开页截面",
+    "firm": "杭州可计算开店科技有限公司",
+    "steps": [
+      {
+        "a": "招商局集团有限公司",
+        "b": "招商局创新科技（集团）有限公司",
+        "part": 100,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 1.0,
+        "running": 1.0,
+        "sources": [
+          {
+            "title": "水滴信用 · 招商局创新科技（集团）有限公司，登记及股东摘要",
+            "url": "https://m.shuidi.cn/company-2a4bb873557c199dde2afba1b312ac01.html"
+          }
+        ]
+      },
+      {
+        "a": "招商局创新科技（集团）有限公司",
+        "b": "深圳市招投控股有限责任公司",
+        "part": 100,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 1.0,
+        "running": 1.0,
+        "sources": [
+          {
+            "title": "水滴信用 · 深圳市招投控股有限责任公司，登记及股东摘要",
+            "url": "https://m.shuidi.cn/company-d20a74752de32c360b13bb64a0e29101.html"
+          }
+        ]
+      },
+      {
+        "a": "深圳市招投控股有限责任公司",
+        "b": "深圳市招投管理有限责任公司",
+        "part": 100,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 1.0,
+        "running": 1.0,
+        "sources": [
+          {
+            "title": "水滴信用 · 深圳市招投管理有限责任公司，登记及股东摘要",
+            "url": "https://m.shuidi.cn/company-619ae7c9995639709797d8b348ce8601.html"
+          }
+        ]
+      },
+      {
+        "a": "深圳市招投管理有限责任公司",
+        "b": "招商局创新投资管理有限责任公司",
+        "part": 100,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 1.0,
+        "running": 1.0,
+        "sources": [
+          {
+            "title": "水滴信用 · 招商局创新投资管理有限责任公司，登记及股东摘要",
+            "url": "https://m.shuidi.cn/company-d29429675d6b9a0e5a7283f781017efe.html"
+          }
+        ]
+      },
+      {
+        "a": "招商局创新投资管理有限责任公司",
+        "b": "深圳市招商局创新投资基金中心（有限合伙）",
+        "part": 0.1,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.001,
+        "running": 0.001,
+        "sources": [
+          {
+            "title": "水滴信用 · 深圳市招商局创新投资基金中心（有限合伙），登记及股东摘要",
+            "url": "https://m.shuidi.cn/company-e061aef7fa4e91ce781514d7c753a1d8.html"
+          }
+        ]
+      },
+      {
+        "a": "深圳市招商局创新投资基金中心（有限合伙）",
+        "b": "杭州可计算开店科技有限公司",
+        "part": 14.273,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.14273,
+        "running": 0.00014273,
+        "sources": [
+          {
+            "title": "水滴信用 · 杭州可计算开店科技有限公司，登记及股东摘要",
+            "url": "https://m.shuidi.cn/company-bce97c2b3c5dce6b993cbd3595e63601.html"
+          }
+        ]
+      }
+    ],
+    "pct": 0.00014273,
+    "note": "两条分支回到同一基金。采用合伙出资占比，不能代替管理费、业绩报酬或投资分配条款。",
+    "kind": "登记比例折算",
+    "group": "招商局集团经两名基金出资人至杭州可计算",
+    "sources": [
+      {
+        "title": "水滴信用 · 招商局创新科技（集团）有限公司，登记及股东摘要",
+        "url": "https://m.shuidi.cn/company-2a4bb873557c199dde2afba1b312ac01.html"
+      },
+      {
+        "title": "水滴信用 · 深圳市招投控股有限责任公司，登记及股东摘要",
+        "url": "https://m.shuidi.cn/company-d20a74752de32c360b13bb64a0e29101.html"
+      },
+      {
+        "title": "水滴信用 · 深圳市招投管理有限责任公司，登记及股东摘要",
+        "url": "https://m.shuidi.cn/company-619ae7c9995639709797d8b348ce8601.html"
+      },
+      {
+        "title": "水滴信用 · 招商局创新投资管理有限责任公司，登记及股东摘要",
+        "url": "https://m.shuidi.cn/company-d29429675d6b9a0e5a7283f781017efe.html"
+      },
+      {
+        "title": "水滴信用 · 深圳市招商局创新投资基金中心（有限合伙），登记及股东摘要",
+        "url": "https://m.shuidi.cn/company-e061aef7fa4e91ce781514d7c753a1d8.html"
+      },
+      {
+        "title": "水滴信用 · 杭州可计算开店科技有限公司，登记及股东摘要",
+        "url": "https://m.shuidi.cn/company-bce97c2b3c5dce6b993cbd3595e63601.html"
+      }
+    ]
+  },
+  {
+    "id": "2002-蒋雪冬",
+    "other": "",
+    "holder": "蚂蚁链（上海）数字科技有限公司",
+    "date": "2023-12 变更口径",
+    "firm": "浙江浙达能源科技有限公司",
+    "steps": [
+      {
+        "a": "蚂蚁链（上海）数字科技有限公司",
+        "b": "上海云镌企业管理咨询有限公司",
+        "part": 100,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 1.0,
+        "running": 1.0,
+        "sources": [
+          {
+            "title": "长江网 · 上海云镌所属公司，2023-03-15",
+            "url": "https://news.cjn.cn/hbpd_19912/jj_19921/202303/t4488651.htm"
+          },
+          {
+            "title": "证券日报网 · 超图软件答投资者问，2026-02-03",
+            "url": "https://finance.eastmoney.com/a/202602033640353434.html"
+          }
+        ]
+      },
+      {
+        "a": "上海云镌企业管理咨询有限公司",
+        "b": "浙江浙达能源科技有限公司",
+        "part": 4.03,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.0403,
+        "running": 0.0403,
+        "sources": [
+          {
+            "title": "界面新闻 · 上海云镌新增股东与注册资本变化",
+            "url": "https://www.jiemian.com/article/10586597.html"
+          }
+        ]
+      }
+    ],
+    "pct": 0.0403,
+    "note": "2023 年 3 月与 2026 年 2 月两份材料均写明全资关系，内层取 2023 年 12 月企业变更报道。缺同日全套底册，仅为历史条件估算。",
+    "kind": "跨期参照",
+    "group": "",
+    "sources": [
+      {
+        "title": "长江网 · 上海云镌所属公司，2023-03-15",
+        "url": "https://news.cjn.cn/hbpd_19912/jj_19921/202303/t4488651.htm"
+      },
+      {
+        "title": "证券日报网 · 超图软件答投资者问，2026-02-03",
+        "url": "https://finance.eastmoney.com/a/202602033640353434.html"
+      },
+      {
+        "title": "界面新闻 · 上海云镌新增股东与注册资本变化",
+        "url": "https://www.jiemian.com/article/10586597.html"
+      }
+    ]
+  },
+  {
+    "id": "1998-黄建樟",
+    "other": "",
+    "holder": "浙江省交通投资集团有限公司",
+    "date": "2026-06-30",
+    "firm": "浙江交工集团股份有限公司",
+    "steps": [
+      {
+        "a": "浙江省交通投资集团有限公司",
+        "b": "浙江交通科技股份有限公司",
+        "part": 1153059409,
+        "total": 2674299530,
+        "unit": "股",
+        "pct": 0.4311631498510565,
+        "running": 0.4311631498510565,
+        "sources": [
+          {
+            "title": "浙江交科 2026 年半年报 · 半年末总股本，PDF 第 33 页",
+            "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-08-28/16569b19-6db9-4d57-a552-db68858ab1a4.PDF#page=33"
+          },
+          {
+            "title": "浙江交科 2026 年半年报 · 半年末前十大股东，PDF 第 35 页",
+            "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-08-28/16569b19-6db9-4d57-a552-db68858ab1a4.PDF#page=35"
+          }
+        ]
+      },
+      {
+        "a": "浙江交通科技股份有限公司",
+        "b": "浙江交工集团股份有限公司",
+        "part": 100,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 1.0,
+        "running": 0.4311631498510565,
+        "sources": [
+          {
+            "title": "浙江交科 2026 年半年报 · 浙江交工持股栏，PDF 第 156 页",
+            "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-08-28/16569b19-6db9-4d57-a552-db68858ab1a4.PDF#page=156"
+          }
+        ]
+      }
+    ],
+    "pct": 0.4311631498510565,
+    "note": "交科对子公司浙江交工直接持有 100%。登记的是关联企业路径。",
+    "kind": "历史折算",
+    "group": "",
+    "sources": [
+      {
+        "title": "浙江交科 2026 年半年报 · 半年末总股本，PDF 第 33 页",
+        "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-08-28/16569b19-6db9-4d57-a552-db68858ab1a4.PDF#page=33"
+      },
+      {
+        "title": "浙江交科 2026 年半年报 · 半年末前十大股东，PDF 第 35 页",
+        "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-08-28/16569b19-6db9-4d57-a552-db68858ab1a4.PDF#page=35"
+      },
+      {
+        "title": "浙江交科 2026 年半年报 · 浙江交工持股栏，PDF 第 156 页",
+        "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-08-28/16569b19-6db9-4d57-a552-db68858ab1a4.PDF#page=156"
+      }
+    ]
+  },
+  {
+    "id": "1999-蒋伟良",
+    "other": "",
+    "holder": "宁波东融资本管理有限公司",
+    "date": "2015-08-20",
+    "firm": "深圳市力合微电子股份有限公司",
+    "steps": [
+      {
+        "a": "宁波东融资本管理有限公司",
+        "b": "宁波华瓯东融股权投资基金管理有限公司",
+        "part": 40,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.4,
+        "running": 0.4,
+        "sources": [
+          {
+            "title": "力合微创业板申报稿 · PDF 第 40 页 · 宁波东钱股权结构图，华瓯东融、东钱慧谷和东融资本",
+            "url": "https://stock.tianyancha.com/Announcement/cninfo/a8a99ddcd1dccb40e21631278cb90a67.pdf#page=40"
+          }
+        ]
+      },
+      {
+        "a": "宁波华瓯东融股权投资基金管理有限公司",
+        "b": "宁波东钱智汇股权投资合伙企业（有限合伙）",
+        "part": 0.0026,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 2.6e-05,
+        "running": 1.04e-05,
+        "sources": [
+          {
+            "title": "力合微创业板申报稿 · PDF 第 40 页 · 宁波东钱股权结构图，华瓯东融、东钱慧谷和东融资本",
+            "url": "https://stock.tianyancha.com/Announcement/cninfo/a8a99ddcd1dccb40e21631278cb90a67.pdf#page=40"
+          }
+        ]
+      },
+      {
+        "a": "宁波东钱智汇股权投资合伙企业（有限合伙）",
+        "b": "深圳市力合微电子股份有限公司",
+        "part": 500,
+        "total": 7300,
+        "unit": "万股",
+        "pct": 0.0684931506849315,
+        "running": 7.123287671232877e-07,
+        "sources": [
+          {
+            "title": "力合微创业板申报稿 · PDF 第 58 页 · 发行前总股本及前十名股东",
+            "url": "https://stock.tianyancha.com/Announcement/cninfo/a8a99ddcd1dccb40e21631278cb90a67.pdf#page=58"
+          }
+        ]
+      }
+    ],
+    "pct": 7.123287671232877e-07,
+    "note": "按图示百分比逐层相乘，舍入可能影响末位。两条路径均从雇主出发，管理费、业绩报酬、协议权利和个人权益均未推算。宁波东钱于 2019 年退出。",
+    "kind": "历史折算",
+    "group": "东融资本经华瓯东融至力合微",
+    "sources": [
+      {
+        "title": "力合微创业板申报稿 · PDF 第 40 页 · 宁波东钱股权结构图，华瓯东融、东钱慧谷和东融资本",
+        "url": "https://stock.tianyancha.com/Announcement/cninfo/a8a99ddcd1dccb40e21631278cb90a67.pdf#page=40"
+      },
+      {
+        "title": "力合微创业板申报稿 · PDF 第 58 页 · 发行前总股本及前十名股东",
+        "url": "https://stock.tianyancha.com/Announcement/cninfo/a8a99ddcd1dccb40e21631278cb90a67.pdf#page=58"
+      }
+    ]
+  },
+  {
+    "id": "1999-蒋伟良",
+    "other": "",
+    "holder": "宁波东融资本管理有限公司",
+    "date": "2015-08-20",
+    "firm": "深圳市力合微电子股份有限公司",
+    "steps": [
+      {
+        "a": "宁波东融资本管理有限公司",
+        "b": "宁波华瓯东融股权投资基金管理有限公司",
+        "part": 40,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.4,
+        "running": 0.4,
+        "sources": [
+          {
+            "title": "力合微创业板申报稿 · PDF 第 40 页 · 宁波东钱股权结构图，华瓯东融、东钱慧谷和东融资本",
+            "url": "https://stock.tianyancha.com/Announcement/cninfo/a8a99ddcd1dccb40e21631278cb90a67.pdf#page=40"
+          }
+        ]
+      },
+      {
+        "a": "宁波华瓯东融股权投资基金管理有限公司",
+        "b": "宁波东钱慧谷投资管理合伙企业（有限合伙）",
+        "part": 6,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.06,
+        "running": 0.024,
+        "sources": [
+          {
+            "title": "力合微创业板申报稿 · PDF 第 40 页 · 宁波东钱股权结构图，华瓯东融、东钱慧谷和东融资本",
+            "url": "https://stock.tianyancha.com/Announcement/cninfo/a8a99ddcd1dccb40e21631278cb90a67.pdf#page=40"
+          }
+        ]
+      },
+      {
+        "a": "宁波东钱慧谷投资管理合伙企业（有限合伙）",
+        "b": "宁波东钱智汇股权投资合伙企业（有限合伙）",
+        "part": 1.0165,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.010165,
+        "running": 0.00024396,
+        "sources": [
+          {
+            "title": "力合微创业板申报稿 · PDF 第 40 页 · 宁波东钱股权结构图，华瓯东融、东钱慧谷和东融资本",
+            "url": "https://stock.tianyancha.com/Announcement/cninfo/a8a99ddcd1dccb40e21631278cb90a67.pdf#page=40"
+          }
+        ]
+      },
+      {
+        "a": "宁波东钱智汇股权投资合伙企业（有限合伙）",
+        "b": "深圳市力合微电子股份有限公司",
+        "part": 500,
+        "total": 7300,
+        "unit": "万股",
+        "pct": 0.0684931506849315,
+        "running": 1.670958904109589e-05,
+        "sources": [
+          {
+            "title": "力合微创业板申报稿 · PDF 第 58 页 · 发行前总股本及前十名股东",
+            "url": "https://stock.tianyancha.com/Announcement/cninfo/a8a99ddcd1dccb40e21631278cb90a67.pdf#page=58"
+          }
+        ]
+      }
+    ],
+    "pct": 1.670958904109589e-05,
+    "note": "按图示百分比逐层相乘，舍入可能影响末位。两条路径均从雇主出发，管理费、业绩报酬、协议权利和个人权益均未推算。宁波东钱于 2019 年退出。",
+    "kind": "历史折算",
+    "group": "东融资本经华瓯东融至力合微",
+    "sources": [
+      {
+        "title": "力合微创业板申报稿 · PDF 第 40 页 · 宁波东钱股权结构图，华瓯东融、东钱慧谷和东融资本",
+        "url": "https://stock.tianyancha.com/Announcement/cninfo/a8a99ddcd1dccb40e21631278cb90a67.pdf#page=40"
+      },
+      {
+        "title": "力合微创业板申报稿 · PDF 第 58 页 · 发行前总股本及前十名股东",
+        "url": "https://stock.tianyancha.com/Announcement/cninfo/a8a99ddcd1dccb40e21631278cb90a67.pdf#page=58"
+      }
+    ]
+  },
+  {
+    "id": "2013-刘俊飙",
+    "other": "",
+    "holder": "戴珅懿",
+    "date": "2023—2024 年登记页拼接",
+    "firm": "杭州妞诺霄云大数据科技有限公司",
+    "steps": [
+      {
+        "a": "戴珅懿",
+        "b": "杭州妞诺科技有限公司",
+        "part": 201.2763,
+        "total": 969.6601,
+        "unit": "万元",
+        "pct": 0.2075740767305987,
+        "running": 0.2075740767305987,
+        "sources": [
+          {
+            "title": "水滴信用 · 杭州妞诺科技，注册资本及股东信息",
+            "url": "https://m.shuidi.cn/company-7fc2d2af99586a0d31d714ea5caa9947.html"
+          }
+        ]
+      },
+      {
+        "a": "杭州妞诺科技有限公司",
+        "b": "杭州妞诺霄云大数据科技有限公司",
+        "part": 430,
+        "total": 430,
+        "unit": "万元",
+        "pct": 1.0,
+        "running": 0.2075740767305987,
+        "sources": [
+          {
+            "title": "水滴信用 · 杭州妞诺霄云，法人股东与主要人员",
+            "url": "https://m.shuidi.cn/company-db0ec7434a4c902c3f2d8db32e2b6001.html"
+          }
+        ]
+      }
+    ],
+    "pct": 0.2075740767305987,
+    "note": "三家企业的核准日期有差异，只示意公开路径。分母采用水滴信用，未与 36氪混算。此路径不属于刘俊飙。",
+    "kind": "跨期示意",
+    "group": "",
+    "sources": [
+      {
+        "title": "水滴信用 · 杭州妞诺科技，注册资本及股东信息",
+        "url": "https://m.shuidi.cn/company-7fc2d2af99586a0d31d714ea5caa9947.html"
+      },
+      {
+        "title": "水滴信用 · 杭州妞诺霄云，法人股东与主要人员",
+        "url": "https://m.shuidi.cn/company-db0ec7434a4c902c3f2d8db32e2b6001.html"
+      }
+    ]
+  },
+  {
+    "id": "2013-刘俊飙",
+    "other": "",
+    "holder": "曹锋",
+    "date": "2023—2024 年登记页拼接",
+    "firm": "杭州妞诺霄云大数据科技有限公司",
+    "steps": [
+      {
+        "a": "曹锋",
+        "b": "浙江金懿鸿科技有限公司",
+        "part": 900,
+        "total": 1000,
+        "unit": "万元",
+        "pct": 0.9,
+        "running": 0.9,
+        "sources": [
+          {
+            "title": "水滴信用 · 浙江金懿鸿，股东信息及认缴金额",
+            "url": "https://m.shuidi.cn/company-714c6ecd2f38a4e21b0e7179c036ce01.html"
+          }
+        ]
+      },
+      {
+        "a": "浙江金懿鸿科技有限公司",
+        "b": "杭州妞诺科技有限公司",
+        "part": 164.5568,
+        "total": 969.6601,
+        "unit": "万元",
+        "pct": 0.16970565252710718,
+        "running": 0.15273508727439647,
+        "sources": [
+          {
+            "title": "水滴信用 · 杭州妞诺科技，注册资本及股东信息",
+            "url": "https://m.shuidi.cn/company-7fc2d2af99586a0d31d714ea5caa9947.html"
+          }
+        ]
+      },
+      {
+        "a": "杭州妞诺科技有限公司",
+        "b": "杭州妞诺霄云大数据科技有限公司",
+        "part": 430,
+        "total": 430,
+        "unit": "万元",
+        "pct": 1.0,
+        "running": 0.15273508727439647,
+        "sources": [
+          {
+            "title": "水滴信用 · 杭州妞诺霄云，法人股东与主要人员",
+            "url": "https://m.shuidi.cn/company-db0ec7434a4c902c3f2d8db32e2b6001.html"
+          }
+        ]
+      }
+    ],
+    "pct": 0.15273508727439647,
+    "note": "三家企业的核准日期有差异，只示意公开路径。分母采用水滴信用，未与 36氪混算。此路径不属于刘俊飙。",
+    "kind": "跨期示意",
+    "group": "",
+    "sources": [
+      {
+        "title": "水滴信用 · 浙江金懿鸿，股东信息及认缴金额",
+        "url": "https://m.shuidi.cn/company-714c6ecd2f38a4e21b0e7179c036ce01.html"
+      },
+      {
+        "title": "水滴信用 · 杭州妞诺科技，注册资本及股东信息",
+        "url": "https://m.shuidi.cn/company-7fc2d2af99586a0d31d714ea5caa9947.html"
+      },
+      {
+        "title": "水滴信用 · 杭州妞诺霄云，法人股东与主要人员",
+        "url": "https://m.shuidi.cn/company-db0ec7434a4c902c3f2d8db32e2b6001.html"
+      }
+    ]
+  },
+  {
+    "id": "2013-刘俊飙",
+    "other": "",
+    "holder": "陈显明",
+    "date": "2023—2024 年登记页拼接",
+    "firm": "杭州妞诺霄云大数据科技有限公司",
+    "steps": [
+      {
+        "a": "陈显明",
+        "b": "浙江金懿鸿科技有限公司",
+        "part": 100,
+        "total": 1000,
+        "unit": "万元",
+        "pct": 0.1,
+        "running": 0.1,
+        "sources": [
+          {
+            "title": "水滴信用 · 浙江金懿鸿，股东信息及认缴金额",
+            "url": "https://m.shuidi.cn/company-714c6ecd2f38a4e21b0e7179c036ce01.html"
+          }
+        ]
+      },
+      {
+        "a": "浙江金懿鸿科技有限公司",
+        "b": "杭州妞诺科技有限公司",
+        "part": 164.5568,
+        "total": 969.6601,
+        "unit": "万元",
+        "pct": 0.16970565252710718,
+        "running": 0.016970565252710717,
+        "sources": [
+          {
+            "title": "水滴信用 · 杭州妞诺科技，注册资本及股东信息",
+            "url": "https://m.shuidi.cn/company-7fc2d2af99586a0d31d714ea5caa9947.html"
+          }
+        ]
+      },
+      {
+        "a": "杭州妞诺科技有限公司",
+        "b": "杭州妞诺霄云大数据科技有限公司",
+        "part": 430,
+        "total": 430,
+        "unit": "万元",
+        "pct": 1.0,
+        "running": 0.016970565252710717,
+        "sources": [
+          {
+            "title": "水滴信用 · 杭州妞诺霄云，法人股东与主要人员",
+            "url": "https://m.shuidi.cn/company-db0ec7434a4c902c3f2d8db32e2b6001.html"
+          }
+        ]
+      }
+    ],
+    "pct": 0.016970565252710717,
+    "note": "三家企业的核准日期有差异，只示意公开路径。分母采用水滴信用，未与 36氪混算。此路径不属于刘俊飙。",
+    "kind": "跨期示意",
+    "group": "",
+    "sources": [
+      {
+        "title": "水滴信用 · 浙江金懿鸿，股东信息及认缴金额",
+        "url": "https://m.shuidi.cn/company-714c6ecd2f38a4e21b0e7179c036ce01.html"
+      },
+      {
+        "title": "水滴信用 · 杭州妞诺科技，注册资本及股东信息",
+        "url": "https://m.shuidi.cn/company-7fc2d2af99586a0d31d714ea5caa9947.html"
+      },
+      {
+        "title": "水滴信用 · 杭州妞诺霄云，法人股东与主要人员",
+        "url": "https://m.shuidi.cn/company-db0ec7434a4c902c3f2d8db32e2b6001.html"
+      }
+    ]
+  }
+]

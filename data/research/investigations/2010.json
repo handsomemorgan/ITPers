@@ -1,0 +1,202 @@
+[
+  {
+    "id": "2010-任侃",
+    "title": "曲线能告诉你过去，文字能否改变明天的预测",
+    "key": "一个人说“明天是世界杯决赛”，怎样让只看过历史数字的模型理解这句话对预测有什么影响？",
+    "story": "任侃从计算机研究走进微软亚洲研究院，随后回高校带学生。研究组把这个问题拆成几个可以分别检验的部分。Kairos 先看相对小的模型能否处理多种曲线。GenTS 让模型同时读懂数值和描述。TADiff 则给出另一种条件，追问同一段历史下结果是否会改变。",
+    "now": "团队还构建了 ConTSG-Bench 来检查模型有没有听懂给定的条件，并用 KairosAgent 尝试连接背景材料、分析工具和预测模型。学院新闻列明了每篇论文的学生一作和企业合作者。",
+    "question": "公开评测和模型下载次数能说明使用与关注度。要判断在真实业务中的价值，还要看时间外测试、预测误差和是否改善了具体决策。",
+    "sources": [
+      {
+        "title": "任侃个人主页｜教育、ITP 辅修、论文、代码与近况",
+        "url": "https://saying.ren/"
+      },
+      {
+        "title": "上海科技大学信息学院｜教师资料册第 33 页，任侃教育和任职时间",
+        "url": "https://sist.shanghaitech.edu.cn/_upload/article/files/d0/82/218152ad4bd29c54d8a89d0e6be7/ddce2ce5-e97b-4a78-8607-1504bbbfd125.pdf#page=33"
+      },
+      {
+        "title": "上海科技大学｜师者任侃，2024-03-01",
+        "url": "https://sist.shanghaitech.edu.cn/2024/0301/c2858a1089322/page.htm"
+      },
+      {
+        "title": "上科大信息学院｜时序基础模型与智能体五项成果，2026-10-20",
+        "url": "https://sist.shanghaitech.edu.cn/2026/1020/c2858a1128269/page.htm"
+      },
+      {
+        "title": "ACL Anthology｜KairosAgent，EMNLP 2026",
+        "url": "https://aclanthology.org/2026.emnlp-main.1343/"
+      }
+    ]
+  },
+  {
+    "id": "2010-易昊翔",
+    "title": "那盏用脑电控制的灯，后来和谁坐到了同一张股东表上",
+    "key": "大三做的灯带来一场创业比赛和两位早期支持者。2026 年，回车电子又与两位支持者所在企业的投资体系有了新交集。",
+    "story": "最初，易昊翔和同学把脑电波控制灯带去参赛，也尝试和科技馆合作。创业比赛的评委张洁问他有没有打算把项目做成公司。后来他见到了方毅，放弃原定留学计划，开始做可穿戴产品。团队经历现金紧张，数年后又把回车带上全国大学生创新创业大赛的赛场。",
+    "now": "2025 年地方媒体已报道 Looktech 智能眼镜从温州寄往北美。2026 年，回车电子一面取得眼镜外观设计授权，一面认缴每回互动 20% 股份。两条项目线分别有品牌合作报道和上市公司文件。",
+    "question": "尚未看到合同说明回车在合资公司里具体承担光学、传感、标注还是渠道工作。也不能把之前的脑电研究直接当成这款眼镜的配置。",
+    "sources": [
+      {
+        "title": "杭州网｜易昊翔谈华旦投资及方毅、张洁的早期帮助",
+        "url": "https://hznews.hangzhou.com.cn/jingji/content/2018-07/13/content_7035194_0.htm"
+      },
+      {
+        "title": "浙江大学校方报道转载｜易昊翔回忆回车科技的创业危机与投资人",
+        "url": "https://m.thepaper.cn/baijiahao_4742512"
+      },
+      {
+        "title": "浙江大学｜回车科技及第五届中国“互联网+”大赛",
+        "url": "https://www.zju.edu.cn/2019/1018/c41546a1735833/page.htm"
+      },
+      {
+        "title": "回车科技 | 项目信息-36氪",
+        "url": "https://pitchhub.36kr.com/project/1713072203344389"
+      },
+      {
+        "title": "上市法律意见书｜2018 年末张洁担任董事的十家企业，第 30 页",
+        "url": "https://disc.static.szse.cn/disc/disk01/finalpage/2019-03-04/0c2dd437-2479-4095-8261-47ea01f9097a.PDF#page=30"
+      },
+      {
+        "title": "每日互动募集说明书｜第 69 页，每回互动基本情况及前两家股东",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-07-08/f241b1a0-1c15-4c61-8a80-1afcacf4021f.PDF#page=69"
+      },
+      {
+        "title": "每日互动募集说明书｜第 70 页，其余四家股东与设立目的",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-07-08/f241b1a0-1c15-4c61-8a80-1afcacf4021f.PDF#page=70"
+      },
+      {
+        "title": "每日互动募集说明书｜第 72 页，方毅控制的其他企业",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-07-08/f241b1a0-1c15-4c61-8a80-1afcacf4021f.PDF#page=72"
+      },
+      {
+        "title": "每日互动半年报｜第 22 页，每回互动与双目智能眼镜",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225529667.PDF#page=22"
+      },
+      {
+        "title": "Google Patents · CN309832871S 智能眼镜外观设计，2026-03-06",
+        "url": "https://patents.google.com/patent/CN309832871S/zh"
+      },
+      {
+        "title": "温州网 · 瓯海制造与回车科技合作，已向北美发货，2025-11-02",
+        "url": "https://news.66wz.com/system/2025/11/02/105705915.shtml"
+      },
+      {
+        "title": "水滴信用｜杭州昊瞳的合伙份额与对外投资",
+        "url": "https://m.shuidi.cn/company-e7edb84fe084ebf669a629ea275f9b02.html"
+      },
+      {
+        "title": "水滴信用｜回车电子的股东与认缴额",
+        "url": "https://m.shuidi.cn/company-54004700f5f45a7afd2dbb692c732e62.html"
+      }
+    ]
+  },
+  {
+    "id": "2010-杨世远",
+    "title": "从防盗扣到购物车，再到洗衣房",
+    "key": "创业团队做出了能工作的硬件。零售商愿意在多少家门店长期使用它，决定了另一段故事。",
+    "story": "Caper 最初想改善商场防盗扣。进入大客户供应链太慢，团队改在一辆购物车上实现自助识别和结账。合伙人黄一林讲了杨世远怎样加入，购物车设计的共同发明人名单则留下了三位创办人合作的书面记录。2021 年收购消息常见的数字是 3.5 亿美元。买方后来向美国证交会申报的收购对价为 2.87 亿美元，附继续任职条件的股份及替代期权奖励另列。",
+    "now": "到 2026 年 10 月，Instacart 因零售商采用速度不及预期，决定逐步结束购物车业务。此时杨世远与老搭档高霖已投身 DYNA。杨世远在公司文章中提出，模型在演示中做对动作还不够，到了客户现场还要验证持续运行与跨地点部署的成本。洗衣房案例给出了完成量，仍需观察客户是否愿意长期续约。",
+    "question": "还缺 Caper 收购前完整股东名册、员工奖励兑现条件执行情况、DYNA 单台设备的维护成本及续费率。媒体披露的新一轮估值仍待正式交易文件。",
+    "sources": [
+      {
+        "title": "新民晚报｜从防盗扣到智能购物车，访问联合创始人黄一林，2023-02-27",
+        "url": "https://news.xinmin.cn/2023/02/27/32326522.html"
+      },
+      {
+        "title": "美国外观设计专利 USD945105S1｜购物车、发明人及转让记录",
+        "url": "https://patents.google.com/patent/USD945105"
+      },
+      {
+        "title": "WIPO 公开文本 WO2021142416A1｜Caper 识别训练数据，列 Shiyuan Yang",
+        "url": "https://patents.google.com/patent/WO2021142416A1/en"
+      },
+      {
+        "title": "SEC｜Maplebear 424B4 招股书，F-38 至 F-39，SBOT Technologies Inc. 收购对价与资产分配",
+        "url": "https://www.sec.gov/Archives/edgar/data/1579091/000119312523237900/d55348d424b4.htm"
+      },
+      {
+        "title": "SEC｜Maplebear 2026 年第三季 10-Q，Caper Wind-Down 后续事项",
+        "url": "https://www.sec.gov/Archives/edgar/data/1579091/000157909126000055/cart-20260930.htm"
+      },
+      {
+        "url": "https://company.instacart.com/updates/focusing-our-in-store-strategy",
+        "title": "Instacart｜决定逐步收尾 Caper Cart 的业务原因"
+      },
+      {
+        "title": "DYNA 官网 York Yang 署名文章",
+        "url": "https://www.dyna.co/news/robotics-bubble"
+      },
+      {
+        "title": "DYNA｜Dyna-2.1 与 Taku 工作流程，2026-09-29",
+        "url": "https://www.dyna.co/dyna-2.1"
+      },
+      {
+        "title": "DYNA｜Monster Laundry 的部署案例及客户陈述",
+        "url": "https://www.dyna.co/news/monster-laundry"
+      },
+      {
+        "title": "The Robot Daily｜2026-12-02 的融资洽谈报道",
+        "url": "https://therobotdaily.com/dyna-robotics-300m-3b-valuation-talks"
+      }
+    ]
+  },
+  {
+    "id": "2010-王云帆",
+    "title": "留了两套样机，十年后装进一辆量产车",
+    "key": "公司早期想把抬头显示卖给车主。真正进入量产车型时，团队已转到整车厂的上游，提供关键光学零部件和算法。",
+    "story": "2016 年在 CES 见经销商时，王云帆谈的是如何把虚像放得更远。管晋加入后，两人面临一道更难的题，五条产品线能不能同时做下去？他们砍掉后装业务，王云帆留了两套样机。随后团队开始和汽车一级供应商合作。2025 年，长安马自达 EZ-60 用上炽云的立体显示技术。",
+    "now": "2023 年德赛西威既出资又采购研发服务，到 2025 年采购软件开发金额已超过 750 万元。股东表还把两位创始人分散在上海公司和宁波合伙企业中的出资连起来，折算约为 59.34% 和 18.75%。",
+    "question": "核对各平台的最新股东和合伙协议、表决权差异、车型交付数量及主要客户收入占比。现有年报只能看到德赛西威一侧。",
+    "sources": [
+      {
+        "title": "36氪 2016-01-07 原文转载 · 王云帆的 ITP 10 级、光电与工业设计经历",
+        "url": "https://www.36dianping.com/info/75345.html"
+      },
+      {
+        "title": "甲子光年 · 王云帆和管晋回顾从后装到量产的十年，2026-04-22",
+        "url": "https://www.sohu.com/a/1013001359_100016644"
+      },
+      {
+        "title": "炽云官网 · 分工、产品落地和大事记",
+        "url": "https://chiyun.tech/company/"
+      },
+      {
+        "title": "炽云科技 · 2026-05-29 的 SHUD 量产进展及获奖消息",
+        "url": "https://chiyun.tech/resources/news/627/"
+      },
+      {
+        "title": "德赛西威 2023 半年度财务报告 · 长期股权投资追加金额，PDF 第 40 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2023-08-17/1217554336.PDF#page=40"
+      },
+      {
+        "title": "德赛西威 发行审核问询回复 · 炽云注册资本、投资账面价值及采购，PDF 第 31 页",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN202501131641904459_1.pdf#page=31"
+      },
+      {
+        "title": "德赛西威 2025 年报 · 关联交易采购商品及软件开发，PDF 第 195 页",
+        "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-03-06/1a53e9d0-2e8a-437b-9c3f-0b1062834cf2.PDF#page=195"
+      },
+      {
+        "title": "德赛西威 2026 半年报 · 联营企业及关联交易栏，PDF 第 129 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-14/1225472735.PDF#page=129"
+      },
+      {
+        "title": "水滴点评 · 浙江炽云全部七名股东、董事及核准日期",
+        "url": "https://www.shuididp.cn/yp-a332f7a0ee405329426dc9bd5b281bcc.html"
+      },
+      {
+        "title": "水滴点评 · 上海炽焰云企业管理有限责任公司股东表，核准日 2024-07-24",
+        "url": "https://www.shuididp.cn/yp-c32526e7e41a0410e2f9db45b165b601.html"
+      },
+      {
+        "title": "水滴点评 · 上海炽晋企业管理有限责任公司股东表，核准日 2024-07-24",
+        "url": "https://www.shuididp.cn/yp-5f1c56dbb2e9f1fb60fc740a387d7601.html"
+      },
+      {
+        "title": "水滴点评 · 宁波炽云的两个合伙人，核准日 2021-07-22",
+        "url": "https://www.shuididp.cn/yp-3726557807f5542714cd2dbfa2f92701.html"
+      }
+    ]
+  }
+]

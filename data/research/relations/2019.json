@@ -1,0 +1,646 @@
+[
+  {
+    "id": "2019-孟楚天",
+    "other": "",
+    "date": "2025-07-22",
+    "a": "孟楚天等六人",
+    "relation": "共同发明，学校申请",
+    "b": "浙江大学 · CN120046048B",
+    "text": "同一批合作者在 2025、2026 年的英文论文中再次出现。",
+    "level": "交叉核对",
+    "sources": [
+      {
+        "title": "浙江大学 · 扩散模型训练与采样，CN120046048A 及授权记录",
+        "url": "https://patents.google.com/patent/CN120046048A/zh"
+      },
+      {
+        "url": "https://doi.org/10.1609/aaai.v39i6.32651",
+        "title": "AAAI 2025 · Image Regeneration，DOI 10.1609/aaai.v39i6.32651"
+      },
+      {
+        "title": "ICLR 2026 · LogiStory，论文首页与摘要",
+        "url": "https://openreview.net/pdf?id=OG1JMhoBKU#page=1"
+      }
+    ]
+  },
+  {
+    "id": "2019-安韬",
+    "other": "2018-依力哈木·阿布都沙拉木",
+    "date": "2021",
+    "a": "安韬",
+    "relation": "同队参赛",
+    "b": "依力哈木·阿布都沙拉木",
+    "text": "见君数字城镇，红旅赛道创业组。",
+    "level": "交叉核对",
+    "sources": [
+      {
+        "title": "浙江省教育厅 · 2021 年第七届省赛 · PDF 第 9 页，序号 18 见君数字城镇—数据驱动基",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/ed6b039b780f4bb28a891ce5880e8fd2.pdf#page=9"
+      },
+      {
+        "title": "杭州网 · 宋博与数字化基层治理的应用场景",
+        "url": "https://hznews.hangzhou.com.cn/jingji/content/2020-12/04/content_7866873.html"
+      }
+    ]
+  },
+  {
+    "id": "2019-丁浩凯",
+    "other": "2019-李江晴",
+    "date": "2021",
+    "a": "丁浩凯",
+    "relation": "两级赛事同队",
+    "b": "李江晴",
+    "text": "绘甜农业。两份表格均列为队员。",
+    "level": "交叉核对",
+    "sources": [
+      {
+        "title": "浙江省教育厅 · 2021 年第七届省赛 · PDF 第 3 页，序号 22 绘甜农业",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/ed6b039b780f4bb28a891ce5880e8fd2.pdf#page=3"
+      },
+      {
+        "title": "教育部 · 第七届全国互联网+大赛红旅赛道 · 获奖表，序号 276 绘甜农业",
+        "url": "https://www.moe.gov.cn/srcsite/A08/s5672/202202/W020260527306415501871.docx"
+      }
+    ]
+  },
+  {
+    "id": "2019-丁浩凯",
+    "other": "2019-徐群超",
+    "date": "2021",
+    "a": "丁浩凯",
+    "relation": "两级赛事同队",
+    "b": "徐群超",
+    "text": "绘甜农业。两份表格均列为队员。",
+    "level": "交叉核对",
+    "sources": [
+      {
+        "title": "浙江省教育厅 · 2021 年第七届省赛 · PDF 第 3 页，序号 22 绘甜农业",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/ed6b039b780f4bb28a891ce5880e8fd2.pdf#page=3"
+      },
+      {
+        "title": "教育部 · 第七届全国互联网+大赛红旅赛道 · 获奖表，序号 276 绘甜农业",
+        "url": "https://www.moe.gov.cn/srcsite/A08/s5672/202202/W020260527306415501871.docx"
+      }
+    ]
+  },
+  {
+    "id": "2019-丁浩凯",
+    "other": "2019-吴伟恩",
+    "date": "2021",
+    "a": "丁浩凯",
+    "relation": "两级赛事同队",
+    "b": "吴伟恩",
+    "text": "绘甜农业。两份表格均列为队员。",
+    "level": "交叉核对",
+    "sources": [
+      {
+        "title": "浙江省教育厅 · 2021 年第七届省赛 · PDF 第 3 页，序号 22 绘甜农业",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/ed6b039b780f4bb28a891ce5880e8fd2.pdf#page=3"
+      },
+      {
+        "title": "教育部 · 第七届全国互联网+大赛红旅赛道 · 获奖表，序号 276 绘甜农业",
+        "url": "https://www.moe.gov.cn/srcsite/A08/s5672/202202/W020260527306415501871.docx"
+      }
+    ]
+  },
+  {
+    "id": "2019-黄红霞",
+    "other": "",
+    "date": "2023",
+    "a": "黄红霞",
+    "relation": "创新协作员 · 结对",
+    "b": "杭州信太科技有限公司",
+    "text": "市科技局工作单位栏列浙大城市学院。未披露具体交付项目。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "杭州市科技局 · 杭科合〔2023〕83 号，附件一第 8 页末行",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3255/site/attach/0/bffda2792ee14c26a15fbb22003bea62.pdf#page=8"
+      }
+    ]
+  },
+  {
+    "id": "2019-阳月",
+    "other": "1999-孙凌云",
+    "date": "2019 起",
+    "a": "阳月",
+    "relation": "博士导师之一为",
+    "b": "孙凌云",
+    "text": "阳月同时列王冠云为导师。在 Nature、CHI、UIST 多次与孙凌云共同署名。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "阳月个人履历 · 实验室、学术报告、获奖与出版物",
+        "url": "https://yueyang.design/about/"
+      },
+      {
+        "title": "加州大学伯克利分校 Morphing Matter Lab · 访问研究者简介",
+        "url": "https://morphingmatter.org/member/yue-yang"
+      },
+      {
+        "url": "https://doi.org/10.1038/s41586-022-05656-3",
+        "title": "Autonomous self-burying seed carriers for aerial seeding"
+      },
+      {
+        "url": "https://doi.org/10.1145/3746059.3747766",
+        "title": "KiriInflate: Fabricating Cross-Scale Inflatables with Large Contraction and Tunable Stretchability for Tangible Interaction"
+      }
+    ]
+  },
+  {
+    "id": "2019-阳月",
+    "other": "",
+    "date": "2024-03 至 09",
+    "a": "阳月",
+    "relation": "访问研究合作",
+    "b": "Lining Yao",
+    "text": "加州大学伯克利分校 Morphing Matter Lab。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "加州大学伯克利分校 Morphing Matter Lab · 访问研究者简介",
+        "url": "https://morphingmatter.org/member/yue-yang"
+      },
+      {
+        "title": "阳月个人履历 · 实验室、学术报告、获奖与出版物",
+        "url": "https://yueyang.design/about/"
+      }
+    ]
+  },
+  {
+    "id": "2019-阳月",
+    "other": "",
+    "date": "2025-10 起",
+    "a": "阳月",
+    "relation": "博士后研究合作",
+    "b": "Hiroshi Ishii",
+    "text": "MIT Media Lab，Tangible Media Group。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "阳月个人履历 · 实验室、学术报告、获奖与出版物",
+        "url": "https://yueyang.design/about/"
+      },
+      {
+        "title": "MIT Media Lab 有形媒体组 · 博士后 Yue Yang",
+        "url": "https://tangible.media.mit.edu/person/yue-yang/"
+      }
+    ]
+  },
+  {
+    "id": "2019-金子皓",
+    "other": "1999-孙凌云",
+    "date": "2022",
+    "a": "金子皓",
+    "relation": "AIsic 创音队员与指导教师",
+    "b": "孙凌云",
+    "text": "据学院获奖队伍表。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙大计算机学院省赛团队介绍转载 · 视界、谓尔与 AIsic 三组完整队员，2022",
+        "url": "https://www.sohu.com/a/573402743_121123685"
+      }
+    ]
+  },
+  {
+    "id": "2019-李韶仪",
+    "other": "2018-黄强豪",
+    "date": "2021",
+    "a": "李韶仪",
+    "relation": "库叮科技队员和负责人",
+    "b": "黄强豪",
+    "text": "教育厅表第 10 项，青少年科技教育项目。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙江省教育厅 · 2021 年第七届省赛 · PDF 第 9 页，序号 10 库叮科技",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/ed6b039b780f4bb28a891ce5880e8fd2.pdf#page=9"
+      },
+      {
+        "title": "人民日报海外版 · 余村机器人创新教育基地，2023-02-03",
+        "url": "https://paper.people.com.cn/rmrbhwb/html/2023-02/03/content_25962841.htm"
+      },
+      {
+        "title": "松果仁研习社 · 李韶仪谈艺术教育与乡村调研，2022-05-15",
+        "url": "https://www.sohu.com/a/547229389_120116196"
+      }
+    ]
+  },
+  {
+    "id": "2019-李韶仪",
+    "other": "2019-姜雨彤",
+    "date": "2022",
+    "a": "李韶仪",
+    "relation": "微纳精光省赛同队",
+    "b": "姜雨彤",
+    "text": "省赛队员表列两人。国赛名单有调整，不据此给姜雨彤登记全国金奖。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙江省教育厅 · 第八届省赛总表，微纳精光与视界科技队员",
+        "url": "https://jyt.zj.gov.cn/module/download/downfile.jsp?classid=0&filename=a846ed847f7f4fcd8aeed6077ecc3fb5.pdf#page=1"
+      },
+      {
+        "title": "浙大计算机学院云创计划招募稿转载 · 丁继峥团队省赛冠军、谓尔全国四强",
+        "url": "https://www.sohu.com/a/753817415_121123685"
+      },
+      {
+        "title": "浙大本科生招生网 · 2019 级姜雨彤与省赛冠军身份，2023-06-23",
+        "url": "https://zdzsc.zju.edu.cn/_s1200/2023/0623/c87516a2775221/page.psp"
+      },
+      {
+        "title": "教育部 · 2022 年第八届全国赛高教主赛道 · PDF 第 12 页，序号 83 万物皆可光谱—微纳精光微",
+        "url": "https://jyt.shaanxi.gov.cn/gk/zc/gfxwj_20255/gfxwj_20254/202305/P020250122006955786220.pdf#page=12"
+      }
+    ]
+  },
+  {
+    "id": "2019-苏语嫣",
+    "other": "2019-沈心远",
+    "date": "2021—2022",
+    "a": "苏语嫣",
+    "relation": "连续两届共同参赛",
+    "b": "沈心远",
+    "text": "智鉴科技与优衷智检的参赛名单都有两人，另有公开项目展核实其专业年级。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙江省教育厅 · 2021 年第七届省赛 · PDF 第 2 页，序号 9 智鉴科技",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/ed6b039b780f4bb28a891ce5880e8fd2.pdf#page=2"
+      },
+      {
+        "title": "中国高等教育博览会 · 浙大项目成员的年级、专业与获奖表",
+        "url": "https://www.heecshop.cn/school/startup-project/2303.html"
+      },
+      {
+        "title": "浙大长三角智慧绿洲创新中心 · 郭文博的产业化岗位、奖项和任职时间",
+        "url": "https://yrd.zju.edu.cn/2026/0909/c90460a3200722/page.htm"
+      },
+      {
+        "title": "浙江省教育厅 · 第八届省赛第 8 页，第 9、12 项公开索引",
+        "url": "https://jyt.zj.gov.cn/module/download/downfile.jsp?classid=0&filename=a846ed847f7f4fcd8aeed6077ecc3fb5.pdf#page=8"
+      }
+    ]
+  },
+  {
+    "id": "2019-郭文博",
+    "other": "2019-苏语嫣",
+    "date": "2021",
+    "a": "郭文博",
+    "relation": "智鉴科技项目合作",
+    "b": "苏语嫣",
+    "text": "郭文博为项目负责人，苏语嫣在队员栏。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙江省教育厅 · 2021 年第七届省赛 · PDF 第 2 页，序号 9 智鉴科技",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/ed6b039b780f4bb28a891ce5880e8fd2.pdf#page=2"
+      },
+      {
+        "title": "中国高等教育博览会 · 浙大项目成员的年级、专业与获奖表",
+        "url": "https://www.heecshop.cn/school/startup-project/2303.html"
+      },
+      {
+        "title": "浙大长三角智慧绿洲创新中心 · 郭文博的产业化岗位、奖项和任职时间",
+        "url": "https://yrd.zju.edu.cn/2026/0909/c90460a3200722/page.htm"
+      }
+    ]
+  },
+  {
+    "id": "2019-郭文博",
+    "other": "2019-沈心远",
+    "date": "2021",
+    "a": "郭文博",
+    "relation": "智鉴科技项目合作",
+    "b": "沈心远",
+    "text": "郭文博为项目负责人，沈心远在队员栏。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙江省教育厅 · 2021 年第七届省赛 · PDF 第 2 页，序号 9 智鉴科技",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/ed6b039b780f4bb28a891ce5880e8fd2.pdf#page=2"
+      },
+      {
+        "title": "中国高等教育博览会 · 浙大项目成员的年级、专业与获奖表",
+        "url": "https://www.heecshop.cn/school/startup-project/2303.html"
+      },
+      {
+        "title": "浙大长三角智慧绿洲创新中心 · 郭文博的产业化岗位、奖项和任职时间",
+        "url": "https://yrd.zju.edu.cn/2026/0909/c90460a3200722/page.htm"
+      }
+    ]
+  },
+  {
+    "id": "2019-郭文博",
+    "other": "2019-俞昕旻",
+    "date": "2022、2024",
+    "a": "郭文博",
+    "relation": "两次同队，角色有变化",
+    "b": "俞昕旻",
+    "text": "GluFree 的两人都在队员栏，2024 年产业命题赛道中郭文博成为负责人、俞昕旻仍为队员。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "教育部 · 2022 年第八届全国赛高教主赛道 · PDF 第 44 页，序号 345 GluFree",
+        "url": "https://jyt.shaanxi.gov.cn/gk/zc/gfxwj_20255/gfxwj_20254/202305/P020250122006955786220.pdf#page=44"
+      },
+      {
+        "title": "浙大长三角智慧绿洲创新中心 · 郭文博的产业化岗位、奖项和任职时间",
+        "url": "https://yrd.zju.edu.cn/2026/0909/c90460a3200722/page.htm"
+      },
+      {
+        "title": "教育部 · 全国大学生创新大赛（2024）产业命题赛道 · PDF 第 10 页，序号 91 药食同源功能性食品研发",
+        "url": "https://www.moe.gov.cn/srcsite/A08/s7056/202504/W020250902544273281627.pdf#page=10"
+      },
+      {
+        "title": "浙江省教育厅 · 2024 年省赛 · PDF 第 59 页，序号 319 药食同源功能性食品研发",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/39a780eaf6d14b24ae23a57c3a1569c6.pdf#page=59"
+      }
+    ]
+  },
+  {
+    "id": "2019-郭文博",
+    "other": "",
+    "date": "2026-11 核准记录",
+    "a": "郭文博",
+    "relation": "法定代表人、董事、经理，认缴 55%",
+    "b": "泽济智药（嘉兴）科技有限公司",
+    "text": "任职和认缴分别来自企业资料。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "水滴信用 · 泽济智药，登记日期、认缴表及主要人员",
+        "url": "https://www.shuididp.cn/yp-e7b76f0916b215ef99cf68f3e2e47c01.html"
+      },
+      {
+        "title": "浙大长三角智慧绿洲创新中心 · 郭文博的产业化岗位、奖项和任职时间",
+        "url": "https://yrd.zju.edu.cn/2026/0909/c90460a3200722/page.htm"
+      }
+    ]
+  },
+  {
+    "id": "2019-郭文博",
+    "other": "",
+    "date": "2026-11 核准记录",
+    "a": "邵鑫",
+    "relation": "联合创始人，认缴 45%",
+    "b": "泽济智药（嘉兴）科技有限公司",
+    "text": "浙大教师页确认公司，工商摘要另列财务负责人。未将其纳入 ITP 名册。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙大长三角智慧绿洲创新中心 · 邵鑫履历与联合创始人身份",
+        "url": "https://yrd.zju.edu.cn/2026/0330/c90460a3145268/page6.htm"
+      },
+      {
+        "title": "水滴信用 · 泽济智药，登记日期、认缴表及主要人员",
+        "url": "https://www.shuididp.cn/yp-e7b76f0916b215ef99cf68f3e2e47c01.html"
+      }
+    ]
+  },
+  {
+    "id": "2019-郭文博",
+    "other": "",
+    "date": "2026-12 查阅",
+    "a": "范骁辉",
+    "relation": "官网列为首席科学家",
+    "b": "泽济智药（嘉兴）科技有限公司",
+    "text": "亦在郭文博带队的两次比赛中指导，未见其出现在所列两名股东中。",
+    "level": "直载",
+    "sources": [
+      {
+        "url": "https://zeji-aipharm.com/about",
+        "title": "泽济智药官网 · 关于我们，孵化单位、首席科学家和累计合同口径"
+      },
+      {
+        "title": "浙江省教育厅 · 2021 年第七届省赛 · PDF 第 2 页，序号 9 智鉴科技",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/ed6b039b780f4bb28a891ce5880e8fd2.pdf#page=2"
+      },
+      {
+        "title": "教育部 · 全国大学生创新大赛（2024）产业命题赛道 · PDF 第 10 页，序号 91 药食同源功能性食品研发",
+        "url": "https://www.moe.gov.cn/srcsite/A08/s7056/202504/W020250902544273281627.pdf#page=10"
+      }
+    ]
+  },
+  {
+    "id": "2019-郭文博",
+    "other": "",
+    "date": "2024",
+    "a": "山东四君子集团有限公司",
+    "relation": "竞赛命题企业",
+    "b": "药食同源功能性食品研发",
+    "text": "竞赛关系，未把项目企业写成后续公司的客户或股东。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "教育部 · 全国大学生创新大赛（2024）产业命题赛道 · PDF 第 10 页，序号 91 药食同源功能性食品研发",
+        "url": "https://www.moe.gov.cn/srcsite/A08/s7056/202504/W020250902544273281627.pdf#page=10"
+      }
+    ]
+  },
+  {
+    "id": "2019-郑开开",
+    "other": "",
+    "date": "2023、2025",
+    "a": "郑开开",
+    "relation": "两项专利共同发明人",
+    "b": "浙江大学",
+    "text": "两个授权文本中的权利人均为浙江大学。不能从第一署名推断独家开发、技术已转让或个人持股。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙江大学 · CN115085978B，2023 年授权",
+        "url": "https://patents.google.com/patent/CN115085978B/zh"
+      },
+      {
+        "title": "浙江大学 · CN114554185B，2025 年授权",
+        "url": "https://patents.google.com/patent/CN114554185B/zh"
+      }
+    ]
+  },
+  {
+    "id": "2019-陈航宇",
+    "other": "",
+    "date": "2025—2026",
+    "a": "陈航宇",
+    "relation": "多篇论文合作",
+    "b": "庄可好、辛焕海等",
+    "text": "中文期刊、CSEE JPES、IEEE TSTE 均有至少三人同列的记录，只据此核定学术合作。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "国家科技期刊平台 · 《电力系统自动化》跟网与构网系统强度研究",
+        "url": "https://coaa.istic.ac.cn/openjournal/periodicalArticle/0120250403607572"
+      },
+      {
+        "title": "CSEE JPES · 陈航宇等关于动态虚拟阻抗的论文首页",
+        "url": "https://epjournal.csee.org.cn/rc-pub/front/front-article/download/152885413/lowqualitypdf/Synthesis%20of%20Dynamic%20Virtual%20Impedance%20for%20Grid-Forming%20Converters%20to%20Improve%20Self-Stability%20and%20Stabilizing%20Ability.pdf#page=1"
+      },
+      {
+        "url": "https://doi.org/10.1109/tste.2026.3662898",
+        "title": "Quantitative Parameter Conditions for Stability and Coupling in GFM–GFL Converter Hybrid Systems From a Small-Signal Synchronous Perspective"
+      }
+    ]
+  },
+  {
+    "id": "2019-朱治江",
+    "other": "",
+    "date": "项目库快照",
+    "a": "朱治江",
+    "relation": "法定代表人、认缴 40%",
+    "b": "杭州云起能源技术有限公司",
+    "text": "仅按项目库股东摘要核算。",
+    "level": "工商摘录",
+    "sources": [
+      {
+        "title": "36氪项目库 · 杭州云起能源登记主体及部分出资人",
+        "url": "https://pitchhub.36kr.com/project/2012736014042883"
+      }
+    ]
+  },
+  {
+    "id": "2019-朱治江",
+    "other": "",
+    "date": "2021、2025",
+    "a": "朱治江",
+    "relation": "校外合作及行业导师",
+    "b": "浙江大学工程师学院",
+    "text": "来自相隔四年的两份校方资料，无据指定具体指导学生。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙江大学工程师学院 · 2021 年校外合作导师第 196 项，PDF 第 6 页",
+        "url": "https://pi.zju.edu.cn/_upload/article/files/82/54/53fc76af454989b6675a91b663e8/c12ca8fc-147d-43f7-ad89-e79e88daae15.pdf#page=6"
+      },
+      {
+        "title": "浙江大学工程师学院 · 2025 年校外行业导师第 522 项，PDF 第 15 页",
+        "url": "https://pi.zju.edu.cn/_upload/article/files/04/4f/9afd344d4e6fb88b6ab0ad04f583/bfbf8d31-29f9-4f76-8721-fa3dae7b9b18.pdf#page=15"
+      }
+    ]
+  },
+  {
+    "id": "2019-刘小语",
+    "other": "",
+    "date": "本科阶段",
+    "a": "刘小语",
+    "relation": "交流学习",
+    "b": "牛津大学",
+    "text": "交换期一年，内容为艺术史与电影研究，时间按自述。",
+    "level": "直载",
+    "sources": [
+      {
+        "url": "https://new.ccsper.com/alumni/profiles?cohort=13&take=24",
+        "title": "晨兴文化中国人才计划 · 第十三期学员公开自述"
+      }
+    ]
+  },
+  {
+    "id": "2019-陈旻",
+    "other": "",
+    "date": "2022-12-09",
+    "a": "陈旻",
+    "relation": "共同发明人",
+    "b": "闫祺珑",
+    "text": "两人分别在同一材料学院答辩组第 4、3 项，且均为 CN113503991B 的署名发明人。两个国创项目分别列名。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙江大学 · CN113503991B 授权公告首页",
+        "url": "https://patentimages.storage.googleapis.com/6a/02/10/31e06abe3d8d11/CN113503991B.pdf#page=1"
+      },
+      {
+        "title": "浙大材料学院 · 2021 年度科研项目结题答辩第 1 组",
+        "url": "https://mse.zju.edu.cn/2022/0511/c57179a2540934/pagem.htm"
+      }
+    ]
+  },
+  {
+    "id": "2019-吴蔡灵泽",
+    "other": "2018-陈金婉逸",
+    "date": "2021",
+    "a": "吴蔡灵泽",
+    "relation": "灵眸科技负责人和队员",
+    "b": "陈金婉逸",
+    "text": "红旅赛道获奖项目第 18 项。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙江省教育厅 · 2021 年第七届省赛 · PDF 第 3 页，序号 18 灵眸科技-助力视障人群美",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/ed6b039b780f4bb28a891ce5880e8fd2.pdf#page=3"
+      },
+      {
+        "title": "浙大校报 · 陈金婉逸等三人在川采访，2019-09-16",
+        "url": "https://www.zju.edu.cn/2019/0916/c41563a1735887/page.htm"
+      }
+    ]
+  },
+  {
+    "id": "2019-吴蔡灵泽",
+    "other": "2018-陈力嫣",
+    "date": "2021",
+    "a": "吴蔡灵泽",
+    "relation": "灵眸科技负责人和队员",
+    "b": "陈力嫣",
+    "text": "红旅赛道获奖项目第 18 项。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙江省教育厅 · 2021 年第七届省赛 · PDF 第 3 页，序号 18 灵眸科技-助力视障人群美",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/ed6b039b780f4bb28a891ce5880e8fd2.pdf#page=3"
+      },
+      {
+        "title": "浙大校报 · 陈金婉逸等三人在川采访，2019-09-16",
+        "url": "https://www.zju.edu.cn/2019/0916/c41563a1735887/page.htm"
+      }
+    ]
+  },
+  {
+    "id": "2019-曾佳豪",
+    "other": "",
+    "date": "2021—2022",
+    "a": "曾佳豪",
+    "relation": "两届省赛同队",
+    "b": "陈天润",
+    "text": "两次欣心三维名单重叠。陈天润在 GoPrint 是负责人，不能把 GoPrint 的头衔和获奖算到曾佳豪名下。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙江省教育厅 · 2021 年第七届省赛 · PDF 第 8 页，序号 4 欣心三维科技",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/ed6b039b780f4bb28a891ce5880e8fd2.pdf#page=8"
+      },
+      {
+        "title": "浙江省教育厅 · 第八届互联网+大赛，PDF 第 8 页，欣心三维（检索摘录）",
+        "url": "https://jyt.zj.gov.cn/module/download/downfile.jsp?classid=0&filename=a846ed847f7f4fcd8aeed6077ecc3fb5.pdf#page=8"
+      },
+      {
+        "title": "浙大继续教育学院 · GoPrint 团队及指导教师",
+        "url": "https://zdpx.zju.edu.cn/news1.aspx?fl=301&id=9270"
+      }
+    ]
+  },
+  {
+    "id": "2019-章易博",
+    "other": "",
+    "date": "2022",
+    "a": "章易博",
+    "relation": "参赛项目指导教师",
+    "b": "张志剑",
+    "text": "浙大环境健康研究所教师，研究有机废弃物处理。原有农场的经营规模不能归给后来的学生队伍。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "第八届中国国际“互联网+”大赛 · 红旅赛道金奖，PDF 第 4 页第 25 项，陕西省教育厅存档",
+        "url": "https://jyt.shaanxi.gov.cn/gk/zc/gfxwj_20255/gfxwj_20254/202305/P020250122006958191849.pdf#page=4"
+      },
+      {
+        "title": "钱江晚报 · 在余杭用黑水虻处理餐厨垃圾，2019-03-30",
+        "url": "https://edu.zjol.com.cn/jyjsb/gx/201903/t20190330_9792040.shtml"
+      },
+      {
+        "title": "浙大环境污染与生态健康研究中心 · 张志剑的研究方向与代表作",
+        "url": "https://ereh.zju.edu.cn/2021/0527/c58348a2379049/page.htm"
+      }
+    ]
+  }
+]

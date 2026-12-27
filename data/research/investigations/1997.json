@@ -1,0 +1,198 @@
+[
+  {
+    "id": "1997-徐颂华",
+    "title": "从毛笔的笔锋，到医生停留一瞬的视线",
+    "key": "两段研究都从记录人的动作开始。一段想知道字是怎样写出来的，另一段关心人怎样看一幅图。",
+    "story": "2001 年浙大校报记者见到徐颂华时，他已经凭智能书法赢得“挑战杯”。次年他和合作者发表虚拟毛笔论文。十余年后，他在美国与橡树岭团队研究影像阅片，留下了从方法论文到获奖软件的连续记录。",
+    "now": "回到国内的研究脉络可以沿西安交大二附院找到。中心建设、分级诊疗数据研究和医院管理试点有各自的时间表。2025 年他向医学部介绍大模型，2026 年又有两项聚类相关论文进入期刊。",
+    "question": "最容易写错的是获奖年。校方介绍提到 2013 年，实验室公告在 2014 年。以具体产品名 iSPM 回查后采用后者，同时保留冲突原文。尚无证据把实验室软件权益或校方项目经费归入个人名下。",
+    "sources": [
+      {
+        "title": "浙大校报 · “挑战杯”一等奖得主徐颂华谈智能书法，2001",
+        "url": "https://zdjy.zju.edu.cn/review/toReview?dbID=23&dbName=ZHEJIANGDAXUEBAO&sysID=20021"
+      },
+      {
+        "title": "新泽西理工成果库 · 虚拟毛笔，Computer Graphics Forum 第 21 卷，2002",
+        "url": "https://researchwith.njit.edu/en/publications/a-solid-model-based-virtual-hairy-brush/"
+      },
+      {
+        "title": "橡树岭国家实验室 · 乳腺影像阅片视线与失误，SPIE 2013",
+        "url": "https://impact.ornl.gov/en/publications/investigating-the-association-of-eye-gaze-pattern-and-diagnostic-/"
+      },
+      {
+        "title": "橡树岭国家实验室 · ORNL wins eight R&D 100s，2014-07-11",
+        "url": "https://www.ornl.gov/news/ornl-wins-eight-rd-100s"
+      },
+      {
+        "title": "共同开发者 Sophie Voisin · iSPM 获奖记录",
+        "url": "https://www.ornl.gov/sites/default/files/SophieVoisin_CV201606.pdf#page=6"
+      },
+      {
+        "title": "西安交通大学｜徐颂华",
+        "url": "https://www.xjtu.edu.cn/jsnr.jsp?wbtreeid=1632&wbwbxjtuteacherid=1957"
+      },
+      {
+        "title": "西安交大研究生招生网 · 医学交叉培养团队、建设与研究项目名单",
+        "url": "https://yz.xjtu.edu.cn/info/1004/3638.htm"
+      },
+      {
+        "title": "西安交大医学部 · 人工智能与医疗卫生工作推进会，2025-11",
+        "url": "https://ygc.xjtu.edu.cn/info/1003/1187.htm"
+      },
+      {
+        "title": "IEEE TNNLS · 多视图聚类研究，2026 年 3 月卷期",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41086077/"
+      },
+      {
+        "url": "https://doi.org/10.1016/j.patcog.2026.113401",
+        "title": "Pattern Recognition · 徐颂华等，2026 年 10 月卷期，文章 113401"
+      }
+    ]
+  },
+  {
+    "id": "1997-杜江华",
+    "title": "云存储、视频网关和一条焊接线，杜江华怎样重新回到工厂",
+    "key": "产品换了三次，客户愿意付费的环节也变了。",
+    "story": "在七牛，开发者想把图片和视频处理放到云上，团队顺着需求做接口。到牛利智能，困难变成把不同厂商的设备接在一起。2024 年，杜江华又在播客中讲到通用时序数据库的商业难题。团队进入电池工厂，转而解决一次焊接出现异常时如何及时发现和回溯的问题。",
+    "now": "七牛招股书确认集团曾持有牛利 8.0360%。另一边，艾想企业架构页出现先导科技集团，先导基电的年报也能交叉核对一席董事任职。",
+    "question": "尚未见艾想可核的合同金额、续约率或分板块收入。企业架构页的股东比例仍需带日期的企业原始登记文件核实。",
+    "sources": [
+      {
+        "title": "技术、规模之后 七牛锚定服务关-新闻-CIO频道-至顶网",
+        "url": "https://cio.zhiding.cn/cio/2015/0602/3054227.shtml"
+      },
+      {
+        "title": "七牛为什么进入视频云计算市场？",
+        "url": "https://www.tvoao.com/a/181265.aspx"
+      },
+      {
+        "title": "36氪 · 杜江华谈智能边缘网关与视频云",
+        "url": "https://www.36kr.com/p/920033238239112"
+      },
+      {
+        "title": "七牛港股招股章程 · 牛利智能列第 4 项",
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0930/2024093000012_c.pdf#page=409"
+      },
+      {
+        "title": "小宇宙《不如进厂》19 期 · 访谈杜江华，附时间索引",
+        "url": "https://www.xiaoyuzhoufm.com/episode/66b86b54db5e6d6bf9702756"
+      },
+      {
+        "title": "杭州艾想科技 · 工厂数据与端侧智能体产品",
+        "url": "https://www.iothink.cn/"
+      },
+      {
+        "url": "https://www.iothink.cn/cases.html",
+        "title": "杭州艾想科技 · 行业演示和产线监控案例"
+      },
+      {
+        "title": "英诺嘿呀 · 杭州艾想科技企业架构和高管表",
+        "url": "https://www.innohere.com/ir/136123/frame.html"
+      },
+      {
+        "title": "先导基电 2025 年报 · 余舒婷其他任职表起始页",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-04-10/1225091359.PDF#page=54"
+      },
+      {
+        "title": "先导基电 2025 年报 · 杭州艾想董事任职续表",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-04-10/1225091359.PDF#page=55"
+      }
+    ]
+  },
+  {
+    "id": "1997-王敕",
+    "title": "为何股数不变，王敕的间接权益和公司利润却同时变了",
+    "key": "2019 年末，王敕直接持有 3,395,039 股，平台常熟汇力仍是 769,500 股。看发行人股东表，两个数字都没有动。真正的变化发生在持股平台内部。",
+    "story": "2017 年的穿透表逐人列明出资，其中王敕占平台 10%。2019 年 11 月丁学慧单独认缴新增份额，平台的分母从 76.95 万元增至 118.9423 万元。年报股东页仍写 10%，但财务附注明确记录了增资。次年一份专利质押及担保公告写明王敕出资 6.47%，与增资后的复算结果一致。按出资比例折算，王敕直接及经平台的合计由约 57.51% 变为 57.06%。同一项增资在公司账上形成了 1,245 万元股份支付。",
+    "now": "随后，债权认购又改变发行人的股本。2022 年辅导备案列出 46.3727%。到 2026 年，公开资料中可以核实的是他作为第一完成人参与封装设备项目申报，关蕊以公司总经理身份接待院校团队。",
+    "question": "还需要辅导备案以后的完整股东名册、常熟汇力最新合伙协议和历次股本变动。分红权、表决权及今天的穿透权益不能用当年数字直接替代。",
+    "sources": [
+      {
+        "title": "强化班官网存档 · 招聘会企业介绍，艾科瑞思、游戏多、有数金服及杭州方格科技",
+        "url": "https://web.archive.org/web/20200116165320id_/http://itper.org/index.php/Index/viewPost/id/48"
+      },
+      {
+        "title": "艾科瑞思公开转让说明书 · 六名股东及控制关系",
+        "url": "https://qccdata.qichacha.com/Disclosure/474c1c82f943d18b7ae1541ed1c81867.pdf#page=14"
+      },
+      {
+        "title": "艾科瑞思公开转让说明书 · 股东最终投资人及常熟汇力三人出资",
+        "url": "https://qccdata.qichacha.com/Disclosure/474c1c82f943d18b7ae1541ed1c81867.pdf#page=20"
+      },
+      {
+        "title": "艾科瑞思 2018 年报 · 主要股东和平台关系",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201904291324325207_1.pdf#page=32"
+      },
+      {
+        "title": "艾科瑞思 2019 年报 · 完整股本表及股东关系",
+        "url": "https://qccdata.qichacha.com/ReportData/PDF/104740b2a046eaea8f151398f8a93355.pdf#page=31"
+      },
+      {
+        "title": "艾科瑞思 2019 年报 · 控股股东和共同实际控制人",
+        "url": "https://qccdata.qichacha.com/ReportData/PDF/104740b2a046eaea8f151398f8a93355.pdf#page=32"
+      },
+      {
+        "title": "艾科瑞思 2019 年报 · 财报附注五、27 · 2019 年 11 月合伙份额变化",
+        "url": "https://qccdata.qichacha.com/ReportData/PDF/104740b2a046eaea8f151398f8a93355.pdf#page=93"
+      },
+      {
+        "title": "艾科瑞思 2019 年报 · 管理费用中的股份支付",
+        "url": "https://qccdata.qichacha.com/ReportData/PDF/104740b2a046eaea8f151398f8a93355.pdf#page=95"
+      },
+      {
+        "title": "艾科瑞思 2020-033 · 关联担保、王敕持股与平台出资",
+        "url": "https://file.finance.sina.com.cn/211.154.219.97%3A9494/MRGG/SBGG/2020/2020-8/2020-08-21/6525504.PDF#page=1"
+      },
+      {
+        "title": "艾科瑞思 2020-033 · 关蕊的平台份额及担保条款",
+        "url": "https://file.finance.sina.com.cn/211.154.219.97%3A9494/MRGG/SBGG/2020/2020-8/2020-08-21/6525504.PDF#page=2"
+      },
+      {
+        "title": "艾科瑞思 2020-044 · 债权认购与发行规模",
+        "url": "https://notice.10jqka.com.cn/api/pdf/c9ad4706218ddb78.pdf#page=1"
+      },
+      {
+        "title": "东吴证券 · 2022 年辅导备案报告，股东及协议日期",
+        "url": "https://np-info.eastmoney.com/wap/notice/?infocode=AN202202211548335231"
+      },
+      {
+        "title": "南京航空航天大学 · 2025 年度省科技奖申报公示，首项完成人",
+        "url": "https://kyy.nuaa.edu.cn/2026/0703/c5818a404089/page.htm"
+      },
+      {
+        "title": "计算科学与人工智能学院赴苏州艾科瑞思智能装备股份有限公司访企拓岗",
+        "url": "https://www.szcu.edu.cn/2026/0410/c3942a86800/page.htm"
+      }
+    ]
+  },
+  {
+    "id": "1997-欧阳杨",
+    "title": "从虚拟实验室到跨学科创业",
+    "key": "欧阳杨研究过怎样把分散在网上的学习材料联系起来。后来，她在采访中讲的是团队中不同专业的人怎样配合。",
+    "story": "从在线电路实验室到学习对象的关系挖掘，再到教育语义网，五篇中英文成果中反复出现合作者朱淼良。读博期间，她还参与了强化班五周年活动和学院博士生会。",
+    "now": "她在 2020 年说，毕业后选择企业，是希望把研究转化成普通人能使用的产品，创业团队以健康为目标。",
+    "question": "采访没有点名所在企业，仍需要一份同时列明计算机方向、在校经历与企业身份的材料。",
+    "sources": [
+      {
+        "title": "浙江大学校报转载《中国青年报》· 2020 年受访，2022 年 4 月刊发",
+        "url": "https://www.zju.edu.cn/deb_66738/listm.htm"
+      },
+      {
+        "title": "浙大学报工学版 · 教育语义网论文及欧阳杨作者简介",
+        "url": "https://www.zjujournals.com/eng/CN/10.3785/j.issn.1008%EE%80%91973X.2009.09.008"
+      },
+      {
+        "title": "Online Information Review · eLORM 的作者与单位",
+        "url": "https://www.emerald.com/oir/article-abstract/32/2/254/458161/eLORM-learning-object-relationship-mining-based?redirectedFrom=fulltext"
+      },
+      {
+        "title": "会议书目索引 · Ouyang Yang 与朱淼良合著条目",
+        "url": "https://www.csauthors.net/ouyang-yang/"
+      },
+      {
+        "title": "强化班校友会｜组织机构与五周年工作委员会",
+        "url": "https://web.archive.org/web/20050418202849id_/http://ckc.zju.edu.cn:80/qhb/alumni/organization.htm"
+      }
+    ]
+  }
+]

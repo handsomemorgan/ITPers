@@ -12,14 +12,16 @@
       "status": "人物资料",
       "history": "UC San Diego",
       "note": "2005年存档，名册所列单位记载“UC San Diego”。仅代表当时记录。",
-      "summary": "以理论物理和生物物理为学术起点，在美国从事合成生物学与系统生物学研究。",
+      "summary": "从浙大理论物理出发，在普林斯顿、麻省理工和哈佛做过博士后，2011 年到伊利诺伊大学任教。卢挺长期在生物工程和物理两个院系之间做交叉研究。",
       "category": "科研",
       "org": "伊利诺伊大学厄巴纳－香槟分校",
       "role": "生物工程教授、Donald Biggar Willett Faculty Scholar",
-      "asof": "2025 年论文，另核院系主页",
+      "asof": "2026-12 查阅工程学院教师页",
       "education": "2002 年获浙江大学理论物理学士学位，2007 年获加州大学圣迭戈分校生物物理学博士学位。",
-      "career": "在伊利诺伊大学生物工程系任教，亦与物理系开展交叉研究。曾向浙大物理学科师生介绍微生物群落研究，近期论文涉及塑料资源化。",
+      "career": "2007—2009 年在普林斯顿大学、2009—2010 年在麻省理工学院、2010—2011 年在哈佛大学 Wyss 研究所做博士后。2011 年进入 UIUC，2017 年升任副教授，2021 年升任教授。2021 年与密歇根理工大学学者分享 Future Insight Prize，2022 年入选 AIMBE 会士。",
+      "caution": "Willett Faculty Scholar 按校方原文保留。奖项金额对应联合奖项总额，未推断个人分配。",
       "tag": "国际学术",
+      "revision": "补充核对",
       "rank": 18,
       "enroll": [
         {
@@ -27,18 +29,63 @@
           "title": "浙江大学强化班校友会｜1998级校友名册（2005年存档，链接至去向统计页）"
         }
       ],
+      "updates": [
+        {
+          "date": "2021-07-13",
+          "kind": "跨校合作",
+          "title": "与密歇根理工大学的 Stephen Techtmann 分享国际奖项",
+          "text": "UIUC 的获奖报道明确列出两名获奖人、各自机构及 100 万欧元的联合奖项规模。次年，卢挺入选美国医学与生物工程院会士。",
+          "match": "获奖总额和个人收入分开。会士年份再以 AIMBE 名册核对。",
+          "sources": [
+            {
+              "title": "伊利诺伊大学 Carl R. Woese 研究所 · 2021 年联合获奖报道",
+              "url": "https://www.igb.illinois.edu/article/ting-lu-jointly-presented-%E2%82%AC1-million-future-insight-prize"
+            },
+            {
+              "title": "AIMBE · Ting Lu，2022 届会士",
+              "url": "https://aimbe.org/college-of-fellows/COF-7081/"
+            }
+          ]
+        },
+        {
+          "date": "2015—2021",
+          "kind": "岗位晋升",
+          "title": "学者称号和职称晋升有各自的时间线",
+          "text": "2015 年获得 NSF CAREER 奖，2017 年升任副教授，2020 年获 Donald Biggar Willett Faculty Scholar 称号，2021 年起任教授。",
+          "match": "任职时间与奖项分别记在个人简历的两个栏目。工程学院教师页保留了学者称号。",
+          "sources": [
+            {
+              "title": "UIUC · Ting Lu 学术简历，第 1 页的岗位及奖项",
+              "url": "https://lulab.bioen.illinois.edu/TingLu_biosketch.pdf#page=1"
+            },
+            {
+              "title": "UIUC 工程学院 · Willett Faculty Scholar 与教授身份",
+              "url": "https://grainger.illinois.edu/about/directory/faculty/luting"
+            }
+          ]
+        },
+        {
+          "date": "2007—2011",
+          "kind": "跨校经历",
+          "title": "拿到博士学位后，先后在三所大学做研究",
+          "text": "普林斯顿、麻省理工和哈佛 Wyss 研究所是三个连续的博士后岗位。2011 年，他转到 UIUC 生物工程系任教，校内履历从同年起也列出了物理系关联教职。",
+          "match": "用履历起止年区分学位、博士后和教师岗位。",
+          "sources": [
+            {
+              "title": "UIUC · Ting Lu 学术简历，第 1 页的岗位及奖项",
+              "url": "https://lulab.bioen.illinois.edu/TingLu_biosketch.pdf#page=1"
+            },
+            {
+              "title": "UIUC 物理系 · Ting Lu 教育与获奖资料",
+              "url": "https://physics.illinois.edu/people/directory/profile/luting"
+            }
+          ]
+        }
+      ],
       "sources": [
         {
           "url": "https://bioengineering.illinois.edu/people/luting",
           "title": "伊利诺伊大学｜Ting Lu 教师页"
-        },
-        {
-          "url": "https://physics.illinois.edu/people/directory/profile/luting",
-          "title": "伊利诺伊大学｜教育与科研经历"
-        },
-        {
-          "url": "https://lulab.bioen.illinois.edu/TingLu_biosketch.pdf#page=1",
-          "title": "伊利诺伊大学｜个人学术简历"
         },
         {
           "url": "https://physics.zju.edu.cn/_upload/article/files/bc/93/b6e19b6f4515822bd1679f77a447/eb374b8e-d650-48a3-866f-b9b0f305e0ea.pdf#page=3",
@@ -56,14 +103,15 @@
       "status": "人物资料",
       "history": "浙江大学材化学院高分子",
       "note": "2005年存档，名册所列单位记载“浙江大学材化学院高分子”。仅代表当时记录。",
-      "summary": "研究有机高分子半导体、高分子结晶与单晶复合材料。浙大高分子系介绍其兼任教育部重点实验室主任。",
+      "summary": "博士期间在康奈尔研究贝壳里常见的方解石怎样生长。回浙大后研究高分子结晶、单晶复合材料与有机半导体，曾为备课专程到千里之外听课。",
       "category": "科研",
       "org": "浙江大学",
       "role": "高分子系教授、科学技术研究院常务副院长",
-      "asof": "浙大教师主页",
+      "asof": "2026-05 校方活动／2026-12 论文",
       "education": "2002 年本科毕业于浙江大学高分子系，2005 年获浙大硕士，2009 年获康奈尔大学材料系博士学位。",
-      "career": "2011 年晋升为教授。曾任浙江大学国际联合学院院长。浙大教师主页列为科学技术研究院常务副院长、高分子合成与功能构造教育部重点实验室主任及高分子新物质创制国际研究中心主任。",
+      "career": "2011 年 12 月到浙大任教，曾任高分子科学与工程学系主任，2023 年获任国际联合学院院长。2025 年校方以科研院常务副院长身份介绍，2026 年 5 月仍以该职务参会。教师主页还列高分子合成与功能构造教育部重点实验室主任等。",
       "tag": "国内代表",
+      "revision": "补充核对",
       "rank": 30,
       "enroll": [
         {
@@ -71,21 +119,105 @@
           "title": "浙江大学强化班校友会｜1998级校友名册（2005年存档，链接至去向统计页）"
         }
       ],
-      "sources": [
-        {
-          "url": "https://person.zju.edu.cn/hanying_li/770481.html",
-          "title": "浙江大学教师主页｜李寒莹任职与经历"
-        },
-        {
-          "url": "https://person.zju.edu.cn/hanying_li/770478.html",
-          "title": "浙江大学教师主页｜李寒莹"
-        },
-        {
-          "url": "https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm",
-          "title": "浙江大学强化班校友会｜1998级校友名册（2005年存档，链接至去向统计页）"
-        }
-      ],
       "updates": [
+        {
+          "date": "2026-12-14",
+          "kind": "论文",
+          "title": "单晶材料的裂纹、光电应用和钙钛矿结构",
+          "text": "8 月 Macromolecules 论文研究高分子片状单晶裂纹如何扩展。10 月与 Zhixiang Zhong、Jie Ren 署名有机半导体单晶综述。12 月与 Weifei Fu 署名的文章比较层状和单晶钙钛矿光伏材料的结构有序性。",
+          "match": "前两篇有作者标识 0000-0002-5841-6805。12 月文章据 DOI 元数据所列完整姓名、浙大高分子系和重点实验室匹配，列第二作者。",
+          "sources": [
+            {
+              "title": "美国化学会 Macromolecules · 高分子片状单晶裂纹，2026-08",
+              "url": "https://pubs.acs.org/mamobx/article/doi/10.1021/acs.macromol.6c01740/5328189/Surface-Amorphous-Chain-Topology-Governs-Crack"
+            },
+            {
+              "title": "PubMed · 有机半导体单晶综述，2026-10",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/42882705/"
+            },
+            {
+              "url": "https://doi.org/10.1002/cjoc.70900",
+              "title": "Chinese Journal of Chemistry · Weifei Fu、Hanying Li，2026-12-14 在线"
+            }
+          ]
+        },
+        {
+          "date": "2026-05",
+          "kind": "校地与国际合作",
+          "title": "在台州看固态储能中试平台，在杭州参加先进材料研讨会",
+          "text": "台州研究院报道其带队考察固态储能中试平台，关注校企联合培养。5 月 14 至 15 日，他以浙大科研院常务副院长身份出席杭州的中欧先进材料创新研讨会。",
+          "match": "台州稿在 2026 年 2 月刊登，正文只写 12 月 3 日，不将访问日期填成 2026 年 12 月。",
+          "sources": [
+            {
+              "title": "浙大台州研究院 · 中试平台与校地合作调研，2026-02 刊登",
+              "url": "https://rizt.zju.edu.cn/2026/0202/c44790a3132411/page.htm"
+            },
+            {
+              "title": "浙江大学 · 中欧先进材料创新研讨会，2026-05",
+              "url": "https://polymer.zju.edu.cn/ydyl/2026/0714/c86427a3188922/page.htm"
+            }
+          ]
+        },
+        {
+          "date": "2025-07",
+          "kind": "国际合作",
+          "title": "以联合管理委员会成员身份到爱丁堡",
+          "text": "7 月 7 至 9 日，他随团参加浙江大学爱丁堡大学联合学院联合管理委员会会议及夏季学位授予仪式。",
+          "match": "校方职衔已更新为科研院常务副院长。",
+          "sources": [
+            {
+              "title": "浙大国际校区 · 爱丁堡大学联合管理委员会会议，2025-07",
+              "url": "https://www.intl.zju.edu.cn/zh-hans/news/17900"
+            }
+          ]
+        },
+        {
+          "date": "2025-05-31",
+          "kind": "教学实践",
+          "title": "10 名本科生到海宁 6 所小学授课",
+          "text": "《大学生科普教育及实践》先由教师分专题授课，再让本科生分组设计实践并到校讲解。国际校区报道记录了 500 余人次参与。",
+          "match": "李寒莹领衔课程，人数及覆盖范围依校区原文。参与人次与独立人数分开。",
+          "sources": [
+            {
+              "title": "浙江大学国际校区 · 本科生带着实验器材走进海宁小学",
+              "url": "https://www.intl.zju.edu.cn/zh-hans/news/17869"
+            }
+          ]
+        },
+        {
+          "date": "2024-12-31",
+          "kind": "课程建设",
+          "title": "主持科普创新人才培养项目 JGBA2024029",
+          "text": "浙江大学「科普接“励”棒」项目列入本科省级教改备案项目，李寒莹主持，彭博宇等四人列参与者。",
+          "match": "正式文件附件二第 29 项，和教学活动介绍相互印证。",
+          "sources": [
+            {
+              "title": "省教育厅附件二 · 本科备案项目第 29 项，李寒莹主持",
+              "url": "https://jww.zjgsu.edu.cn/_upload/article/files/f4/bf/90b003484416b0efeb0dbc0b5c60/eed92b46-8b6a-43f6-a870-cb7f5143e9f7.pdf#page=14"
+            },
+            {
+              "title": "浙教办函〔2024〕241 号，第二批省级教改项目",
+              "url": "https://jww.zjgsu.edu.cn/_upload/article/files/f4/bf/90b003484416b0efeb0dbc0b5c60/eed92b46-8b6a-43f6-a870-cb7f5143e9f7.pdf#page=1"
+            },
+            {
+              "title": "浙江大学国际校区 · 本科生带着实验器材走进海宁小学",
+              "url": "https://www.intl.zju.edu.cn/zh-hans/news/17869"
+            }
+          ]
+        },
+        {
+          "date": "2024-11-11",
+          "kind": "成果转化",
+          "title": "代表学校为宁海的联合研究中心续约",
+          "text": "赴宁海考察生物质材料与碳中和建设联合研究中心，代表浙大与宁海县签续约协议。中心于 2021 年 5 月成立。",
+          "match": "他在续约时的职务是国际联合学院院长。没有将此前中心的发明归到签约人名下。",
+          "sources": [
+            {
+              "title": "浙大国际校区 · 宁海联合研究中心续约，2024-11-11",
+              "url": "https://www.intl.zju.edu.cn/index.php/zh-hans/researchnews/17600"
+            }
+          ]
+        },
         {
           "date": "2024",
           "kind": "论文",
@@ -102,6 +234,106 @@
               "title": "浙江大学高分子系｜李寒莹"
             }
           ]
+        },
+        {
+          "date": "2023-07-04",
+          "kind": "任职",
+          "title": "从高分子系到海宁国际校区",
+          "text": "5 月 15 日，李寒莹还以系主任身份和傅智盛到陕西煤业化工集团参加实习基地授牌。7 月，国际校区公布李寒莹出任国际联合学院院长。",
+          "match": "实习基地文章涉及的聚烯烃弹性体项目归傅智盛团队。",
+          "sources": [
+            {
+              "title": "浙大高分子系 · 陕西煤业化工集团实习基地，2023-06",
+              "url": "https://polymer.zju.edu.cn/2023/0601/c81426a2925698/page.htm"
+            },
+            {
+              "title": "浙大国际校区 · 院长任命，2023-07-04",
+              "url": "https://www.intl.zju.edu.cn/index.php/zh-hans/news/17085"
+            }
+          ]
+        },
+        {
+          "date": "2021-11-24",
+          "kind": "产学合作",
+          "title": "纽脉医疗提出五年投入计划，谁负责实验室",
+          "text": "李寒莹以系主任身份代表高分子系在签约仪式致辞。学校披露上海纽脉医疗计划在五年内投入不少于 1,000 万元，用于医用高分子材料和器械开发。校方列出的实验室主任为高长有。",
+          "match": "这是企业对联合实验室的投入计划。未见足额实缴证明、个人持股或李寒莹领取该款的依据。",
+          "sources": [
+            {
+              "title": "浙大国际校区 · 高分子系与上海纽脉医疗联合实验室签约，2021-11",
+              "url": "https://www.intl.zju.edu.cn/zh-hans/news/16346"
+            }
+          ]
+        },
+        {
+          "date": "2021-06-05",
+          "kind": "学校任职",
+          "title": "出现在先进电气论坛的学院名单",
+          "text": "论坛手册第 8 页列李寒莹为 ZJUI 副院长、教授。",
+          "match": "与后来担任国际联合学院院长的资料为不同时点、不同岗位。",
+          "sources": [
+            {
+              "title": "浙大先进电气论坛出席名单 · 第 8 页",
+              "url": "https://zjui.intl.zju.edu.cn/sites/default/files/2021-06/%E5%85%88%E8%BF%9B%E7%94%B5%E6%B0%94%E8%AE%BA%E5%9D%9B%E6%89%8B%E5%86%8C_20210605.pdf#page=8"
+            }
+          ]
+        },
+        {
+          "date": "2020",
+          "kind": "课程",
+          "title": "从备一门课到研究结晶度的分布",
+          "text": "高分子物理并非李寒莹起初的专攻方向。接下这门课后，他特意到上千公里之外听资深教师讲课，备课期间延伸出关于结晶度分布的研究。课程于 2020 年入选首批国家级一流本科课程。",
+          "match": "据 2022 年校方奖教金候选人介绍。候选材料与最终授奖分开。",
+          "sources": [
+            {
+              "title": "浙大永平奖教金候选人材料 · 李寒莹的本科课堂与研究方向，2022",
+              "url": "https://rsc.zju.edu.cn/ypjjj/redir.php?catalog_id=8&object_id=580851"
+            }
+          ]
+        },
+        {
+          "date": "2009-11-30",
+          "kind": "博士研究",
+          "title": "同样是方解石，为何在凝胶里长得不同",
+          "text": "康奈尔大学报道他和材料学者 Lara Estroff 研究凝胶中的方解石，试图理解贝壳等天然材料是怎样形成的。十五年后，他仍在发表用凝胶构造复合单晶的研究。",
+          "match": "康奈尔校报与 2024 年 Polymers 论文有相同的材料主题。",
+          "sources": [
+            {
+              "title": "Cornell Chronicle · 凝胶中生长的方解石，2009-11-30",
+              "url": "https://news.cornell.edu/stories/2009/11/microscopy-reveals-structure-calcite-shells"
+            },
+            {
+              "title": "Polymers｜论文与作者",
+              "url": "https://www.mdpi.com/2073-4360/16/16/2379"
+            }
+          ]
+        },
+        {
+          "date": "2008-02-04",
+          "kind": "学术影像",
+          "title": "显微镜里的微型金字塔",
+          "text": "在康奈尔大学读材料学博士时，李寒莹把凝胶中生长出的方解石晶体拍成一幅显微图像。晶体表面酷似小金字塔，作品在校方报道的评选中获光学显微镜类别第一名。",
+          "match": "康奈尔校报给出作者、学科、样本及组别。",
+          "sources": [
+            {
+              "title": "Cornell Chronicle · 光学显微摄影组第一名，2008-02-04",
+              "url": "https://news.cornell.edu/stories/2008/02/ccmr-holds-fifth-microscopy-image-contest"
+            },
+            {
+              "title": "浙江大学教师主页｜李寒莹任职与经历",
+              "url": "https://person.zju.edu.cn/hanying_li/770481.html"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://person.zju.edu.cn/hanying_li/770478.html",
+          "title": "浙江大学教师主页｜李寒莹"
+        },
+        {
+          "url": "https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm",
+          "title": "浙江大学强化班校友会｜1998级校友名册（2005年存档，链接至去向统计页）"
         }
       ]
     },
@@ -111,13 +343,14 @@
       "status": "人物资料",
       "history": "浙江大学材化学院",
       "note": "2005年存档，名册所列单位记载“浙江大学材化学院”。仅代表当时记录。",
-      "summary": "研究液晶光子学、微流控技术及软体执行器，曾在哈佛大学访问研究。",
+      "summary": "厦门大学教授。研究怎样让光在液晶中按预定方式传播，也用散射后的光斑识别入射光。2026 年与三位同行共同指导的可编程光分支流研究发表于《物理评论快报》。",
       "category": "科研",
       "org": "厦门大学电子科学与技术学院",
       "role": "教授、博士生导师",
-      "asof": "院系主页未标日期",
+      "asof": "2026-10-29",
       "education": "2002 年、2007 年在浙江大学材料科学与工程专业分别获学士、博士学位。",
-      "career": "在厦门大学从事教学与研究。2010—2012 年、2015—2017 年担任浙大硅材料国家重点实验室客座研究人员，2012 年 7 月至 2013 年 7 月在哈佛大学工程与应用物理学院访问。讲授程序设计实践、有机光电子材料与器件等课程。",
+      "career": "在厦门大学从事教学与研究。2010—2012 年、2015—2017 年担任浙大硅材料国家重点实验室客座研究人员，2012 年 7 月至 2013 年 7 月在哈佛大学工程与应用物理学院访问。讲授程序设计实践、有机光电子材料与器件等课程。与陈锦辉、方心远等合作研究光场探测，另与李森森共同指导液晶孤子研究。",
+      "revision": "补充核对",
       "rank": 50,
       "enroll": [
         {
@@ -125,13 +358,41 @@
           "title": "浙江大学强化班校友会｜1998级校友名册（2005年存档，链接至去向统计页）"
         }
       ],
-      "sources": [
-        {
-          "url": "https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm",
-          "title": "浙江大学强化班校友会｜1998级校友名册（2005年存档，链接至去向统计页）"
-        }
-      ],
       "updates": [
+        {
+          "date": "2026-09—10",
+          "kind": "研究进展",
+          "title": "从电调控走到可编程光分支流",
+          "text": "团队把光在无序环境里形成的树枝形路径变成可以编排的研究对象。常珊珊任第一作者，陈锦辉、陈鹭剑、陆延青、蒋建华共同指导。厦大 10 月 29 日发布报道。",
+          "match": "这一篇有明确的共同指导说明，和 2024 年文章的角色分开核对。",
+          "sources": [
+            {
+              "title": "厦门大学科技处 · 可编程光分支流，2026 年 10 月",
+              "url": "https://std.xmu.edu.cn/info/2501/88292.htm"
+            }
+          ]
+        },
+        {
+          "date": "2025-04—05",
+          "kind": "学院公示",
+          "title": "刘晓数理电子科学奖科研类二等奖公示",
+          "text": "电子科学与技术学院 4 月公示的科研类二等奖人选为陈鹭剑。5 月 17 日厦大举办当年度颁奖典礼。",
+          "match": "姓名和奖级取自公示，另以典礼报道核日期。",
+          "sources": [
+            {
+              "title": "关于2025年度“刘晓数理电子科学奖”（科研类）获奖人选的公示-厦门大学电子科学与技术学院（国家示范性微电子学院）",
+              "url": "https://ese.xmu.edu.cn/info/1015/27121.htm"
+            },
+            {
+              "title": "厦门大学2025年度“刘晓数理电子科学奖”颁奖典礼顺利举行-社会教育| 厦门大学电子科学与技术学院",
+              "url": "https://ese.xmu.edu.cn/px/info/1171/9125.htm"
+            },
+            {
+              "title": "厦门大学2025年“刘晓数理电子科学奖”颁奖典礼顺利举行-厦大物理科学与技术学院",
+              "url": "https://cpst.xmu.edu.cn/info/1044/35961.htm"
+            }
+          ]
+        },
         {
           "date": "2025—2028",
           "kind": "科研",
@@ -142,6 +403,53 @@
             {
               "url": "https://ese.xmu.edu.cn/info/1071/1737.htm",
               "title": "厦门大学｜陈鹭剑"
+            }
+          ]
+        },
+        {
+          "date": "2024-08-22",
+          "kind": "科研项目",
+          "title": "另一条研究线由陈鹭剑与李森森共同指导",
+          "text": "吴科辉、朱丽婷以共同第一作者发表液晶孤子研究，考察光对电驱动孤子运动的调节。校方列出国家重点研发计划 2022YFA1203700 等资助。",
+          "match": "资助归属这项研究，个人是否主持整项计划需要任务书。",
+          "sources": [
+            {
+              "title": "〖科研新进展〗陈鹭剑教授团队在电驱动液晶孤子研究方面取得新进展-厦门大学电子工程系",
+              "url": "https://eed.xmu.edu.cn/info/1005/1004.htm"
+            },
+            {
+              "url": "https://doi.org/10.1038/s41467-024-51383-w",
+              "title": "Light-regulated soliton dynamics in liquid crystals"
+            }
+          ]
+        },
+        {
+          "date": "2024-08",
+          "kind": "竞赛指导",
+          "title": "入选第十九届中国研究生电子设计竞赛优秀指导教师",
+          "text": "厦门大学在这届全国总决赛有六位教师获得优秀指导教师，陈鹭剑是其中一位。",
+          "match": "学校按全校汇总竞赛成绩，缺少作品与每位导师的一一对应。",
+          "sources": [
+            {
+              "title": "厦门大学 · 研究生电子设计竞赛获奖教师，2024 年",
+              "url": "https://news.xmu.edu.cn/info/1004/478851.htm"
+            }
+          ]
+        },
+        {
+          "date": "2024-01",
+          "kind": "合作研究",
+          "title": "电场控制光分支，先看第一篇文章中的分工",
+          "text": "常珊珊和吴科辉共同第一，陈锦辉、蒋建华、陆延青共同通讯。陈鹭剑在期刊作者表排第七，厦大称他提供了建议和帮助。",
+          "match": "以 2024 年在线发表日期记年。DOI 中的 023 并非发表年份。",
+          "sources": [
+            {
+              "title": "厦门大学科技处 · 光分支流的电调控与作者贡献，2024 年 1 月",
+              "url": "https://std.xmu.edu.cn/info/1017/81202.htm"
+            },
+            {
+              "url": "https://doi.org/10.1038/s41467-023-44500-8",
+              "title": "Electrical tuning of branched flow of light"
             }
           ]
         },
@@ -159,6 +467,23 @@
             {
               "title": "论文原文",
               "url": "https://doi.org/10.1038/s41467-024-51383-w"
+            }
+          ]
+        },
+        {
+          "date": "2023-08-16",
+          "kind": "论文分工",
+          "title": "光散射形成的斑点能否用来读出入射光的信息",
+          "text": "厦大与上海理工的团队把散斑图交给多任务学习模型，同时辨认光的偏振、波长等性质。朱圣科和郑泽寰共同第一，陈锦辉、陈鹭剑、方心远共同通讯。常珊珊也在这份作者名单里。",
+          "match": "期刊作者表和中文解读同时列出团队。",
+          "sources": [
+            {
+              "title": "PhotoniX · 四维光场探测论文与作者分工",
+              "url": "https://link.springer.com/article/10.1186/s43074-023-00102-7"
+            },
+            {
+              "title": "前沿：深度学习助力无序光子结构实现光场探测新范式_技术资讯_资讯信息_光电行业门户",
+              "url": "https://b2b.csoe.org.cn/news/show-198.html"
             }
           ]
         },
@@ -240,6 +565,16 @@
             }
           ]
         }
+      ],
+      "sources": [
+        {
+          "url": "https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm",
+          "title": "浙江大学强化班校友会｜1998级校友名册（2005年存档，链接至去向统计页）"
+        },
+        {
+          "title": "学者信息 - 厦门大学学者库 | Scholar@XMU",
+          "url": "https://scholar.xmu.edu.cn/Authors/Index?Year=2023&id=ChenLuJian"
+        }
       ]
     },
     {
@@ -248,13 +583,16 @@
       "status": "人物资料",
       "history": "香港城市大学物理与材料学系",
       "note": "2005年存档，名册所列单位记载“香港城市大学物理与材料学系”。仅代表当时记录。",
-      "summary": "从事发光显示与光伏材料研究。曾任日本三菱电机芯片设计工程师、苏州大学教授。",
+      "summary": "唐建新曾在日本做功率电子芯片设计。回到高校后，他和研究团队把柔性发光器件从薄膜研究推进到显示示范。苏州大学公示的获奖项目列有华星光电、聚华和联想五家企业。",
       "category": "科研",
-      "org": "澳门科技大学创新工程学院",
-      "role": "教授、材料科学与工程系执行系主任",
-      "asof": "2024-12-31 讲座，另核学院主页",
+      "org": "澳门科技大学、苏州大学",
+      "role": "澳科大材料科学与工程系执行系主任、两校教授",
+      "asof": "2026-12-03 论文，11 月奖项公告",
       "education": "2002 年获浙江大学物理学学士学位，2006 年获香港城市大学物理及材料科学系博士学位。",
-      "career": "在香港城市大学超金刚石与先进薄膜研究中心、日本三菱电机从事研发工作，后在苏州大学、澳门科技大学任教，研究有机与钙钛矿发光器件、半导体界面物理。曾获江苏省科技奖一等奖。",
+      "career": "2006—2007 年在香港城市大学任高级研究助理，2007—2008 年在日本福冈三菱电机从事功率电子芯片设计。校方简历保留了自 2008 年起在苏大和 2021 年起在澳科大的两项教授职务。2021 年起任 IEEE Electron Device Letters 编辑。曾获 2018 年江苏省科学技术奖一等奖，2025 年度柔性显示项目另获江苏省科技进步奖二等奖。",
+      "caution": "职务并列据院系简历。五家企业是获奖项目的主要完成单位，没有据此推断个人出资、公司任职、许可金额或客户订单。",
+      "tag": "国内代表",
+      "revision": "补充核对",
       "rank": 50,
       "enroll": [
         {
@@ -262,21 +600,58 @@
           "title": "浙江大学强化班校友会｜1998级校友名册（2005年存档，链接至去向统计页）"
         }
       ],
-      "sources": [
-        {
-          "url": "https://www.must.edu.mo/images/FIE/CV/Tang_Jian_Xin_CV.pdf#page=1",
-          "title": "澳门科技大学｜唐建新简历"
-        },
-        {
-          "url": "https://www.szcu.edu.cn/2024/1231/c335a69740/page.htm",
-          "title": "苏州城市学院｜唐建新讲座"
-        },
-        {
-          "url": "https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm",
-          "title": "浙江大学强化班校友会｜1998级校友名册（2005年存档，链接至去向统计页）"
-        }
-      ],
       "updates": [
+        {
+          "date": "2026-12-03",
+          "kind": "研究发表",
+          "title": "从两件专利到论文，李艳青再次出现在合作名单",
+          "text": "Nature Communications 刊登钙钛矿晶核表面能与红光器件的研究。作者中有沈阳、李艳青和唐建新，苏大学者页列为代表作。",
+          "match": "英文署名依据苏大网页项目和论文题目对应。作者顺序来自 DOI，未将同拼音校友并入团队。",
+          "sources": [
+            {
+              "url": "https://doi.org/10.1038/s41467-026-80158-8",
+              "title": "Surface energy regulation of perovskite nuclei for efficient and stable BT.2020 red electroluminescence"
+            },
+            {
+              "title": "苏州大学 · 沈阳副教授课题组与代表作",
+              "url": "https://nano.suda.edu.cn/d1/b7/c36986a709047/page.htm"
+            },
+            {
+              "title": "澳科大学者库 · 唐建新，含 ORCID 及研究成果",
+              "url": "https://scholar.must.edu.mo/scholar/102834"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-24",
+          "kind": "科研获奖",
+          "title": "从墨点发光不均匀到柔性 OLED 应用示范",
+          "text": "苏大公布 2025 年度江苏省科技进步奖结果。唐建新领衔的“高性能柔性显示关键技术及应用”获二等奖，研究涉及电光转换、光电输运和印刷薄膜。完成名单含 6 家单位、8 人，李艳青也在其中。",
+          "match": "以学院发布日记录。与个人简历所列 2018 年省一等奖及 2025 年教育部技术发明奖分开。",
+          "sources": [
+            {
+              "title": "苏大功能纳米与软物质研究院 · 2025 年度江苏省科学技术奖完成单位及人员",
+              "url": "https://funsom.suda.edu.cn/11/4f/c5815a725327/page.htm"
+            },
+            {
+              "title": "澳科大 · 履历、学术任职与校方列出的历年奖项",
+              "url": "https://fie.must.edu.mo/id-1426/person/view/id-428.html?locale=zh_MO"
+            }
+          ]
+        },
+        {
+          "date": "2026-01-23",
+          "kind": "专利状态",
+          "title": "另一项较早的太阳能电池专利曾获授权",
+          "text": "唐建新、周雷、李艳青为发明人。该申请 2013 年公开，2016 年出现授权事件。检索页 2026 年 1 月 23 日列 CF01，即未缴年费导致专利权终止。",
+          "match": "按法律事件公示记录，未再核验后续恢复。申请人为苏州大学，未将缴费事项归责于个人。",
+          "sources": [
+            {
+              "title": "CN103078057A/B · 太阳能电池申请、授权与法律事件",
+              "url": "https://patents.google.com/patent/CN103078057A/zh"
+            }
+          ]
+        },
         {
           "date": "2026",
           "kind": "论文",
@@ -302,6 +677,63 @@
               "title": "澳门科技大学｜学院行政团队"
             }
           ]
+        },
+        {
+          "date": "2024-10-18",
+          "kind": "专利申请",
+          "title": "一件红光器件申请公开后被驳回",
+          "text": "苏州大学申请的 CN115050914A 列唐建新、何益辉、谢凤鸣和李艳青为发明人。2022 年 9 月公开，同月进入实审，2024 年 10 月列有 RJ01。",
+          "match": "只按这件申请公开及驳回事件记录，不计为授权或判定同领域其他申请的状态。",
+          "sources": [
+            {
+              "title": "CN115050914A · 发光器件申请与驳回记录",
+              "url": "https://patents.google.com/patent/CN115050914A/zh"
+            }
+          ]
+        },
+        {
+          "date": "2021-07-09",
+          "kind": "成果路演",
+          "title": "同一场发布会上有专利转让，也有项目展示",
+          "text": "澳科大在成果转化会上既安排转让仪式，也提供路演机会。唐建新出现在创新技术路演部分，介绍 OLED 新型显示技术合作。",
+          "match": "转让环节所列项目与该报告不同。没有把他的路演算成成交。",
+          "sources": [
+            {
+              "title": "澳科大 · 2021 年科研成果转化发布会及创新技术路演",
+              "url": "https://www.must.edu.mo/rtao/research/news/44815-article07091637"
+            }
+          ]
+        },
+        {
+          "date": "2006—2021",
+          "kind": "职业轨迹",
+          "title": "香港、福冈、苏州、澳门的四段履历",
+          "text": "获博士学位后留在香港城市大学做研究，随后赴三菱电机做功率电子芯片设计。2008 年起苏大和 2021 年起澳科大两段教授经历，在现行教师页上均标为延续。",
+          "match": "另列院系行政职务。简历未说明两校工作的时间分配。",
+          "sources": [
+            {
+              "title": "澳科大 · 履历、学术任职与校方列出的历年奖项",
+              "url": "https://fie.must.edu.mo/id-1426/person/view/id-428.html?locale=zh_MO"
+            },
+            {
+              "title": "澳门科技大学｜学院行政团队",
+              "url": "https://fie.must.edu.mo/id-828/person/view/id-293.html?locale=zh_MO"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.must.edu.mo/images/FIE/CV/Tang_Jian_Xin_CV.pdf#page=1",
+          "title": "澳门科技大学｜唐建新简历"
+        },
+        {
+          "url": "https://www.szcu.edu.cn/2024/1231/c335a69740/page.htm",
+          "title": "苏州城市学院｜唐建新讲座"
+        },
+        {
+          "url": "https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm",
+          "title": "浙江大学强化班校友会｜1998级校友名册（2005年存档，链接至去向统计页）"
         }
       ]
     },
@@ -311,14 +743,16 @@
       "status": "人物资料",
       "history": "浙江大学管理学院管工",
       "note": "2005年存档，名册所列单位记载“浙江大学管理学院管工”。仅代表当时记录。校友会组织页另作“黄建璋”，姓名待核。",
-      "summary": "从上市公司证券事务转入交通产业投资与战略管理。2025 年报列为浙江交通科技董事、浙江沪杭甬非执行董事。",
+      "summary": "曾在巨化、浙江沪杭甬从事证券与投资工作。2026 年 5 月 6 日卸任浙江沪杭甬非执行董事及两个委员会职务，10 月 26 日仍以董事身份出席浙江交科会议。",
       "category": "企业管理/投资",
-      "org": "浙江交投、浙江沪杭甬、浙江交通科技",
-      "role": "集团战略发展部副总经理、上市公司董事（年报口径）",
-      "asof": "2026-04-28",
+      "org": "浙江交科／浙江交投，曾任浙江沪杭甬非执行董事",
+      "role": "浙江交科董事（2026 年 10 月决议）",
+      "asof": "2026-10-30 港交所公告，10 月 26 日浙江交科董事会",
       "education": "浙江大学企业管理专业，管理学硕士，高级经济师。",
-      "career": "2005 年 3 月参加工作。曾任巨化控股副总经理、浙江巨化证券部经理，在浙江沪杭甬担任董秘室副主任、投资发展部经理，后任浙江交投发展研究院院长。浙江交通科技年报披露其兼任浙江交工集团董事。",
-      "rank": 60,
+      "career": "2005 年 3 月参加工作。曾任巨化控股副总经理、浙江巨化证券部经理，后在浙江沪杭甬历任董秘室主任助理、副主任及投资发展部副经理、经理。浙江交科年报记载其曾任集团发展研究院副院长，报告期任战略发展部副总经理，兼任浙江交工董事。",
+      "caution": "校友名册写黄建樟，组织页另作黄建璋。按少见同名、浙大管理背景及毕业时间匹配，仍缺本人明确回指强化班的材料。公司履历以原始公告为准。",
+      "revision": "补充核对",
+      "rank": 39,
       "enroll": [
         {
           "url": "https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm",
@@ -327,6 +761,113 @@
         {
           "url": "https://web.archive.org/web/20050418202849id_/http://ckc.zju.edu.cn:80/qhb/alumni/organization.htm",
           "title": "强化班校友会｜组织机构与五周年工作委员会"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-10-26",
+          "kind": "董事会",
+          "title": "在浙江交科继续履职",
+          "text": "浙江交科董事会第二十二次会议以现场和通讯结合形式召开。黄建樟和刘文鹏通讯参会，董事会通过三季报及会计政策变更议案。",
+          "match": "这是深市 002061 的出席记录，与香港 00576 的辞任是两件事。",
+          "sources": [
+            {
+              "title": "浙江交科公告 2026-046 · 10 月 26 日董事会出席与议案，PDF 第 1 页",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225625577.PDF#page=1"
+            },
+            {
+              "title": "港交所 10 月 30 日公告 · 第 iii 项，5 月 6 日生效，PDF 第 1 页",
+              "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1030/2026103002526_c.pdf#page=1"
+            }
+          ]
+        },
+        {
+          "date": "2026-05-06",
+          "kind": "离任",
+          "title": "辞呈提出日、条件成就日和网页日期不同",
+          "text": "4 月 2 日向浙江沪杭甬申请辞去非执行董事、审计委员会和薪酬委员会委员，待年度股东会批准委任新董事时生效。10 月 30 日公告追述，三项职务到 5 月 6 日结束。",
+          "match": "公司简介页另写 2 月 6 日。4 月辞任原文与 10 月公告能相互印证，按后者确认的生效日。",
+          "sources": [
+            {
+              "title": "港交所 4 月 2 日辞任公告 · 生效条件，PDF 第 1 页",
+              "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0402/2026040203389_c.pdf#page=1"
+            },
+            {
+              "title": "港交所 10 月 30 日公告 · 第 iii 项，5 月 6 日生效，PDF 第 1 页",
+              "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1030/2026103002526_c.pdf#page=1"
+            },
+            {
+              "title": "浙江沪杭甬官网 · 董事变动摘要（与交易所日期不一致）",
+              "url": "https://www.zjec.com.cn/About-Us/Company-Info"
+            }
+          ]
+        },
+        {
+          "date": "2026-03-24",
+          "kind": "董事会",
+          "title": "年度关联交易预计议案的回避",
+          "text": "浙江交科第九届董事会第十九次会议审议年度日常关联交易预计，公告列于群力、李勇、黄建樟三位关联董事回避表决。",
+          "match": "按公告记录程序，既未列入反对票，也不作为个人投资或违规记录。",
+          "sources": [
+            {
+              "title": "浙江交科公告 2026-007 · 三人回避表决，PDF 第 1 页",
+              "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-03-25/050dea7c-4ef9-45ea-a7c1-0bea56989edb.PDF#page=1"
+            }
+          ]
+        },
+        {
+          "date": "2025-12-31",
+          "kind": "履职",
+          "title": "11 次董事会与两张不同口径的表",
+          "text": "浙江交科年报列其现场出席 1 次、通讯参加 10 次、没有委托或缺席。个人股份期初和期末均为零。年报在上市公司报酬栏列零，股东单位领取报酬栏列是。",
+          "match": "出席、持股、报酬分别核对。集团董事及高管职务不能当作个人持有集团股份。",
+          "sources": [
+            {
+              "title": "浙江交科 2025 年报 · 任期与持股，PDF 第 36 页",
+              "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-28/80a75409-a33f-46f7-9927-e1a229f229e1.PDF#page=36"
+            },
+            {
+              "title": "浙江交科 2025 年报 · 股东单位任职，PDF 第 39 页",
+              "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-28/80a75409-a33f-46f7-9927-e1a229f229e1.PDF#page=39"
+            },
+            {
+              "title": "浙江交科 2025 年报 · 报酬口径，PDF 第 40 页",
+              "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-28/80a75409-a33f-46f7-9927-e1a229f229e1.PDF#page=40"
+            },
+            {
+              "title": "浙江交科 2025 年报 · 董事会出席，PDF 第 41 页",
+              "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-28/80a75409-a33f-46f7-9927-e1a229f229e1.PDF#page=41"
+            }
+          ]
+        },
+        {
+          "date": "2021–2024",
+          "kind": "任职",
+          "title": "为什么履历中有两个董事任职起点",
+          "text": "港股交易报告书的个人介绍追溯至 2021 年。2024 年 7 月则是名单所列本届非执行董事岗位的起始时间。浙江交科另一席董事的起始日是 2022 年 7 月 22 日。",
+          "match": "三处日期按公司及届次区分。两家公告列同一组巨化及浙江沪杭甬工作经历。",
+          "sources": [
+            {
+              "title": "浙江沪杭甬换股吸收合并报告书 · 第十届名单，PDF 第 265 页",
+              "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0326/2026032602172_c.pdf#page=265"
+            },
+            {
+              "title": "浙江沪杭甬换股吸收合并报告书 · 学历及此前工作，PDF 第 266 页",
+              "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0326/2026032602172_c.pdf#page=266"
+            },
+            {
+              "title": "浙江沪杭甬换股吸收合并报告书 · 非执行董事起始年份，PDF 第 267 页",
+              "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0326/2026032602172_c.pdf#page=267"
+            },
+            {
+              "title": "浙江交科 2025 年报 · 任期与持股，PDF 第 36 页",
+              "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-28/80a75409-a33f-46f7-9927-e1a229f229e1.PDF#page=36"
+            },
+            {
+              "title": "浙江交科 2025 年报 · 董事简历，PDF 第 38 页",
+              "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-28/80a75409-a33f-46f7-9927-e1a229f229e1.PDF#page=38"
+            }
+          ]
         }
       ],
       "sources": [
@@ -341,6 +882,10 @@
         {
           "url": "https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm",
           "title": "浙江大学强化班校友会｜1998级校友名册（2005年存档，链接至去向统计页）"
+        },
+        {
+          "title": "强化班校友会｜组织机构与五周年工作委员会",
+          "url": "https://web.archive.org/web/20050418202849id_/http://ckc.zju.edu.cn:80/qhb/alumni/organization.htm"
         }
       ]
     },
@@ -350,14 +895,16 @@
       "status": "人物资料",
       "history": "浙江大学建工学院岩土工程",
       "note": "2005年存档，名册所列单位记载“浙江大学建工学院岩土工程”。仅代表当时记录。",
-      "summary": "研究土力学、岩土工程与地下空间安全，带领团队把光纤感知应用于海岸带地下工程监测。",
+      "summary": "周万欢团队把光纤传感用于港珠澳大桥岛隧工程，研究怎样长期识别细微变形。她还负责澳大与华发集团联合实验室首批项目中的城市基础设施监测课题。",
       "category": "科研",
-      "org": "澳门大学科技学院",
-      "role": "教授、土木及环境工程系主任",
-      "asof": "2026-05",
+      "org": "澳门大学工学院",
+      "role": "教授，2026 年 5 月任土木及环境工程系主任",
+      "asof": "2026-11 论文，10 月校方报道",
       "education": "2002 年、2005 年获浙江大学建筑工程学院学士及硕士学位，2008 年获香港理工大学博士学位。",
-      "career": "先后在香港理工大学土木与结构工程系任讲师、在澳门大学任教。2009 年 9 月加入澳门大学，从副系主任升任系主任，并参与智慧城市物联网国家重点实验室研究。",
+      "career": "曾任香港理工大学讲师，2009 年加入澳门大学。2020 年起参与跨海交通设施研究，担任港珠澳大桥监测项目的澳大负责人。2026 年 5 月校方列为土木及环境工程系主任。8 月原科技学院改组，10 月工展会报道已称工学院教授。",
       "life": "曾在“澳大学人研究讲坛”与公众和中学生分享大数据如何帮助人们了解城市地下空间。",
+      "caution": "系主任一职有改组前记录，改组后是否续任待核。专利权人、科研合作企业与个人持股分开记录，未见周万欢在所列企业出资的依据。",
+      "revision": "补充核对",
       "rank": 60,
       "enroll": [
         {
@@ -365,21 +912,149 @@
           "title": "浙江大学强化班校友会｜1998级校友名册（2005年存档，链接至去向统计页）"
         }
       ],
-      "sources": [
-        {
-          "url": "https://www.gov.mo/zh-hans/news/605943/",
-          "title": "澳门特区政府｜澳大学人研究讲坛"
-        },
-        {
-          "url": "https://www.um.edu.mo/wp-content/uploads/2026/05/Umagazine_33_web.pdf#page=20",
-          "title": "澳门大学 45 周年校刊｜地下空间研究"
-        },
-        {
-          "url": "https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm",
-          "title": "浙江大学强化班校友会｜1998级校友名册（2005年存档，链接至去向统计页）"
-        }
-      ],
       "updates": [
+        {
+          "date": "2026-08—10",
+          "kind": "项目展示",
+          "title": "学院改组之后，工展会展示的是科研成果",
+          "text": "8 月 1 日原科技学院改组。10 月，校方把周万欢列为工学院教授，介绍了她把澳门三维地质模型和实时感知结合的系统。",
+          "match": "校方将五项科研成果和七家孵化企业分列，该系统出现在科研一组。没有把参展记录写成创企履历。",
+          "sources": [
+            {
+              "title": "澳门特区政府 · 首届中国岩石力学国际研讨会",
+              "url": "https://www.um.edu.mo/news-and-press-releases/presss-release/detail/64019/"
+            },
+            {
+              "title": "澳门大学 · 2026 年科技学院改组",
+              "url": "https://www.um.edu.mo/zh-hant/news-and-press-releases/press-release/detail/64104/"
+            },
+            {
+              "title": "澳门特区政府 · 第 12 届澳门工展会科研项目与企业名单",
+              "url": "https://www.gov.mo/zh-hans/news/942185/"
+            },
+            {
+              "title": "澳大 45 周年校刊 · 地下空间项目与工程现场",
+              "url": "https://www.um.edu.mo/wp-content/uploads/2026/05/Umagazine_33_web.pdf#page=20"
+            }
+          ]
+        },
+        {
+          "date": "2026-03-31",
+          "kind": "股东出资",
+          "title": "新上层的 60% 和 51.71% 分别代表什么",
+          "text": "华发集团、格力集团认缴珠科集团 300 亿元和 200 亿元。按 500 亿元注册资本计算占 60% 和 40%。联合资信的报告另列，3 月末珠科集团实收资本为 488 亿元，华发集团按实缴比例算为 51.71%。",
+          "match": "保留评级机构的两种原始口径。报告没有在此逐笔披露实缴明细，不能用认缴比例反推实缴额。",
+          "sources": [
+            {
+              "title": "联合资信 · 华发集团 2026 年报告，珠科集团的认缴、实缴口径",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-06-16/1225373869.PDF#page=13"
+            },
+            {
+              "title": "方正科技募集说明书 · 华发集团与珠科集团控制关系",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225497509.PDF#page=16"
+            }
+          ]
+        },
+        {
+          "date": "2026-02-02",
+          "kind": "联合发表",
+          "title": "大桥管理局、澳大和武汉科技大学共同发表监测研究",
+          "text": "景强、景俊豪、郭永兴、周万欢依次署名。论文把管节相对位移、隧道上方沉降和人工岛挡浪墙倾斜放在同一项现场研究里。2023 年 7 月投稿，2025 年 11 月修回，2026 年网络出版。",
+          "match": "作者顺序按期刊。基金栏列国家、广东及澳门相关资助编号，未把单项专利直接指认为现场采用的产品。",
+          "sources": [
+            {
+              "title": "《公路交通科技》43 卷第 1 期，第 210–219 页 · 岛隧监测研究",
+              "url": "https://www.gljtkj.com/CN/abstract/article/1002-0268/10728"
+            },
+            {
+              "title": "澳门特区政府 · 澳大参与港珠澳大桥智慧化维修保养",
+              "url": "https://www.gov.mo/zh-hans/news/328380/"
+            }
+          ]
+        },
+        {
+          "date": "2025-12—2026-03",
+          "kind": "控股变更",
+          "title": "85.69% 没变，持有这笔股份的公司变了",
+          "text": "2025 年 3 月的华发科技股权图列华发集团持有 85.69%。12 月集团以包括这笔股权在内的资产出资，珠海科技产业集团成为华发科技的控股股东。2026 年 3 月末，珠科集团持有华发科技 85.69%，实际控制人仍为珠海市国资委。",
+          "match": "名称极为接近的珠科集团与华发科技是两个主体。未确认研究院最新股东表，止于华发科技一层。",
+          "sources": [
+            {
+              "title": "联合资信 2025 年跟踪评级报告 · 3 月末股权图",
+              "url": "https://qxb-pdf-osscache.qixin.com/AnBaseinfo/ff9b2927fc0da55ca5b029ccd5e90a31.pdf#page=20"
+            },
+            {
+              "title": "联合资信 2026 年跟踪评级报告 · 2025 年 12 月完成控股股东变更",
+              "url": "https://www.lhratings.com/uploads/file/20260724/g3b7f712ce6_202607241451446a630b8079e92.pdf#page=7"
+            },
+            {
+              "title": "联合资信 · 华发集团 2026 年报告，珠科集团的认缴、实缴口径",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-06-16/1225373869.PDF#page=13"
+            },
+            {
+              "title": "方正科技募集说明书 · 华发集团与珠科集团控制关系",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225497509.PDF#page=16"
+            }
+          ]
+        },
+        {
+          "date": "2024-11-12",
+          "kind": "专利许可",
+          "title": "同一项变形测量技术先后许可给两家企业",
+          "text": "郭永兴、周万欢、熊丽署名的 CN114754684B 由武汉科技大学持有。第一份普通许可于 2023 年 5 月 31 日备案，6 月 16 日公告。第二份于 2024 年 10 月 24 日备案，11 月 12 日公告。英文记录分别列武汉欧光和华和光电（武汉）。",
+          "match": "学校项目表和转让公示均有郭永兴与这两家公司的关联，可辅助核对中文名称。未把其他课题的金额或组合转让费套用到本专利。",
+          "sources": [
+            {
+              "url": "https://patentimages.storage.googleapis.com/a5/18/be/2bcce5384e8073/CN114754684B.pdf#page=1",
+              "title": "CN114754684B · 三维变形测量装置，2022 年 12 月授权"
+            },
+            {
+              "url": "https://patents.google.com/patent/CN114754684B/zh",
+              "title": "Google Patents · CN114754684B 三维变形装置的两次许可备案"
+            },
+            {
+              "title": "武汉科技大学机械自动化学院 · 2022 年科研成果，项目 79",
+              "url": "https://jxzdh.wust.edu.cn/__local/2/A5/9C/8456D0B1230E91554317214E520_81932B81_106A7E.pdf#page=7"
+            },
+            {
+              "title": "武汉科技大学机械自动化学院 · 2023 年科研成果，项目 83",
+              "url": "https://jxzdh.wust.edu.cn/__local/6/0D/D8/64BD78590263C0C16AC7EAB1FE4_8EA0F43B_DF649.pdf#page=8"
+            },
+            {
+              "title": "武汉科技大学 · 另外七项专利组合转让公示，2024-08-13",
+              "url": "https://kjc.wust.edu.cn/info/1371/16972.htm"
+            }
+          ]
+        },
+        {
+          "date": "2024-10-01",
+          "kind": "共同发明",
+          "title": "倾斜传感器的第二个权利人指向珠海华发",
+          "text": "周万欢、景俊豪、王喆、李秀珠的发明在 3 月 29 日申请，10 月获授权。扉页的专利权人为澳门大学和珠海华发实体产业研究院有限公司。景俊豪后来又与周万欢共同发表岛隧监测论文。",
+          "match": "发明人不等于专利权人。首批入驻清单与这件专利指向同一合作体系，尚无项目结题资料能将该专利直接归入首批第 8 项。",
+          "sources": [
+            {
+              "title": "CN118243063B · 倾斜传感器，2024 年 10 月授权",
+              "url": "https://patentimages.storage.googleapis.com/33/be/a4/3389fa83875c2d/CN118243063B.pdf#page=1"
+            },
+            {
+              "title": "一种易于调整灵敏度的光纤光栅倾斜传感器",
+              "url": "https://patents.google.com/patent/CN118243063B/zh"
+            },
+            {
+              "title": "澳门青年学者计划 · 周萬歡，合作发明和论文",
+              "url": "https://www.macaoyouthscholars.org/reg_info/327"
+            },
+            {
+              "title": "澳大科研刊物 · 联合实验室首批项目第 8 项",
+              "url": "https://www.um.edu.mo/wp-content/uploads/2026/03/UM-Research-Magazine-Issue-1.pdf#page=75"
+            },
+            {
+              "title": "《公路交通科技》43 卷第 1 期，第 210–219 页 · 岛隧监测研究",
+              "url": "https://www.gljtkj.com/CN/abstract/article/1002-0268/10728"
+            }
+          ]
+        },
         {
           "date": "2024—2025",
           "kind": "科研",
@@ -413,6 +1088,121 @@
               "title": "中南大学｜周万欢教育与工作经历"
             }
           ]
+        },
+        {
+          "date": "2024 年度",
+          "kind": "基金项目",
+          "title": "从跨海交通设施延伸至滨海输水隧洞",
+          "text": "澳门科技基金批准项目清单第 2 项列出周萬歡及英文名 Zhou, Wanhuan。项目 0014/2024/AFJ 研究滨海深埋输水隧洞的劣化、渗漏与预测。",
+          "match": "申请实体为澳门大学。项目编号与港珠澳大桥相关课题不同。",
+          "sources": [
+            {
+              "title": "澳门科学技术发展基金 · 2024 年 AFJ 获批项目，第 2 项",
+              "url": "https://fdct.dsedt.gov.mo/download/information/Approved/2024_AFJ.pdf#page=1"
+            }
+          ]
+        },
+        {
+          "date": "2022-01—12",
+          "kind": "共同发明",
+          "title": "同一对研究者，两份不同的专利权人名单",
+          "text": "周万欢和郭永兴共同发明的传感杆于 1 月 25 日获授权，权利人为珠海澳大科技研究院与澳门大学。12 月 27 日授权的另一件测量装置由郭永兴、周万欢、熊丽三人署名，权利人是武汉科技大学。",
+          "match": "两件申请号及发明人顺序分别核过，授权时的权利人也不同。",
+          "sources": [
+            {
+              "title": "CN113188462B · 三维变形测量，2022 年 1 月授权",
+              "url": "https://patentimages.storage.googleapis.com/88/ac/e1/66588fbbd56c31/CN113188462B.pdf#page=1"
+            },
+            {
+              "url": "https://patentimages.storage.googleapis.com/a5/18/be/2bcce5384e8073/CN114754684B.pdf#page=1",
+              "title": "CN114754684B · 三维变形测量装置，2022 年 12 月授权"
+            },
+            {
+              "title": "澳门青年学者计划 · 周萬歡，合作发明和论文",
+              "url": "https://www.macaoyouthscholars.org/reg_info/327"
+            }
+          ]
+        },
+        {
+          "date": "2021—2023",
+          "kind": "股权变动",
+          "title": "回查专利权人，集团合并表里有一列间接持股",
+          "text": "2021 年末华发集团合并报表列对华发实体产业研究院间接持有 100%。2023 年末该栏变为 88.46%。同期，华发科技产业集团的子公司名册列对研究院直接持有 100%，华发集团对华发科技产业集团直接持有 88.46%。",
+          "match": "同一时点的上下两层乘积与合并表相符。比例只解释企业股权，不拆分专利权益或课题经费。",
+          "sources": [
+            {
+              "title": "华发集团 2021 年合并报表 · 第 179 项研究院间接权益",
+              "url": "https://static.cninfo.com.cn/finalpage/2022-04-29/1213326503.pdf#page=64"
+            },
+            {
+              "title": "华发集团 2023 年合并报表 · 第 99 项华发科技直接权益",
+              "url": "https://www.sse.com.cn/disclosure/bond/announcement/company/c/new/2024-04-30/163044_20240430_YHJ4.pdf#page=57"
+            },
+            {
+              "title": "华发集团 2023 年合并报表 · 第 169 项研究院间接权益",
+              "url": "https://www.sse.com.cn/disclosure/bond/announcement/company/c/new/2024-04-30/163044_20240430_YHJ4.pdf#page=60"
+            },
+            {
+              "title": "华发科技产业集团 2023 年审计报告 · 子公司第 14 项",
+              "url": "https://qxb-pdf-osscache.qixin.com/AnBaseinfo/6d219d4716bf16bd26ec23694e936011.pdf#page=65"
+            },
+            {
+              "title": "CN118243063B · 倾斜传感器，2024 年 10 月授权",
+              "url": "https://patentimages.storage.googleapis.com/33/be/a4/3389fa83875c2d/CN118243063B.pdf#page=1"
+            }
+          ]
+        },
+        {
+          "date": "2020—2021",
+          "kind": "科研立项",
+          "title": "港珠澳大桥运营维护由多家机构共同承担",
+          "text": "国家和广东省两项研发课题于 2020 年启动。澳门大学 2021 年的介绍把周万欢列为澳大负责人。校方清单另列她负责的省级项目档案号 EF001/FST-ZWH/2020/GSTIC，主题为跨海交通集群工程安全监测与应急管控。",
+          "match": "据校方和政府原文限于澳大承担部分，未把整个跨机构工程归给个人。",
+          "sources": [
+            {
+              "title": "澳门特区政府 · 澳大参与港珠澳大桥智慧化维修保养",
+              "url": "https://www.gov.mo/zh-hans/news/328380/"
+            },
+            {
+              "title": "澳大科研刊物 · 广东省重点项目第 14 项",
+              "url": "https://www.um.edu.mo/wp-content/uploads/2026/03/UM-Research-Magazine-Issue-1.pdf#page=29"
+            }
+          ]
+        },
+        {
+          "date": "2019-10 签约，首批入驻",
+          "kind": "校企合作",
+          "title": "澳大和华发的第一批项目里有一项由周万欢负责",
+          "text": "双方签约共建实验室。校方列出最先入驻的 11 项，其中第 8 项由智慧城市物联网国家重点实验室的周万欢负责，研究城市基础设施安全监测、物联网设备和产业化。",
+          "match": "签约时间只对应联合实验室框架。学校项目清单未披露单项资助额和投资条款。",
+          "sources": [
+            {
+              "title": "澳大科研刊物 · 澳大与华发集团签署合作协议",
+              "url": "https://www.um.edu.mo/wp-content/uploads/2026/03/UM-Research-Magazine-Issue-1.pdf#page=73"
+            },
+            {
+              "title": "澳大科研刊物 · 联合实验室首批项目第 8 项",
+              "url": "https://www.um.edu.mo/wp-content/uploads/2026/03/UM-Research-Magazine-Issue-1.pdf#page=75"
+            },
+            {
+              "title": "奋进正当时！华发实体产业研究院：用科技赋能企业创新发展",
+              "url": "https://h5.cnhuafag.com/news/show-10311.html"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.gov.mo/zh-hans/news/605943/",
+          "title": "澳门特区政府｜澳大学人研究讲坛"
+        },
+        {
+          "url": "https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm",
+          "title": "浙江大学强化班校友会｜1998级校友名册（2005年存档，链接至去向统计页）"
+        },
+        {
+          "title": "澳门大学 · 桥梁维护和灾害响应中的传感技术",
+          "url": "https://www.um.edu.mo/news-and-press-releases/campus-news/detail/55677/"
         }
       ]
     },
@@ -422,28 +1212,112 @@
       "status": "人物资料",
       "history": "浙江大学生科院",
       "note": "2005年存档，名册所列单位记载“浙江大学生科院”。仅代表当时记录。",
-      "summary": "长期在高校任教，2026 年获选浙江东方基因生物制品股份有限公司第四届董事会独立董事。",
+      "summary": "在浙江万里学院任教期间主持课堂教学改革项目。后到浙江中医药大学任职。2026 年当选东方生物独立董事，负责提名委员会工作，同时参加薪酬与考核委员会。",
       "category": "科研/企业管理",
       "org": "浙江中医药大学、东方生物",
-      "role": "副教授、上市公司独立董事",
-      "asof": "2026-05-21",
-      "education": "曾以浙大生命科学院为单位发表研究。股东会个人履历列为博士研究生学历。",
-      "career": "2005 年 7 月至 2017 年 12 月，在浙江万里学院历任讲师、副教授。2018 年起任浙江中医药大学副教授，另有副主任、主任任职记录。2026 年 5 月 20 日，东方生物股东会通过其独立董事选举议案。",
-      "rank": 60,
+      "role": "高校教师、东方生物独立董事及提名委员会主任委员",
+      "asof": "2026-08-29 半年报，委员会分工见 5 月公告",
+      "education": "早期公开论文列浙江大学生命科学院，作者简介记载为硕士生。东方生物 2026 年候选人履历列为博士研究生学历。",
+      "career": "2005 年 7 月至 2017 年 12 月在浙江万里学院任讲师、副教授，参加课程教学改革。2018 年 1 月起在浙江中医药大学工作。上市公司候选人材料还列副主任、主任工作经历，未细分部门和年限。",
+      "caution": "提名资料披露当时未持有东方生物股份。按任职月发放的津贴不是全年实收，任职也不等于参与日常经营。",
+      "revision": "补充核对",
+      "rank": 39,
       "enroll": [
         {
           "url": "https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm",
           "title": "浙江大学强化班校友会｜1998级校友名册（2005年存档，链接至去向统计页）"
         }
       ],
+      "updates": [
+        {
+          "date": "2026-05-21",
+          "kind": "治理",
+          "title": "独立董事具体参与哪些委员会",
+          "text": "第四届董事会任命斯越秀为提名委员会主任委员，另任薪酬与考核委员会委员。半年报将她列入董事会换届新当选人员。",
+          "match": "分别核对换届公告两页和半年报，未把主任委员扩写成董事长。",
+          "sources": [
+            {
+              "title": "东方生物公告 2026-025 · 换届人员，PDF 第 1 页",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-05-21/1225320957.PDF#page=1"
+            },
+            {
+              "title": "东方生物公告 2026-025 · 提名、薪酬与考核委员会，PDF 第 2 页",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-05-21/1225320957.PDF#page=2"
+            },
+            {
+              "title": "东方生物 2026 半年报 · 董事变动，PDF 第 27 页",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225525144.PDF#page=27"
+            }
+          ]
+        },
+        {
+          "date": "2026-05-20",
+          "kind": "选举",
+          "title": "累积投票表的两种分母",
+          "text": "股东会第 7.03 项列得票 98,627,314 票，占出席会议有效表决权 99.0281%，当选。5% 以下股东另有单列统计，得票 729,547 票，占该项相应口径的 42.9785%。",
+          "match": "核对第 3 至 5 页表头及议案编号。两行并非两次选举，不能把票数相加。",
+          "sources": [
+            {
+              "title": "东方生物股东会决议 · 津贴表决与累积投票表头，PDF 第 3 页",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-05-21/1225320940.PDF#page=3"
+            },
+            {
+              "title": "东方生物股东会决议 · 7.03 项选举结果，PDF 第 4 页",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-05-21/1225320940.PDF#page=4"
+            },
+            {
+              "title": "东方生物股东会决议 · 另列 5% 以下股东，PDF 第 5 页",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-05-21/1225320940.PDF#page=5"
+            }
+          ]
+        },
+        {
+          "date": "2026 年方案",
+          "kind": "权益",
+          "title": "当选时的持股与津贴标准",
+          "text": "候选人资料写明当时未持有公司股份。股东会通过的方案列年度税前固定津贴标准 10 万元，按实际任职月数发放。",
+          "match": "两张表分别披露持股和年度方案，未估算实际领款。",
+          "sources": [
+            {
+              "title": "东方生物股东会资料 · 独董津贴表头，PDF 第 18 页",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-05-12/1225291782.PDF#page=18"
+            },
+            {
+              "title": "东方生物股东会资料 · 方案及实际月份说明，PDF 第 19 页",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-05-12/1225291782.PDF#page=19"
+            },
+            {
+              "title": "东方生物股东会资料 · 履历、持股及关联声明，PDF 第 31 页",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-05-12/1225291782.PDF#page=31"
+            },
+            {
+              "title": "东方生物股东会决议 · 津贴表决与累积投票表头，PDF 第 3 页",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-05-21/1225320940.PDF#page=3"
+            }
+          ]
+        },
+        {
+          "date": "2013",
+          "kind": "教学",
+          "title": "出现在课堂教学改革项目表",
+          "text": "浙江万里学院把一项强调循序学习、模块化和自主合作的课堂改革列在斯越秀名下，项目来自浙江省教育厅。",
+          "match": "学院项目、姓名、2013 年及董事会披露的任教年限吻合。",
+          "sources": [
+            {
+              "title": "浙江万里学院 · 教学改革项目表，斯越秀条目",
+              "url": "https://swxy.zwu.edu.cn/zlgc/list.htm"
+            },
+            {
+              "title": "东方生物股东会资料 · 履历、持股及关联声明，PDF 第 31 页",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-05-12/1225291782.PDF#page=31"
+            }
+          ]
+        }
+      ],
       "sources": [
         {
           "url": "https://www.zjujournals.com/eng/CN/abstract/abstract36775.shtml",
           "title": "浙江大学学报｜斯越秀早期研究署名"
-        },
-        {
-          "url": "https://static.cninfo.com.cn/finalpage/2026-05-12/1225291782.PDF#page=31",
-          "title": "东方生物股东会材料｜候选人履历"
         },
         {
           "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12340444&stockid=688298",
@@ -492,11 +1366,27 @@
       "history": "浙江大学电气学院",
       "note": "2005年存档，名册所列单位记载“浙江大学电气学院”。仅代表当时记录。",
       "summary": "2005 年校友会存档记载的去向为浙江大学电气学院。后续经历待核。",
+      "revision": "补充核对",
       "rank": 85,
       "enroll": [
         {
           "url": "https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm",
           "title": "浙江大学强化班校友会｜1998级校友名册（2005年存档，链接至去向统计页）"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2004-11-30",
+          "kind": "班级服务",
+          "title": "返校活动工作委员会列名",
+          "text": "返校活动筹备页将何颖彦列入工作委员会，未细分个人分工。",
+          "match": "姓名与同期名册一致。委员会一栏未写年级，仍可能存在同名。",
+          "sources": [
+            {
+              "title": "强化班校友会｜组织机构与五周年工作委员会",
+              "url": "https://web.archive.org/web/20050418202849id_/http://ckc.zju.edu.cn:80/qhb/alumni/organization.htm"
+            }
+          ]
         }
       ]
     },
@@ -533,11 +1423,25 @@
     {
       "name": "沈师哲",
       "kind": "校友名册",
-      "status": "历史去向",
+      "status": "人物资料",
       "history": "浙江大学信息学院光电",
-      "note": "2005年存档，名册所列单位记载“浙江大学信息学院光电”。仅代表当时记录。校友会组织页另作“沈诗哲”，姓名待核。",
-      "summary": "2005 年校友会存档记载的去向为浙江大学信息学院光电。后续经历待核。",
-      "rank": 85,
+      "note": "名册列 1998 级沈师哲，去向为浙大信息学院光电。2004 年校友会秘书组和班歌实录都写“98 级沈诗哲”。按年级及专业沿革合记。",
+      "summary": "校友会两次写作沈诗哲。与 Shizhe Shen 的浙大光学工程学位、硅谷足迹及本人讲座资料高度吻合。曾在索尼、苹果工作，转向头戴显示光学，也参与创办教育公益机构。",
+      "category": "海外科技企业／显示光学／公益",
+      "org": "Meta Reality Labs · Innoview Foundation",
+      "role": "显示与光学工程高级总监，公益机构联合创始人",
+      "asof": "2026-11-16 研讨会议程及基金会官网",
+      "education": "浙江大学光学工程本科（2002）、硕士（2005），罗切斯特理工学院（RIT）色彩科学硕士，宾夕法尼亚大学沃顿商学院 MBA。",
+      "career": "本人以 2005、2010、2014 三个时间点回顾索尼、苹果和后来归入 Meta 的业务阶段。2026 年 1 月行业文章称其负责 VR 产品显示、光学及其他光学系统的技术开发，11 月行业会议列为高级总监。",
+      "life": "班歌实录称他从硅谷赴杭录音。公益机构官网同时介绍了他在非鱼剧社（Feiyu Theater）的表演和导演经历。",
+      "caution": "高匹配，名册写“沈师哲”，秘书组与班歌记事均写“沈诗哲”。浙大专业、毕业年份、浙大专利、硅谷经历及本人英文讲座相互印证，仍缺本人对中文用字的直接说明。保留原名册索引，合计一人。",
+      "tag": "国际业务",
+      "aliases": [
+        "沈诗哲",
+        "Shizhe Shen"
+      ],
+      "revision": "补充核对",
+      "rank": 7,
       "enroll": [
         {
           "url": "https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm",
@@ -546,6 +1450,224 @@
         {
           "url": "https://web.archive.org/web/20050418202849id_/http://ckc.zju.edu.cn:80/qhb/alumni/organization.htm",
           "title": "强化班校友会｜组织机构与五周年工作委员会"
+        },
+        {
+          "title": "ITP 原站存档｜班歌，18年ITP师生共赴的约",
+          "url": "https://web.archive.org/web/20200109022254id_/http://itper.org/index.php/Index/viewPost/id/51"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-11-16",
+          "kind": "行业会议",
+          "title": "以 Meta Reality Labs 高级总监身份列入研讨会",
+          "text": "Displays and Sensors for XR 研讨会把他列为圆桌嘉宾，职衔为 Senior Director of Display and Optics Engineering。",
+          "match": "以当次议程所列职衔为准。实际出席和晋升日期未由议程证明。",
+          "sources": [
+            {
+              "title": "XR 显示与传感器研讨会 · 2026-11-16 嘉宾职衔",
+              "url": "https://web.cvent.com/event/91d35032-be9c-46cf-85e9-a4c5771b43e5/summary"
+            },
+            {
+              "title": "Display and Optics in Modern VR and AR Systems",
+              "url": "https://sid.onlinelibrary.wiley.com/doi/abs/10.1002/msid.70024"
+            },
+            {
+              "title": "Innoview Foundation · 沃顿讲座、Rise and Learn 项目实录",
+              "url": "https://www.innoview.org/program.html"
+            }
+          ]
+        },
+        {
+          "date": "2026-04-30",
+          "kind": "公益机构申报",
+          "title": "从讲座页面核到联邦税务申报",
+          "text": "Innoview Foundation Inc 的 2025 年度 990-EZ 将 Shizhe Shen 列为受托人之一。机构总收入 34,023 美元，其中捐赠 30,410 美元、投资收益 3,613 美元。总支出 23,836 美元，期末净资产 82,829 美元。",
+          "match": "受托人是申报表中的治理身份。联合创始人兼 CEO 来自机构团队页。数字仅反映该公益机构。",
+          "sources": [
+            {
+              "title": "Innoview Foundation 团队 · Shizhe Shen，联合创始人兼 CEO",
+              "url": "https://www.innoview.org/team.html"
+            },
+            {
+              "title": "Innoview Foundation · 沃顿讲座、Rise and Learn 项目实录",
+              "url": "https://www.innoview.org/program.html"
+            },
+            {
+              "title": "Innoview Foundation Inc · 2024、2025 年度 990-EZ 摘要与受托人",
+              "url": "https://projects.propublica.org/nonprofits/organizations/992785246"
+            },
+            {
+              "title": "2025 年 990-EZ 申报表 · 2026 年 4 月 30 日提交",
+              "url": "https://projects.propublica.org/nonprofits/organizations/992785246/202601209349200515/full"
+            }
+          ]
+        },
+        {
+          "date": "2026-01-15",
+          "kind": "行业文章",
+          "title": "与 Jason Hartlove 等六位合作者介绍 VR 和 AR 光学",
+          "text": "Information Display 刊发七人联署的文章，Shizhe Shen 署名第三。文末直接介绍了其在 Meta 的显示和光学产品研发职责。",
+          "match": "按在线发表日和出版商作者简介登记。",
+          "sources": [
+            {
+              "title": "Display and Optics in Modern VR and AR Systems",
+              "url": "https://sid.onlinelibrary.wiley.com/doi/abs/10.1002/msid.70024"
+            },
+            {
+              "title": "XR 显示与传感器研讨会 · 2026-11-16 嘉宾职衔",
+              "url": "https://web.cvent.com/event/91d35032-be9c-46cf-85e9-a4c5771b43e5/summary"
+            }
+          ]
+        },
+        {
+          "date": "2025-12-22",
+          "kind": "公益项目",
+          "title": "在印度启动 Rise and Learn",
+          "text": "基金会的项目页记载，Shizhe Shen 与 Anurag Mathur 带队，向两所学校的逾 106 名学生分发学习用品。基金会还向沃顿青年项目提供支持，他曾向学员讲解三次职业转换。",
+          "match": "该项目页同时介绍其 Meta 职务与联合创始人身份。项目人数采用机构原述。",
+          "sources": [
+            {
+              "title": "Innoview Foundation · 沃顿讲座、Rise and Learn 项目实录",
+              "url": "https://www.innoview.org/program.html"
+            },
+            {
+              "title": "Innoview Foundation 团队 · Shizhe Shen，联合创始人兼 CEO",
+              "url": "https://www.innoview.org/team.html"
+            }
+          ]
+        },
+        {
+          "date": "2015—2017",
+          "kind": "头戴显示",
+          "title": "从检查相机图像到校准眼前的图像",
+          "text": "2015 年 12 月的申请涉及头戴显示器的观察光学测试。2017 年 6 月又与 Youngshik Yoon 共同申请动态畸变校正。两项均在 2019 年获美国授权。欧洲还有菲涅耳透镜相关专利族记录。",
+          "match": "原始申请企业栏为 Facebook Technologies，当前受让人栏为 Meta Platforms Technologies。结合演讲时间轴和作者简历核对。",
+          "sources": [
+            {
+              "title": "Viewing optics test subsystem for head mounted displays",
+              "url": "https://patents.google.com/patent/US10198978B2/en"
+            },
+            {
+              "title": "Dynamic distortion correction for optical compensation",
+              "url": "https://patents.google.com/patent/US10241545B1/en"
+            },
+            {
+              "title": "FRESNEL LENS WITH DYNAMIC RELEASE FOR REDUCED OPTICAL ARTIFACTS",
+              "url": "https://patents.google.com/patent/EP3391103A4/en"
+            },
+            {
+              "url": "https://static.wixstatic.com/media/070fbd_98a9b5771dda4dcab2ab939f3d64aba9~mv2.jpg",
+              "title": "沃顿 Global Youth 讲座照片 · 本人展示的三段职业经历"
+            },
+            {
+              "title": "Display and Optics in Modern VR and AR Systems",
+              "url": "https://sid.onlinelibrary.wiley.com/doi/abs/10.1002/msid.70024"
+            }
+          ]
+        },
+        {
+          "date": "2011—2012",
+          "kind": "苹果专利",
+          "title": "两次相机质量测试申请出现同一搭档",
+          "text": "2011 年相机成像评估模块由 Hongqin Zhang、Shizhe Shen 和 Michael DiVincent 共同署名。次年相机瑕疵检测的申请再次出现前两人。两项分别在 2015 年和 2014 年授权。",
+          "match": "两份申请列 Apple Inc，时间与本人讲座中的苹果阶段相符。",
+          "sources": [
+            {
+              "url": "https://static.wixstatic.com/media/070fbd_98a9b5771dda4dcab2ab939f3d64aba9~mv2.jpg",
+              "title": "沃顿 Global Youth 讲座照片 · 本人展示的三段职业经历"
+            },
+            {
+              "title": "Digital camera imaging evaluation module",
+              "url": "https://patents.google.com/patent/US9041815B2/en"
+            },
+            {
+              "title": "Camera blemish defects detection",
+              "url": "https://patents.google.com/patent/US20130229531A1/en"
+            }
+          ]
+        },
+        {
+          "date": "2008—2009",
+          "kind": "论文与学位",
+          "title": "如何让相机更准确地记录物体颜色",
+          "text": "Shizhe Shen 与 Roy S. Berns 等研究近红外信号能否改善色彩记录。论文末页写明浙大光学工程两次毕业年份。其后 RIT 入库的学位论文转向如何用量化的色差对应人的视觉判断。",
+          "match": "第一篇直接给出浙江大学与 RIT 两段教育背景，随后由 RIT 校库及本人讲座照片再次确认。2009 年 5 月 1 日为校库出版字段。",
+          "sources": [
+            {
+              "title": "2008 年色彩成像大会论文 · 第 6 页作者简历，浙大光学工程 2002、2005",
+              "url": "https://library.imaging.org/admin/apis/public/api/ist/website/downloadArticle/cic/16/1/art00035#page=6"
+            },
+            {
+              "title": "Exploiting Color Filter Array Sensor NIR Spectral Sensitivity to Improve Color Accurac",
+              "url": "https://library.imaging.org/cic/articles/16/1/art00035"
+            },
+            {
+              "title": "RIT 学位论文 · Shizhe Shen，色差公式与均匀色彩空间建模及评估",
+              "url": "https://repository.rit.edu/theses/4573/"
+            },
+            {
+              "url": "https://static.wixstatic.com/media/070fbd_ef51b071685b4f71a7e637991710da60~mv2.jpg",
+              "title": "沃顿 Global Youth 讲座照片 · 本人教育背景页"
+            }
+          ]
+        },
+        {
+          "date": "2004-11-30",
+          "kind": "班级服务",
+          "title": "参与五周年返校活动筹备",
+          "text": "校友会秘书组成员（原文作沈诗哲），也出现在会议工作委员会名单中。",
+          "match": "校友会组织页第二、第三栏交叉核对，第二栏有年级。姓名异写见班籍说明。",
+          "sources": [
+            {
+              "title": "强化班校友会｜组织机构与五周年工作委员会",
+              "url": "https://web.archive.org/web/20050418202849id_/http://ckc.zju.edu.cn:80/qhb/alumni/organization.htm"
+            }
+          ]
+        },
+        {
+          "date": "2004-07-23",
+          "kind": "浙大专利",
+          "title": "同一天，两个授权号",
+          "text": "沈诗哲和张全共同署名半导体激光光束相关的两项申请。实用新型 CN2757162Y 于 2006 年 2 月授权，发明 CN1318883C 于 2007 年 5 月授权。",
+          "match": "姓名采用秘书组用字，时间落在浙大光学工程硕士在读期。两项同题材授权分列，申请人均为浙江大学。",
+          "sources": [
+            {
+              "title": "CN1318883C · 半导体激光均匀光束线产生器，沈诗哲、张全",
+              "url": "https://patents.google.com/patent/CN1318883C/zh"
+            },
+            {
+              "title": "CN2757162Y · 光学器件，沈诗哲、张全",
+              "url": "https://patents.google.com/patent/CN2757162Y/zh"
+            },
+            {
+              "title": "强化班校友会｜组织机构与五周年工作委员会",
+              "url": "https://web.archive.org/web/20050418202849id_/http://ckc.zju.edu.cn:80/qhb/alumni/organization.htm"
+            },
+            {
+              "title": "2008 年色彩成像大会论文 · 第 6 页作者简历，浙大光学工程 2002、2005",
+              "url": "https://library.imaging.org/admin/apis/public/api/ist/website/downloadArticle/cic/16/1/art00035#page=6"
+            }
+          ]
+        },
+        {
+          "date": "8 月 16 日（原文未标年）",
+          "kind": "班级记忆",
+          "title": "参与《梦与追求》录制",
+          "text": "自美国硅谷赴杭州录音，原文写沈诗哲。三地共有 18 届同学参与。",
+          "match": "强化班班歌录制实录逐人标注年级。98 级姓名异写与校友会秘书组公告相合。",
+          "sources": [
+            {
+              "title": "ITP 原站存档｜班歌，18年ITP师生共赴的约",
+              "url": "https://web.archive.org/web/20200109022254id_/http://itper.org/index.php/Index/viewPost/id/51"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Program Committee - Display Week",
+          "url": "https://www.displayweek.org/program-commitee-contacts/"
         }
       ]
     },
@@ -601,11 +1723,28 @@
       "history": "万向通信有限公司",
       "note": "2005年存档，名册所列单位记载“万向通信有限公司”。仅代表当时记录。",
       "summary": "2005 年校友会存档记载的去向为万向通信有限公司。后续经历待核。",
+      "life": "2004 年校友会《毕业感言》里，谈到互动式课堂与 MBA 式教学对表达和协作的帮助，以及工作后将课堂经验带到实践中的尝试。",
+      "revision": "补充核对",
       "rank": 85,
       "enroll": [
         {
           "url": "https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm",
           "title": "浙江大学强化班校友会｜1998级校友名册（2005年存档，链接至去向统计页）"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2004-11-25",
+          "kind": "班级记忆",
+          "title": "毕业以后，怎样记起强化班",
+          "text": "谈到互动式课堂与 MBA 式教学对表达和协作的帮助，以及工作后将课堂经验带到实践中的尝试。",
+          "match": "浙大强化班校友会网络组页面的署名和年级。按原页更新日记录。",
+          "sources": [
+            {
+              "title": "强化班校友会｜毕业感言（2004年）",
+              "url": "https://web.archive.org/web/20050418202334id_/http://ckc.zju.edu.cn:80/qhb/alumni/elite.htm"
+            }
+          ]
         }
       ]
     },
@@ -661,6 +1800,7 @@
       "history": "浙江大学地科系",
       "note": "2005年存档，名册所列单位记载“浙江大学地科系”。仅代表当时记录。",
       "summary": "2005 年校友会存档记载的去向为浙江大学地科系。后续经历待核。",
+      "revision": "补充核对",
       "rank": 85,
       "enroll": [
         {
@@ -957,14 +2097,199 @@
     {
       "name": "梁冬泰",
       "kind": "校友名册",
-      "status": "历史去向",
+      "status": "人物资料",
       "history": "浙江大学机能学院",
       "note": "2005年存档，名册所列单位记载“浙江大学机能学院”。仅代表当时记录。",
-      "summary": "仅有校友名册或活动记录，未确认后续职业经历。",
+      "summary": "从浙大机电专业到宁波大学，研究工业视觉检测、机器人感知与操控。2025 年宁波市“科技副总”拟选派表将他与一家机器人检测企业配对。",
+      "category": "科研/产学合作",
+      "org": "宁波大学机械工程与力学学院",
+      "role": "副教授（校方公告），机器人视觉研究者",
+      "asof": "2026-10 论文，6 月公司披露",
+      "education": "履历转载载明 1998 年入读浙江大学五年制机械电子工程，2003 年起在浙大同专业读博，2009 年获博士学位。博士研究涉及机器视觉。",
+      "career": "浙大时期参与气动元件发明。宁波大学时期研究非接触夹持、机器人视觉和标定，参与研究生培养。2024 年宁波大学答辩委员会公告列其为副教授。",
+      "caution": "校友名册只列当时去向。入学年份和专业据转载履历，与浙大专利及导师、博士论文题录相合。宁波市附件为拟选派，未据此认定已经上任、持股或参与收购。",
+      "revision": "补充核对",
+      "rank": 31,
       "enroll": [
         {
           "url": "https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm",
           "title": "浙江大学强化班校友会｜1998级校友名册（2005年存档，链接至去向统计页）"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-09—10",
+          "kind": "研究发表",
+          "title": "从估算接触力和重建纹理到调整抓握状态",
+          "text": "9 月与 10 月的论文分别关注视觉触觉传感、抓握时的信息反馈。相关论文可按宁波大学的署名和研究者标识重查。",
+          "match": "教师科研成果与其受派驻企业的商业进展分开记录，未确认对应企业产品或产业化合同。",
+          "sources": [
+            {
+              "url": "https://doi.org/10.1109/jsen.2026.3719364",
+              "title": "Simultaneous Force and High-Fidelity Texture Reconstruction via a Spring-Based Visuotactile Sensor"
+            },
+            {
+              "url": "https://doi.org/10.1109/lra.2026.3728305",
+              "title": "Human-Inspired Grasping State Regulation Strategy Based on Visual Feedforward and Tactile Gating Reflexes"
+            },
+            {
+              "title": "IOP · 梁冬泰的单位及研究者标识",
+              "url": "https://iopscience.iop.org/article/10.1088/2631-8695/ae58e8/meta"
+            }
+          ]
+        },
+        {
+          "date": "2026-06-18",
+          "kind": "交易终止",
+          "title": "收购方聘了中介，仍没签下正式协议",
+          "text": "集智股份公告称，已请中介开展尽调、评估，并与转让方多轮磋商。交易双方未就关键条款达成一致，收购意向协议终止。半年报又确认了这一结果。",
+          "match": "不将集智列为谱麦的新股东。公告未把终止原因归为某一项财务或技术问题。",
+          "sources": [
+            {
+              "title": "集智股份 2026-031 · 双方关键条款未谈拢，收购意向终止",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-06-18/1225377396.PDF#page=1"
+            },
+            {
+              "title": "集智股份 2026 年半年报第 42 页 · 再次确认终止",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-08-28/1225515760.PDF#page=42"
+            }
+          ]
+        },
+        {
+          "date": "2025-12-24",
+          "kind": "关联企业",
+          "title": "拟派驻的企业接到控股收购意向",
+          "text": "集智股份披露拟用现金收购谱麦不低于 51% 股权。公告将谱麦的机器人整机检测与校准业务，和集智原有的核心零部件检测业务联系起来。",
+          "match": "关联来自拟选派表。四名转让方中没有梁冬泰，也未披露他参与交易。",
+          "sources": [
+            {
+              "title": "同表第 9 页 · 第 126 项，宁波大学梁冬泰与浙江谱麦",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3445/site/attach/0/d0cf0aec13034026b7f72db89bd35bef.pdf#page=9"
+            },
+            {
+              "title": "集智股份 2025-075 · 现金收购意向和风险提示",
+              "url": "https://static.cninfo.com.cn/finalpage/2025-12-24/1224895740.PDF#page=1"
+            },
+            {
+              "title": "同一公告第 3 页 · 浙江谱麦四名股东、认缴额与比例",
+              "url": "https://static.cninfo.com.cn/finalpage/2025-12-24/1224895740.PDF#page=3"
+            },
+            {
+              "title": "同一公告第 4 页 · 产品业务和转让方",
+              "url": "https://static.cninfo.com.cn/finalpage/2025-12-24/1224895740.PDF#page=4"
+            }
+          ]
+        },
+        {
+          "date": "2025",
+          "kind": "拟选派",
+          "title": "在宁波市“科技副总”表中找到机器人检测企业",
+          "text": "附件第 126 项，姓名梁冬泰，所在单位宁波大学，派驻企业浙江谱麦科技有限公司。两年前，谱麦列入宁波市协作机器人自标定装备拟立项表。",
+          "match": "两张政府附件分别为人员选派与项目立项的拟定名单，均未表明梁冬泰在该企业有股权。早期研发项目列的是其他申报人员。",
+          "sources": [
+            {
+              "title": "宁波市 · 2025 年“科技副总”拟选派名单，标题和栏目",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3445/site/attach/0/d0cf0aec13034026b7f72db89bd35bef.pdf#page=1"
+            },
+            {
+              "title": "同表第 9 页 · 第 126 项，宁波大学梁冬泰与浙江谱麦",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3445/site/attach/0/d0cf0aec13034026b7f72db89bd35bef.pdf#page=9"
+            },
+            {
+              "title": "宁波市 2023 年重点研发计划第一批拟立项项目 · 第 23 项，浙江谱麦",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3445/site/attach/0/2d8d11e257a243e695c79d0a4f92429b.pdf#page=2"
+            },
+            {
+              "title": "宁波大学 · 2024 届夏季答辩公告，委员会所列梁冬泰及职称",
+              "url": "https://eng.nbu.edu.cn/info/1333/23852.htm"
+            }
+          ]
+        },
+        {
+          "date": "2023-11-14",
+          "kind": "授权专利",
+          "title": "论文里的三名作者也出现在扫描装置专利上",
+          "text": "宁波大学 2021 年申请线激光视觉三维扫描装置与方法专利，发明人依次为梁冬泰、高金锋、陈叶凯和梁丹。2023 年 11 月公布授权文本 CN113566733B。",
+          "match": "三位合作者、宁波大学和技术方向均对得上。论文与专利各留一条，未认定两者内容完全相同或已转让。",
+          "sources": [
+            {
+              "title": "CN113566733A · 宁波大学，发明人和授权记录",
+              "url": "https://patents.google.com/patent/CN113566733A/en"
+            },
+            {
+              "title": "《机器人》2022 年第 3 期 · 梁冬泰、高金锋、陈叶凯署名信息",
+              "url": "https://robot.sia.cn/cn/article/pdf/preview/10.13973/j.cnki.robot.210159.pdf#page=1"
+            }
+          ]
+        },
+        {
+          "date": "2022-05",
+          "kind": "论文",
+          "title": "基于标准圆柱的线激光轮廓扫描机器人手眼标定方法",
+          "text": "高金锋、梁冬泰、陈叶凯在《机器人》讨论怎样把线激光扫描结果与机器人运动坐标对齐。作者简介列梁冬泰为博士、副教授，方向是工业视觉检测、机器人感知与操控。",
+          "match": "论文首尾可核校名、实验室、职称及研究领域。",
+          "sources": [
+            {
+              "title": "《机器人》2022 年第 3 期 · 梁冬泰、高金锋、陈叶凯署名信息",
+              "url": "https://robot.sia.cn/cn/article/pdf/preview/10.13973/j.cnki.robot.210159.pdf#page=1"
+            },
+            {
+              "title": "《机器人》同文末页 · 梁冬泰博士、副教授及研究方向",
+              "url": "https://robot.sia.cn/cn/article/pdf/preview/10.13973/j.cnki.robot.210159.pdf#page=12"
+            }
+          ]
+        },
+        {
+          "date": "2018",
+          "kind": "论文",
+          "title": "旋涡流非接触气爪结构优化设计",
+          "text": "在宁波大学参与改进一种无需直接接触物体的夹持器，文章把吸附表现与部件制造难度放在一起考察，发表于《中国机械工程》第 29 卷第 5 期。",
+          "match": "期刊列李剑锋、李国平、路波和梁冬泰四名作者，页码 519—525。",
+          "sources": [
+            {
+              "title": "《中国机械工程》2018 年第 5 期 · 旋涡流非接触气爪结构优化设计",
+              "url": "https://qikan.cmes.org/zgjxgc/CN/Y2018/V29/I05/519"
+            }
+          ]
+        },
+        {
+          "date": "2006-05-17",
+          "kind": "授权专利",
+          "title": "在浙江大学与导师共同署名一项气动元件发明",
+          "text": "超高压气动比例减压阀的公开文件与授权文件均列王宣银、陈奕泽、程佳、梁冬泰。专利权人为浙江大学。机械电子工程博士论文目录中，梁冬泰的导师也是王宣银。",
+          "match": "两份专利文件对应同一项成果。姓名、毕业去向、专业和研究时期与 1998 级名册及履历吻合。",
+          "sources": [
+            {
+              "url": "https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm",
+              "title": "浙江大学强化班校友会 · 1998 级去向表存档入口"
+            },
+            {
+              "title": "院系履历转载 · 梁冬泰的入学年份、五年学制与读博时间",
+              "url": "https://www.cscsh.com/tag/29908.html"
+            },
+            {
+              "title": "博士论文目录 · 浙江大学机械电子工程，导师王宣银",
+              "url": "https://www.xueweilunwen.com/doc/1509261"
+            },
+            {
+              "title": "CN1523237A · 浙江大学，超高压气动比例减压阀公开文本",
+              "url": "https://patentimages.storage.googleapis.com/21/86/b6/4e5cdc98eed560/CN1523237A.pdf#page=1"
+            },
+            {
+              "title": "CN1256523C · 浙江大学，超高压气动比例减压阀授权文本",
+              "url": "https://patentimages.storage.googleapis.com/44/14/ab/bc45da4e408d5c/CN1256523C.pdf#page=1"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://m.ais.cn/mentor/mentorDetail/0d2b4712-50cd-11eb-94db-a85e45a23623",
+          "title": "艾思科蓝｜梁冬泰导师简介"
+        },
+        {
+          "url": "https://robot.sia.cn/article/cstr/32165.14.robot.210159",
+          "title": "《机器人》｜线激光轮廓扫描机器人手眼标定"
         }
       ]
     },

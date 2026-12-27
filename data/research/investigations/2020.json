@@ -1,0 +1,472 @@
+[
+  {
+    "id": "2020-卢贤刚",
+    "title": "一字之差，怎样找到四项物流机器人成果",
+    "key": "校方面试材料和同期国际申请，都把卢贤刚与梅卡曼德北京公司连在一起。",
+    "story": "早期发明讨论如何分拣货品，另一项申请涉及供包，两件实用新型则聚焦机器人末端的夹取工具。共同署名的赵雍跨越了分拣系统和机械夹具，提供了第二个核对点。专利题名能告诉我们团队要解决哪类问题，发明人顺序不能说明个人具体承担了哪个模块。",
+    "now": "中国授权号与同族国际公开号已放在同一条记录下。两件同一天公开的实用新型则各有公开号。这样能从五个公开编号区分四项工作。",
+    "question": "缺少近期由本人或任职机构发布的连贯履历。保留最后一项可直接匹配的技术记录，不反推现职、薪酬或持有的股份。",
+    "sources": [
+      {
+        "url": "http://office.ckc.zju.edu.cn/2021/1110/c54306a2440463/page.htm",
+        "title": "浙大竺院 · 2020 级面试资料，核对卢贤刚姓名和工作单位"
+      },
+      {
+        "title": "中国发明授权 CN111672774B · 货品分拣团队与法律事件",
+        "url": "https://patents.google.com/patent/CN111672774B/zh"
+      },
+      {
+        "title": "国际公开 WO2022021561A1 · 同一分拣申请的国际公开",
+        "url": "https://patents.google.com/patent/WO2022021561A1/en"
+      },
+      {
+        "title": "实用新型 CN214827104U · 夹取装置、机器人和物料系统",
+        "url": "https://patentimages.storage.googleapis.com/73/08/f7/5493cee2980a26/CN214827104U.pdf#page=1"
+      },
+      {
+        "title": "实用新型 CN214827105U · 夹具、机械手及分拣系统",
+        "url": "https://patentimages.storage.googleapis.com/eb/16/07/a82bb46bfdf4e6/CN214827105U.pdf#page=1"
+      },
+      {
+        "title": "国际公开 WO2022120931A1 · 快递供包系统，扉页",
+        "url": "https://patentimages.storage.googleapis.com/90/be/a2/47dd9c163e1537/WO2022120931A1.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "2020-王子豪",
+    "title": "从清唱到口语，两个参赛名单如何连到博士论文之外的创业",
+    "key": "山东大学记载了“ài歌”的全国银奖。几年后，浙江省赛名单上出现同一个名字，题目换成了个性化音乐助眠。",
+    "story": "早期爱写歌的输入是一段清唱。王子豪在访谈里提到，许多人没有受过训练，却能说出自己想听什么。他把这个需求带进研究，和公司同事、浙大实验室一起做中文口语与音乐内容的对应评估。IJCAI 2024 论文直接列出了两家机构。这比一份单独的创始人简介多了一条合作证据。",
+    "now": "另一条线索来自“心乐神怡”。参赛名单里的王子豪、马玏与指导教师张克俊在 2025 年再次同列论文作者。王子豪在文中还署名卡内基梅隆大学。2026 年 7 月，他回到山东大学，任人工智能学院副教授。",
+    "question": "咔耳数字与爱歌科技是否同一法律主体、对牛弹琴的个人份额和具体任期均未核定。企业公开产品后来出现新的业务表述，不能据此认为他又创办了 AI 任务平台。",
+    "sources": [
+      {
+        "url": "http://office.ckc.zju.edu.cn/2021/1110/c54306a2440463/page.htm",
+        "title": "竺可桢学院 · 2020 级强化班 2021 年 11 月专家面试通知，仅用于校对招录批次"
+      },
+      {
+        "title": "教育部 · 第五届“互联网+”全国总决赛第 141 项，山东大学（威海）ài歌",
+        "url": "https://www.moe.gov.cn/srcsite/A08/s5672/202001/W020260304374457774791.pdf#page=10"
+      },
+      {
+        "title": "山东大学 · 2019 年学生年度人物评选，咔耳数字与全国银奖",
+        "url": "https://www.view.sdu.edu.cn/info/1022/128225.htm"
+      },
+      {
+        "title": "浙江大学 NEXT Lab · 王子豪，音乐组、张克俊、联合培养与创业",
+        "url": "https://next.zju.edu.cn/team/wang-zihao"
+      },
+      {
+        "title": "新浪转载访谈 · 王子豪的两次创业和语言描述研究，2024-10-12",
+        "url": "https://news.sina.cn/ai/2024-10-12/detail-incshxkz0295300.d.html?vt=4"
+      },
+      {
+        "title": "IJCAI 2024 · MuChin 首页，浙大与对牛弹琴双署名",
+        "url": "https://www.ijcai.org/proceedings/2024/0860.pdf#page=1"
+      },
+      {
+        "title": "浙江大学 NEXT Lab · 马玏，音乐组及设计学博士",
+        "url": "https://next.zju.edu.cn/team/ma-le"
+      },
+      {
+        "title": "IJCAI 2025 · 王子豪与马玏等合作，浙大及卡内基梅隆大学署名",
+        "url": "https://ijcai.org/proceedings/2025/1135.pdf#page=1"
+      },
+      {
+        "title": "山东大学 · 王子豪副教授，2026 年 7 月入职，履历与研究方向",
+        "url": "https://faculty.sdu.edu.cn/wangzihao1212/zh_CN/index.htm"
+      },
+      {
+        "title": "北京市文旅局 · 京网文〔2024〕4533-212 号",
+        "url": "https://banshi.whlyj.beijing.gov.cn/publish/7240599635903416.pdf#page=1"
+      },
+      {
+        "title": "2024 年 8 月境内深度合成服务算法备案清单公开副本 · 第 74 页，第 337 项",
+        "url": "https://www.cebserv.com/userfiles/1/files/file/2024/08/%E5%A2%83%E5%86%85%E6%B7%B1%E5%BA%A6%E5%90%88%E6%88%90%E6%9C%8D%E5%8A%A1%E7%AE%97%E6%B3%95%E5%A4%87%E6%A1%88%E6%B8%85%E5%8D%95%EF%BC%882024%E5%B9%B48%E6%9C%88%EF%BC%89.pdf#page=74"
+      },
+      {
+        "title": "才虫平台 · 运营方与产品说明，2026-04-14",
+        "url": "https://caichong.net/privacy"
+      },
+      {
+        "title": "浙江省教育厅 · 2023 年第九届省赛 · PDF 第 28 页，序号 122 心乐神怡—AI赋能的多方",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/b3eb0892477045789f80db524e3b5a7d.pdf#page=28"
+      }
+    ]
+  },
+  {
+    "id": "2020-汪芷淇",
+    "title": "盲文点阵、打印笔和一件不需要电池的衣服",
+    "key": "有两份不同的名单能把汪芷淇从本科竞赛连到后来的交互设计。",
+    "story": "第一份是全国赛获奖名单。视界科技负责人王舒弘和汪芷淇都在其中。团队想让普通文字、触摸和声音同步出现，方便视障读者和身边的人一起阅读。第二份是 CHI 2023 论文作者表。王舒弘和汪芷淇又出现在同一作品里，这次人们可以拿笔画出会变形的物件。",
+    "now": "毕业设计展之后，汪芷淇在亲子实体叙事论文中排第一，又参与把动作识别和三维形态放进纺织品的研究。浙大智慧形态实验室将其列在博士生中。",
+    "question": "视界科技的试用规模来自团队口述。国赛附件列出的是队员，未披露汪芷淇在每一步承担的职责，也没有公司持股信息。",
+    "sources": [
+      {
+        "title": "陕西省教育厅存档 · 第八届国赛红旅赛道金奖第 24 项，PDF 第 4 页",
+        "url": "https://jyt.shaanxi.gov.cn/gk/zc/gfxwj_20255/gfxwj_20254/202305/P020250122006958191849.pdf#page=4"
+      },
+      {
+        "title": "浙大校网 · 王非凡、王振阳谈获奖项目从何而来，2023-03-17",
+        "url": "https://www.zju.edu.cn/2023/0317/c75048a2729796/pagem.htm"
+      },
+      {
+        "title": "浙大智慧形态实验室 · 4D 涂鸦，CHI 2023，中英双语作者表",
+        "url": "https://design.zju.edu.cn/guanyunlab/projects/4Doodle"
+      },
+      {
+        "title": "浙江大学计算机科学与技术学院2024届工业设计系毕业设计展优秀作品展示 - 设计竞赛网",
+        "url": "https://www.shejijingsai.com/2024/07/1158361.html"
+      },
+      {
+        "title": "浙大智慧形态实验室 · 实体叙事 TangibleTale，2024-12",
+        "url": "https://design.zju.edu.cn/guanyunlab/projects/TangibleTale"
+      },
+      {
+        "title": "浙大智慧形态实验室 · 中英文成员名录与身份",
+        "url": "https://design.zju.edu.cn/guanyunlab/members"
+      },
+      {
+        "url": "https://doi.org/10.1145/3746058.3758367",
+        "title": "FlexiSense: A Toolkit for Battery-Free Gesture Recognition via Garment Modification"
+      }
+    ]
+  },
+  {
+    "id": "2020-曹张蔚",
+    "title": "十四名队员原班参赛，第二年只留下两个相同的名字",
+    "key": "把项目名暂时遮住，就能看见一支团队如何跨赛道报名，又在下一年重新组合。",
+    "story": "2023 年，“液致科技”报了高教主赛道，轻量化伺服作动器报了产业命题赛道。十四名同学的排列顺序完全相同。后者从省赛银奖进入全国金奖名单，教育部文件还给出了出题企业。",
+    "now": "2024 年再按导师徐兵、张军辉查，题目已经变成管理高端电液装备的运行状态。前一年的十四个名字只留下曹张蔚和纵怀志，甄倩姿出现在新名单里。",
+    "question": "三个项目有连续合作的证据。是否共用技术、是否注册成立企业、是否因比赛而形成采购合同，公开获奖表都没有回答。",
+    "sources": [
+      {
+        "title": "浙江省教育厅 · 2023 年第九届省赛 · PDF 第 21 页，序号 213 高端液压装备轻量化伺服作",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/b3eb0892477045789f80db524e3b5a7d.pdf#page=21"
+      },
+      {
+        "title": "教育部 · 全国大学生创新大赛（2023）产业命题赛道 · PDF 第 3 页，序号 25 高端液压装备轻量化伺服作",
+        "url": "https://hudong.moe.gov.cn/srcsite/A08/s5672/202404/W020260514349681307320.pdf#page=3"
+      },
+      {
+        "title": "浙江省教育厅 · 2023 年第九届省赛 · PDF 第 28 页，序号 119 液致科技",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/b3eb0892477045789f80db524e3b5a7d.pdf#page=28"
+      },
+      {
+        "title": "浙江省教育厅 · 2024 年省赛 · PDF 第 38 页，序号 135 液智未来",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/39a780eaf6d14b24ae23a57c3a1569c6.pdf#page=38"
+      }
+    ]
+  },
+  {
+    "id": "2020-李林骏",
+    "title": "从材料学院起步，把科学制图变成浏览器里的服务",
+    "key": "科学插图要找专业素材，还要学复杂的三维软件。李林骏带领的睿思尔团队想让研究者直接在网页里组装模型并输出图片。",
+    "story": "高校项目库同时列出材料、心理、药学三名同学及各自的入学年份。浙大 8 月的报道又补出更长的参赛名单和公司由本科生持股的情况。全国获奖表里，项目名后还写明杭州睿思开普。",
+    "now": "从省赛金奖到国赛银奖，项目负责人一直是李林骏。两阶段的参赛人与导师名单有所改变。项目库还记录定价分层、制图培训和资源库的计划，尚缺后续营收和活跃用户披露。",
+    "question": "现时工商股东、代码归属和产品是否持续运营均待查。队员身份未折算为任何股权。",
+    "sources": [
+      {
+        "title": "教育部 · 2022 年第八届全国赛高教主赛道 · PDF 第 44 页，序号 344 睿思尔",
+        "url": "https://jyt.shaanxi.gov.cn/gk/zc/gfxwj_20255/gfxwj_20254/202305/P020250122006955786220.pdf#page=44"
+      },
+      {
+        "title": "浙江大学材料学院 · 2022 年省赛完整队员与团队自述",
+        "url": "https://mse.zju.edu.cn/2022/0803/c50924a2607412/pagem.htm"
+      },
+      {
+        "title": "高校项目库 · 睿思尔的登记主体、成员专业及产品计划",
+        "url": "https://www.heecshop.cn/school/startup-project/2299.html"
+      },
+      {
+        "title": "Junyi Shen · 个人简历、研究、奖学金与教学",
+        "url": "https://j1shen.github.io/files/Junyi_Shen_CV.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "2020-沈骏一",
+    "title": "同一段计算，怎样避免一做再做",
+    "key": "上海实习时，沈骏一研究怎样把多项计算排在一起。在新加坡读博期间，研究重心逐渐落在能否复用已有结果。",
+    "story": "2025 年，他在新加坡分享智能体工作流里的批量查询。2026 年，团队从数据系统角度研究语言模型服务，又在 DynBranch 预印本里讨论怎样重用不同任务之间相同的一部分计算。",
+    "now": "11 月，沈骏一与 Yao Lu 的 CodeReel 预印本把问题带到视频生成。代码经过修改，已有画面中有多少需要重新生成？两位作者为此提出了复用和调度办法。",
+    "question": "ACL 论文的奖项可由会议条目复核。DynBranch 和 CodeReel 仍按所见预印本收录。",
+    "sources": [
+      {
+        "title": "Junyi Shen · 个人简历、研究、奖学金与教学",
+        "url": "https://j1shen.github.io/files/Junyi_Shen_CV.pdf#page=1"
+      },
+      {
+        "title": "Junyi Shen · 个人简历，奖项、助教与学术分享",
+        "url": "https://j1shen.github.io/files/Junyi_Shen_CV.pdf#page=2"
+      },
+      {
+        "title": "ACL Anthology · Double 作者表与 SAC Highlight Award",
+        "url": "https://aclanthology.org/2026.acl-long.879/"
+      },
+      {
+        "url": "https://doi.org/10.1145/3802046",
+        "title": "Efficient LLM Serving for Agentic Workflows: A Data Systems Perspective"
+      },
+      {
+        "title": "DynBranch: Speculative Subgraph Reuse for Dynamic Agentic LLM Serving",
+        "url": "https://arxiv.org/abs/2609.31047"
+      },
+      {
+        "title": "CodeReel: Accelerating Code-to-Video Agents with Exact Frame Reuse and Blocking-Aware",
+        "url": "https://arxiv.org/abs/2611.22967"
+      }
+    ]
+  },
+  {
+    "id": "2020-方成睿",
+    "title": "从创客松参赛者，到十支创业团队的驻地组织者",
+    "key": "2023 年方成睿自己参加创客松，和队友做了一款游戏。两年后，同样的问题换了主角。他要帮助一批年轻团队在有限时间内做出产品并对外发布。",
+    "story": "2024 年毕业前，他已经开始做 Spark Lab。采访里他回忆，最初还说不清商业模式。2025 年上海公司成立，驻地也有了可观察的运营记录。他在对谈中提到当期十支团队，官网把团队成员和不同职责列了出来。",
+    "now": "2026 年投资界录入一笔天使轮。这里需要分清品牌、上海公司和投资载体。小红书相关两层企业有历史全资持股的报道，但把这两层接到目标公司的最后一笔交易，仍要看同一时点的股东表。",
+    "question": "目前不能据注册资本、实缴额或单一分析栏下结论。是否取得项目股权、哪些入驻团队实际拿到投资，也要逐一核对。",
+    "sources": [
+      {
+        "title": "阿里云 · 2023 云栖大会入围名单第 18 队 Prompts Lab",
+        "url": "https://startup.aliyun.com/info/1064055.html"
+      },
+      {
+        "title": "图灵班团队获奖介绍（转载）· 方成睿、孙鑫杰，2023-11-27",
+        "url": "https://www.sohu.com/a/739367398_121124334"
+      },
+      {
+        "title": "十字路口 · Ryan 讲述在校创业与毕业选择，2025-08-17",
+        "url": "https://elsewhere.news/zh/crossing/4-z-ai"
+      },
+      {
+        "title": "十字路口 × 亚马逊云科技 · Ryan 介绍上海驻地与当期团队",
+        "url": "https://elsewhere.news/zh/crossing/crossing-x-amazon-web-services-were-in-shanghai-warming-up-f"
+      },
+      {
+        "title": "Spark Lab 官网 · Ryan、Koji 等成员及职责",
+        "url": "https://www.sparklab.city/people"
+      },
+      {
+        "title": "投资界 · 上海创造涌现工商信息及融资事件",
+        "url": "https://vc.pedaily.cn/company/909713.html"
+      },
+      {
+        "title": "澎湃新闻 · 薯阅成立时的股东信息，2024-12-20",
+        "url": "https://m.thepaper.cn/newsDetail_forward_29705581"
+      },
+      {
+        "title": "大众新闻转载企查查 · 薯能生巧股东变更，2025-02-20",
+        "url": "https://m.dzplus.dzng.com/share/general/0/NEWS2153986HVWEVYWBNCBZH"
+      }
+    ]
+  },
+  {
+    "id": "2020-赵宇骐",
+    "title": "从一枚滤光器到可以重新编程的光波导",
+    "key": "赵宇骐做本科研究时，关注的是如何在很小的芯片上把不同波长或偏振的光分开。",
+    "story": "他在浙大署名的两篇第一作者论文分别讨论滤光器和偏振分束器。到洛桑联邦理工后，他又面对一层现实约束。加工会改变器件的厚度与宽度，模拟里表现好的设计可能在样品上走样。他的履历记载了从设计、容差分析到样品测量和校准的过程。",
+    "now": "耶鲁 Logan Wright 课题组将他列为研究可编程波导的应用物理博士生。个人主页同时保留了光学概念和波导理论的学习笔记。",
+    "question": "目前逐篇核对了本人简历中的五篇论文。尚无充分依据把其他同名英文作者的电力或材料论文归给他。",
+    "sources": [
+      {
+        "title": "赵宇骐个人主页 · 中英文名、博士研究、瑞士及浙大阶段",
+        "url": "https://www.yuqiweb.com/"
+      },
+      {
+        "title": "赵宇骐学术简历 · 教育、访学与五篇论文，第 1 页",
+        "url": "https://www.yuqiweb.com/author/Resume_Yuqi_ZHAO.pdf#page=1"
+      },
+      {
+        "title": "赵宇骐学术简历 · 研究经历与奖项，第 2 页",
+        "url": "https://www.yuqiweb.com/author/Resume_Yuqi_ZHAO.pdf#page=2"
+      },
+      {
+        "title": "Logan Wright 应用物理实验室 · 耶鲁博士生 Yuqi Zhao 简介",
+        "url": "https://www.lgwrightlab.com/team"
+      },
+      {
+        "title": "喜报 | 竺可桢学院赵宇骐、黄芷铭荣获竺可桢奖学金",
+        "url": "https://www.sohu.com/a/729393516_121124334"
+      }
+    ]
+  },
+  {
+    "id": "2020-袁泽清",
+    "title": "从一记扣杀，到相机看不见的热量",
+    "key": "同一片深色区域，究竟因为材料本身偏黑，还是因为它刚好落在阴影里？这是袁泽清在卡内基梅隆大学的硕士论文要拆开的两个因素。",
+    "story": "更早的问题来自羽毛球场。讨论战术时，他想让运动员也能直观看清对手的球路。大一跟着巫英才做分析系统，随后发现，想分析乒乓球，得先在模糊、遮挡的转播画面里辨认每一次击球。队员邓达臻的名字同时出现在球视科技、ViSTec 和授权专利中。",
+    "now": "在 CMU，他把可见光和热图像配成一对，借物体吸收的能量寻找另一条线索。硕士论文和 CVPR 论文分别保留学位与会议记录。MIT 的名录与本人主页则把去向接到 Camera Culture。",
+    "question": "比赛成果是否由企业承接？公开授权文本中权利人是浙大，尚无据将其写成个人控制的创业公司。",
+    "sources": [
+      {
+        "title": "Zeqing Yuan · 个人研究主页与发表目录",
+        "url": "https://zqyuan.com/"
+      },
+      {
+        "title": "MIT Media Lab · Camera Culture 团队",
+        "url": "https://www-prod.media.mit.edu/groups/camera-culture/people/"
+      },
+      {
+        "title": "CMU 机器人研究所 · 袁泽清 2026 年 7 月硕士论文",
+        "url": "https://publications.ri.cmu.edu/understanding-image-intrinsics-through-light-and-heat"
+      },
+      {
+        "title": "VT-Intrinsic | CVPR 2026",
+        "url": "https://vt-intrinsic.github.io/"
+      },
+      {
+        "title": "ViSTec: Video Modeling for Sports Technique Recognition and Tactical Analysis",
+        "url": "https://ojs.aaai.org/index.php/AAAI/article/download/28692/29341#page=1"
+      },
+      {
+        "title": "羽毛球叩开科研大门！他获浙大学生最高荣誉",
+        "url": "https://xinwen.bjd.com.cn/content/s65f296a6e4b0b0b6f9971fe6.html"
+      },
+      {
+        "title": "PubMed｜论文与作者",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34596547/"
+      },
+      {
+        "title": "浙江省教育厅 · 2023 年第九届省赛 · PDF 第 14 页，序号 89 球视科技：智能球类生态创",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/b3eb0892477045789f80db524e3b5a7d.pdf#page=14"
+      },
+      {
+        "title": "CN116958861B · 乒乓球比赛视频实时检测，授权公告",
+        "url": "https://patents.google.com/patent/CN116958861B/zh"
+      }
+    ]
+  },
+  {
+    "id": "2020-赵安恬",
+    "title": "采收量第一，为什么是亚军",
+    "key": "比赛前有个难题。为防止运输损伤，团队决定拆开机器人。到国外参赛的两位同学都没有负责过机械结构。",
+    "story": "国内队友录好重装视频，赵安恬和黄奕炜在赛场重装并调试。这支五人队伍拿到 48.7 克的采收成绩，在标准组该项排第一。",
+    "now": "综合评比结果是标准组亚军和最佳报告奖。同校另一队拿到高级组冠军。校方报道还在组会照片和采访中两次写明赵安恬的队长身份。",
+    "question": "次年她又列名浙大农业装备发明申请。目前两项记录分属不同设备，没有依据说它们来自同一个商业化项目。",
+    "sources": [
+      {
+        "title": "浙江大学 · ASABE 标准组队长、成绩与现场分工",
+        "url": "https://www.thepaper.cn/newsDetail_forward_24300234"
+      },
+      {
+        "title": "公开发明申请 CN118130140A · 首页署名",
+        "url": "https://patentimages.storage.googleapis.com/52/22/29/538c4579913e15/CN118130140A.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "2020-俞谦益",
+    "title": "为什么四份不同的农科项目表都出现了他",
+    "key": "四个项目讨论的作物和问题各不相同，但每份队伍名单上都有俞谦益，每份指导栏中也都有刘耀威。",
+    "story": "紫金普洱在省赛和全国赛的成员顺序有变化。跟到无土先锋时，李治颖和杨佳莹仍与俞谦益同列。到了水稻项目，又可以在队伍中找到参加过无土先锋的郑芷瑶。",
+    "now": "能直接核到的最后一次比赛是 2024 年 1 月的农科学子创新创业大赛全国总决赛，清禾益农拿到二等奖。",
+    "question": "比赛公示只写团队角色，未交代个人负责农艺研究、渠道销售还是财务分析，也未支持股东身份。",
+    "sources": [
+      {
+        "title": "浙江省教育厅 · 2023 年第九届省赛 · PDF 第 5 页，序号 74 紫金普洱",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/b3eb0892477045789f80db524e3b5a7d.pdf#page=5"
+      },
+      {
+        "title": "教育部 · 全国大学生创新大赛（2023）红旅赛道 · PDF 第 11 页，序号 94 紫金普洱",
+        "url": "https://hudong.moe.gov.cn/srcsite/A08/s5672/202404/W020261103518807040669.pdf#page=11"
+      },
+      {
+        "title": "浙江省教育厅 · 2023 年第九届省赛 · PDF 第 16 页，序号 132 无土先锋",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/b3eb0892477045789f80db524e3b5a7d.pdf#page=16"
+      },
+      {
+        "title": "第三届农科学子创新创业大赛全国总决赛各赛道获奖名单",
+        "url": "https://cab.cau.edu.cn/module/download/downfile.jsp?classid=0&filename=cc2023446c384d0f9c1a92a5d112dc0c.pdf#page=1"
+      },
+      {
+        "title": "四川农业大学 · 第三届农科学子创新创业大赛决赛，2024-01-12",
+        "url": "https://nxy.sicau.edu.cn/info/1132/6732.htm"
+      }
+    ]
+  },
+  {
+    "id": "2020-任帅",
+    "title": "从四足机器人到光学项目，名单里反复出现的老师",
+    "key": "任帅进入 ITP 时列在校友组。在此之前，学校已记录他在竺院的工作和教师身份。",
+    "story": "2018 年学校报道的教师组微团课与 2021 年创新创业教育课题，为后来的赛事署名提供了核对依据。GoPrint 和欣心三维两份名单上，陈天润的角色变了，任帅都在指导教师栏。",
+    "now": "到 2024 年，指导项目还包括太阳能利用、光学表达、智能阅卷等。2026 年校方活动另列其校团委工作。",
+    "question": "指导教师栏只能说明参与指导。是否提供技术方案、投资或参加企业经营，需要另找证据。",
+    "sources": [
+      {
+        "title": "浙江大学 · 时任竺院团委副书记任帅参加教师组比赛，2018-11-30",
+        "url": "https://www.zju.edu.cn/2018/1129/c32861a911606/pagem.htm"
+      },
+      {
+        "title": "2021 年课题名单 · 浙大任帅及创新创业教育研究，KT2021053",
+        "url": "https://rwskc.zjnu.edu.cn/_upload/article/files/5c/6b/feec9bca40e28c2269d7cb7c3c84/fe352a86-973d-4090-9ed4-50227a412e04.pdf#page=6"
+      },
+      {
+        "title": "浙大继续教育学院 · GoPrint 团队及指导教师",
+        "url": "https://zdpx.zju.edu.cn/news1.aspx?fl=301&id=9270"
+      },
+      {
+        "title": "教育部 · 第七届全国互联网+大赛高教主赛道 · 获奖表，序号 D3 Goprint",
+        "url": "https://www.moe.gov.cn/srcsite/A08/s5672/202202/W020250219525947721979.doc"
+      },
+      {
+        "title": "浙江省教育厅 · 2021 年第七届省赛 · PDF 第 1 页，序号 1 Goprint",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/ed6b039b780f4bb28a891ce5880e8fd2.pdf#page=1"
+      },
+      {
+        "title": "浙江省教育厅 · 2021 年第七届省赛 · PDF 第 2 页，序号 1 Goprint",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/ed6b039b780f4bb28a891ce5880e8fd2.pdf#page=2"
+      },
+      {
+        "title": "浙江省教育厅 · 2021 年第七届省赛 · PDF 第 8 页，序号 4 欣心三维科技",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/ed6b039b780f4bb28a891ce5880e8fd2.pdf#page=8"
+      },
+      {
+        "title": "教育部 · 全国大学生创新大赛（2024）高教主赛道 · PDF 第 10 页，序号 91 SolarMax",
+        "url": "https://www.moe.gov.cn/srcsite/A08/s7056/202504/W020250902544273269100.pdf#page=10"
+      },
+      {
+        "title": "浙江省教育厅 · 2024 年省赛 · PDF 第 87 页，序号 230 基于大模型的智能阅卷系统",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/39a780eaf6d14b24ae23a57c3a1569c6.pdf#page=87"
+      },
+      {
+        "title": "第二届中国青年绿色发展创新大赛｜浙江大学宣讲活动圆满举行",
+        "url": "https://www.sohu.com/a/1037993461_121119270"
+      }
+    ]
+  },
+  {
+    "id": "2020-许诺",
+    "title": "六年后，她站到了球桌的另一端",
+    "key": "2020 年的校队新闻里，许诺是十名出征的学生之一。2026 年公体部的报道里，她开始教学生在全场跑动中完成攻防转换。",
+    "story": "这中间还有一次跨学院参赛。2022 年，球视科技把球类运动做成综合服务平台，队员表上能看到许诺、宋文松和雷心意。第二年团队名单变了，许诺的校队队友喻文轩和做运动分析的袁泽清列在新表里。",
+    "now": "学校人事公示列出南洋理工大学硕士经历。两个月后，她在体育教师教学比赛中用中英文授课，让学生分组对练，再逐一纠正步法。",
+    "question": "目前可确认的是校队、竞赛与教学记录。没有材料显示许诺本人参与了哪一部分算法研发，或在项目公司拥有股份。",
+    "sources": [
+      {
+        "title": "浙江大学教育学院 · 2020 年省大学生乒乓球锦标赛，校队入学年与专业",
+        "url": "https://www.zju.edu.cn/2020/1124/c33482a2220193/page.htm"
+      },
+      {
+        "title": "浙江省教育厅 · 第八届互联网+省赛第 8 页，球视、欣心三维的队员（公开索引）",
+        "url": "https://jyt.zj.gov.cn/module/download/downfile.jsp?classid=0&filename=a846ed847f7f4fcd8aeed6077ecc3fb5.pdf#page=8"
+      },
+      {
+        "title": "计算机学院省赛报道转载 · 2022 年球视、欣心三维负责人和指导教师",
+        "url": "https://www.sohu.com/a/573402743_121123685"
+      },
+      {
+        "title": "浙江省教育厅 · 2023 年第九届省赛 · PDF 第 14 页，序号 89 球视科技：智能球类生态创",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/b3eb0892477045789f80db524e3b5a7d.pdf#page=14"
+      },
+      {
+        "title": "浙江大学人力资源处 · 2026 年拟录用公示（五），2026-04-22",
+        "url": "https://hr.zju.edu.cn/cn/2026/0422/c29598a3154969/page.psp"
+      },
+      {
+        "title": "浙江大学公共体育与艺术部 · 2026 年体育教师教学技能比赛，6 月 29 日",
+        "url": "https://www.tyys.zju.edu.cn/redir.php?catalog_id=172451&object_id=220772"
+      }
+    ]
+  }
+]

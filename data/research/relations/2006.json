@@ -1,0 +1,42 @@
+[
+  {
+    "id": "2006-王思蒙",
+    "other": "2005-柴伟",
+    "date": "2013-05",
+    "a": "王思蒙",
+    "relation": "校友返校分享",
+    "b": "柴伟",
+    "text": "两人各自做咨询和行业研究，出现在同场投行与咨询活动，未推断彼此雇佣或共同投资。",
+    "level": "同场",
+    "sources": [
+      {
+        "title": "浙大管理咨询协会｜五周年投行咨询专场邀请，2013-05-15",
+        "url": "https://groups.google.com/g/sharezju/c/vuENYJ7imVk"
+      },
+      {
+        "title": "浙江大学就业服务平台｜管理咨询协会五周年返校分享回顾",
+        "url": "https://www.career.zju.edu.cn/jyxt/jygz/new/newsDetail.zf?lmtype=2&xwid=76378F4323C45888E055000000000001"
+      }
+    ]
+  },
+  {
+    "id": "2006-王思蒙",
+    "other": "",
+    "date": "2026-08-04",
+    "a": "滴滴旗下 99",
+    "relation": "签约合作",
+    "b": "Movida",
+    "text": "王思蒙与对方 CEO 代表企业签署司机租赁方案。这是商业合作，未披露股权交易。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "人民网｜99 负责人王思蒙与 Movida 签约，2026-08-06",
+        "url": "https://finance.people.com.cn/BIG5/n1/2026/0806/c1004-40775139.html"
+      },
+      {
+        "title": "新华社葡语版｜巴西 99 与 Movida 扩大合作，2026-08-10",
+        "url": "https://portuguese.xinhuanet.com/20260810/7d0551e2d76d4e62a0d1a80383ec71ba/c.html"
+      }
+    ]
+  }
+]

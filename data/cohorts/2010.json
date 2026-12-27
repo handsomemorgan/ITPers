@@ -10,39 +10,85 @@
       "name": "杨世远",
       "kind": "校友报道",
       "status": "人物资料",
-      "summary": "曾联合创办智能购物车公司 Caper，随后把技术方向转向能够在真实商业场景中持续工作的机器人。",
+      "note": "校友报道列明 2010 级信息与通信工程、竺院 ITP、UCLA 以及中文名与 York Yang 的对应。",
+      "summary": "从做智能购物车到做商用机器人，杨世远两次与高霖合作创业。Caper 被 Instacart 收购，2026 年收购方决定逐步收尾购物车业务。杨世远在 DYNA 研究怎样让同一台机器人在不同客户现场长期工作。",
       "category": "创业/科技",
-      "org": "DYNA Robotics",
-      "role": "联合创始人",
-      "asof": "2026-12",
+      "org": "DYNA Robotics／Caper AI",
+      "role": "DYNA 联合创始人，曾任 Caper CTO",
+      "asof": "2026-12-02 融资进度另标",
       "education": "浙大信息与通信工程本科，加州大学洛杉矶分校计算机硕士。英文名 York Yang。",
-      "career": "2016 年参与创办 Caper AI 并任 CTO，公司后由 Instacart 收购。2024 年与 Lindon Gao、Jason Ma 创立 DYNA。2026 年在公司官网撰文讨论机器人部署成本和可靠性。",
+      "career": "2016 年加入智能零售创业团队，任 Caper 联合创始人、CTO。2021 年美国运营主体由 Instacart 全资收购。2024 年与 Lindon Gao、Jason Ma 创立 DYNA，先在真实洗衣房和餐饮场景部署机器人，再延伸到多步骤工作。",
       "life": "在 I Talk Party 嘉宾介绍中，他将通用具身智能机器人的商业化列为工作重点。",
+      "caution": "中文名、英文名 York Yang 与专利拼写 Shiyuan Yang 结合公司和共同署名人核对。收购价、员工激励、估值与个人所得分列。Caper 的经营调整由已收购它的公司作出。",
       "tag": "国际业务",
+      "revision": "补充核对",
       "rank": 1,
-      "sources": [
+      "enroll": [
         {
-          "title": "I Talk Party 公开活动资料（2025 年，未附原件）",
-          "archival": true
-        },
-        {
-          "url": "https://finance.ifeng.com/c/8iAN3rANMsk",
-          "title": "浙大校友在美国造机器人，完成数千万美元种子轮融资"
-        },
-        {
-          "url": "https://www.leaderobot.com/news/5398",
-          "title": "浙大校友美国&上海造具身机器人 成立7个月 获种子轮1.7亿融资 上海硬件研发中心年薪百万招人！ - 机器人大讲堂"
-        },
-        {
-          "url": "https://www.dyna.co/news/robotics-bubble",
-          "title": "DYNA 官网 York Yang 署名文章"
-        },
-        {
-          "url": "https://m.chinaventure.com.cn/news/114-20261209-394398.html",
-          "title": "投中网｜DYNA Robotics 的创始团队与商业化"
+          "title": "浙大校友在美国造机器人，完成数千万美元种子轮融资",
+          "url": "https://finance.ifeng.com/c/8iAN3rANMsk"
         }
       ],
       "updates": [
+        {
+          "date": "2026-12-02",
+          "kind": "融资进度",
+          "title": "新一轮融资的报道仍为洽谈",
+          "text": "行业媒体报道 DYNA 洽谈以 30 亿美元估值融资 3 亿美元。可由公司公告直接核实的是 2025 年 9 月已宣布的 1.2 亿美元 A 轮。",
+          "match": "日期按媒体报道。未把洽谈金额计入已完成融资。",
+          "sources": [
+            {
+              "title": "The Robot Daily｜2026-12-02 的融资洽谈报道",
+              "url": "https://therobotdaily.com/dyna-robotics-300m-3b-valuation-talks"
+            },
+            {
+              "title": "DYNA｜Lindon Gao 宣布 1.2 亿美元 A 轮融资，2025-09",
+              "url": "https://www.dyna.co/news/series-a"
+            }
+          ]
+        },
+        {
+          "date": "2026-10-25",
+          "kind": "收购后续",
+          "title": "收购五年后，董事会决定逐步结束购物车运营",
+          "text": "Instacart 表示零售商采用的速度不足以支持继续投入。公司预计到 2027 年二季度末大致完成收尾，相关预计税前费用 5500 万至 8000 万美元，其中预计未来现金支出 3000 万至 5000 万。",
+          "match": "SEC 8-K、10-Q 及买方说明交叉核对。金额属于前瞻估计，时间为董事会决定日。此时杨世远已在 DYNA 工作。",
+          "sources": [
+            {
+              "title": "SEC｜Maplebear 8-K，2026-10-25 董事会决定",
+              "url": "https://www.sec.gov/Archives/edgar/data/1579091/000157909126000050/cart-20261025.htm"
+            },
+            {
+              "title": "SEC｜Maplebear 2026 年第三季 10-Q，Caper Wind-Down 后续事项",
+              "url": "https://www.sec.gov/Archives/edgar/data/1579091/000157909126000055/cart-20260930.htm"
+            },
+            {
+              "url": "https://company.instacart.com/updates/focusing-our-in-store-strategy",
+              "title": "Instacart｜决定逐步收尾 Caper Cart 的业务原因"
+            }
+          ]
+        },
+        {
+          "date": "2026-09-29",
+          "kind": "产品与客户",
+          "title": "洗衣房里的机器人要交付完整工序",
+          "text": "DYNA 发布 Dyna-2.1 及半人形机器人 Taku，以酒店洗衣房说明多步作业及现场学习。另一个客户案例中，Monster Laundry 介绍代号 Sophy 的设备在三个月内为十个客户折叠超过 20 万件衣物。",
+          "match": "产品技术介绍和客户引语均由 DYNA 发布。客户口径无独立审计，两个例子不假定是同一机型。",
+          "sources": [
+            {
+              "title": "DYNA｜Dyna-2.1 与 Taku 工作流程，2026-09-29",
+              "url": "https://www.dyna.co/dyna-2.1"
+            },
+            {
+              "title": "DYNA｜Monster Laundry 的部署案例及客户陈述",
+              "url": "https://www.dyna.co/news/monster-laundry"
+            },
+            {
+              "title": "DYNA 官网 York Yang 署名文章",
+              "url": "https://www.dyna.co/news/robotics-bubble"
+            }
+          ]
+        },
         {
           "date": "2026",
           "kind": "行业访谈",
@@ -76,6 +122,100 @@
               "url": "https://www.chinaventure.com.cn/news/114-20261209-394398.html"
             }
           ]
+        },
+        {
+          "date": "2022-03-01",
+          "kind": "专利授权",
+          "title": "购物车的外观设计与创业团队对上了",
+          "text": "美国 USD945105S1 购物车外观设计获授权，列 Lindon Gao、Yilin Huang、Shiyuan Yang 等六人。2019 年登记的权利转让受让方为 SBOT Technologies Inc. d/b/a Caper。",
+          "match": "专利记录中的三位署名人与报道中的高霖、黄一林、杨世远相符。设计授权日迟于收购，不能用来认定当时仍在职。",
+          "sources": [
+            {
+              "title": "美国外观设计专利 USD945105S1｜购物车、发明人及转让记录",
+              "url": "https://patents.google.com/patent/USD945105"
+            },
+            {
+              "title": "新民晚报｜从防盗扣到智能购物车，访问联合创始人黄一林，2023-02-27",
+              "url": "https://news.xinmin.cn/2023/02/27/32326522.html"
+            },
+            {
+              "title": "SEC｜Maplebear 424B4 招股书，F-38 至 F-39，SBOT Technologies Inc. 收购对价与资产分配",
+              "url": "https://www.sec.gov/Archives/edgar/data/1579091/000119312523237900/d55348d424b4.htm"
+            }
+          ]
+        },
+        {
+          "date": "2021-10-15",
+          "kind": "并购",
+          "title": "招股书怎样算出 2.87 亿美元对价",
+          "text": "Maplebear 收购 SBOT Technologies Inc.（Caper）100% 权益。收购日公允价值 2.87 亿美元，含 3900 万现金与价值 2.48 亿的 2,044,937 股无表决权普通股。资产分配中商誉 2.45 亿，已开发技术 4100 万，客户关系 100 万美元。",
+          "match": "收购方 424B4 的 F-38 与 F-39。另列须继续任职的 3100 万美元股份及 2200 万美元替代限制性股票单位，未将激励全部加到收购价，也无法由此推算个人所得。",
+          "sources": [
+            {
+              "title": "SEC｜Maplebear 424B4 招股书，F-38 至 F-39，SBOT Technologies Inc. 收购对价与资产分配",
+              "url": "https://www.sec.gov/Archives/edgar/data/1579091/000119312523237900/d55348d424b4.htm"
+            },
+            {
+              "title": "Instacart｜宣布收购 Caper AI，2021-10",
+              "url": "https://company.instacart.com/pressreleases/instacart-acquires-caper-ai-a-leader-in-smart-cart-and-smart-checkout-technology-creating-a-unified-online-and-in-store-commerce-solution-for-retailers"
+            },
+            {
+              "title": "新民晚报｜从防盗扣到智能购物车，访问联合创始人黄一林，2023-02-27",
+              "url": "https://news.xinmin.cn/2023/02/27/32326522.html"
+            }
+          ]
+        },
+        {
+          "date": "2021-07-15",
+          "kind": "专利公开",
+          "title": "在识别模型之前，先解决商品训练数据从哪里来",
+          "text": "国际专利申请 WO2021142416A1 以 Shiyuan Yang 等人署名，申请人为 SBOT Technologies Inc.，商号 Caper。主题涉及为商品识别与自助结算生成训练数据。",
+          "match": "与同公司购物车设计、共同发明人和收购主体对应。国际申请公开与各国授权分别记录。",
+          "sources": [
+            {
+              "title": "WIPO 公开文本 WO2021142416A1｜Caper 识别训练数据，列 Shiyuan Yang",
+              "url": "https://patents.google.com/patent/WO2021142416A1/en"
+            },
+            {
+              "title": "美国外观设计专利 USD945105S1｜购物车、发明人及转让记录",
+              "url": "https://patents.google.com/patent/USD945105"
+            },
+            {
+              "title": "SEC｜Maplebear 424B4 招股书，F-38 至 F-39，SBOT Technologies Inc. 收购对价与资产分配",
+              "url": "https://www.sec.gov/Archives/edgar/data/1579091/000119312523237900/d55348d424b4.htm"
+            }
+          ]
+        },
+        {
+          "date": "2016",
+          "kind": "创业口述",
+          "title": "第一版想法是防盗扣",
+          "text": "按黄一林回忆，团队原本想在商场防盗扣上结合软硬件。小团队进大企业供应链很难，后来受到无人商店启发，在上海用近一年把识别、结算搬到购物车上。杨世远经早期软件合作者引荐加入，从洛杉矶转到上海参与创业。",
+          "match": "2023 年对另一位联合创始人的采访明确点名，时间为创业起点。并非该年所有工作均已完成。",
+          "sources": [
+            {
+              "title": "新民晚报｜从防盗扣到智能购物车，访问联合创始人黄一林，2023-02-27",
+              "url": "https://news.xinmin.cn/2023/02/27/32326522.html"
+            },
+            {
+              "title": "浙大校友在美国造机器人，完成数千万美元种子轮融资",
+              "url": "https://finance.ifeng.com/c/8iAN3rANMsk"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "I Talk Party 公开活动资料（2025 年，未附原件）",
+          "archival": true
+        },
+        {
+          "url": "https://www.leaderobot.com/news/5398",
+          "title": "浙大校友美国&上海造具身机器人 成立7个月 获种子轮1.7亿融资 上海硬件研发中心年薪百万招人！ - 机器人大讲堂"
+        },
+        {
+          "url": "https://m.chinaventure.com.cn/news/114-20261209-394398.html",
+          "title": "投中网｜DYNA Robotics 的创始团队与商业化"
         }
       ]
     },
@@ -83,25 +223,271 @@
       "name": "易昊翔",
       "kind": "校友报道",
       "status": "人物资料",
-      "summary": "从非侵入式脑电信号采集起步，推动可穿戴设备、生理信号分析和交互产品开发。",
+      "note": "管院创业榜按 2010 级收录，另有校友组录取记录，保留一份档案。 2013 级校友组另见易昊翔，年级口径未明，保留两条原始记录。",
+      "summary": "2013 年和同学做出用脑电控制的灯和赛车。创立回车科技后从头戴设备拓展到 Looktech 智能眼镜，与温州眼镜厂合作向北美发货。2026 年参与设立每回互动。",
       "category": "创业/科技",
       "org": "杭州回车电子科技有限公司",
       "role": "创始人",
-      "asof": "官网与项目库未标更新日",
-      "education": "浙江大学生物医学工程专业。管院琅琊榜称 2010 级，2013 级录取名册另将同名者列入校友组。",
-      "career": "2014 年创办回车科技，2019 年率队在第五届中国“互联网+”大学生创新创业大赛获亚军。36氪项目库列其为法定代表人。",
+      "asof": "2026-07 合作／2026-12 工商摘录",
+      "education": "2010 级浙江大学生物医学工程专业，2012 年曾到加州大学戴维斯分校参与实验室项目，2014 年本科毕业。",
+      "career": "2014 年创办杭州回车电子科技有限公司。产品从意念赛车、助眠眼罩延伸至 AI 眼镜。2019 年带队获全国创新创业大赛亚军与最佳创意奖，2022 年起探索 Looktech，2025 年见北美发货报道，2026 年回车电子持有每回互动 20% 股权。",
       "life": "在采访中回顾了从校园比赛接触天使投资人、逐步学习商业化的经历。",
-      "caution": "管院榜单标注 2010 级。2013 级录取表另有同名校友，保留两处出处。",
+      "caution": "本人访谈、管院创业榜均支持 2010 级。2013 级录取表同名者属于校友组，公布时间为 2014 年 12 月，尚缺能把两个名录编号指向同一个人的直接材料。履历只在本页统计一次。",
       "tag": "国内代表",
+      "revision": "补充核对",
       "rank": 31,
+      "enroll": [
+        {
+          "url": "https://edp.zju.edu.cn/news/53",
+          "title": "浙江大学管理学院《ITP 创业琅琊榜》"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12",
+          "kind": "持股路径",
+          "title": "从杭州昊瞳穿过回车电子，到每回互动",
+          "text": "逐层看三条记录，工商摘要列易昊翔在杭州昊瞳的份额为 53.9926%，昊瞳持有回车电子 28.7399%，上市公司文件列回车电子认缴每回互动 20%。前两项相乘约为 15.5174%，再乘 20% 得约 3.1035%。",
+          "match": "采用平台显示比例，以免万元认缴额四舍五入造成误差。三层为不同披露时点拼接，只代表这一条路径的理论比例。未包含未展示股东，未证实个人实际分红或表决权。",
+          "sources": [
+            {
+              "title": "水滴信用｜杭州昊瞳的合伙份额与对外投资",
+              "url": "https://m.shuidi.cn/company-e7edb84fe084ebf669a629ea275f9b02.html"
+            },
+            {
+              "title": "水滴信用｜回车电子的股东与认缴额",
+              "url": "https://m.shuidi.cn/company-54004700f5f45a7afd2dbb692c732e62.html"
+            },
+            {
+              "title": "回车科技 | 项目信息-36氪",
+              "url": "https://pitchhub.36kr.com/project/1713072203344389"
+            },
+            {
+              "title": "每日互动募集说明书｜第 69 页，每回互动基本情况及前两家股东",
+              "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-07-08/f241b1a0-1c15-4c61-8a80-1afcacf4021f.PDF#page=69"
+            },
+            {
+              "title": "每日互动募集说明书｜第 70 页，其余四家股东与设立目的",
+              "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-07-08/f241b1a0-1c15-4c61-8a80-1afcacf4021f.PDF#page=70"
+            }
+          ]
+        },
+        {
+          "date": "2026-07",
+          "kind": "众筹与生产",
+          "title": "众筹认缴、车间产能和出货分列",
+          "text": "Kickstarter 项目页面记 4,774 名支持者共承诺 9,265,054 港元。瓯海当地另于 5 月报道产业协同合作，7 月介绍联合制造。",
+          "match": "众筹页面的更新时间为 2026 年 7 月，不是首发或募资完成时间。地方稿使用“浙江回车科技”名称，工商持股则只追溯“杭州回车电子”。两者暂不按同一个法人合并。",
+          "sources": [
+            {
+              "title": "Kickstarter · Looktech 智能眼镜项目，支持者与认缴金额",
+              "url": "https://www.kickstarter.com/projects/looktech/looktech-smart-ai-glasses-and-hands-free-hd-camera/faqs"
+            },
+            {
+              "title": "瓯海新闻网 · 智能眼镜产业协同合作与本地组装，2026-05-11",
+              "url": "https://www.ohnews.cn/system/2026/05/11/015461418.shtml"
+            },
+            {
+              "title": "瓯海新闻网 · 联合制造 Looktech 的两家企业，2026-07-21",
+              "url": "https://www.ohnews.cn/system/2026/07/21/015561095.shtml"
+            },
+            {
+              "title": "温州网 · 瓯海制造与回车科技合作，已向北美发货，2025-11-02",
+              "url": "https://news.66wz.com/system/2025/11/02/105705915.shtml"
+            }
+          ]
+        },
+        {
+          "date": "2026-04-27",
+          "kind": "共同投资",
+          "title": "杭州回车电子成为每回互动直接股东",
+          "text": "募集说明书把回车电子列在股东表第 3 项，认缴 100 万元，占 20%。半年报介绍项目以双目智能眼镜采集现实动作，用于具身智能与世界模型的数据准备。",
+          "match": "上市公司两份文件明确列公司名与业务。未见易昊翔个人持有新公司 20% 股权的证据。",
+          "sources": [
+            {
+              "title": "每日互动募集说明书｜第 69 页，每回互动基本情况及前两家股东",
+              "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-07-08/f241b1a0-1c15-4c61-8a80-1afcacf4021f.PDF#page=69"
+            },
+            {
+              "title": "每日互动募集说明书｜第 70 页，其余四家股东与设立目的",
+              "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-07-08/f241b1a0-1c15-4c61-8a80-1afcacf4021f.PDF#page=70"
+            },
+            {
+              "title": "每日互动半年报｜第 22 页，每回互动与双目智能眼镜",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225529667.PDF#page=22"
+            }
+          ]
+        },
+        {
+          "date": "2026-03-06",
+          "kind": "外观设计",
+          "title": "再度共同署名的是一副智能眼镜",
+          "text": "CN309832871S 申请日为 2025 年 7 月 23 日，列童路遥、易昊翔、丘志强、谢非、陈雪丽，申请主体为杭州回车电子科技有限公司。",
+          "match": "这是智能眼镜外观设计授权。不从图样推定某个 Looktech 型号或内部算法的归属。",
+          "sources": [
+            {
+              "title": "Google Patents · CN309832871S 智能眼镜外观设计，2026-03-06",
+              "url": "https://patents.google.com/patent/CN309832871S/zh"
+            },
+            {
+              "title": "国家知识产权局 · CN110353668B 授权公告，2022-04-15",
+              "url": "https://patentimages.storage.googleapis.com/75/98/63/a41d7eff4c60d1/CN110353668B.pdf#page=1"
+            }
+          ]
+        },
+        {
+          "date": "2025-11-02",
+          "kind": "海外发货",
+          "title": "从温州瓯海发往北美",
+          "text": "报道中，瓯海眼镜主要提供工业设计和制造，回车提供 AI 交互与通信技术。易昊翔回顾 2024 年在拉斯维加斯 CES 展示，并介绍当时海外定价 199 美元。生产方称一期车间年产能可达 15 万副。",
+          "match": "记者记录向北美发货。产能属于工厂口述，不能推算已经售出 15 万副，也不能据此倒算营收。",
+          "sources": [
+            {
+              "title": "温州网 · 瓯海制造与回车科技合作，已向北美发货，2025-11-02",
+              "url": "https://news.66wz.com/system/2025/11/02/105705915.shtml"
+            },
+            {
+              "title": "瓯海新闻网 · 联合制造 Looktech 的两家企业，2026-07-21",
+              "url": "https://www.ohnews.cn/system/2026/07/21/015561095.shtml"
+            }
+          ]
+        },
+        {
+          "date": "2025-06",
+          "kind": "创办新品牌",
+          "title": "先试赛车和眼罩，再把设计放到镜架上",
+          "text": "易昊翔在 Z Talk 中回忆，2022 年开始探索智能眼镜，创立 Looktech 品牌。节目从约第七分钟开始讨论从脑电设备到日常佩戴形态的变化。",
+          "match": "项目起始年来自本人访谈。品牌存在于多份材料，不把品牌名直接转作另一家注册企业。",
+          "sources": [
+            {
+              "title": "Z Talk 访谈 · 易昊翔谈 2022 年转向智能眼镜，2025-06",
+              "url": "https://www.xiaoyuzhoufm.com/episode/684e54da2a38b4d979b3a514"
+            },
+            {
+              "title": "温州网 · 瓯海制造与回车科技合作，已向北美发货，2025-11-02",
+              "url": "https://news.66wz.com/system/2025/11/02/105705915.shtml"
+            }
+          ]
+        },
+        {
+          "date": "2022-04-15",
+          "kind": "授权发明",
+          "title": "创赛名单中三人共同署名头戴设备发明",
+          "text": "CN110353668B 列专利权人为杭州回车电子科技有限公司，发明人童路遥、易昊翔、李哲越。三人均见于此前的全国大赛团队。",
+          "match": "授权日按公告著录。童路遥的联合创始人和技术负责人身份由行业活动报道确认。",
+          "sources": [
+            {
+              "title": "国家知识产权局 · CN110353668B 授权公告，2022-04-15",
+              "url": "https://patentimages.storage.googleapis.com/75/98/63/a41d7eff4c60d1/CN110353668B.pdf#page=1"
+            },
+            {
+              "title": "国际电子商情 · 回车科技联合创始人及 CTO 童路遥分享产品线",
+              "url": "https://www.esmchina.com/news/14806.html"
+            },
+            {
+              "title": "教育部 · 第五届全国互联网+大赛高教主赛道 · PDF 第 1 页，序号 D2 回车科技",
+              "url": "https://www.moe.gov.cn/srcsite/A08/s5672/202001/W020260304374457774791.pdf#page=1"
+            }
+          ]
+        },
+        {
+          "date": "2019-10",
+          "kind": "创业竞赛",
+          "title": "已创业数年后再参加全国大学生创新创业大赛",
+          "text": "回车科技项目获第五届中国“互联网+”大学生创新创业大赛亚军。校方介绍了早年资金压力与后来在头戴式设备上做生理信号采集的方向。",
+          "match": "按校方赛后报道，未将竞赛荣誉解释为产品临床效果验证。",
+          "sources": [
+            {
+              "title": "浙江大学｜回车科技及第五届中国“互联网+”大赛",
+              "url": "https://www.zju.edu.cn/2019/1018/c41546a1735833/page.htm"
+            },
+            {
+              "title": "浙江大学校方报道转载｜易昊翔回忆回车科技的创业危机与投资人",
+              "url": "https://m.thepaper.cn/baijiahao_4742512"
+            }
+          ]
+        },
+        {
+          "date": "2019",
+          "kind": "创赛",
+          "title": "回车科技 · 全国亚军、最佳创意奖",
+          "text": "第五届中国“互联网+”大学生创新创业大赛，易昊翔列为项目负责人。负责人易昊翔。两份获奖名单列相同队员。学校团队中的童路遥、易昊翔和李哲越又同时列在回车电子授权专利上。",
+          "match": "项目、姓名、公司访谈与学校报道均相符，按 2010 级人物条目计一次。",
+          "sources": [
+            {
+              "title": "教育部 · 第五届全国互联网+大赛高教主赛道 · PDF 第 1 页，序号 D2 回车科技",
+              "url": "https://www.moe.gov.cn/srcsite/A08/s5672/202001/W020260304374457774791.pdf#page=1"
+            },
+            {
+              "title": "浙江大学｜回车科技及第五届中国“互联网+”大赛",
+              "url": "https://www.zju.edu.cn/2019/1018/c41546a1735833/page.htm"
+            },
+            {
+              "title": "浙大高分子科学与工程学系 · 2017 级本科生名录",
+              "url": "https://polymer.zju.edu.cn/2019/0103/c44156a1897948/page.htm"
+            },
+            {
+              "title": "国家知识产权局 · CN110353668B 授权公告，2022-04-15",
+              "url": "https://patentimages.storage.googleapis.com/75/98/63/a41d7eff4c60d1/CN110353668B.pdf#page=1"
+            }
+          ]
+        },
+        {
+          "date": "2017 年初",
+          "kind": "经营转折",
+          "title": "临近签约时遇到资金缺口",
+          "text": "易昊翔回忆，一轮拟融资临近签署时投资人退出，现金周转一度难以覆盖工资。早期顾问的帮助和团队坚持是他在采访里特别感谢的部分。",
+          "match": "按创始人赛后回忆记录，未确认违约责任或损失数额。",
+          "sources": [
+            {
+              "title": "浙江大学校方报道转载｜易昊翔回忆回车科技的创业危机与投资人",
+              "url": "https://m.thepaper.cn/baijiahao_4742512"
+            }
+          ]
+        },
+        {
+          "date": "2014-07",
+          "kind": "融资",
+          "title": "脑电控制灯得到早期投资者关注",
+          "text": "易昊翔在浙大读生物医学工程，大三和同学做能用脑电波控制的灯。校园比赛中遇到张洁，后来与方毅交流，选择留下创业。项目库列 2014 年 7 月天使轮 200 万元，投资方包含华旦、泰有、天使湾。",
+          "match": "两次校友采访与项目库相互印证。融资金额为整轮项目库口径。",
+          "sources": [
+            {
+              "title": "杭州网｜易昊翔谈华旦投资及方毅、张洁的早期帮助",
+              "url": "https://hznews.hangzhou.com.cn/jingji/content/2018-07/13/content_7035194_0.htm"
+            },
+            {
+              "title": "浙江大学校方报道转载｜易昊翔回忆回车科技的创业危机与投资人",
+              "url": "https://m.thepaper.cn/baijiahao_4742512"
+            },
+            {
+              "title": "回车科技 | 项目信息-36氪",
+              "url": "https://pitchhub.36kr.com/project/1713072203344389"
+            }
+          ]
+        },
+        {
+          "date": "2012",
+          "kind": "访学",
+          "title": "本科期间的美国实验室研究",
+          "text": "易昊翔的早期访谈提到，2012 年在加州大学戴维斯分校参与科研，2013 年和同学试做能随注意力变化启动的灯、风扇和赛车。",
+          "match": "2025 年访谈也列浙大 2010 级、2014 年毕业。UC Davis 为项目经历，未列为学位。",
+          "sources": [
+            {
+              "title": "钱江晚报 · 易昊翔讲加州大学戴维斯分校研究、校园作品、毕业与天使投资，2016-11-15",
+              "url": "https://zjnews.zjol.com.cn/zjnews/jxnews/201611/t20161115_2070648.shtml"
+            },
+            {
+              "title": "Z Talk 访谈 · 易昊翔谈 2022 年转向智能眼镜，2025-06",
+              "url": "https://www.xiaoyuzhoufm.com/episode/684e54da2a38b4d979b3a514"
+            }
+          ]
+        }
+      ],
       "sources": [
         {
           "url": "https://edp.zju.edu.cn/news/53",
           "title": "浙江大学管理学院《ITP 创业琅琊榜》"
-        },
-        {
-          "url": "https://pitchhub.36kr.com/project/1713072203344389",
-          "title": "回车科技 | 项目信息-36氪"
         },
         {
           "url": "https://entertech.cn/aboutus.html",
@@ -121,14 +507,41 @@
       "name": "杨东哲",
       "kind": "活动资料",
       "status": "人物资料",
-      "summary": "从教育、电商和投资转到智能算力集群的建设与运营。",
+      "note": "年级据 I Talk Party 主持手卡的筹备稿，未据最终版确认其出席。",
+      "summary": "筹备稿介绍他曾涉足教育、电商和投资，后转向智能算力集群建设与运营。文中提到的杭州云之清在两份 2023 年科技型中小企业名单中有记录。",
       "category": "创业/科技",
-      "org": "杭州云之清科技",
-      "role": "董事长（活动资料）",
+      "org": "智能算力集群（活动资料）",
+      "role": "创业经历见活动筹备稿",
       "asof": "2026-12",
       "career": "据 2026 年 I Talk Party 主持材料，本科毕业后曾多次创业。",
-      "caution": "本条依据活动材料整理，未附可独立查阅的履历原文。职务和经历仅限活动资料所指时间。",
+      "caution": "筹备稿有公司和董事长头衔，定稿未列其为嘉宾。公开资料能核到公司，尚未独立确认职务、股权或出席情况。",
+      "revision": "补充核对",
       "rank": 50,
+      "enroll": [
+        {
+          "title": "I Talk Party 公开活动资料（2026 年，未附原件）",
+          "archival": true
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12",
+          "kind": "资料核对",
+          "title": "嘉宾筹备稿能证明到哪一步",
+          "text": "手卡草稿写入杭州云之清及董事长一职。杭州和浙江的两张名单可确认同名企业曾在滨江区申报及列入科技型中小企业。",
+          "match": "主办活动材料与企业名单分别核对。企业名单不含负责人姓名，公开页只保留筹备稿中介绍的职业方向。",
+          "sources": [
+            {
+              "title": "杭州市 2023 年第二批浙江省科技型中小企业拟认定名单 · 第 1156 项",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3255/site/attach/0/41de3513df2b41e19694e357203ad810.pdf#page=27"
+            },
+            {
+              "title": "浙江省 2023 年第六批入库科技型中小企业名单 · 第 1734 项（转载）",
+              "url": "https://qccdata.qichacha.com/TechnologyCompany/37dfef6a89a5823962752ec93bd71c2c.pdf#page=46"
+            }
+          ]
+        }
+      ],
       "sources": [
         {
           "title": "I Talk Party 公开活动资料（2026 年，未附原件）",
@@ -141,47 +554,145 @@
       "kind": "校友会记录",
       "status": "人物资料",
       "note": "强化班同学会2013新年公告署名，标为10级。当时列入秘书处工作人员名单。",
-      "summary": "主持新型土压力无线实时检测系统项目，参加第七届全国大学生创新创业年会展板展示。",
+      "summary": "本科阶段与同学研制无线土压力监测系统，获全国土木工程专业创新实践成果特等奖。读研后参与混凝土结构裂缝控制和修复研究，项目获日内瓦国际发明展银奖。",
       "category": "科研/工程",
       "org": "浙江大学建筑工程学院",
-      "role": "大学生创新项目负责人（在校时）",
-      "asof": "2014 年校方报道及毕业访谈",
+      "role": "土木工程项目负责人、发明展获奖团队成员",
+      "asof": "2017-04 发明展",
       "education": "浙大建工学院校友名册将其列入 2010 级土木工程专业。",
-      "career": "校友访谈称其为浙江大学高性能建筑结构与材料研究所硕士研究生，毕业时签约中国建筑国际集团（香港）。",
-      "caution": "签约单位仅反映毕业当时情况。",
-      "rank": 60,
+      "career": "2014 年在全国大学生创新创业年会展示项目。2017 年春季毕业访谈中自述为浙大高性能建筑结构与材料研究所硕士研究生，签约中国建筑国际集团（香港）。",
+      "life": "在毕业访谈中回忆参与学生工作、摆摊和派传单的创业尝试，以及担任世界互联网大会和 G20 峰会志愿者的经历。",
+      "caution": "中国建筑国际为毕业签约单位。其他建筑设计项目的电气专业同名者未合并。",
+      "revision": "补充核对",
+      "rank": 40,
       "enroll": [
         {
           "url": "https://web.archive.org/web/20131206163545id_/http://itper.org/index.php/Index/viewPost/id/17",
           "title": "ITP 原站存档｜2013新年祝福及强化班同学会秘书处工作人员名单"
         }
       ],
+      "updates": [
+        {
+          "date": "2017",
+          "kind": "创赛",
+          "title": "大体积混凝土结构裂缝控制与修复 · 银奖",
+          "text": "第 45 届日内瓦国际发明展，徐松杰列为参展成员。团队研究超高韧性水泥基复合材料在永久模板和喷射施工中的应用。",
+          "match": "参展名单将他与徐世烺、黄博滔并列。银奖团队名单注明其为硕士，与毕业访谈一致。",
+          "sources": [
+            {
+              "title": "日内瓦国际发明展参展人员及银奖团队 · 浙大消息转载",
+              "url": "https://www.acabridge.cn/news/201704/t20170407_1504820.shtml"
+            },
+            {
+              "title": "日内瓦国际发明展 · 混凝土项目用途介绍",
+              "url": "https://www.sohu.com/a/133577921_329003"
+            },
+            {
+              "title": "毕业生访谈｜浙大高性能建筑结构与材料研究所徐松杰",
+              "url": "https://m.sohu.com/n/485692199/"
+            }
+          ]
+        },
+        {
+          "date": "2014-10",
+          "kind": "项目",
+          "title": "从专业答辩到全国大学生创新创业年会",
+          "text": "徐松杰主持的“新型土压力无线实时检测系统”在西安交通大学参加展板展示。两份校方消息中指导教师均为王奎华、王立忠。",
+          "match": "两次题目略有差异，主创姓名、两位导师与技术方向相合。年会报道标题中的优秀学术论文奖另有归属。",
+          "sources": [
+            {
+              "title": "我校参加第七届全国大学生创新创业年会获优秀学术论文奖",
+              "url": "https://ugrs.zju.edu.cn/2014/1022/c28259a1813864/page.htm"
+            },
+            {
+              "title": "浙大建工学院 · 全国土木本科生创新实践成果特等奖",
+              "url": "https://www.zju.edu.cn/2013/1025/c33536a63422/pagem.htm"
+            }
+          ]
+        },
+        {
+          "date": "2013 年新年",
+          "kind": "班级服务",
+          "title": "同学会秘书处成员名单",
+          "text": "10 级秘书处工作人员。同学会发布两支新年视频，公布了工作人员名单。",
+          "match": "正文有姓名及年级，没有发布个人制作分工。",
+          "sources": [
+            {
+              "title": "ITP 原站存档｜2013新年祝福及强化班同学会秘书处工作人员名单",
+              "url": "https://web.archive.org/web/20131206163545id_/http://itper.org/index.php/Index/viewPost/id/17"
+            }
+          ]
+        },
+        {
+          "date": "2013",
+          "kind": "创赛",
+          "title": "十字型应变式动态土压力无线实时监测系统 · 特等奖",
+          "text": "全国高等学校土木工程专业本科生优秀创新实践成果评审，徐松杰列为团队成员。王奎华、王立忠指导，项目参加全国答辩。",
+          "match": "建工学院和岩土工程中心均列姓名、作品和指导教师。",
+          "sources": [
+            {
+              "title": "浙大建工学院 · 全国土木本科生创新实践成果特等奖",
+              "url": "https://www.zju.edu.cn/2013/1025/c33536a63422/pagem.htm"
+            },
+            {
+              "title": "浙大滨海和城市岩土工程研究中心 · 竞赛获奖记录",
+              "url": "https://www.zjdxyt.com/resultjsw/info/14131"
+            }
+          ]
+        }
+      ],
       "sources": [
         {
           "url": "https://www.ccea.zju.edu.cn/_upload/article/files/10/b8/f814249b4251b2c4685c8ca6c076/f8be696f-24dc-4a34-9e0d-e2e1e7b7afdd.pdf",
           "title": "浙大建工学院校友名册（第 75 页，2010 级土木工程）"
-        },
-        {
-          "url": "https://ugrs.zju.edu.cn/2014/1022/c28259a1813864/page.htm",
-          "title": "我校参加第七届全国大学生创新创业年会获优秀学术论文奖"
-        },
-        {
-          "url": "https://m.sohu.com/n/485692199/",
-          "title": "毕业生访谈｜浙大高性能建筑结构与材料研究所徐松杰"
         }
       ]
     },
     {
       "name": "朱玮莹",
       "kind": "校友活动",
-      "status": "校友记录",
+      "status": "项目报道",
       "major": "国际经济与贸易",
       "note": "2017年集体演唱浙大120周年校庆主打歌《最美青春遇见你》。按报道中所列本科年级归档。",
-      "summary": "2017年集体演唱浙大120周年校庆主打歌《最美青春遇见你》。按报道中所列本科年级归档。",
+      "summary": "2017 年参与演唱浙大 120 周年校庆主打歌《最美青春遇见你》。主创名单标注其为2010级国际经济与贸易专业 ITP 学员。",
+      "category": "校园文化",
+      "org": "浙大 120 周年校庆",
+      "role": "集体演唱者",
+      "asof": "2017-05",
+      "revision": "补充核对",
+      "rank": 79,
       "enroll": [
         {
           "url": "https://www.sohu.com/a/140445884_329003",
           "title": "浙江大学120周年校庆主打歌首发｜集体演唱者名单"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2017-05",
+          "kind": "校庆作品",
+          "title": "浙大 120 周年主打歌集体演唱",
+          "text": "与王润宇等校友参加《最美青春遇见你》的集体演唱。该作品收录于浙大校庆纪念专辑。",
+          "match": "演唱名单明列姓名、专业、年级和 ITP。年级按该报道所列本科入学年。",
+          "sources": [
+            {
+              "title": "浙江大学 120 周年校庆主打歌 · 主创回忆、专业和集体演唱名单",
+              "url": "https://www.sohu.com/a/140445884_329003"
+            }
+          ]
+        },
+        {
+          "date": "8 月 20 日（原文未标年）",
+          "kind": "班级记忆",
+          "title": "参与《梦与追求》录制",
+          "text": "从广州赶赴上海，参与合声录制。五位同学在录音棚里合作七小时，完成了 90 轨合声。",
+          "match": "强化班班歌录制实录逐人标注年级。",
+          "sources": [
+            {
+              "title": "ITP 原站存档｜班歌，18年ITP师生共赴的约",
+              "url": "https://web.archive.org/web/20200109022254id_/http://itper.org/index.php/Index/viewPost/id/51"
+            }
+          ]
         }
       ]
     },
@@ -191,10 +702,26 @@
       "status": "校友记录",
       "note": "强化班同学会2013新年公告署名，标为10级。当时列入秘书处工作人员名单。",
       "summary": "强化班同学会2013新年公告署名，标为10级。当时列入秘书处工作人员名单。",
+      "revision": "补充核对",
       "enroll": [
         {
           "url": "https://web.archive.org/web/20131206163545id_/http://itper.org/index.php/Index/viewPost/id/17",
           "title": "ITP 原站存档｜2013新年祝福及强化班同学会秘书处工作人员名单"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2013 年新年",
+          "kind": "班级服务",
+          "title": "同学会秘书处成员名单",
+          "text": "10 级秘书处工作人员。同学会发布两支新年视频，公布了工作人员名单。",
+          "match": "正文有姓名及年级，没有发布个人制作分工。",
+          "sources": [
+            {
+              "title": "ITP 原站存档｜2013新年祝福及强化班同学会秘书处工作人员名单",
+              "url": "https://web.archive.org/web/20131206163545id_/http://itper.org/index.php/Index/viewPost/id/17"
+            }
+          ]
         }
       ]
     },
@@ -204,23 +731,273 @@
       "status": "校友记录",
       "note": "强化班同学会2013新年公告署名，标为10级。当时列入秘书处工作人员名单。",
       "summary": "强化班同学会2013新年公告署名，标为10级。当时列入秘书处工作人员名单。",
+      "revision": "补充核对",
       "enroll": [
         {
           "url": "https://web.archive.org/web/20131206163545id_/http://itper.org/index.php/Index/viewPost/id/17",
           "title": "ITP 原站存档｜2013新年祝福及强化班同学会秘书处工作人员名单"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2013 年新年",
+          "kind": "班级服务",
+          "title": "同学会秘书处成员名单",
+          "text": "10 级秘书处工作人员。同学会发布两支新年视频，公布了工作人员名单。",
+          "match": "正文有姓名及年级，没有发布个人制作分工。",
+          "sources": [
+            {
+              "title": "ITP 原站存档｜2013新年祝福及强化班同学会秘书处工作人员名单",
+              "url": "https://web.archive.org/web/20131206163545id_/http://itper.org/index.php/Index/viewPost/id/17"
+            }
+          ]
         }
       ]
     },
     {
       "name": "王云帆",
       "kind": "校友会记录",
-      "status": "校友记录",
-      "note": "强化班同学会2013新年公告署名，标为10级。当时列入秘书处工作人员名单。",
-      "summary": "仅有校友名册或活动记录，未确认后续职业经历。",
+      "status": "人物资料",
+      "major": "光电信息工程",
+      "note": "ITP 同学会新年公告列 10 级王云帆。2016 年创业采访直接注明班名及年级，光电学院另列他为 2014 届院友、炽云负责人。",
+      "summary": "王云帆把在浙大接触到的光学显示技术带进汽车座舱。团队一度有五条产品线，后来收缩到车厂配套。如今，炽云的裸眼 3D 抬头显示方案已经用在长安马自达 EZ-60 上。",
+      "category": "创业/光学与汽车电子",
+      "org": "浙江炽云科技有限公司／Chieftech",
+      "role": "创始人、首席技术官，董事长",
+      "asof": "2026-09-29 企业资料",
+      "education": "浙江大学光电信息工程学士，光电学院 2014 届院友。企业官网和早年采访列浙大工业设计研究生经历。ITP 2010 级。",
+      "career": "2015 年创办炽云，早期报道任 CEO。2017 年管晋加入，后来分管经营和融资，王云帆主抓技术。2018 年带队获全国金奖。2023 年德赛西威入股并开展研发合作，2026 年有多项国际专利申请公布。",
+      "caution": "官网列王云帆为 CTO、管晋为 CEO，工商资料分别列董事长、董事兼总经理。经营职务与登记职务分列。多条持股路径按认缴数计算，表决和收益安排尚待核对。",
+      "tag": "国内代表",
+      "revision": "补充核对",
+      "rank": 18,
       "enroll": [
         {
           "url": "https://web.archive.org/web/20131206163545id_/http://itper.org/index.php/Index/viewPost/id/17",
           "title": "ITP 原站存档｜2013新年祝福及强化班同学会秘书处工作人员名单"
+        },
+        {
+          "title": "36氪 2016-01-07 原文转载 · 王云帆的 ITP 10 级、光电与工业设计经历",
+          "url": "https://www.36dianping.com/info/75345.html"
+        },
+        {
+          "title": "浙大光电学院年度突出案例 · 2014 届王云帆及郑臻荣",
+          "url": "https://www.zju.edu.cn/2019/0322/c32861a1084476/pagem.htm"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-09-29",
+          "kind": "股权",
+          "title": "七笔认缴与两条创始人路径",
+          "text": "炽云七项认缴合计 1,280.6558 万元。王云帆全资持有的上海炽焰云列 672.6336 万元，另有宁波炽云认缴 145.4986 万元。宁波合伙人表列王云帆、管晋各认缴 300 万元、200 万元。",
+          "match": "按金额复算，假设不同时点的出资比例同时有效，王、管两人的可见路径合计分别约 59.34%、18.75%。未穿透其他机构可能涉及的额外安排。",
+          "sources": [
+            {
+              "title": "水滴点评 · 浙江炽云全部七名股东、董事及核准日期",
+              "url": "https://www.shuididp.cn/yp-a332f7a0ee405329426dc9bd5b281bcc.html"
+            },
+            {
+              "title": "水滴点评 · 上海炽焰云企业管理有限责任公司股东表，核准日 2024-07-24",
+              "url": "https://www.shuididp.cn/yp-c32526e7e41a0410e2f9db45b165b601.html"
+            },
+            {
+              "title": "水滴点评 · 上海炽晋企业管理有限责任公司股东表，核准日 2024-07-24",
+              "url": "https://www.shuididp.cn/yp-5f1c56dbb2e9f1fb60fc740a387d7601.html"
+            },
+            {
+              "title": "水滴点评 · 宁波炽云的两个合伙人，核准日 2021-07-22",
+              "url": "https://www.shuididp.cn/yp-3726557807f5542714cd2dbfa2f92701.html"
+            }
+          ]
+        },
+        {
+          "date": "2026-06-30",
+          "kind": "投后跟踪",
+          "title": "出资方半年报仍列炽云为联营企业",
+          "text": "德赛西威 2026 年半年报列对炽云预付账款期末账面余额 7,134,433.96 元。上半年采购表中软件开发一栏出现的 45 万元位于上期发生额列。",
+          "match": "按联营企业、交易发生额和预付余额三张表区分，未将预付款和上期采购加作本期收入。",
+          "sources": [
+            {
+              "title": "德赛西威 2026 半年报 · 联营企业及关联交易栏，PDF 第 129 页",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-08-14/1225472735.PDF#page=129"
+            },
+            {
+              "title": "德赛西威 2026 半年报 · 预付账款期末余额，PDF 第 132 页",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-08-14/1225472735.PDF#page=132"
+            }
+          ]
+        },
+        {
+          "date": "2026-03-12",
+          "kind": "公开申请",
+          "title": "从显示装置设计到车辆控制",
+          "text": "WO2026051318A1 列王云帆、管晋，涉及抬头显示装置设计。WO2026051314A1 另有乔文龙，涉及显示系统、车辆及控制方法。",
+          "match": "两个不同公布号在同一天公布。共同发明和公司经营岗位分开记录。",
+          "sources": [
+            {
+              "title": "WO2026051318A1 · 抬头显示装置设计申请",
+              "url": "https://patents.google.com/patent/WO2026051318A1/en"
+            },
+            {
+              "title": "WO2026051314A1 · 抬头显示系统及车辆申请",
+              "url": "https://patents.google.com/patent/WO2026051314A1/en"
+            }
+          ]
+        },
+        {
+          "date": "2026-02-05",
+          "kind": "公开申请",
+          "title": "三名发明人的裸眼 3D 图像融合方案",
+          "text": "申请 WO2026025890A1 列崔璨、王云帆、管晋，涉及裸眼显示中局部区域的图像融合。著录页记载 2024 年 7 月的优先权及 2025 年 2 月的国际申请。",
+          "match": "与下两件申请的机构和发明人均有交叉。国际公布不代表各国已授权，也不能据此认定车型采用了具体权利要求。",
+          "sources": [
+            {
+              "title": "WO2026025890A1 · 裸眼 3D 图像融合申请",
+              "url": "https://patents.google.com/patent/WO2026025890A1/zh"
+            }
+          ]
+        },
+        {
+          "date": "2025-12-31",
+          "kind": "关联交易",
+          "title": "入股之后发生了哪些采购",
+          "text": "德赛西威列出向炽云采购软件开发 7,510,827.85 元、采购商品 106,725.67 元。前一年度对应金额分别为 3,856,870.84 元和 1,358,973.45 元。",
+          "match": "取自出资方年报采购及接受劳务表，非炽云总收入，也无法由此计算单一客户依赖度。",
+          "sources": [
+            {
+              "title": "德赛西威 2025 年报 · 关联交易采购商品及软件开发，PDF 第 195 页",
+              "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-03-06/1a53e9d0-2e8a-437b-9c3f-0b1062834cf2.PDF#page=195"
+            }
+          ]
+        },
+        {
+          "date": "2025",
+          "kind": "产品落地",
+          "title": "从给整车厂交完整系统到供给光学零件和算法",
+          "text": "团队把合作重心调整为向汽车一级供应商提供核心部件与算法。创始人采访和公司产品页均把长安马自达 EZ-60 列为裸眼立体抬头显示的车型案例。",
+          "match": "产品角色按炽云披露和行业采访记录，未据此推定其独家供货、车型全部版本搭载或市场份额。",
+          "sources": [
+            {
+              "title": "甲子光年 · 王云帆和管晋回顾从后装到量产的十年，2026-04-22",
+              "url": "https://www.sohu.com/a/1013001359_100016644"
+            },
+            {
+              "title": "炽云官网 · 分工、产品落地和大事记",
+              "url": "https://chiyun.tech/company/"
+            },
+            {
+              "title": "炽云科技 · 2026-05-29 的 SHUD 量产进展及获奖消息",
+              "url": "https://chiyun.tech/resources/news/627/"
+            }
+          ]
+        },
+        {
+          "date": "2023-03",
+          "kind": "产业投资",
+          "title": "上市公司为什么投炽云",
+          "text": "德赛西威的问询回复说明，投资意在合作研发抬头显示。2 月认缴、3 月实缴的注册资本份额为 110.2232 万元。半年报中，长期股权投资本期追加 3,000 万元。到 2024 年 9 月末，该项投资账面价值为 2,830 万元。",
+          "match": "三项金额分别是注册资本、投资入账额和后续账面价值。官网大事记将战略投资放在 2024 年，这里以出资方财务报告和问询回复为准。",
+          "sources": [
+            {
+              "title": "德赛西威 2023 半年度财务报告 · 长期股权投资追加金额，PDF 第 40 页",
+              "url": "https://static.cninfo.com.cn/finalpage/2023-08-17/1217554336.PDF#page=40"
+            },
+            {
+              "title": "德赛西威 发行审核问询回复 · 炽云注册资本、投资账面价值及采购，PDF 第 31 页",
+              "url": "https://pdf.dfcfw.com/pdf/H2_AN202501131641904459_1.pdf#page=31"
+            },
+            {
+              "title": "炽云官网 · 分工、产品落地和大事记",
+              "url": "https://chiyun.tech/company/"
+            }
+          ]
+        },
+        {
+          "date": "2018",
+          "kind": "创赛",
+          "title": "炽云科技 · 全国金奖",
+          "text": "第四届中国“互联网+”大学生创新创业大赛 · 主赛道，王云帆列为负责人。项目将光学显示和车载软硬件结合。郑臻荣列在指导教师栏，浙大光电学院后来把这项工作列入年度突出案例。 只按国赛原表记录，未将参赛同学列为公司股东或员工。",
+          "match": "录取身份、年级和创业项目直接互证。学校和教育部均列王云帆领队。",
+          "sources": [
+            {
+              "title": "教育部 · 第四届全国互联网+大赛主赛道 · 清稿 第 65 行，序号 22 炽云科技",
+              "url": "https://www.moe.gov.cn/srcsite/A08/s5672/201901/W020190110304057767561.xlsx"
+            },
+            {
+              "title": "主赛道全国第一！浙大团队在中国互联网+大赛上勇夺5金!",
+              "url": "https://www.zju.edu.cn/2018/1019/c32861a883968/pagem.htm"
+            },
+            {
+              "title": "浙大光电学院年度突出案例 · 2014 届王云帆及郑臻荣",
+              "url": "https://www.zju.edu.cn/2019/0322/c32861a1084476/pagem.htm"
+            },
+            {
+              "title": "36氪 2016-01-07 原文转载 · 王云帆的 ITP 10 级、光电与工业设计经历",
+              "url": "https://www.36dianping.com/info/75345.html"
+            }
+          ]
+        },
+        {
+          "date": "2017",
+          "kind": "产品决策",
+          "title": "为什么舍弃已经供过货的后装产品",
+          "text": "管晋和王云帆在 2016 年相识，次年加入创业团队。当时公司兼做五类产品，联合创始人决定停止后装业务、转向车厂配套。王云帆在多年后的采访中说，自己还保留了两套当年样机。",
+          "match": "依据两位创始人共同回忆。2016 年的早期访谈确曾公开介绍后装路线。",
+          "sources": [
+            {
+              "title": "甲子光年 · 王云帆和管晋回顾从后装到量产的十年，2026-04-22",
+              "url": "https://www.sohu.com/a/1013001359_100016644"
+            },
+            {
+              "title": "36氪 2016-01-07 原文转载 · 王云帆的 ITP 10 级、光电与工业设计经历",
+              "url": "https://www.36dianping.com/info/75345.html"
+            }
+          ]
+        },
+        {
+          "date": "2014 至 2016",
+          "kind": "创业起点",
+          "title": "从实验室光学系统到汽车挡风玻璃",
+          "text": "王云帆回忆，导师郑臻荣提出能否把高成本的光学显示做进汽车。2015 年 8 月公司设立。2016 年的采访中，他介绍了用非球面镜将虚像拉到约四米外的原型，并在 CES 寻找经销商和用户反馈。",
+          "match": "创始人采访、光电学院和工商资料均能对应。距离为当年的原型描述。",
+          "sources": [
+            {
+              "title": "甲子光年 · 王云帆和管晋回顾从后装到量产的十年，2026-04-22",
+              "url": "https://www.sohu.com/a/1013001359_100016644"
+            },
+            {
+              "title": "36氪 2016-01-07 原文转载 · 王云帆的 ITP 10 级、光电与工业设计经历",
+              "url": "https://www.36dianping.com/info/75345.html"
+            },
+            {
+              "title": "水滴点评 · 浙江炽云全部七名股东、董事及核准日期",
+              "url": "https://www.shuididp.cn/yp-a332f7a0ee405329426dc9bd5b281bcc.html"
+            },
+            {
+              "title": "浙大光电学院年度突出案例 · 2014 届王云帆及郑臻荣",
+              "url": "https://www.zju.edu.cn/2019/0322/c32861a1084476/pagem.htm"
+            }
+          ]
+        },
+        {
+          "date": "2013 年新年",
+          "kind": "班级服务",
+          "title": "同学会秘书处成员名单",
+          "text": "10 级秘书处工作人员。同学会发布两支新年视频，公布了工作人员名单。",
+          "match": "正文有姓名及年级，没有发布个人制作分工。",
+          "sources": [
+            {
+              "title": "ITP 原站存档｜2013新年祝福及强化班同学会秘书处工作人员名单",
+              "url": "https://web.archive.org/web/20131206163545id_/http://itper.org/index.php/Index/viewPost/id/17"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://ori.hangzhou.com.cn/ornews/content/2020-12/08/content_7868951.htm",
+          "title": "换个角度看西湖⑦开拓创新创业“新空间” 西溪谷筑起互联网金融科技生态高地"
         }
       ]
     },
@@ -230,10 +1007,26 @@
       "status": "校友记录",
       "note": "强化班同学会2013新年公告署名，标为10级。当时列入秘书处工作人员名单。",
       "summary": "强化班同学会2013新年公告署名，标为10级。当时列入秘书处工作人员名单。",
+      "revision": "补充核对",
       "enroll": [
         {
           "url": "https://web.archive.org/web/20131206163545id_/http://itper.org/index.php/Index/viewPost/id/17",
           "title": "ITP 原站存档｜2013新年祝福及强化班同学会秘书处工作人员名单"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2013 年新年",
+          "kind": "班级服务",
+          "title": "同学会秘书处成员名单",
+          "text": "10 级秘书处工作人员。同学会发布两支新年视频，公布了工作人员名单。",
+          "match": "正文有姓名及年级，没有发布个人制作分工。",
+          "sources": [
+            {
+              "title": "ITP 原站存档｜2013新年祝福及强化班同学会秘书处工作人员名单",
+              "url": "https://web.archive.org/web/20131206163545id_/http://itper.org/index.php/Index/viewPost/id/17"
+            }
+          ]
         }
       ]
     },
@@ -243,10 +1036,26 @@
       "status": "校友记录",
       "note": "强化班同学会2013新年公告署名，标为10级。当时列入秘书处工作人员名单。",
       "summary": "强化班同学会2013新年公告署名，标为10级。当时列入秘书处工作人员名单。",
+      "revision": "补充核对",
       "enroll": [
         {
           "url": "https://web.archive.org/web/20131206163545id_/http://itper.org/index.php/Index/viewPost/id/17",
           "title": "ITP 原站存档｜2013新年祝福及强化班同学会秘书处工作人员名单"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2013 年新年",
+          "kind": "班级服务",
+          "title": "同学会秘书处成员名单",
+          "text": "10 级秘书处工作人员。同学会发布两支新年视频，公布了工作人员名单。",
+          "match": "正文有姓名及年级，没有发布个人制作分工。",
+          "sources": [
+            {
+              "title": "ITP 原站存档｜2013新年祝福及强化班同学会秘书处工作人员名单",
+              "url": "https://web.archive.org/web/20131206163545id_/http://itper.org/index.php/Index/viewPost/id/17"
+            }
+          ]
         }
       ]
     },
@@ -256,10 +1065,26 @@
       "status": "校友记录",
       "note": "强化班同学会2013新年公告署名，标为10级。当时列入秘书处工作人员名单。",
       "summary": "强化班同学会2013新年公告署名，标为10级。当时列入秘书处工作人员名单。",
+      "revision": "补充核对",
       "enroll": [
         {
           "url": "https://web.archive.org/web/20131206163545id_/http://itper.org/index.php/Index/viewPost/id/17",
           "title": "ITP 原站存档｜2013新年祝福及强化班同学会秘书处工作人员名单"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2013 年新年",
+          "kind": "班级服务",
+          "title": "同学会秘书处成员名单",
+          "text": "10 级秘书处工作人员。同学会发布两支新年视频，公布了工作人员名单。",
+          "match": "正文有姓名及年级，没有发布个人制作分工。",
+          "sources": [
+            {
+              "title": "ITP 原站存档｜2013新年祝福及强化班同学会秘书处工作人员名单",
+              "url": "https://web.archive.org/web/20131206163545id_/http://itper.org/index.php/Index/viewPost/id/17"
+            }
+          ]
         }
       ]
     },
@@ -269,10 +1094,26 @@
       "status": "校友记录",
       "note": "强化班同学会2013新年公告署名，标为10级。当时列入秘书处工作人员名单。",
       "summary": "强化班同学会2013新年公告署名，标为10级。当时列入秘书处工作人员名单。",
+      "revision": "补充核对",
       "enroll": [
         {
           "url": "https://web.archive.org/web/20131206163545id_/http://itper.org/index.php/Index/viewPost/id/17",
           "title": "ITP 原站存档｜2013新年祝福及强化班同学会秘书处工作人员名单"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2013 年新年",
+          "kind": "班级服务",
+          "title": "同学会秘书处成员名单",
+          "text": "10 级秘书处工作人员。同学会发布两支新年视频，公布了工作人员名单。",
+          "match": "正文有姓名及年级，没有发布个人制作分工。",
+          "sources": [
+            {
+              "title": "ITP 原站存档｜2013新年祝福及强化班同学会秘书处工作人员名单",
+              "url": "https://web.archive.org/web/20131206163545id_/http://itper.org/index.php/Index/viewPost/id/17"
+            }
+          ]
         }
       ]
     },
@@ -282,10 +1123,171 @@
       "status": "校友记录",
       "note": "强化班同学会2013新年公告署名，标为10级。当时列入秘书处工作人员名单。",
       "summary": "强化班同学会2013新年公告署名，标为10级。当时列入秘书处工作人员名单。",
+      "revision": "补充核对",
       "enroll": [
         {
           "url": "https://web.archive.org/web/20131206163545id_/http://itper.org/index.php/Index/viewPost/id/17",
           "title": "ITP 原站存档｜2013新年祝福及强化班同学会秘书处工作人员名单"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2013 年新年",
+          "kind": "班级服务",
+          "title": "同学会秘书处成员名单",
+          "text": "10 级秘书处工作人员。同学会发布两支新年视频，公布了工作人员名单。",
+          "match": "正文有姓名及年级，没有发布个人制作分工。",
+          "sources": [
+            {
+              "title": "ITP 原站存档｜2013新年祝福及强化班同学会秘书处工作人员名单",
+              "url": "https://web.archive.org/web/20131206163545id_/http://itper.org/index.php/Index/viewPost/id/17"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "任侃",
+      "kind": "校友报道",
+      "status": "人物资料",
+      "major": "计算机科学与技术",
+      "note": "本人中英文主页列明竺院 ITP 辅修，学校资料册给出 2010 至 2014 年本科学习时间。按本科入学年归档。",
+      "summary": "研究时间序列、智能体与机器学习。曾在微软亚洲研究院从事机器学习研究。现带领团队研究如何让模型同时理解曲线、文字和条件变化。",
+      "category": "科研/人工智能",
+      "org": "上海科技大学信息科学与技术学院",
+      "role": "助理教授、研究员、博士生导师",
+      "asof": "2026-12",
+      "education": "2010 至 2014 年就读浙大计算机，辅修 ITP。2014 至 2019 年就读上海交通大学计算机科学与技术专业，师从俞勇，获博士学位。",
+      "career": "博士期间在阿里妈妈做研究实习。2019 年 7 月加入微软亚洲研究院机器学习组，曾任高级研究员。2023 年 12 月加入上海科技大学。",
+      "tag": "国际学术",
+      "revision": "新增名录",
+      "rank": 12,
+      "enroll": [
+        {
+          "title": "任侃个人主页｜教育、ITP 辅修、论文、代码与近况",
+          "url": "https://saying.ren/"
+        },
+        {
+          "title": "上海科技大学信息学院｜教师资料册第 33 页，任侃教育和任职时间",
+          "url": "https://sist.shanghaitech.edu.cn/_upload/article/files/d0/82/218152ad4bd29c54d8a89d0e6be7/ddce2ce5-e97b-4a78-8607-1504bbbfd125.pdf#page=33"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12",
+          "kind": "研究动态",
+          "title": "从时序建模延伸到多模态模型与智能体学习",
+          "text": "任侃在个人主页更新团队有六篇工作获 ICLR 2027 接收，列出 OPMD、Train Ahead, Distill Back 和 ARISE 等项目，涉及模型后训练与智能体学习。",
+          "match": "据本人主页动态。按接收消息处理，尚未作为 2027 年已出版论文统计。",
+          "sources": [
+            {
+              "title": "任侃个人主页｜教育、ITP 辅修、论文、代码与近况",
+              "url": "https://saying.ren/"
+            }
+          ]
+        },
+        {
+          "date": "2026-10-20",
+          "kind": "论文",
+          "title": "Kairos · 用更少参数适应不同类型的时间序列",
+          "text": "比较不同规模模型对时序变化特征的适应能力，考察预测精度与计算量的取舍。团队报道列冯坤、兰少成、蚂蚁集团房宇辰为共同第一作者，任侃为通讯作者。NeurIPS 2026 录用。",
+          "match": "日期为院系集中报道日，论文题名与作者分工均可回查。",
+          "sources": [
+            {
+              "title": "上科大信息学院｜时序基础模型与智能体五项成果，2026-10-20",
+              "url": "https://sist.shanghaitech.edu.cn/2026/1020/c2858a1128269/page.htm"
+            }
+          ]
+        },
+        {
+          "date": "2026-10-20",
+          "kind": "论文",
+          "title": "GenTS · 把预测、生成、编辑放进同一个模型",
+          "text": "为缺少文字描述的数值序列生成趋势和波动说明，研究如何在多种任务之间共用信息。团队报道列顾书齐为第一作者，任侃为通讯作者。ACM MM 2026 录用。",
+          "match": "日期为院系集中报道日，论文题名与作者分工均可回查。",
+          "sources": [
+            {
+              "title": "上科大信息学院｜时序基础模型与智能体五项成果，2026-10-20",
+              "url": "https://sist.shanghaitech.edu.cn/2026/1020/c2858a1128269/page.htm"
+            }
+          ]
+        },
+        {
+          "date": "2026-10-20",
+          "kind": "论文",
+          "title": "TADiff · 若明天发生一件大事，预测应怎样改变",
+          "text": "把假设事件写成文字条件，研究同一段历史在不同情形下可产生什么走势。团队报道列顾书齐为第一作者，任侃为通讯作者。ICML 2026 录用。",
+          "match": "日期为院系集中报道日，论文题名与作者分工均可回查。",
+          "sources": [
+            {
+              "title": "上科大信息学院｜时序基础模型与智能体五项成果，2026-10-20",
+              "url": "https://sist.shanghaitech.edu.cn/2026/1020/c2858a1128269/page.htm"
+            }
+          ]
+        },
+        {
+          "date": "2026-10-20",
+          "kind": "论文",
+          "title": "ConTSG-Bench · 检验机器生成的曲线是否符合指定条件",
+          "text": "基准同时考察统计规律、对外部条件的遵从程度和下游任务价值。团队报道列兰少成为第一作者，任侃为通讯作者。ICML 2026 录用。",
+          "match": "日期为院系集中报道日，论文题名与作者分工均可回查。",
+          "sources": [
+            {
+              "title": "上科大信息学院｜时序基础模型与智能体五项成果，2026-10-20",
+              "url": "https://sist.shanghaitech.edu.cn/2026/1020/c2858a1128269/page.htm"
+            }
+          ]
+        },
+        {
+          "date": "2026-10-20",
+          "kind": "论文",
+          "title": "KairosAgent · 把文本推理、统计工具和预测模型串起来",
+          "text": "让语言模型阅读背景、选择分析工具，再将数值信号送入时序模型，利用结果反馈完善分析过程。团队报道列冯坤、单子维为共同第一作者，任侃为通讯作者。EMNLP 2026 录用。",
+          "match": "日期为院系集中报道日，论文题名与作者分工均可回查。",
+          "sources": [
+            {
+              "title": "上科大信息学院｜时序基础模型与智能体五项成果，2026-10-20",
+              "url": "https://sist.shanghaitech.edu.cn/2026/1020/c2858a1128269/page.htm"
+            },
+            {
+              "title": "ACL Anthology｜KairosAgent，EMNLP 2026",
+              "url": "https://aclanthology.org/2026.emnlp-main.1343/"
+            }
+          ]
+        },
+        {
+          "date": "2023-12",
+          "kind": "任职",
+          "title": "进入上海科技大学组建研究团队",
+          "text": "在信息学院开展数据挖掘和机器学习研究。教师资料册列助理教授、研究员和博士生导师。",
+          "match": "任职时间据学校教师资料册。",
+          "sources": [
+            {
+              "title": "上海科技大学信息学院｜教师资料册第 33 页，任侃教育和任职时间",
+              "url": "https://sist.shanghaitech.edu.cn/_upload/article/files/d0/82/218152ad4bd29c54d8a89d0e6be7/ddce2ce5-e97b-4a78-8607-1504bbbfd125.pdf#page=33"
+            },
+            {
+              "title": "上海科技大学｜师者任侃，2024-03-01",
+              "url": "https://sist.shanghaitech.edu.cn/2024/0301/c2858a1089322/page.htm"
+            }
+          ]
+        },
+        {
+          "date": "2019-07",
+          "kind": "任职",
+          "title": "在微软亚洲研究院做机器学习研究",
+          "text": "从上海交大毕业后加入微软亚洲研究院。校方研究者资料列出开源序列机器学习库 SeqML 与金融机器学习工具 Qlib 等工作。",
+          "match": "学校访谈与招生资料相符。开源项目按参与记录，未归为个人独立作品。",
+          "sources": [
+            {
+              "title": "上海科技大学｜师者任侃，2024-03-01",
+              "url": "https://sist.shanghaitech.edu.cn/2024/0301/c2858a1089322/page.htm"
+            },
+            {
+              "title": "上海科技大学信息学院｜教师资料册第 33 页，任侃教育和任职时间",
+              "url": "https://sist.shanghaitech.edu.cn/_upload/article/files/d0/82/218152ad4bd29c54d8a89d0e6be7/ddce2ce5-e97b-4a78-8607-1504bbbfd125.pdf#page=33"
+            }
+          ]
         }
       ]
     }

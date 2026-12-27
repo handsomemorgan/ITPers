@@ -1,3 +1,5 @@
+import { shape, link, text, checkSources } from './validate.mjs';
+import { readResearch, compileResearch } from './research.mjs';
 import { readFileSync, readdirSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { join } from 'node:path';
@@ -6,7 +8,7 @@ export const root = fileURLToPath(new URL('../', import.meta.url));
 export const rosterKinds = ['录取公示', '录取名册', '拟录取'];
 export const hasBio = (p) => ['人物资料', '项目报道'].includes(p.status);
 export const fields =
-  'name kind status group major history old note summary category org role asof education career life projects caution tag rank enroll sources updates'.split(
+  'name kind status group major history old note summary category org role asof education career life projects caution tag rank enroll sources updates aliases revision'.split(
     ' ',
   );
 const metaFields = 'year title source expected status note recruit recruitTitle people'.split(' ');
@@ -23,48 +25,9 @@ const kinds = [
   '班刊署名',
   '活动资料',
   '年级待核',
+  '署名回忆',
 ];
 
-function shape(obj, allowed, where) {
-  ok(obj && typeof obj === 'object' && !Array.isArray(obj), where + ' 应为对象');
-  for (const key of Object.keys(obj)) ok(allowed.includes(key), where + ' 未知字段 ' + key);
-}
-function text(s, where) {
-  ok(typeof s === 'string' && s.trim(), where + ' 缺少文本');
-  ok(
-    !/(?:\/Users\/|\/home\/|file:\/\/|[a-z]:\\Users\\|[\w.-]+@[\w.-]+\.[a-z]{2,}|(?<!\d)1[3-9]\d{9}(?!\d)|\b(?:ghp_|github_pat_|AKIA)[a-z0-9_]{10,})/i.test(
-      s,
-    ),
-    where + ' 疑似私人信息或本地路径，请核查',
-  );
-}
-function link(s, where) {
-  ok(typeof s === 'string' && /^https?:\/\/[^\s]+$/i.test(s), where + ' 缺少 HTTP(S) 原文链接');
-  const url = new URL(s);
-  ok(
-    !url.username && !url.password && !/^(localhost|127\.|0\.0\.0\.0|\[::1\])/i.test(url.hostname),
-    where + ' 非公开地址',
-  );
-  ok(
-    ![...url.searchParams.keys()].some((k) =>
-      /^(?:access_token|token|secret|password|key|signature|x-amz-signature)$/i.test(k),
-    ),
-    where + ' 请删除链接中的凭据',
-  );
-  ok(
-    !/\.(?:rar|zip|7z|exe|dmg|pkg|tar|gz)$/i.test(url.pathname),
-    where + ' 改用出处页，不直接链接压缩包或程序',
-  );
-}
-function checkSources(refs, where, allowArchive = true) {
-  ok(Array.isArray(refs) && refs.length, where + ' 请提供来源');
-  for (const ref of refs) {
-    shape(ref, ['url', 'title', 'archival'], where);
-    text(ref.title, where + ' 来源标题');
-    if (ref.archival === true && allowArchive) ok(!('url' in ref), where + ' 存档说明不带网址');
-    else link(ref.url, where);
-  }
-}
 function checkEvent(t, where) {
   shape(t, eventFields, where);
   for (const f of eventFields.slice(0, -1)) text(t[f], where + ' ' + f);
@@ -100,10 +63,16 @@ export function validateCohort(y) {
     ok(p.name.includes('□') === (p.status === '姓名缺字'), where + ' 姓名缺字标记不符');
     text(p.summary, where + ' summary');
     for (const [f, v] of Object.entries(p)) {
-      if (!['enroll', 'sources', 'updates', 'projects', 'rank'].includes(f))
+      if (!['enroll', 'sources', 'updates', 'projects', 'aliases', 'rank'].includes(f))
         text(v, where + ' ' + f);
     }
     if ('rank' in p) ok(Number.isInteger(p.rank) && p.rank >= 0, where + ' rank 需为非负整数');
+    if ('aliases' in p) {
+      ok(Array.isArray(p.aliases) && p.aliases.length, where + ' aliases 应为非空数组');
+      for (const a of p.aliases) text(a, where + ' aliases');
+    }
+    if ('revision' in p)
+      ok(['新增名录', '补充核对', '年级核正'].includes(p.revision), where + ' 版本说明错误');
     if ('projects' in p) {
       ok(Array.isArray(p.projects), where + ' projects 应为数组');
       for (const s of p.projects) text(s, where + ' projects');
@@ -123,6 +92,8 @@ export function validateCohort(y) {
     if (hasBio(p)) {
       ok(p.sources || p.updates, where + ' 人物经历需有出处');
       text(p.asof, where + ' asof');
+    } else if ((p.sources || p.updates) && p.status === '校友记录') {
+      ok(!p.tag && !p.projects, where + ' 仅有班级活动，请勿将其标为代表人物或职业履历');
     } else {
       ok(
         ![
@@ -130,9 +101,8 @@ export function validateCohort(y) {
           'role',
           'career',
           'education',
-          'life',
+          ...(p.updates || p.sources ? [] : ['life']),
           'projects',
-          'updates',
           'category',
           'tag',
         ].some((k) => k in p),
@@ -171,7 +141,9 @@ export function readCohorts() {
 function unique(refs) {
   return [...new Map(refs.map((s) => [s.url || s.title, s])).values()];
 }
-export function compile(cohorts = readCohorts()) {
+// When given a subset, callers can supply matching research explicitly.
+export function compile(cohorts, research = cohorts ? null : readResearch()) {
+  cohorts ??= readCohorts();
   const people = [],
     years = [];
   for (const { people: rows, ...y } of cohorts) {
@@ -193,7 +165,9 @@ export function compile(cohorts = readCohorts()) {
           summary: '列入浙江大学竺可桢学院 2025 级创新与创业管理强化班本科生拟录取名单。',
           enroll: [{ url: y.source, title: y.title }],
         });
-      p.refs = unique([...p.enroll, ...p.sources]);
+      p.refs = unique([...p.enroll, ...p.sources, ...(p.updates || []).flatMap((t) => t.sources)]);
+      if (!p.aliases) delete p.aliases;
+      if (!p.revision) delete p.revision;
       if (!p.updates) delete p.updates;
       if (!p.projects) delete p.projects;
       return p;
@@ -207,5 +181,5 @@ export function compile(cohorts = readCohorts()) {
     people.push(...group);
   }
   people.sort((a, b) => a.rank - b.rank || b.year - a.year);
-  return { people, years };
+  return { people, years, ...(research ? compileResearch(people, research) : {}) };
 }

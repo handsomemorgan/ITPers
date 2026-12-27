@@ -63,6 +63,24 @@ test('运行界面逻辑，检查年级筛选、搜索、项目、详情和导�
   run(
     'for(let i=0;i<results.length;i++){profile(i);if(!inside.innerHTML.includes(E(results[i].name))||!inside.innerHTML.includes("github.com/handsomemorgan/ITPers/issues/new"))throw new Error(results[i].id)}',
   );
+  run(`
+    for (const p of P) {
+      for(const [part] of pages(p)){
+        openProfile(p,part);
+        if (inside.innerHTML.includes('undefined') || inside.innerHTML.includes('[object Object]') || inside.innerHTML.includes('NaN%')) {
+          throw new Error(p.id + ' ' + part+' 缺少展示字段');
+        }
+      }
+    }
+  `);
+  run("q.value='SprintRay'; render()");
+  assert.ok(run("results.some(t=>t.name==='金良' && t.interests>0)"));
+  run("openProfile(B.get('2004-金良'),'equity')");
+  assert.ok(get('inside').innerHTML.includes('母公司'));
+  run('reset(); q.value=data.works[0].doi; render()');
+  assert.ok(run('results.some(p=>p.id===data.works[0].id)'));
+  run("reset();$('mode').value=13;render()");
+  assert.equal(run('results.length'), data.investigations.length);
   run('selectYear(2025)');
   assert.equal(run('results.length'), 50);
   run('selectYear(-1);q.value="烛龙科技";render(q.value)');

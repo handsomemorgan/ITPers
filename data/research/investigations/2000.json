@@ -1,0 +1,436 @@
+[
+  {
+    "id": "2000-潘晓菡",
+    "title": "同样的两位创办人，三份英国股本文件给出不同答案",
+    "key": "社交履历把 Ark 写在一行，英国公司注册处却要分三个编号来读。",
+    "story": "赴剑桥读生物技术博士期间，潘晓菡曾为浙大本科生筹划实验室交流。她后来从研究走向金融，负责亚洲股票分析，再与合作伙伴创办英国投资管理和家族办公室业务。2015 年投资公司的股东全表，能看到她持有 245 万股普通股，占当时股本 49%。",
+    "now": "2021 年 Real Assets Services 初始股份是 49% 与 51%。到 2022 年，家族办公室设立文件写的是潘晓菡 51 股、Xia Wang 49 股。三家公司名称相近，但法定主体、财年、控制权与资产负债表都要分别核实。",
+    "question": "新确认声明有时只更新股本总额。即使总股数没变，也不能排除股东之间转让。还缺投资管理公司当期股东全表、各主体的业务分工与可比口径的受托资产数据。",
+    "sources": [
+      {
+        "title": "Ark Investment Management｜Xiaohan Pan 的职位、研究和校友工作",
+        "url": "https://www.arkim.co.uk/xiaohan-pan"
+      },
+      {
+        "title": "浙大本科生院｜校友潘晓菡牵头剑桥实验室科研交流，2009-02",
+        "url": "https://ugrs.zju.edu.cn/dwjlfwpt/2009/0223/c42847a1832248/page.htm"
+      },
+      {
+        "title": "Ark 官网｜英国公司编号、业务主体及监管号声明",
+        "url": "https://www.arkim.co.uk/form-page"
+      },
+      {
+        "title": "Companies House｜09281759 董事登记",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/09281759/officers"
+      },
+      {
+        "title": "Companies House｜09281759，2015 年 AR01 股东全表第 3 页",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/09281759/filing-history/MzEzNjcyMjQwMmFkaXF6a2N4/document?format=pdf&download=0#page=3"
+      },
+      {
+        "title": "Companies House｜09281759，2026 年 4 月确认声明股本页",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/09281759/filing-history/MzUyMDcxMDM3OWFkaXF6a2N4/document?format=pdf&download=0#page=3"
+      },
+      {
+        "title": "Companies House｜13791870，2021 年设立文件第 6 页初始股东",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/13791870/filing-history/MzMyMjg3MzY5NWFkaXF6a2N4/document?format=pdf&download=0#page=6"
+      },
+      {
+        "title": "Companies House｜13960353，2022 年设立文件第 6 页初始股东",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/13960353/filing-history/MzMzMTk5NjMwMGFkaXF6a2N4/document?format=pdf&download=0#page=6"
+      },
+      {
+        "title": "Companies House｜13960353 重大控制人和表决权区间",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/13960353/persons-with-significant-control"
+      },
+      {
+        "title": "Companies House｜09281759 重大控制人登记",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/09281759/persons-with-significant-control"
+      },
+      {
+        "title": "Companies House｜09281759 截至 2025 年 10 月末资产负债表第 3 页",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/09281759/filing-history/MzQ5MDYxOTIzN2FkaXF6a2N4/document?format=pdf&download=0#page=3"
+      },
+      {
+        "title": "Companies House｜13960353 截至 2026 年 3 月末资产负债表第 3 页",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/13960353/filing-history/MzU1MzA1Nzk1MWFkaXF6a2N4/document?format=pdf&download=0#page=3"
+      },
+      {
+        "title": "Companies House｜13791870 截至 2025 年 12 月末资产负债表第 4 页",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/13791870/filing-history/MzU0NTY0NzYxOWFkaXF6a2N4/document?format=pdf&download=0#page=4"
+      }
+    ]
+  },
+  {
+    "id": "2000-宋玄壁",
+    "title": "持有 51% 表决权，为什么仍由另一方控制？",
+    "key": "从 GE 塑料到国际保险系统",
+    "story": "宋玄壁把保险公司的运营经验带进技术公司。早期的股东协议让资金和控制权分开。2019 年软银相关主体拥有 51% 表决权，众安国际却能任命多数董事和管理层。到了 2023 年末，众安国际的权益升至 100%。2024 年公司完成外部融资，随后更名 Peak3。",
+    "now": "2026 年中报将 Peak3 列为众安国际非全资子公司。宋玄壁团队把保险核心系统部署到不同市场，合作方包括 Grab 与 MSIG Asia。他在 11 月的文章中把产品选择落到一个问题上，今天采购的软件组件能否融入未来的核心系统？",
+    "question": "最新持股表、A 轮投资载体的最终权益分配及创始人个人持股都需要进一步文件。不能用早期软银比例或上层合资公司的权益替代。",
+    "sources": [
+      {
+        "title": "Peak3 董事与创始人 · Bill (Xuanbi) Song 的履历及文章",
+        "url": "https://peak3.com/company/team/bill-song"
+      },
+      {
+        "title": "众安在线 2019 年报 · SVF 出资和表决权",
+        "url": "https://static.zhongan.com/website/corporate/ipo/2019/pdf/Annual%20Report%202019.pdf#page=175"
+      },
+      {
+        "title": "百仕达 2019 通函 · 持股不足一半仍控制的原因",
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2019/0816/ltn20190816479_c.pdf#page=54"
+      },
+      {
+        "title": "百仕达 2023 年报 · ZA Tech Global 2022 与 2023 年权益对照",
+        "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2024/0429/2024042901316.pdf#page=119"
+      },
+      {
+        "title": "百仕达 2024 年报 · 3 月 A 轮与 6 月更名",
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0423/2025042300695.pdf#page=10"
+      },
+      {
+        "title": "Peak3 · 公布 3,500 万美元 A 轮与更名，2024-06-19",
+        "url": "https://peak3.com/news/zatech-rebrands-as-peak3-raises-us35m"
+      },
+      {
+        "title": "众安在线 2026 中期业绩 · Peak3 的定义与前称",
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500366.pdf#page=73"
+      },
+      {
+        "title": "Peak3 客户案例 · Grab 的嵌入式保险",
+        "url": "https://peak3.com/case-studies/grab"
+      },
+      {
+        "title": "MSIG Asia 与 Peak3 的多市场保险平台合作",
+        "url": "https://peak3.com/news/msig-asia-peak3-strategy-partnership"
+      },
+      {
+        "title": "Bill Song · Build for the end state. Pay for the next step.，2026-11-04",
+        "url": "https://peak3.com/blog/build-for-the-end-state-pay-for-the-next-step"
+      }
+    ]
+  },
+  {
+    "id": "2000-求非曲",
+    "title": "三席董事、三家合伙人和一位委派代表",
+    "key": "求非曲先出现在金小桔的法人代表栏，随后又出现在金木吉的合伙登记中。",
+    "story": "在合资公司一层，双方各出 110 万元，靠合同保障重要决策的共同同意权。到了充电场站合伙企业这一层，两方的出资却相差 4,000 万元。小额出资的普通合伙人金小桔负责执行事务，求非曲代表它履职。",
+    "now": "2021 年后两层都有变化。金固年报中出现减少投资，星云股份披露下属企业持有金木吉 5% 财产份额。站在其中任何一家公司的公告里，都只能看到这笔交易的一部分。",
+    "question": "未取得最新全体合伙人清单、份额转让协议、收益分配条款和求非曲此后的委派记录。",
+    "sources": [
+      {
+        "title": "金固 2020-048 · 第 4 页，三席董事的提名与董事长",
+        "url": "https://static.cninfo.com.cn/finalpage/2020-09-26/1208497117.PDF#page=4"
+      },
+      {
+        "title": "金固 2020-054 · 深交所关注函回复，第 1 页，重要决策的双边同意权",
+        "url": "https://static.cninfo.com.cn/finalpage/2020-10-15/1208562966.PDF#page=1"
+      },
+      {
+        "title": "金固 2020-062 · 金小桔完成设立，两方各出 110 万元",
+        "url": "https://notice.10jqka.com.cn/api/pdf/91e713e910bc6f58.pdf#page=1"
+      },
+      {
+        "title": "金固 2021 年 1 月进展公告 · 第 1 页，三方出资、执行事务合伙人与委派代表",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN202101191452114395_1.pdf?1611070806000.pdf=#page=1"
+      },
+      {
+        "title": "金固 2021 年报 · 第 165 页，金小桔减少投资",
+        "url": "https://static.cninfo.com.cn/finalpage/2022-04-29/1213220227.PDF#page=165"
+      },
+      {
+        "title": "国市监处罚〔2022〕15 号 · 市场监管总局决定书转载",
+        "url": "https://finance.sina.com.cn/chanjing/gsnews/2022-07-10/doc-imizirav2715923.shtml"
+      },
+      {
+        "title": "星云股份补充法律意见书（三） · 第 5 页，金木吉财产份额",
+        "url": "https://reportdocs.static.szse.cn/UpFiles/rasinfodisc1/202311/RAS_202311_BC9CF7CD40144DFFAD3CD007C90DEB9B.pdf#page=5"
+      },
+      {
+        "title": "星云股份问询回复 · PDF 第 77 页，金木吉的执行事务合伙人",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN202410091640232271_1.pdf#page=77"
+      }
+    ]
+  },
+  {
+    "id": "2000-林蕙佳",
+    "title": "从早年去向表到华盛顿大学的捐赠讲席",
+    "key": "同一个人有三种可查的记录，分别写了离校时的去向、实际取得的学位和今天的职务。",
+    "story": "学院新教师介绍解决了英文名和本科院校的对应，也补出了康奈尔硕博与应用数学辅修。美东两处博士后经历之后，她在圣塔芭芭拉开始任教，随后来到西雅图。",
+    "now": "2022 年的邀请报告与科学家名单来自不同机构。继续核到今天，教师目录和讲席名册都指向 Lazowska 讲席，个人简介页却仍有另一头衔。",
+    "question": "未取得讲席变更的人事文件。未将旧名册的去向转写成毕业学校或把不同讲席当成同时任职。",
+    "sources": [
+      {
+        "title": "UW 2018 新任师资介绍 · 浙江大学本科与康奈尔硕博",
+        "url": "https://news.cs.washington.edu/2018/11/21/allen-school-welcomes-nine-new-faculty-with-expertise-in-cryptography-data-science-machine-learning-and-more/"
+      },
+      {
+        "title": "个人简历 · 教育、博士后与奖励",
+        "url": "https://homes.cs.washington.edu/~rachel/bio.html"
+      },
+      {
+        "title": "UW Allen School · Huijia (Rachel) Lin 的现行院系头衔",
+        "url": "https://www.cs.washington.edu/people/faculty/huijia-rachel-lin/"
+      },
+      {
+        "title": "UW 学院新闻 · 2022 年 Science News 年度科学家名单",
+        "url": "https://news.cs.washington.edu/2022/10/17/making-magical-concepts-real-allen-school-professor-rachel-lin-named-one-of-science-news-10-scientists-to-watch/"
+      },
+      {
+        "title": "UW 讲席目录 · Edward D. Lazowska Professorship 的在任教师",
+        "url": "https://www.cs.washington.edu/giving/faculty-excellence/professorships-chairs/"
+      }
+    ]
+  },
+  {
+    "id": "2000-程柯",
+    "title": "调入哥大、获任讲席和当选会士发生在不同年份",
+    "key": "梳理程柯的经历，除了研究职位，还有一条持续多年的青年教师培养线索。",
+    "story": "从北卡的联合培养项目和导师委员会，到教务长办公室的跨学科协作岗位，程柯的职责包括让不同学科的青年教师有机会共同工作。2023 年转入哥大后，他在次年获得冠名讲席。",
+    "now": "2026 年 AIMBE 单独表彰其导师工作。12 月的 NAI 当选公告则给出了另一条荣誉记录，并把发章时间明确放在下一年。",
+    "question": "两所大学与学会解释了任职和获奖的时间。仅凭发明类荣誉，无法推断个人拥有的专利数量、股权或许可收入。",
+    "sources": [
+      {
+        "title": "欧洲科学院 · Ke Cheng，历任职务、学术服务及荣誉",
+        "url": "https://www.ae-info.org/ae/Member/Cheng_Ke"
+      },
+      {
+        "title": "北卡州立大学教务长办公室 · 跨学科工作任命及职责",
+        "url": "https://provost.ncsu.edu/news/2022/12/ke-cheng-named-executive-director-of-interdisciplinary-scholarship/"
+      },
+      {
+        "title": "哥伦比亚大学工程学院 · 2024 年讲席任命公告",
+        "url": "https://www.engineering.columbia.edu/about/news/faculty-appointed-named-professorships"
+      },
+      {
+        "title": "AIMBE · 2026 年导师类专业影响力奖",
+        "url": "https://aimbe.org/awards/professional-impact-award/"
+      },
+      {
+        "title": "哥伦比亚大学工程学院 · 2026 年 12 月 10 日 NAI 当选公告",
+        "url": "https://www.engineering.columbia.edu/about/news/keren-bergman-and-ke-cheng-elected-fellows-national-academy-inventors"
+      }
+    ]
+  },
+  {
+    "id": "2000-张新觉",
+    "title": "从股东推荐的董事，到自己署名的格栅灯",
+    "key": "校报里张新觉是灯具公司的创始人。向前查八年，海利得的公告还保留了另一段可逐月复核的经历。",
+    "story": "2011 年通联创投推荐张新觉出任海利得董事，候选人履历披露了通联高级投资经理的身份。任内海利得完成定增。通联的股数没有变化，持股比例却下降约 3.53 个百分点。同年 8 月，张新觉辞去两个公司治理职务。",
+    "now": "后来出现在校报和专利里的公司是火丁。广东省科技厅材料把公司新旧名称接起来。2021 年格栅灯专利又将张新觉和其他三位发明人、公司权利人列在一张扉页上。",
+    "question": "从投资岗位到灯具创业的具体转折和火丁股东表仍待核。没有证据显示海利得或通联投资了火丁。",
+    "sources": [
+      {
+        "title": "海利得 · 通联推荐董事及候选人履历，2011 年 2 月 11 日",
+        "url": "https://epaper.stcn.com/paper/zqsb/page/1/2011-02-11/D005/59751297355930674.pdf#page=1"
+      },
+      {
+        "title": "海利得 2011-011 号公告 · 两次股东名册和增发数",
+        "url": "https://epaper.stcn.com/paper/zqsb/page/1/2011-03-30/D013/4431301427624939.pdf#page=1"
+      },
+      {
+        "title": "国浩律师 · 南通锻压 IPO 补充法律意见书，通联创投关联方",
+        "url": "https://static.cninfo.com.cn/finalpage/2011-12-09/60303045.PDF#page=16"
+      },
+      {
+        "title": "民生证券 · 北斗星通收购项目独立财务顾问报告，通联创投沿革",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201502100008350722_1.pdf#page=67"
+      },
+      {
+        "title": "新浪财经 · 8 月 18 日海利得董事及提名委员会委员辞职",
+        "url": "https://msn.finance.sina.com.cn/20110818/1721239790.html"
+      },
+      {
+        "title": "浙江大学校报《ITPer 说》",
+        "url": "https://www.zju.edu.cn/2019/1227/c44176a1900441/page.htm"
+      },
+      {
+        "title": "广东省科技厅 · 2020 年第五批更名企业，第 59 项",
+        "url": "https://gdstc.gd.gov.cn/attachment/0/401/401694/3087301.pdf#page=4"
+      },
+      {
+        "title": "国家知识产权局 · 格栅灯，CN214500987U",
+        "url": "https://patentimages.storage.googleapis.com/19/15/d5/97a41baaec1380/CN214500987U.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "2000-陶泽",
+    "title": "为什么一份 2025 年报告在 2026 年讨论 2024 年的捐赠",
+    "key": "陶泽早年在巴西接触的是一个个具体的社会企业。2009 年加入基金会中心网后，他要处理另一个问题，捐赠人如何靠公开材料了解一大批机构。",
+    "story": "2018 年，他对外介绍慈善信用榜。到 2025 年出版的蓝皮书中，团队已整理 15,495 家慈善组织的资料。研究机构要先收集披露，再统一口径。《中国慈善捐赠2025》观察的是 2024 年数据，发布会开在 2026 年 1 月。",
+    "now": "同年 6 月，科技慈善会上他主持讨论，张文镝负责讲分类方法。11 月轮到陶泽讲教育专题。县域高中、教师发展与高校大额捐赠分开看，才能看清资金流到哪一段教育。他也在新加坡的中新公益对话介绍过中国捐赠主体和流向。",
+    "question": "研究署名可由题录核对，发言和主持另有会务记录。北京两种易善全称之间的登记沿革、出资结构与商业收入缺少完整原件。",
+    "sources": [
+      {
+        "title": "中国慈善捐赠 · 编委及行业顾问，陶泽履历",
+        "url": "https://www.givingchina.org/bwzj"
+      },
+      {
+        "title": "公益时报 2018 年人物采访 · 巴西、公益创投和基金会中心网",
+        "url": "https://gongyishibao.com/html/renwuzishu/13435.html"
+      },
+      {
+        "title": "陶泽自述 · 2018 年 9 月中国慈善信用榜及北京易善信用管理有限公司",
+        "url": "https://www.sohu.com/a/259230674_203725"
+      },
+      {
+        "title": "中国儿童少年基金会 2020 年度财务报表附注 · 第 17 页",
+        "url": "https://www.cctf.org.cn/d/file/report/auditing/2021-03-31/c88d1a5dfaaebfeab2ceb2d9c70263e2.pdf#page=17"
+      },
+      {
+        "title": "中国儿童少年基金会 2021 年度财务报表附注 · 第 19 页",
+        "url": "https://www.cctf.org.cn/d/file/report/auditing/2022-06-08/08b55a747576616dad4746944baf5932.pdf#page=19"
+      },
+      {
+        "title": "中国儿童少年基金会 2023 年度财务报表附注 · 第 18 页",
+        "url": "https://www.cctf.org.cn/d/file/report/auditing/2024-04-01/a27c61d342b30e25ad6525472ec8e791.pdf#page=18"
+      },
+      {
+        "title": "中国儿童少年基金会 · 现任理事、监事，监事栏",
+        "url": "https://www.cctf.org.cn/about/council.html?v=2"
+      },
+      {
+        "title": "企查查 · 主数据管理企业列表中北京易善智能科技有限公司条目",
+        "url": "https://top.qcc.com/tc/4691f5eeb6e9.html"
+      },
+      {
+        "title": "中国慈善联合会 · 清华大学发布《中国慈善捐赠2025》",
+        "url": "https://www.charityalliance.org.cn/ds/2608985472.html"
+      },
+      {
+        "title": "中国慈善捐赠 · 2026 年 6 月 17 日科技慈善研讨",
+        "url": "https://www.givingchina.org/newsinfo/3201207.html"
+      },
+      {
+        "title": "中国慈善捐赠 · 2026 年 7 月 1 日和田伙伴日",
+        "url": "https://www.givingchina.org/newsinfo/3204305.html"
+      },
+      {
+        "title": "中国慈善捐赠 · 2026 年 11 月 20 日教育专题沙龙",
+        "url": "https://www.givingchina.org/newsinfo/3230694.html"
+      },
+      {
+        "title": "易善数据 · 中新公益对话，新加坡",
+        "url": "https://www.yishan.cloud/newsinfo/11181163.html"
+      },
+      {
+        "title": "浙江大学创新创业高峰论坛举行",
+        "url": "https://www.zju.edu.cn/2022/0424/c32862a2522824/pagem.htm"
+      },
+      {
+        "title": "皮书数据库",
+        "url": "https://www.pishu.com.cn/skwx_ps/ps/literature?ID=15939510&SiteID=14"
+      }
+    ]
+  },
+  {
+    "id": "2000-梅维泉",
+    "title": "从发射装置到方格科技，三张表能说明多少",
+    "key": "2002 年的专利公告首页留下了四个名字。两名混合班本科生梅维泉和陈佳佳与何赛灵等人一起出现在设计人和权利人两栏。",
+    "story": "2003 年梅维泉又与何赛灵等发表光栅研究。2006 年的学位论文则把问题移向光网络内部，研究多个用户怎样共享接入能力。到 2014 年 4 月，陈佳佳的履历里同月有三项署名 W. Mei 的中国申请。其中移动回程的专利号能与中国授权公告逐位对应，专利归江苏艾思特。",
+    "now": "强化班招聘会里，两人的岗位又落在杭州方格科技。公司招聘同时覆盖智能硬件、应用和生产，2016 年还出现在浙江智慧交通产业联盟的首批成员里。",
+    "question": "仍缺方格科技的历次股东出资表、两项早期申请的独立公开文件及两家公司之间的合同。至此只能确认两个人的合作延续，不能认定公司发生了技术转让或股权投资。",
+    "sources": [
+      {
+        "title": "CN2588670Y《光纤通信的发射装置》授权公告首页 · 专利权人、设计人",
+        "url": "https://patentimages.storage.googleapis.com/73/5c/b5/675e10ecca350b/CN2588670Y.pdf#page=1"
+      },
+      {
+        "title": "《半导体学报》2003 年第 10 期 · 刻蚀衍射光栅像差特性分析",
+        "url": "https://www.jos.ac.cn/fileBDTXB/oldPDF/20059755564157.pdf#page=1"
+      },
+      {
+        "title": "学位论文索引 · 梅维泉，浙江大学光通信技术，2006 年",
+        "url": "https://www.xueweilunwen.com/doc/999498"
+      },
+      {
+        "title": "KTH 收录的陈佳佳 16 页履历 · 专利清单第 1 至 9 项，第 15 页",
+        "url": "https://www.kth.se/files/view/jiajiac/5c25485d83da5d22bbd2f530/jiajia-chen_cv.pdf#page=15"
+      },
+      {
+        "title": "KTH 收录的陈佳佳 16 页履历 · 第 9 项在中国的申请号，第 16 页",
+        "url": "https://www.kth.se/files/view/jiajiac/5c25485d83da5d22bbd2f530/jiajia-chen_cv.pdf#page=16"
+      },
+      {
+        "title": "CN105024755B《移动回程光纤通信网络》授权公告首页 · 专利权人、发明人",
+        "url": "https://patentimages.storage.googleapis.com/85/ce/86/db05e2a5ab14d7/CN105024755B.pdf#page=1"
+      },
+      {
+        "title": "强化班官网存档 · 招聘会企业介绍，艾科瑞思、游戏多、有数金服及杭州方格科技",
+        "url": "https://web.archive.org/web/20200116165320id_/http://itper.org/index.php/Index/viewPost/id/48"
+      },
+      {
+        "title": "建设通 · 杭州方格科技工商信息",
+        "url": "https://www.cbi360.net/hhb/sg_1081422/"
+      },
+      {
+        "title": "浙江省智慧交通产业联盟首批理事及成员单位 · 2016 年 7 月",
+        "url": "https://www.doit.com.cn/p/251989.html"
+      }
+    ]
+  },
+  {
+    "id": "2000-陈佳佳",
+    "title": "与博士导师共同署名的专利，后来转到了哪里",
+    "key": "KTH 的简历写明陈佳佳的博士导师是 Lena Wosinska。三年后，美国专利记录把两人的名字放在同一个转让人栏，接收方是爱立信。",
+    "story": "在 KTH，陈佳佳参与了欧洲光接入项目 OASE 和 DISCUS。她和爱立信的 Patryk Urban 还合作过监测、路由与收发器。回到中文材料，另一组合作沿着浙大的何赛灵和同届梅维泉展开。两个方向在光网络的流量、容量和能耗问题上交汇，却有各自的申请人和权利人。",
+    "now": "2019 年她转到查尔姆斯任教授。她与博士导师又出现在同一项数据中心课题、同一本手册的章节中。2026 年她担任绿色光通信研讨会技术程序委员会主席。",
+    "question": "OASE 的 KTH 经费在履历和欧盟档案相差 31,631 欧元，待核结算依据。也未查到爱立信专利的转让金额。",
+    "sources": [
+      {
+        "title": "KTH 收录的陈佳佳 16 页履历 · 教育、任职与访问经历，第 1 页",
+        "url": "https://www.kth.se/files/view/jiajiac/5c25485d83da5d22bbd2f530/jiajia-chen_cv.pdf#page=1"
+      },
+      {
+        "title": "KTH 收录的陈佳佳 16 页履历 · 经费与项目职责，第 3 页",
+        "url": "https://www.kth.se/files/view/jiajiac/5c25485d83da5d22bbd2f530/jiajia-chen_cv.pdf#page=3"
+      },
+      {
+        "title": "KTH 收录的陈佳佳 16 页履历 · 产业和高校合作，第 4 页",
+        "url": "https://www.kth.se/files/view/jiajiac/5c25485d83da5d22bbd2f530/jiajia-chen_cv.pdf#page=4"
+      },
+      {
+        "title": "KTH 收录的陈佳佳 16 页履历 · 专利清单第 1 至 9 项，第 15 页",
+        "url": "https://www.kth.se/files/view/jiajiac/5c25485d83da5d22bbd2f530/jiajia-chen_cv.pdf#page=15"
+      },
+      {
+        "title": "US9331811B2 · 权利转让登记与授权记录",
+        "url": "https://patents.google.com/patent/US9331811B2/fr"
+      },
+      {
+        "title": "EP2929641B1 · 波分复用无源光网络路由",
+        "url": "https://patents.google.com/patent/EP2929641B1/en"
+      },
+      {
+        "title": "US9887770B2 · 光纤传输监测收发器与方法",
+        "url": "https://patents.google.com/patent/US9887770B2/en"
+      },
+      {
+        "title": "CN105024755B《移动回程光纤通信网络》授权公告首页 · 专利权人、发明人",
+        "url": "https://patentimages.storage.googleapis.com/85/ce/86/db05e2a5ab14d7/CN105024755B.pdf#page=1"
+      },
+      {
+        "title": "查尔姆斯理工大学 · SSF 资助的数据中心网络研究",
+        "url": "https://research.chalmers.se/en/project/9667"
+      },
+      {
+        "title": "Optical networks and interconnects",
+        "url": "https://research.chalmers.se/en/publication/546290"
+      },
+      {
+        "title": "波兰国家电信研究院 · ICTON 2026 委员会名录",
+        "url": "https://www.gov.pl/web/instytut-lacznosci/icton-2026-committees"
+      },
+      {
+        "url": "https://cordis.europa.eu/project/id/318137",
+        "title": "欧盟 CORDIS · DISCUS，318137，瑞典皇家理工学院资助栏"
+      },
+      {
+        "title": "欧盟 CORDIS · OASE，249025，瑞典皇家理工学院资助栏",
+        "url": "https://cordis.europa.eu/project/id/249025"
+      }
+    ]
+  }
+]

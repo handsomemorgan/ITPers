@@ -1,0 +1,710 @@
+[
+  {
+    "id": "2018-赵子健",
+    "title": "运营负责人也在专利上署名，怎样核实他参与了什么",
+    "key": "传播学、法学、AI 数据创业，履历上跨度很大。把比赛名单和专利放在一起，会看见更具体的合作。",
+    "story": "2021 年省赛表中，林群书在负责人栏，赵子健在团队成员栏。学院材料还记录他们参加云创计划。担任首席运营官后，赵子健向国际学生介绍公司的数据集服务。但公开记录并不止于对外介绍，他和林群书、刘明皓、吴欣骏等在一组道路标注与点云发明中共同署名。",
+    "now": "到 2026 年，共同发明名单延续到了少量样本生成问答数据的项目。另一件较早的多域标注申请，则在 2025 年有了公开后视为撤回的记录。",
+    "question": "发明人列名能证明参与，没有披露个人写了哪些代码或承担多少研发投入。申请公开、授权、视为撤回及产品收入应各看各的证据。",
+    "sources": [
+      {
+        "title": "播客｜赵子健的传播学和 ITP 经历",
+        "url": "https://www.xiaoyuzhoufm.com/episode/6308c73e4ee49e5ecd8b8f95"
+      },
+      {
+        "title": "浙江省教育厅｜第七届省赛金奖第 13 项",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/ed6b039b780f4bb28a891ce5880e8fd2.pdf#page=2"
+      },
+      {
+        "title": "浙大计算机学院｜云创计划与麻辣数据",
+        "url": "https://www.sohu.com/a/753817415_121123685"
+      },
+      {
+        "title": "浙江大学国际联合商学院｜赵子健介绍整数智能业务，2025-06-04",
+        "url": "https://zibs.zju.edu.cn/2025/0604/c81949a3058265/page.htm"
+      },
+      {
+        "title": "国家知识产权局｜CN117252992B 道路场景标注授权公告",
+        "url": "https://patentimages.storage.googleapis.com/e6/9f/3f/68eba0808ba1a7/CN117252992B.pdf#page=1"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN118172423B/zh",
+        "title": "Google Patents｜CN118172423B 路面元素标注授权文本与日期"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN121765062B/zh",
+        "title": "Google Patents｜CN121765062B 数据生成发明授权文本与日期"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN117390454A/zh",
+        "title": "Google Patents｜CN117390454A 公开后视为撤回记录 WD01"
+      }
+    ]
+  },
+  {
+    "id": "2018-林瑞潇",
+    "title": "同一组指导教师，两次处理数字内容问题",
+    "key": "顺着一张赛场名单追到软件工程博士生",
+    "story": "2021 年林瑞潇负责阿蚂神护，主要面对创作者和平台，试图解决作品如何比对、留存和交易的问题。三年后，董冬负责的烛龙项目把对象换成合成音视频。两份团队表都能看到纪守领、陈建海，林瑞潇从负责人换成了队员。",
+    "now": "林瑞潇 2022 年进入博士阶段。近年的公开成果包括扩散模型记忆度量和学术评审可信度研究。",
+    "question": "学校报道的 11 家企业只是当年的合作意向，尚未见付费客户名单或可核验的股权安排。",
+    "sources": [
+      {
+        "title": "浙江大学 · 第七届互联网+大赛校方回顾，项目负责人及合作意向",
+        "url": "https://zdpx.zju.edu.cn/news1.aspx?fl=301&id=9270"
+      },
+      {
+        "title": "浙大计算机学院 · 第十四届省挑战杯烛龙队伍与指导教师（转载）",
+        "url": "https://www.sohu.com/a/780788610_121123685"
+      },
+      {
+        "url": "https://nesa.zju.edu.cn/webpage/crew/lrx2022.html",
+        "title": "浙大 NESA 实验室 · 林瑞潇个人页，教育经历及著作"
+      },
+      {
+        "title": "CN116070277B · 浙江大学专利，授权公告 2023-08-29",
+        "url": "https://patents.google.com/patent/CN116070277B/zh"
+      },
+      {
+        "title": "ICCV 2025 · 扩散模型记忆度量，作者及机构",
+        "url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Ma_An_Inversion-based_Measure_of_Memorization_for_Diffusion_Models_ICCV_2025_paper.pdf#page=1"
+      },
+      {
+        "title": "ACM CCS 2026 · IntraGuard 录用作者名单",
+        "url": "https://www.sigsac.org/ccs/CCS2026/program/accepted-papers.html"
+      }
+    ]
+  },
+  {
+    "id": "2018-徐律涛",
+    "title": "一份金奖名单延伸出的算力创业",
+    "key": "在不亦乐乎和时空奇点的两份股东表上，徐律涛身边分别出现了两位早期队友的姓名。",
+    "story": "徐律涛的名字同时见于求是强鹰的介绍和 StepBeats 国赛队伍。进入公司阶段，他与李晨啸同列不亦乐乎股东。到算力项目 Fluxus，股东表又列有陈宇剀。这一姓名在当年的求是潮故事里也能找到。共同出现可以追踪项目延续，尚不足以推断所有人都读过 ITP。",
+    "now": "2024 年的对外活动补上了从产品到人的证据。企业数据库后续的资本总额与状态不一致，尚不能用旧股比代表今天。",
+    "question": "查变更前后完整出资表、注销日期与品牌承接主体。奇绩创坛的投资时点也待交易双方确认。",
+    "sources": [
+      {
+        "title": "求是强鹰第十八期预科班招募 · 16 期徐律涛参与 StepBeats",
+        "url": "https://www.sohu.com/a/347730217_689025"
+      },
+      {
+        "title": "教育部 · 第三届全国互联网+大赛 · Sheet1 第 58 行，序号 8 StepBeats",
+        "url": "https://www.moe.gov.cn/srcsite/A08/s5672/201711/W020250115517336944632.xls"
+      },
+      {
+        "title": "浙大微学工 · 求是潮团队筹备移动应用赛的经历，2017-09-25",
+        "url": "https://www.sohu.com/a/194599454_750916"
+      },
+      {
+        "title": "36氪项目库 · StepBeats 及不亦乐乎部分股东",
+        "url": "https://pitchhub.36kr.com/project/1678222577923074"
+      },
+      {
+        "title": "36氪项目库 · Fluxus 法定代表人及认缴明细",
+        "url": "https://pitchhub.36kr.com/project/2035197810071687"
+      },
+      {
+        "title": "信雅达等联合举办 AI 音乐交流会，2024-03-13",
+        "url": "https://caifuhao.eastmoney.com/news/20240313175015996910970"
+      },
+      {
+        "title": "温州首届 AI 奇点奖 · 提名奖获得者及项目，2024-12-23",
+        "url": "https://ssnews.zjol.com.cn/ssnews/system/2024/12/23/034843174.shtml"
+      },
+      {
+        "title": "投资界 · 时空奇点融资条目与工商状态",
+        "url": "https://m.pedaily.cn/vc/company/819105.html"
+      }
+    ]
+  },
+  {
+    "id": "2018-陈晖",
+    "title": "从机器人足球到教具供应商",
+    "key": "在紫金港的一次协会采购会后，陈晖和同伴把一个工程兴趣变成了给孩子的实践课。",
+    "story": "第一次上机器人课该做什么？陈晖想到自己读四年级时还看不懂最简单的电路，却喜欢动手。他和伙伴让孩子先讲想做的机器人，再动手、答辩和比赛。课程渐渐成套，团队也想清楚了可以卖给谁。王凯军在校报采访中提出，给已有教学机构供货。",
+    "now": "股东表给这段教育经历补上两条企业线索。一边是经纳思长和、长润智能通往巧创的路径，另一边是巧创认缴澜鹰 32%。杭州藕舫也出现在股东表，和 StepBeats 的变更报道相互呼应。",
+    "question": "团队成员在企业中的具体职责、股权变更届次和澜鹰的业务分工，仍需企业档案或公司更新。",
+    "sources": [
+      {
+        "title": "浙江大学 · 巧客机器人组队及教具开发，2018-05-31",
+        "url": "https://www.zju.edu.cn/2018/0531/c33065a1512691/pagem.htm"
+      },
+      {
+        "title": "浙大团委 · 机械电子工程学生陈晖的机器人经历，2017-11-13",
+        "url": "https://www.sohu.com/a/204268568_165095"
+      },
+      {
+        "title": "水滴信用 · 巧创科技核准日期、股东及对外投资",
+        "url": "https://m.shuidi.cn/company-12232e0d09d5e68e485df48c95480753.html"
+      },
+      {
+        "title": "36氪项目库 · 巧客机器人天使轮、认缴表及总经理",
+        "url": "https://pitchhub.36kr.com/project/1678410591450117"
+      },
+      {
+        "title": "水滴信用 · 长润智能科技（浙江）有限公司股东及对外投资",
+        "url": "https://m.shuidi.cn/company-48ecbf2ebbf89952ec89ea1c4464679c.html"
+      },
+      {
+        "title": "水滴信用 · 纳思长和教育科技（浙江）有限公司股东及对外投资",
+        "url": "https://m.shuidi.cn/company-95d2d47b6382eb8240fbbb5aa28e3101.html"
+      },
+      {
+        "title": "水滴信用 · 浙江纳思教育科技有限公司股东及对外投资",
+        "url": "https://m.shuidi.cn/company-ce5ad580093b1f3c15bcc23c35c3a75f.html"
+      },
+      {
+        "title": "水滴信用 · 杭州澜鹰科技有限公司股东及对外投资",
+        "url": "https://m.shuidi.cn/company-107fa1e20881a0516989ee23cd354801.html"
+      },
+      {
+        "title": "铅笔道 · 2018 年 6 月不亦乐乎两位新增股东",
+        "url": "https://www.pencilnews.cn/p/19373.html"
+      }
+    ]
+  },
+  {
+    "id": "2018-陈小雨",
+    "title": "那三台没能量产的陪伴机器人",
+    "key": "一台家用机器人预计卖 999 元，造出来却要上千元。陈小雨后来把交互能力搬到用户已有的屏幕和场馆里。",
+    "story": "从无螺纹杯盖到磁悬浮腕托，他早先的产品都从日常不便中找题目。进入居家陪伴市场后，原型能用却没有可行售价。团队转向电视和场馆，在博物馆又看到一个问题，观众常听到隔壁展品的解说。这次，产品要先判断人站在哪里。",
+    "now": "在 2025 年的一次采访里，他还在谈拓展会展导航。2026 年 6 月，他参与策划的求是 AI 探索馆开馆。9 月，像素跃迁已为数贸会开发一款逛展小程序。",
+    "question": "不同场馆的验收情况、合同主体和续约数据，尚不能靠展前报道或现场演示确定。",
+    "sources": [
+      {
+        "title": "杭州日报 · 陈小雨口述产品、取舍与策展，2026-04-07",
+        "url": "https://mdaily.hangzhou.com.cn/hzrb/2026/04/07/article_detail_1_20260407A051.html"
+      },
+      {
+        "title": "科技金融时报 · 像素跃迁的场馆导览和教学经历，2025-11-18",
+        "url": "https://kjb.zjol.com.cn/html/2025-11/18/content_3636_1427355.htm"
+      },
+      {
+        "title": "杭州日报 · 求是 AI 探索馆 6 月 14 日正式开放",
+        "url": "https://hzdaily.hangzhou.com.cn/hzrb/2026/06/15/article_detail_1_20260615A0415.html"
+      },
+      {
+        "title": "潮新闻、钱江晚报 · 像素跃迁开发数贸会逛展工具，2026-09-22",
+        "url": "https://m.sohu.com/a/1079465544_121627717"
+      },
+      {
+        "title": "ITP 转载｜陈小雨与华数合作项目",
+        "url": "https://www.10100.com/article/23877414"
+      }
+    ]
+  },
+  {
+    "id": "2018-翁微军",
+    "title": "翁微军的第二代笔记本，支持者多了五万多人",
+    "key": "一代和二代的支持人数相差 54,176，众筹额相差约 122 万元。两个数字解释了为何还要看每人支持额。",
+    "story": "可重复使用的纸本解决了手写需求，配套应用承担保存与检索。初次做众筹时，三位创办者还要准备样品、展示视频和回报档位。下一代上市前，首代用户已经在用应用，团队因此有了直接接触第一批购买者的渠道。",
+    "now": "按学校报道，两代每名支持者的平均金额从约 286 元降到 96 元。第二代覆盖了更多支持者。缺少具体回报档位和订单结构，无法仅从均值还原单本价格。后来的应用商店记录还显示团队扩展到文字识别和文档管理。",
+    "question": "两次众筹对应的发货、退款、平台费用及毛利没有披露。创办人当前角色与股比也未取得文件。",
+    "sources": [
+      {
+        "title": "浙江大学 · 翁微军专访《好产品玩转众筹圈》，2017-11-23",
+        "url": "https://www.zju.edu.cn/2017/1123/c33170a1514531/pagem.htm"
+      },
+      {
+        "title": "小米应用商店 · Elfinbook 易飞 4.5.9 开发者与更新日期",
+        "url": "https://app.mi.com/details?id=com.qihui.elfinbook"
+      },
+      {
+        "title": "Apple App Store · Elfinbook 易飞开发者及功能",
+        "url": "https://apps.apple.com/cn/app/elfinbook%E6%98%93%E9%A3%9E-%E6%96%87%E5%AD%97%E8%AF%86%E5%88%AB-%E6%89%AB%E6%8F%8F%E4%BB%AApdf/id1186551971?platform=ipad"
+      }
+    ]
+  },
+  {
+    "id": "2018-潘之禾",
+    "title": "数字人项目里能找到她，论文说明她还在研究什么",
+    "key": "省赛表上的指导教师方霞，后来与队员潘之禾在学术期刊共同署名。",
+    "story": "实验室成员页给出了线索。潘之禾研究一个人如何同时通过声音和表情传达情绪。她还提到自己拉低音提琴、弹钢琴、唱歌。2023 年数智人创赛的指导名单里有方霞和孙凌云，队员中则能找到她和做交互产品的陈小雨。",
+    "now": "她和方霞先讨论表情出现的前后文，随后用英语发表静态与动态表情研究。另一篇已有期刊题录的合作继续追问，面孔和声线表达不同情绪时，听者会怎样理解说话的人。",
+    "question": "项目文档没有写明潘之禾负责情绪模块。几篇论文能说明她的研究问题，尚不能证明成果已用于 AlphaMan 或其他商业系统。",
+    "sources": [
+      {
+        "title": "浙江大学情绪与文化实验室 · 方霞与潘之禾中英文名、研究兴趣",
+        "url": "https://zju-eclab.github.io/people/"
+      },
+      {
+        "title": "《心理科学进展》2025 第 1 期 · 方霞、潘之禾",
+        "url": "https://journal.psych.ac.cn/xlkxjz/CN/Y2025/V33/I1/1"
+      },
+      {
+        "title": "JESP · 面部表情研究，卷 122，文章 104836",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0022103125001179"
+      },
+      {
+        "title": "JESP · 文章 104836 的标题勘误，卷 124",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0022103126000120"
+      },
+      {
+        "title": "JESP · 声音与表情不同时的情绪辨识，卷 128",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0022103126001459"
+      },
+      {
+        "title": "浙江省教育厅 · 2023 年第九届省赛 · PDF 第 15 页，序号 107 AlphaMan",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/b3eb0892477045789f80db524e3b5a7d.pdf#page=15"
+      },
+      {
+        "title": "杭州日报 · 陈小雨口述产品、取舍与策展，2026-04-07",
+        "url": "https://mdaily.hangzhou.com.cn/hzrb/2026/04/07/article_detail_1_20260407A051.html"
+      },
+      {
+        "title": "科技金融时报 · 像素跃迁的场馆导览和教学经历，2025-11-18",
+        "url": "https://kjb.zjol.com.cn/html/2025-11/18/content_3636_1427355.htm"
+      }
+    ]
+  },
+  {
+    "id": "2018-蒋辰星",
+    "title": "从答辩材料到三维预演，哪里能查到他亲自做了什么",
+    "key": "同一个人的两份成果记录，一份只能确认参赛，一份具体到评测规则由谁制定。",
+    "story": "在浙大读自动化时，蒋辰星参加了一项化学团队的除醛项目。校报写到备赛时有队员反复修改视频和答辩材料，教育部名单能确认他在队内。进入港科大后，第一作者和共同作者的记录逐渐清晰起来，H2-Mapping 获期刊年度奖，另一项研究把建图场景从空气中带到了水下。",
+    "now": "博士毕业后，他在阿里研究视觉语言模型。PrevisWorld 的问题是，成片不理想，怎样判断问题发生在什么环节？论文将创作要求分成不同层次的三维预演。附录 F.1 单独列出蒋辰星负责的题目、评分方法、两个细节层次和与同事共同推敲的判分原则。",
+    "question": "预印本提供了个人贡献声明。它不能证明特定商业模型已经部署这套评测。早期创业项目的岗位和公司归属也没有从后来的工程分工反推。",
+    "sources": [
+      {
+        "title": "蒋辰星｜个人主页与研究经历",
+        "url": "https://jiang-cx.github.io/"
+      },
+      {
+        "title": "浙江大学校报 · 章凌讲述艾克博士项目和两项竞赛，2020-12-31",
+        "url": "https://www.zju.edu.cn/2020/1231/c55897a2240726/pagem.htm"
+      },
+      {
+        "title": "港科大工学院 · 沈劭劼团队获得 RA-L 2023 年度最佳论文奖",
+        "url": "https://seng.hkust.edu.hk/news/20240524/prof-shen-shaojies-research-team-won-ieee-robotics-and-automation-letters-best-paper-award"
+      },
+      {
+        "title": "香港科技大学成果库 · WaterSplat-SLAM，2026 年第 11 卷第 5 期",
+        "url": "https://researchportal.hkust.edu.hk/en/publications/watersplat-slam-photorealistic-monocular-slam-in-underwater-envir/"
+      },
+      {
+        "title": "港科大空中机器人组 · 蒋辰星博士论文、在学时间和毕业去向",
+        "url": "https://uav.hkust.edu.hk/group/alumni/"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2612.02018v2#page=1",
+        "title": "PrevisWorld 第 1 页 · 作者单位、核心成员和项目负责人定义"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2612.02018v2#page=33",
+        "title": "PrevisWorld 第 33 页 · 分工附录 F.1"
+      },
+      {
+        "title": "教育部 · 第六届全国互联网+大赛高教主赛道 · PDF 第 4 页，序号 25 与“醛\"世界为敌—世界首",
+        "url": "https://www.moe.gov.cn/srcsite/A08/s5672/202101/W020260304370687544901.pdf#page=4"
+      }
+    ]
+  },
+  {
+    "id": "2018-蒋凯琪",
+    "title": "从算力大赛到助眠枕，同一项合作留下两类记录",
+    "key": "确认蒋凯琪的在校项目，最有用的是两份相隔一年的材料。一份给出竞赛名次，一份给出发明人排列。",
+    "story": "2019 年全国季军“智网云联”将蒋凯琪和许紫琪列为队员。2021 年，蒋凯琪和同届李洪博随马梓睿参加松果 AI 助眠。浙江省两张获奖表交换了副标题中短句的顺序，其中一张还是单列的金钥匙奖。",
+    "now": "同年陈小雨申请的枕头进入公开程序，七名发明人中有五人能在松果项目找到。马梓睿后来仍和陈小雨一起参赛和申请发明。蒋凯琪与李洪博能明确追到的共同成果止于这件申请。",
+    "question": "专利库最新列有驳回事件。后来的像素跃迁企业申请没有列蒋凯琪，暂未核到她在公司的职务或股权。",
+    "sources": [
+      {
+        "title": "教育部 · 第五届全国互联网+大赛高教主赛道 · PDF 第 1 页，序号 D3 智网云联",
+        "url": "https://www.moe.gov.cn/srcsite/A08/s5672/202001/W020260304374457774791.pdf#page=1"
+      },
+      {
+        "title": "中国教育报转引 · 2019 年全国总决赛名次与毛靖翔访谈",
+        "url": "https://www.mju.edu.cn/cxcycz/2019/1015/c3146a83800/page.htm"
+      },
+      {
+        "title": "浙江省教育厅 · 2021 年第七届省赛 · PDF 第 8 页，序号 3 松果AI助眠",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/ed6b039b780f4bb28a891ce5880e8fd2.pdf#page=8"
+      },
+      {
+        "title": "浙江省教育厅 · 2021 年第七届省赛 · PDF 第 35 页，序号 2 松果AI助眠",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/ed6b039b780f4bb28a891ce5880e8fd2.pdf#page=35"
+      },
+      {
+        "title": "国家知识产权局发明申请公布页 · CN114424877A，发明人顺序",
+        "url": "https://patentimages.storage.googleapis.com/ad/f2/33/5bb01105d9b656/CN114424877A.pdf#page=1"
+      },
+      {
+        "title": "Google Patents · CN114424877A 著录与法律事件，含 2025 年 RJ01",
+        "url": "https://patents.google.com/patent/CN114424877A/zh"
+      },
+      {
+        "title": "人社部 · 第二届全国博士后创新创业大赛总决赛创业赛第 14 项，PDF 第 16 页",
+        "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/dongtaixinwen/buneiyaowen/rsxw/202312/W020231201660461703765.pdf#page=16"
+      },
+      {
+        "title": "Google Patents · CN121855536A 著录与法律事件，2026-05 进入实审",
+        "url": "https://patents.google.com/patent/CN121855536A/en"
+      }
+    ]
+  },
+  {
+    "id": "2018-叶逸昱",
+    "title": "一张猫粮赛队表，四年后能在交易预案里认出谁",
+    "key": "叶逸昱在同一届比赛中身兼两个角色。提亚光电由他负责，高爷家由闻光凯负责，叶逸昱和彭瀚都是队员。",
+    "story": "沿高爷家这条线查到 2025 年的行业走访，接待人正是闻光凯。并购预案披露得更细，法定代表人是闻光凯，实际控制人为当年的另一名队员彭瀚。按预案披露的直接持股和两层平台比例，二人分别对应约 22.875% 和 37.645%。",
+    "now": "2026 年 2 月，拟收购 100% 股权的依依股份宣布终止交易并收回诚意金。它仍通过产业基金持有部分权益。十家子公司、猫砂与猫粮两个品牌、不同持股平台，可以在同一份预案里相互核对。",
+    "question": "叶逸昱和何桢都没有出现在预案的直接股东表。叶逸昱另一条连续的公开线索是与陈天润先后参加提亚光电、明茂科技。企业层面的业务成绩不归到普通参赛者名下。",
+    "sources": [
+      {
+        "title": "浙江省教育厅 · 2021 年第七届省赛 · PDF 第 2 页，序号 3 提亚光电",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/ed6b039b780f4bb28a891ce5880e8fd2.pdf#page=2"
+      },
+      {
+        "title": "浙江省第八届省赛获奖名单 · 明茂科技，序号 6",
+        "url": "https://jyt.zj.gov.cn/module/download/downfile.jsp?classid=0&filename=a846ed847f7f4fcd8aeed6077ecc3fb5.pdf#page=7"
+      },
+      {
+        "title": "杭州市创投协会 · 走访高爷家，创始合伙人闻光凯介绍业务，2025-01",
+        "url": "https://www.hzctxh.com/article/581"
+      },
+      {
+        "title": "巨潮资讯 · 依依股份 2025-10-27 重组预案，PDF 第 53 页，十九名股东及比例",
+        "url": "https://static.cninfo.com.cn/finalpage/2025-10-27/1224735503.PDF#page=53"
+      },
+      {
+        "title": "巨潮资讯 · 依依股份 2025-10-27 重组预案，PDF 第 49 页，众鑫金鼎与小伙伴产权图",
+        "url": "https://static.cninfo.com.cn/finalpage/2025-10-27/1224735503.PDF#page=49"
+      },
+      {
+        "title": "巨潮资讯 · 依依股份 2025-10-27 重组预案，PDF 第 50 页，瀚川生物产权图",
+        "url": "https://static.cninfo.com.cn/finalpage/2025-10-27/1224735503.PDF#page=50"
+      },
+      {
+        "title": "巨潮资讯 · 依依股份 2025-10-27 重组预案，PDF 第 51 页，杭州光芮产权图",
+        "url": "https://static.cninfo.com.cn/finalpage/2025-10-27/1224735503.PDF#page=51"
+      },
+      {
+        "title": "巨潮资讯 · 依依股份 2025-10-27 重组预案，PDF 第 54 页，实际控制人、十家子公司与品牌",
+        "url": "https://static.cninfo.com.cn/finalpage/2025-10-27/1224735503.PDF#page=54"
+      },
+      {
+        "title": "巨潮资讯 · 依依股份 2025-10-27 重组预案，PDF 第 56 页，2023、2024 年财务指标",
+        "url": "https://static.cninfo.com.cn/finalpage/2025-10-27/1224735503.PDF#page=56"
+      },
+      {
+        "title": "巨潮资讯 · 依依股份 2025-10-27 重组预案，PDF 第 57 页，审计、评估未完成提示",
+        "url": "https://static.cninfo.com.cn/finalpage/2025-10-27/1224735503.PDF#page=57"
+      },
+      {
+        "title": "巨潮资讯 · 依依股份，终止收购原因，2026-02-11",
+        "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-02-11/97049615-60aa-4c20-a828-e5c3fa8e7a53.PDF#page=2"
+      },
+      {
+        "title": "巨潮资讯 · 依依股份，投资者关系记录 Q14，产业基金仍持股",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-02-11/1224977295.PDF#page=6"
+      },
+      {
+        "title": "巨潮资讯 · 依依股份，投资者关系记录 Q24，3,000 万元诚意金收回",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-02-11/1224977295.PDF#page=8"
+      }
+    ]
+  },
+  {
+    "id": "2018-黄强豪",
+    "title": "在赛场和竹林里教孩子认识机器人",
+    "key": "2021 年他是青少年校外科技教育项目的参赛负责人。两年后，报道又在安吉余村找到了他。",
+    "story": "黄强豪带领的库叮科技获省赛银奖，队员里有辅修教育的李韶仪。到余村时，《人民日报海外版》介绍他为控制学院科研助理。他和同事考虑如何借竹林资源设计机器人体验活动。",
+    "now": "2024 年永嘉县小学的科普活动还有他的身影。从创赛到乡村课程，科普工作有多次独立记录。",
+    "question": "资料没有说明余村的基地由库叮科技运营，赛事名称也不足以证明注册企业。保留项目延续的主题，不假定两个组织之间有股权关系。",
+    "sources": [
+      {
+        "title": "浙江省教育厅 · 2021 年第七届省赛 · PDF 第 9 页，序号 10 库叮科技",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/ed6b039b780f4bb28a891ce5880e8fd2.pdf#page=9"
+      },
+      {
+        "title": "人民日报海外版 · 余村机器人创新教育基地，2023-02-03",
+        "url": "https://paper.people.com.cn/rmrbhwb/html/2023-02/03/content_25962841.htm"
+      },
+      {
+        "title": "松果仁研习社 · 李韶仪谈艺术教育与乡村调研，2022-05-15",
+        "url": "https://www.sohu.com/a/547229389_120116196"
+      },
+      {
+        "title": "“科普进校园 科普向未来”科普教育活动走进永嘉县小学",
+        "url": "https://www.thepaper.cn/newsDetail_forward_19967036"
+      }
+    ]
+  },
+  {
+    "id": "2018-金圣涵",
+    "title": "第一位客户从哪里来",
+    "key": "2018 年金圣涵向校友讲起，海工项目最早的一笔生意，始于客户在网上寻找国内能做船用六自由度平台的供应商。",
+    "story": "国辰正域团队曾评估不同用途，部分市场的需求比预想小。海上作业既要求稳定性，又要适应换一片海域后的工况。金圣涵说，团队在竞标中拿出详尽方案和液压路线，拿到机会后才真正面对当地海况。他在美国做过换热研究，又在技术转化部门工作，后来的投资方向仍围绕能源和制造。",
+    "now": "回国后的两条记录值得分开读。2021 年壹诺节能的专利列他为第一发明人。2024 年他出任日联科技董事，公司提名公告披露他没有持股。持股的是包括金沙江联合二期在内的机构。该基金的合伙人表里，另有浙大创新院的 1,000 万元认缴出资。",
+    "question": "国辰正域首份合同的签约日、金额和最终验收情况没有披露。日联公告没有把金沙江二期的投决归给金圣涵，2025 年离任后也不能继续列他为日联董事。",
+    "sources": [
+      {
+        "title": "浙大就业转载校友总会访谈 · 金圣涵回忆创业与第一个客户，2018-12-26",
+        "url": "https://www.sohu.com/a/284997581_201591"
+      },
+      {
+        "title": "国辰机器人创新孵化 · 正域科技的业务沿革",
+        "url": "https://www.zjrob.com/company/hang-zhou-guo-chen-zheng-yu-ke-ji-you-xian-gong-si.html"
+      },
+      {
+        "title": "金沙江联合资本 · 金圣涵，教育与投资方向",
+        "url": "https://m.gsrunited.com/col.jsp?id=113"
+      },
+      {
+        "title": "CN212431509U · 杭州壹诺节能科技有限公司，2021-01-29，第 1 页",
+        "url": "https://qxb-img-osscache.qixin.com/patents_pdf_new/3319ad00c59a2b6effa5696e6c3d2425.pdf#page=1"
+      },
+      {
+        "title": "2024 年董事会换届提名公告 · 候选人持股及关系说明，第 8 页",
+        "url": "https://file.finance.sina.com.cn/211.154.219.97%3A9494/MRGG/CNSESH_STOCK/2024/2024-4/2024-04-29/10136906.PDF#page=8"
+      },
+      {
+        "title": "日联科技招股书 · 基金全部合伙人及认缴明细，PDF 第 62 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2023-03-28/1216236962.PDF#page=62"
+      },
+      {
+        "title": "日联科技 2025-005 号公告 · 减持结束、交易金额及剩余股份，第 2 页",
+        "url": "https://file.finance.sina.com.cn/211.154.219.97%3A9494/MRGG/CNSESH_STOCK/2025/2025-2/2025-02-27/10759715.PDF#page=2"
+      },
+      {
+        "title": "2025-053 号公告 · 金圣涵提前离任、辞职生效日，第 1 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2025-08-30/1224619257.PDF#page=1"
+      },
+      {
+        "title": "日联科技 2025 年报 · 金圣涵履历，PDF 第 68 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-04-18/1225120662.PDF#page=68"
+      }
+    ]
+  },
+  {
+    "id": "2018-徐坚",
+    "title": "一笔藏在客户行业之外的投资",
+    "key": "小马数据面向 AI 公司，股东线索却来自电商服务商杭州碧橙的上市申报材料。",
+    "story": "先用录取资料把徐坚锁定到再启，再从再启的全称找到小马数据。公司对外卖的是两类东西，一类是按指定规则交付的数据，一类是能放到企业内部运行的标注工具。两版碧橙招股书则记录了一位有电商运营背景的个人投资者冯星。",
+    "now": "两份文件都将再启列在冯星的其他对外投资中。22.5 万元除以 4.5% 得到 500 万元，和服务商档案中的资本额吻合。两版属于同一披露主体，只能支持当时的认缴关系。",
+    "question": "尚缺当前完整股东名册。不能据余下的 95.5% 倒推徐坚持股，也不能从这笔个人投资推断碧橙是客户或投资方。",
+    "sources": [
+      {
+        "title": "36氪项目库 · 小马数据，运营主体与创始团队",
+        "url": "https://pitchhub.36kr.com/project/2144849790223622"
+      },
+      {
+        "title": "小马数据 · 浙江省机器人产业发展协会会员日，2022-12-10",
+        "url": "https://izaiqi.com/2022/12/10/news/"
+      },
+      {
+        "title": "浙江省机器人产业发展协会 · 再启会员介绍，2024 年",
+        "url": "https://www.zria.org.cn/index/hyjj/433.html"
+      },
+      {
+        "title": "小马数据 · 自研工具、行业场景及公司介绍",
+        "url": "https://xiaomadata.com/"
+      },
+      {
+        "title": "深交所 · 碧橙 2021 年 12 月申报稿，PDF 第 95 页，董事其他对外投资",
+        "url": "https://reportdocs.static.szse.cn/UpFiles/rasinfodisc1/202112/RAS_202112_00017E0E3A3E373FDC49FEA38885463F.pdf#page=95"
+      },
+      {
+        "title": "碧橙 2022 年 5 月申报稿，PDF 第 98 页，冯星对外投资表",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN202205271568236716_1.pdf#page=98"
+      },
+      {
+        "title": "百度 AI 市场 · 再启服务商档案、资本与标注服务",
+        "url": "https://aim.baidu.com/provider/671371d0-a197-4d86-8768-604acfacbe13"
+      }
+    ]
+  },
+  {
+    "id": "2018-胡黎",
+    "title": "为什么 5% 的股权只报出 1 元",
+    "key": "在胡黎任董事的中科云智，先看一份报价单容易误判。要理解 1 元，还得把后续的出资条款放在旁边。",
+    "story": "挂牌前，云智视像和中科领睿分别对应 95% 和 5%。后者上层是一家研究院。前者还可追到上海智达商、陈军。沿着中科云智往下走，长沙中科联安有 30% 参股记录，苏州肯为的 40% 则随企业注销成为历史。",
+    "now": "交易结果转载中，5% 权益的评估结果是负数。转让条件还将 100 万元出资义务交给受让方。一个是向卖方支付的交易价，一个是向企业履行的出资承诺，两者的对象和时间都不同。",
+    "question": "谁最终受让，是否已办妥变更，后续出资是否到位？尚需持股变更记录。没有证据显示胡黎参与这笔交易或承担个人出资。",
+    "sources": [
+      {
+        "title": "水滴信用 · 中科云智董监高、注册资本、股东及对外投资",
+        "url": "https://m.shuidi.cn/company-9a82d29b96033ceca42ef106050a9301.html"
+      },
+      {
+        "title": "水滴信用 · 云智视像股东与对外投资",
+        "url": "https://m.shuidi.cn/company-e2dda1f0f5d456c29064603643afc81b.html"
+      },
+      {
+        "title": "水滴信用 · 中科领睿及其上层股东",
+        "url": "https://m.shuidi.cn/company-ae24b690cc83f796715e5121d7433001.html"
+      },
+      {
+        "title": "水滴信用 · 苏州肯为（注销）",
+        "url": "https://m.shuidi.cn/company-aeb93b5435faabad3ff149d0cfbd6501.html"
+      },
+      {
+        "title": "水滴信用 · 长沙中科联安科技有限公司",
+        "url": "https://m.shuidi.cn/company-cac1037a2f15d220122fd9c5c4b0f301.html"
+      },
+      {
+        "title": "千里马招标网转载 · HJS2026CQ2168 挂牌条件及承接出资条款第 6 项",
+        "url": "https://wap.qianlima.com/zb/detail/20261106_645255568.html"
+      },
+      {
+        "title": "杭州采招网 · 项目编号、股东和 2026 年 11 月 6 日至 12 月 3 日披露期",
+        "url": "https://3301.bidcenter.com.cn/bidinfo-9-a0f73512c37219a90e3b565d85f40c13c1aac27d32d006a7.html"
+      },
+      {
+        "title": "金融招标网转载 · 财务指标、转让条件及出资期限",
+        "url": "https://www.jinrongzhaobiao.com/news-90bbc2b5cd47f954c4116866ebe34019/"
+      },
+      {
+        "title": "立达标讯收录 · HJS2026CQ2168 交易结果，2026-12-10",
+        "url": "https://www.arrbid.com/cqjydetail/2026-ECB3853FC80346039360C09DD81ED815.html"
+      }
+    ]
+  },
+  {
+    "id": "2018-刘王锐",
+    "title": "品牌、校外导师与公司股东是三个问题",
+    "key": "家长讲座称他为“锐哥”，回校受聘时用的是锐意升学 CEO。两篇报道都写明了刘王锐的本名。",
+    "story": "从高中升学路径到大学职业选择，他在两个阶段都参与了学生指导。中间还有一次创业赛评审。评委的身份本身不能证明他向比赛项目投资。",
+    "now": "官网把锐意升学指向杭州锐意非凡。公司的执行董事是刘王锐，但唯一直接股东是海口市茂晟科技有限公司。把品牌负责人和持股人分开后，才能看出有哪一层仍然空白。",
+    "question": "还缺海口公司同一时点的股东和出资资料。现有信息不能计算刘王锐本人对杭州公司的间接权益。",
+    "sources": [
+      {
+        "title": "锐哥说升学&杭州第二中学 | 浙江多元升学规划讲座圆满落幕|杭州第二中学|浙江省|高考",
+        "url": "https://news.sina.com.cn/sx/2024-11-16/detail-incwftuh8654319.shtml"
+      },
+      {
+        "title": "凤凰网 · 2025 年港科大百万奖金国际创业大赛评审报道",
+        "url": "https://finance.ifeng.com/c/8oBvVbpwHhP"
+      },
+      {
+        "title": "锐意升学CEO刘王锐正式受聘浙江大学启真探业导师 | 界面新闻",
+        "url": "https://m.jiemian.com/article/15306385.html"
+      },
+      {
+        "title": "锐意升学官网 · 关于我们、运营公司与服务内容",
+        "url": "https://www.ruiyishengxue.com/index.html"
+      },
+      {
+        "title": "水滴信用 · 杭州锐意非凡科技有限公司股东、主要成员",
+        "url": "https://www.shuididp.cn/yp-1df12c5cb4c941afa9c0bced4622f101.html"
+      }
+    ]
+  },
+  {
+    "id": "2018-钱志强",
+    "title": "运营岗位藏在路演稿第 25 页",
+    "key": "教育部决赛表能证明钱志强参加项目，却看不出他负责哪一部分。还有一份团队组织图，将他列在运营部的营销岗位。",
+    "story": "同一张图上，蒋辰星对应战略，梁家和对应市场。三人还与杨怿恒在另一场“挑战杯”同队。校报的采访解释了两项比赛为什么在时间上重叠。",
+    "now": "《求是青年范儿》的目录也把钱志强和除醛项目对应起来。履历可从参赛名单推进到具体分工，不必再把他停在同名栏。",
+    "question": "路演职衔并非工商登记。产品后来由哪家企业销售、运营团队是否入职和是否持有权益，仍需新的公开原件。",
+    "sources": [
+      {
+        "title": "宿迁学院创新创业网公开路演稿 · 艾克博士团队分工，PDF 第 25 页",
+        "url": "https://cxcy.squ.edu.cn/__local/A/AF/C0/0ADB105FC8420CFF73209A764F2_5AED3B86_18E6201.pdf#page=25"
+      },
+      {
+        "title": "《求是青年范儿》图书目录 · 钱志强的除醛项目篇",
+        "url": "https://aus.zxhsd.com/kgsm/ts/2022/03/10/5658802.shtml"
+      },
+      {
+        "title": "浙江大学 · “醛”员捕获与两项比赛的备赛经历",
+        "url": "https://www.zju.edu.cn/2020/1231/c55897a2240726/pagem.htm"
+      },
+      {
+        "title": "浙江大学英文网 · 8 支金奖队和指导教师，2020-12-14",
+        "url": "https://www.zju.edu.cn/english/_t874/2020/1220/c19573a2235665/page.htm"
+      },
+      {
+        "title": "浙大“挑战杯”获奖报道中文转载 · 分组、姓名与推荐院系",
+        "url": "https://kknews.cc/zh-my/education/e55m6pn.html"
+      },
+      {
+        "title": "教育部 · 第六届全国互联网+大赛高教主赛道 · PDF 第 4 页，序号 25 与“醛\"世界为敌—世界首",
+        "url": "https://www.moe.gov.cn/srcsite/A08/s5672/202101/W020260304370687544901.pdf#page=4"
+      }
+    ]
+  },
+  {
+    "id": "2018-付潇",
+    "title": "付潇在英伟达做了哪些工作",
+    "key": "省级比赛的微型光谱仪负责人和香港中文大学的视频研究者，是靠两段公开自述连起来的。晨兴文化中国第十三期的中文名单链接了研究主页，主页又写明那一届大赛的队长经历。",
+    "story": "在浙大时他研究如何把三维场景里的信息投到图像上。进入港中文后，问题换了方向。如果只录了一条视频，能否换个角度重看？ReCamMaster 和后来的全光视频研究围绕这个问题展开。",
+    "now": "2026 年 6 月的英伟达报告将他列在训练数据组。11 月另一份报告的第 64、65 页把后训练方案、双臂场景数据和评测分别列出。即使在多人署名的成果里，也能进一步看见他参与了什么。",
+    "question": "技术报告没有写全职入职时间或团队职级。另一名同署名者 Qianli Ma 的本科院校与 ITP 同名同学不同，不能把两段合作连成同一对搭档。",
+    "sources": [
+      {
+        "url": "https://new.ccsper.com/alumni/profiles?cohort=13&take=24",
+        "title": "晨兴文化中国人才计划 · 第十三期，付潇自述与其个人主页"
+      },
+      {
+        "title": "付潇个人研究主页 · 学历、奖项、博士单位与项目时间线",
+        "url": "https://fuxiao0719.github.io/"
+      },
+      {
+        "title": "浙江省教育厅 · 2021 年第七届省赛 · PDF 第 2 页，序号 15 希谱科技",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/ed6b039b780f4bb28a891ce5880e8fd2.pdf#page=2"
+      },
+      {
+        "title": "ICCV 2025 · ReCamMaster 论文首页及作者单位",
+        "url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Bai_ReCamMaster_Camera-Controlled_Generative_Rendering_from_A_Single_Video_ICCV_2025_paper.pdf#page=9"
+      },
+      {
+        "title": "CVPR 2026 · Plenoptic Video Generation 论文首页",
+        "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Fu_Plenoptic_Video_Generation_CVPR_2026_paper.pdf#page=9"
+      },
+      {
+        "url": "https://research.nvidia.com/labs/cosmos-lab/cosmos3/technical-report.pdf#page=114",
+        "title": "NVIDIA · Cosmos 3 技术报告，SFT Data 贡献名单第 114 页"
+      },
+      {
+        "url": "https://research.nvidia.com/labs/cosmos-lab/cosmos-simulation/technical-report.pdf#page=64",
+        "title": "NVIDIA · Interactive World Simulation，贡献附录第 64 页"
+      },
+      {
+        "url": "https://research.nvidia.com/labs/cosmos-lab/cosmos-simulation/technical-report.pdf#page=65",
+        "title": "NVIDIA · Interactive World Simulation，贡献附录第 65 页"
+      },
+      {
+        "title": "同名研究员个人页 · 本科院校、专业及职业时间线",
+        "url": "https://qianlim.github.io/"
+      }
+    ]
+  },
+  {
+    "id": "2018-忻铄",
+    "title": "四足机器人怎样跟住一个人",
+    "key": "从 2020 年的中国绝影队能看出忻铄做过机器人项目，却看不出他写过哪一部分代码。两年后的实验室履历和论文，让他的研究问题清晰起来。",
+    "story": "路边的相机能固定机位，移动中的机器人就难得多。自己在动，行人被遮挡，视野随时改变。2024 年忻铄连续以第一作者发表三篇相关论文，同年与导师等人在四足机器人跟踪专利上共同署名。",
+    "now": "申请人栏出现了另一家企业。与浙大一起递交申请的是涛涛车业，2026 年同一项发明获授权。这是由赛事经历延伸到合作研发的可查记录。",
+    "question": "没有文件证明该发明用于当年的参赛产品，也不能确认两家公司存在交易或忻铄从中取得股权。",
+    "sources": [
+      {
+        "title": "教育部 · 第六届全国互联网+大赛高教主赛道 · PDF 第 11 页，序号 144 中国绝影",
+        "url": "https://www.moe.gov.cn/srcsite/A08/s5672/202101/W020260304370687544901.pdf#page=11"
+      },
+      {
+        "title": "浙大 APRIL 实验室 · Shuo Xin 的学籍、导师与五篇论文",
+        "url": "https://april.zju.edu.cn/team/shuo-xin/"
+      },
+      {
+        "title": "CN118071798A · 首列发明人、两家申请人及申请日",
+        "url": "https://qxb-img-osscache.qixin.com/patents_pdf_new/a65de2700848d2df6f1a59290ab60269.pdf#page=1"
+      },
+      {
+        "title": "CN118071798B · 2026 年 6 月 9 日授权公告记录",
+        "url": "https://eureka.patsnap.com/patent/CN118071798B"
+      },
+      {
+        "url": "https://doi.org/10.1109/isas61044.2024.10552604",
+        "title": "Beyond Traditional Driving Scenes: A Robotic-Centric Paradigm for 2D+3D Human Tracking Using Siamese Transformer Network"
+      },
+      {
+        "url": "https://doi.org/10.1109/icra57147.2024.10610979",
+        "title": "Multi-modal 3D Human Tracking for Robots in Complex Environment with Siamese Point-Video Transformer"
+      },
+      {
+        "url": "https://doi.org/10.1109/iros58592.2024.10802166",
+        "title": "A Robotic-centric Paradigm for 3D Human Tracking Under Complex Environments Using Multi-modal Adaptation"
+      }
+    ]
+  }
+]
