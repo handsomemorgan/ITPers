@@ -9,11 +9,11 @@
 | [1997](../data/cohorts/1997.json) | [校友名册](https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm) | 27 | — | 5 | 40 |
 | [1998](../data/cohorts/1998.json) | [校友名册](https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm) | 46 | — | 9 | 80 |
 | [1999](../data/cohorts/1999.json) | [校友名册](https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm) | 47 | — | 13 | 97 |
-| [2000](../data/cohorts/2000.json) | [校友名册](https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm) | 60 | — | 12 | 98 |
-| [2001](../data/cohorts/2001.json) | [部分实名](https://web.archive.org/web/20050418202849id_/http://ckc.zju.edu.cn:80/qhb/alumni/organization.htm) | 10 | — | 4 | 36 |
-| [2002](../data/cohorts/2002.json) | [录取名单](https://web.archive.org/web/20040623215139id_/http://ckc.zju.edu.cn:80/news/ReadNews.asp?NewsID=1164&BigClassID=22&SmallClassID=18&SpecialID=0) | 70 | 69 | 11 | 82 |
+| [2000](../data/cohorts/2000.json) | [校友名册](https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm) | 60 | — | 15 | 106 |
+| [2001](../data/cohorts/2001.json) | [部分实名](https://web.archive.org/web/20050418202849id_/http://ckc.zju.edu.cn:80/qhb/alumni/organization.htm) | 10 | — | 8 | 40 |
+| [2002](../data/cohorts/2002.json) | [录取名单](https://web.archive.org/web/20040623215139id_/http://ckc.zju.edu.cn:80/news/ReadNews.asp?NewsID=1164&BigClassID=22&SmallClassID=18&SpecialID=0) | 70 | 69 | 17 | 101 |
 | [2003](../data/cohorts/2003.json) | [部分实名](https://web.archive.org/web/20050526100802id_/http://ckc.zju.edu.cn:80/news/ReadNews.asp?NewsID=1623&BigClassID=22&SmallClassID=18&SpecialID=0) | 6 | — | 6 | 41 |
-| [2004](../data/cohorts/2004.json) | [部分实名](https://zdzsc.zju.edu.cn/2007/0918/c87256a934924/page.htm) | 7 | — | 6 | 70 |
+| [2004](../data/cohorts/2004.json) | [部分实名](https://zdzsc.zju.edu.cn/2007/0918/c87256a934924/page.htm) | 7 | — | 6 | 77 |
 | [2005](../data/cohorts/2005.json) | [部分实名](https://m.thepaper.cn/baijiahao_4791525) | 8 | — | 8 | 36 |
 | [2006](../data/cohorts/2006.json) | [部分实名](https://ugrs.zju.edu.cn/_upload/article/files/37/67/5a9d8aea4d9a958e0c1727d38c8c/c54967d5-f165-4170-8746-d8acf0d1d0bf.pdf#page=3) | 2 | — | 1 | 5 |
 | [2007](../data/cohorts/2007.json) | [部分实名](https://edp.zju.edu.cn/news/53) | 4 | — | 4 | 31 |

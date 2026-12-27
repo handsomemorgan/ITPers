@@ -133,6 +133,7 @@
       "asof": "2026-12-10",
       "education": "2004 年获浙江大学制药工程学士，2008 年获美国佐治亚大学生物工程博士。",
       "career": "2010—2013 年在洛杉矶 Cedars-Sinai 医学中心任助理教授，同时在加州大学洛杉矶分校兼任。2013 年加入北卡州立大学，后任冠名特聘教授、跨学科研究执行主任。2023 年 7 月进入哥伦比亚大学，次年获 Alan L. Kaganov 讲席，另任医学科学教授。2026 年欧洲科学院、法国国家医学科学院和美国国家发明家科学院的相关荣誉见逐项材料。",
+      "life": "在班刊中写过和同伴一起求职的经历。刘福珉和他在同一期分别复盘了 GE 和宝洁的面试。",
       "caution": "哥大公告将讲席生效日列在 2024 年，欧洲科学院履历把 2023 年加入哥大与现职合并列示。NAI 的正式入会仪式安排在 2027 年，尚未举行。",
       "tag": "国际学术",
       "revision": "补充核对",
@@ -259,6 +260,27 @@
             {
               "title": "北卡州立大学 · 2019 年当选 AIMBE 会士",
               "url": "https://cvm.ncsu.edu/news/cheng-inducted-into-prestigious-medical-institutes-college-of-fellows/"
+            }
+          ]
+        },
+        {
+          "date": "2004-05",
+          "kind": "本人回忆",
+          "title": "成为教授以前，拿到过 GE 和宝洁的录用通知",
+          "text": "程柯在浙大班刊写道，自己只参加了这两家公司的面试。宝洁面试官问到简历上的 ASES 是什么组织，他在文中复盘了回答经过。同一期的刘福珉还写到，两人一起到天津参加终面。",
+          "match": "原文署名程柯（Chengke），另篇称同行人为 Chengke。录用机会不计作正式任职，后来的就学和学术经历分开列。",
+          "sources": [
+            {
+              "title": "浙大强化班《教务评论》2004 年 5 月号（总第 9 期） · 第 2 页，程柯的求职回顾",
+              "url": "https://web.archive.org/web/20051125013702id_/http://ckc.zju.edu.cn:80/qhb/downfile/Volume3.pdf#page=2"
+            },
+            {
+              "title": "浙大强化班《教务评论》2004 年 5 月号（总第 9 期） · 第 3 页，程柯谈 ASES 与同伴支持",
+              "url": "https://web.archive.org/web/20051125013702id_/http://ckc.zju.edu.cn:80/qhb/downfile/Volume3.pdf#page=3"
+            },
+            {
+              "title": "浙大强化班《教务评论》2004 年 5 月号（总第 9 期） · 第 5 页，刘福珉与程柯赴天津终面",
+              "url": "https://web.archive.org/web/20051125013702id_/http://ckc.zju.edu.cn:80/qhb/downfile/Volume3.pdf#page=5"
             }
           ]
         }
@@ -1760,14 +1782,25 @@
     {
       "name": "刘福珉",
       "kind": "校友名册",
-      "status": "历史去向",
+      "status": "人物资料",
       "major": "信电",
       "history": "广州宝洁",
-      "note": "2005年存档，毕业去向栏记载“广州宝洁”。仅代表当时记录。 获2004届浙江大学特优荣誉证书。",
-      "summary": "2005 年校友会存档记载的去向为广州宝洁。后续经历待核。",
+      "note": "校友名册将刘福珉列在 2000 级信电方向，去向为广州宝洁。班刊先后出现 00 级班长 Fumin Liu 和署名刘福珉（Lance）的求职记。英文名、ITP 年级、院系和广州宝洁线索可以互相核对。",
+      "summary": "在浙大时，刘福珉提出跨院系建设实习基地，后来与程柯一起参加宝洁终面。毕业去向写着广州宝洁。2012 年，宝洁团队为如何连续折叠、装箱成串的小包装提出国际申请，刘福珉列在发明人中。",
+      "category": "企业管理/工程",
+      "org": "广州宝洁（历史去向）／宝洁公司专利团队",
+      "role": "2000 级班长，包装设备发明人",
+      "asof": "2020-08-11 美国同族授权，现职待核",
+      "education": "浙江大学信电，创新与创业管理强化班 2000 级。通过班刊中的中英文署名核对。",
+      "career": "2003 年以班长身份写企业平台构建计划。2004 年写求职记，记录天津和广州的面试。宝洁名下同一组包装发明从国际申请走到中国内地、中国香港及美国公布、授权。",
       "life": "2004 年校友会《毕业感言》里，回顾班级经历如何启发自己重新思考目标，以及如何在竞争中保持冷静。",
+      "caution": "毕业去向、姓名中英文、公司和工作城市相合。发明署名不等同于专利所有权或个人股权，授权日也不证明当时仍在职。",
+      "aliases": [
+        "Lance Liu",
+        "Fumin Liu"
+      ],
       "revision": "补充核对",
-      "rank": 85,
+      "rank": 34,
       "enroll": [
         {
           "url": "https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm",
@@ -1776,9 +1809,88 @@
         {
           "url": "https://web.archive.org/web/20040627145544id_/http://ckc.zju.edu.cn:80/news/ReadNews.asp?NewsID=1187&BigClassID=22&SmallClassID=18&SpecialID=0",
           "title": "浙大竺发〔2004〕11号｜2004届特优荣誉证书"
+        },
+        {
+          "title": "强化班教务评论 2003 试行第二期 · 第 1 页，00 级班长 Fumin Liu 与企业平台设想",
+          "url": "https://web.archive.org/web/20050530070004id_/http://ckc.zju.edu.cn:80/qhb/ases/doc/review/AprII2003/review2.pdf#page=1"
+        },
+        {
+          "title": "浙大强化班《教务评论》2004 年 5 月号（总第 9 期） · 第 4 页，刘福珉的求职记",
+          "url": "https://web.archive.org/web/20051125013702id_/http://ckc.zju.edu.cn:80/qhb/downfile/Volume3.pdf#page=4"
+        },
+        {
+          "title": "浙大强化班《教务评论》2004 年 5 月号（总第 9 期） · 第 5 页，刘福珉与程柯赴天津终面",
+          "url": "https://web.archive.org/web/20051125013702id_/http://ckc.zju.edu.cn:80/qhb/downfile/Volume3.pdf#page=5"
         }
       ],
       "updates": [
+        {
+          "date": "2020-08-11",
+          "kind": "美国专利",
+          "title": "在美国找到七名发明人的对应英文署名",
+          "text": "美国专利 10,737,820 的权利人列宝洁公司，七名发明人中有 Runheng Zhou、Fumin Liu 等。中国文本中的前两位署名依次为周润恒和刘福珉。",
+          "match": "美国授权索引与中国同族页互证。这里未主张他个人负责某个特定部件。",
+          "sources": [
+            {
+              "title": "Justia Patents · 美国同族授权 10,737,820，2020-08-11",
+              "url": "https://patents.justia.com/patent/10737820"
+            },
+            {
+              "title": "Google Patents · CN104487353A 申请、发明人、同族及授权事件",
+              "url": "https://patents.google.com/patent/CN104487353A/en"
+            },
+            {
+              "title": "中国发明申请 CN104487353A · 中文文本，收于香港公布文件第 21 页",
+              "url": "https://patentimages.storage.googleapis.com/76/8a/0a/29c08e87c2f4a2/HK1206314A1.pdf#page=21"
+            }
+          ]
+        },
+        {
+          "date": "2017-06-09",
+          "kind": "专利授权",
+          "title": "同一个包装方法，在不同地方出现不同编号",
+          "text": "中国申请在 2015 年 4 月 1 日公布，2017 年 6 月 9 日授权公告 CN104487353B。香港相应申请于 2016 年公布，2018 年 6 月 1 日公布 HK1206314B。",
+          "match": "以国际申请号、专利家族页和发明人组核对。两个地区的文件没有重复计为两项独立发明。",
+          "sources": [
+            {
+              "title": "Google Patents · CN104487353A 申请、发明人、同族及授权事件",
+              "url": "https://patents.google.com/patent/CN104487353A/en"
+            },
+            {
+              "title": "Google Patents · 香港同族 HK1206314B，2018-06-01",
+              "url": "https://patents.google.com/patent/HK1206314B/en"
+            },
+            {
+              "title": "世界知识产权组织 · WO2014015477A1 国际公布及英文署名",
+              "url": "https://patentimages.storage.googleapis.com/c6/0a/19/6d0336b91779ea/WO2014015477A1.pdf#page=1"
+            }
+          ]
+        },
+        {
+          "date": "2014-01-30",
+          "kind": "包装发明",
+          "title": "流水线不停，怎样把连成一串的小袋放进箱子",
+          "text": "宝洁 2012 年 7 月 24 日提交国际申请 PCT/CN2012/079083，2014 年以 WO2014015477A1 公布。团队将折叠机构与暂时收纳的部件配合，让进入设备的包装片保持连续运动，同时折叠、转移到容器。",
+          "match": "国际文本写 LIU, Fumin。中国文本写刘福珉。申请人、同组发明人以及城市和早期职业经历相合，技术按团队成果表述。",
+          "sources": [
+            {
+              "title": "世界知识产权组织 · WO2014015477A1 国际公布及英文署名",
+              "url": "https://patentimages.storage.googleapis.com/c6/0a/19/6d0336b91779ea/WO2014015477A1.pdf#page=1"
+            },
+            {
+              "title": "中国发明申请 CN104487353A · 中文文本，收于香港公布文件第 21 页",
+              "url": "https://patentimages.storage.googleapis.com/76/8a/0a/29c08e87c2f4a2/HK1206314A1.pdf#page=21"
+            },
+            {
+              "title": "Google Patents · CN104487353A 申请、发明人、同族及授权事件",
+              "url": "https://patents.google.com/patent/CN104487353A/en"
+            },
+            {
+              "title": "Justia Patents · 美国同族授权 10,737,820，2020-08-11",
+              "url": "https://patents.justia.com/patent/10737820"
+            }
+          ]
+        },
         {
           "date": "2004-11-25",
           "kind": "班级记忆",
@@ -1789,6 +1901,48 @@
             {
               "title": "强化班校友会｜毕业感言（2004年）",
               "url": "https://web.archive.org/web/20050418202334id_/http://ckc.zju.edu.cn:80/qhb/alumni/elite.htm"
+            }
+          ]
+        },
+        {
+          "date": "2004-05",
+          "kind": "本人回忆",
+          "title": "和程柯一起去天津，后来又到广州",
+          "text": "他先复盘没能拿到 GE 财务管理培训生录用通知的经过。文章后半写到，他和 Chengke 一起赴天津参加宝洁终面，随后又到广州面试市场岗位。校友名册记录的去向是广州宝洁。",
+          "match": "同一期另一篇文章由程柯（Chengke）署名，文末感谢 Lance。两份本人回忆与校友去向相互印证。",
+          "sources": [
+            {
+              "title": "浙大强化班《教务评论》2004 年 5 月号（总第 9 期） · 第 4 页，刘福珉的求职记",
+              "url": "https://web.archive.org/web/20051125013702id_/http://ckc.zju.edu.cn:80/qhb/downfile/Volume3.pdf#page=4"
+            },
+            {
+              "title": "浙大强化班《教务评论》2004 年 5 月号（总第 9 期） · 第 5 页，刘福珉与程柯赴天津终面",
+              "url": "https://web.archive.org/web/20051125013702id_/http://ckc.zju.edu.cn:80/qhb/downfile/Volume3.pdf#page=5"
+            },
+            {
+              "title": "浙大强化班《教务评论》2004 年 5 月号（总第 9 期） · 第 2 页，程柯的求职回顾",
+              "url": "https://web.archive.org/web/20051125013702id_/http://ckc.zju.edu.cn:80/qhb/downfile/Volume3.pdf#page=2"
+            },
+            {
+              "title": "浙大强化班《教务评论》2004 年 5 月号（总第 9 期） · 第 3 页，程柯谈 ASES 与同伴支持",
+              "url": "https://web.archive.org/web/20051125013702id_/http://ckc.zju.edu.cn:80/qhb/downfile/Volume3.pdf#page=3"
+            }
+          ]
+        },
+        {
+          "date": "2003-04",
+          "kind": "校园项目",
+          "title": "为什么学生和接收实习的公司常常对不上需求",
+          "text": "刘福珉发现，公司不了解学生的专长，学生到岗才知道没有合适的任务。他提出在更多行业建立实习联系，行前把学习目标交给企业，由企业安排课题，结束后将报告和建议送回去，再将关系留给下一届。",
+          "match": "文章署名 Fumin Liu，注明 2000 级班长。这里只记录他的方案，未将文中拟联系的机构列作签约方。",
+          "sources": [
+            {
+              "title": "强化班教务评论 2003 试行第二期 · 第 1 页，00 级班长 Fumin Liu 与企业平台设想",
+              "url": "https://web.archive.org/web/20050530070004id_/http://ckc.zju.edu.cn:80/qhb/ases/doc/review/AprII2003/review2.pdf#page=1"
+            },
+            {
+              "title": "强化班教务评论 2003 试行第二期 · 第 3 页，实习课题和企业反馈安排",
+              "url": "https://web.archive.org/web/20050530070004id_/http://ckc.zju.edu.cn:80/qhb/ases/doc/review/AprII2003/review2.pdf#page=3"
             }
           ]
         }
@@ -2100,14 +2254,19 @@
     {
       "name": "沈淼达",
       "kind": "校友名册",
-      "status": "历史去向",
+      "status": "项目报道",
       "major": "生医",
       "history": "生物医学工程5年",
       "note": "2005年存档，毕业去向栏记载“生物医学工程5年”。仅代表当时记录。",
-      "summary": "2005 年校友会存档记载的去向为生物医学工程5年。后续经历待核。",
+      "summary": "沈淼达先在 2003 年的班刊上用 Miaoda Shen 署名，写管理沟通课后对班级建设的想法。同一期封面已经列他为副编。次年 5 月，刊载程柯和刘福珉求职文章的这一期由他主编。",
+      "category": "校园项目",
+      "org": "浙大强化班《教务评论》",
+      "role": "副编、主编及作者",
+      "asof": "2004-05 班刊",
       "life": "2004 年校友会《毕业感言》里，谈到新的学习环境如何激发热情、打开眼界。",
+      "caution": "按历史署名记载，后续职业需另证。",
       "revision": "补充核对",
-      "rank": 85,
+      "rank": 67,
       "enroll": [
         {
           "url": "https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm",
@@ -2138,6 +2297,27 @@
             {
               "title": "强化班校友会｜毕业感言（2004年）",
               "url": "https://web.archive.org/web/20050418202334id_/http://ckc.zju.edu.cn:80/qhb/alumni/elite.htm"
+            }
+          ]
+        },
+        {
+          "date": "2004-05",
+          "kind": "班刊文章",
+          "title": "从写课堂感受，到为同学组稿",
+          "text": "沈淼达先在 2003 年的班刊上用 Miaoda Shen 署名，写管理沟通课后对班级建设的想法。同一期封面已经列他为副编。次年 5 月，刊载程柯和刘福珉求职文章的这一期由他主编。",
+          "match": "两期封面中文名和 2003 年英文署名互证，名册列 2000 级生医。",
+          "sources": [
+            {
+              "title": "强化班教务评论 2003 试行第二期 · 封面与编务名单",
+              "url": "https://web.archive.org/web/20050530083958id_/http://ckc.zju.edu.cn:80/qhb/ases/doc/review/AprII2003/reivew2cover.pdf#page=1"
+            },
+            {
+              "title": "强化班教务评论 2003 试行第二期 · 第 13 页，Miaoda Shen 课程随笔",
+              "url": "https://web.archive.org/web/20050530070004id_/http://ckc.zju.edu.cn:80/qhb/ases/doc/review/AprII2003/review2.pdf#page=13"
+            },
+            {
+              "title": "浙大强化班《教务评论》2004 年 5 月号（总第 9 期） · 第 1 页，主编、编委与目录",
+              "url": "https://web.archive.org/web/20051125013702id_/http://ckc.zju.edu.cn:80/qhb/downfile/Volume3.pdf#page=1"
             }
           ]
         }
@@ -2899,16 +3079,41 @@
     {
       "name": "周洪龑",
       "kind": "校友名册",
-      "status": "历史去向",
+      "status": "项目报道",
       "major": "混合",
       "history": "浙大计算机读研",
       "note": "2005年存档，毕业去向栏记载“浙大计算机读研”。仅代表当时记录。",
-      "summary": "2005 年校友会存档记载的去向为浙大计算机读研。后续经历待核。",
-      "rank": 85,
+      "summary": "周洪龑记录了在德国三个月的经历，从办公室里遇到的程序员、临时工和语言障碍写起，讨论工作对一个人的意义。校友名册另列浙大计算机读研。",
+      "category": "校园项目",
+      "org": "浙大强化班《教务评论》",
+      "role": "《我的旅德手记》作者",
+      "asof": "2004-05 班刊",
+      "caution": "按历史署名记载，后续职业需另证。",
+      "revision": "补充核对",
+      "rank": 67,
       "enroll": [
         {
           "url": "https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm",
           "title": "浙江大学强化班校友会｜2000级校友名册（2005年存档，链接至去向统计页）"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2004-05",
+          "kind": "班刊文章",
+          "title": "在德国的三个月",
+          "text": "周洪龑记录了在德国三个月的经历，从办公室里遇到的程序员、临时工和语言障碍写起，讨论工作对一个人的意义。校友名册另列浙大计算机读研。",
+          "match": "署名与 2000 级名单一致。文章没有给出足以确认目前工作单位的资料。",
+          "sources": [
+            {
+              "title": "浙大强化班《教务评论》2004 年 5 月号（总第 9 期） · 第 6 页，周洪龑的旅德手记",
+              "url": "https://web.archive.org/web/20051125013702id_/http://ckc.zju.edu.cn:80/qhb/downfile/Volume3.pdf#page=6"
+            },
+            {
+              "title": "浙大强化班《教务评论》2004 年 5 月号（总第 9 期） · 第 10 页，周洪龑的工作观察与语言经历",
+              "url": "https://web.archive.org/web/20051125013702id_/http://ckc.zju.edu.cn:80/qhb/downfile/Volume3.pdf#page=10"
+            }
+          ]
         }
       ]
     },

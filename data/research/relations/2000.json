@@ -830,5 +830,73 @@
         "url": "https://www.doit.com.cn/p/251989.html"
       }
     ]
+  },
+  {
+    "id": "2000-刘福珉",
+    "other": "2000-程柯",
+    "date": "2004-05",
+    "a": "刘福珉",
+    "relation": "共同赴天津参加终面",
+    "b": "程柯",
+    "text": "刘福珉写到与 Chengke 同行，程柯的文章列出相应英文名并感谢 Lance。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙大强化班《教务评论》2004 年 5 月号（总第 9 期） · 第 4 页，刘福珉的求职记",
+        "url": "https://web.archive.org/web/20051125013702id_/http://ckc.zju.edu.cn:80/qhb/downfile/Volume3.pdf#page=4"
+      },
+      {
+        "title": "浙大强化班《教务评论》2004 年 5 月号（总第 9 期） · 第 5 页，刘福珉与程柯赴天津终面",
+        "url": "https://web.archive.org/web/20051125013702id_/http://ckc.zju.edu.cn:80/qhb/downfile/Volume3.pdf#page=5"
+      },
+      {
+        "title": "浙大强化班《教务评论》2004 年 5 月号（总第 9 期） · 第 2 页，程柯的求职回顾",
+        "url": "https://web.archive.org/web/20051125013702id_/http://ckc.zju.edu.cn:80/qhb/downfile/Volume3.pdf#page=2"
+      },
+      {
+        "title": "浙大强化班《教务评论》2004 年 5 月号（总第 9 期） · 第 3 页，程柯谈 ASES 与同伴支持",
+        "url": "https://web.archive.org/web/20051125013702id_/http://ckc.zju.edu.cn:80/qhb/downfile/Volume3.pdf#page=3"
+      }
+    ]
+  },
+  {
+    "id": "2000-刘福珉",
+    "other": "",
+    "date": "2012-07-24",
+    "a": "刘福珉",
+    "relation": "共同发明",
+    "b": "周润恒等六人",
+    "text": "个人列名和宝洁申请人身份分开看。国际申请 2014 年公布。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "世界知识产权组织 · WO2014015477A1 国际公布及英文署名",
+        "url": "https://patentimages.storage.googleapis.com/c6/0a/19/6d0336b91779ea/WO2014015477A1.pdf#page=1"
+      },
+      {
+        "title": "Google Patents · CN104487353A 申请、发明人、同族及授权事件",
+        "url": "https://patents.google.com/patent/CN104487353A/en"
+      }
+    ]
+  },
+  {
+    "id": "2000-刘福珉",
+    "other": "",
+    "date": "2017-06-09",
+    "a": "宝洁公司",
+    "relation": "中国发明授权记录",
+    "b": "CN104487353B",
+    "text": "同族汇总另列 US10737820B2。刘福珉是发明人之一。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "Google Patents · CN104487353A 申请、发明人、同族及授权事件",
+        "url": "https://patents.google.com/patent/CN104487353A/en"
+      },
+      {
+        "title": "Justia Patents · 美国同族授权 10,737,820，2020-08-11",
+        "url": "https://patents.justia.com/patent/10737820"
+      }
+    ]
   }
 ]

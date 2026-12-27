@@ -1110,5 +1110,133 @@
         "url": "https://ised-isde.canada.ca/cipo/trademark-search/pdf/2369630?lang=eng#page=2"
       }
     ]
+  },
+  {
+    "id": "2004-金良",
+    "other": "",
+    "date": "2023-07-14",
+    "a": "OnX Tough · K230445",
+    "relation": "主要对比产品",
+    "b": "High Impact Denture Base · K221678",
+    "text": "两份申报都由 SprintRay 提交。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "美国 FDA · K230445 · OnX Tough 申报人、主要与次要对比产品",
+        "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf23/K230445.pdf#page=4"
+      },
+      {
+        "title": "美国 FDA · K221678 · High Impact Denture Base 的主要对比产品",
+        "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf22/K221678.pdf#page=4"
+      }
+    ]
+  },
+  {
+    "id": "2004-金良",
+    "other": "",
+    "date": "2024-10-01",
+    "a": "Crown HT · K242277",
+    "relation": "申报对比产品",
+    "b": "Digital Crown · K222623",
+    "text": "美国 FDA 申报摘要第 5 页列出对比编号。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "美国 FDA · K242277 · Crown HT 的产品描述与对比产品",
+        "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf24/K242277.pdf#page=5"
+      },
+      {
+        "title": "美国 FDA · K222623 · Digital Crown 树脂申报摘要",
+        "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf22/K222623.pdf#page=4"
+      }
+    ]
+  },
+  {
+    "id": "2004-金良",
+    "other": "",
+    "date": "2026-04-15",
+    "a": "Midas Restore · K260661",
+    "relation": "申报对比产品",
+    "b": "Digital Crown · K222623",
+    "text": "美国 FDA 申报摘要第 5 页列出对比编号。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "美国 FDA · K260661 · Midas Restore 的对比产品及材料描述",
+        "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf26/K260661.pdf#page=5"
+      },
+      {
+        "title": "美国 FDA · K222623 · Digital Crown 树脂申报摘要",
+        "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf22/K222623.pdf#page=4"
+      }
+    ]
+  },
+  {
+    "id": "2004-金良",
+    "other": "",
+    "date": "2026-06-18",
+    "a": "GC America, Inc.",
+    "relation": "510(k) 申报人",
+    "b": "GRADIA PREMi · SRGC-06",
+    "text": "K261246 将 GC America 列作申请人。Gradia Premi 是同一登记项下的商品名。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "美国 FDA · 510(k) 决定记录 K261246 · GC America 的 SRGC-06",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261246"
+      },
+      {
+        "title": "美国 FDA · 医疗器械登记 · Gradia Premi、SRGC-06，制造商与申报编号",
+        "url": "https://www.accessdata.fda.gov/SCRIPTS/cdrh/cfdocs/cfRL/rl.cfm?lid=1015227&lpcd=EBF"
+      }
+    ]
+  },
+  {
+    "id": "2004-金良",
+    "other": "",
+    "date": "2026-06-18",
+    "a": "GRADIA PREMi · SRGC-06",
+    "relation": "申报对比产品",
+    "b": "Crown HT · K242277",
+    "text": "GC 的申报文件列 SprintRay 的 Crown HT 为对比产品。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "美国 FDA · K261246 · GC 送审的 SRGC-06 材料与配套打印机",
+        "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf26/K261246.pdf#page=5"
+      },
+      {
+        "title": "美国 FDA · 医疗器械登记 · Gradia Premi、SRGC-06，制造商与申报编号",
+        "url": "https://www.accessdata.fda.gov/SCRIPTS/cdrh/cfdocs/cfRL/rl.cfm?lid=1015227&lpcd=EBF"
+      },
+      {
+        "title": "美国 FDA · K242277 · Crown HT 的产品描述与对比产品",
+        "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf24/K242277.pdf#page=5"
+      }
+    ]
+  },
+  {
+    "id": "2004-金良",
+    "other": "",
+    "date": "2026-10-10",
+    "a": "GRADIA PREMi · SRGC-06",
+    "relation": "适配设备",
+    "b": "SprintRay MIDAS",
+    "text": "FDA 申报摘要和展会发布稿均说明产品与设备的对应关系。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "美国 FDA · K261246 · GC 送审的 SRGC-06 材料与配套打印机",
+        "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf26/K261246.pdf#page=5"
+      },
+      {
+        "title": "美国 FDA · 医疗器械登记 · Gradia Premi、SRGC-06，制造商与申报编号",
+        "url": "https://www.accessdata.fda.gov/SCRIPTS/cdrh/cfdocs/cfRL/rl.cfm?lid=1015227&lpcd=EBF"
+      },
+      {
+        "title": "企业发布稿 · GC 在 3DNext 展示为 Midas 设计的 GRADIA PREMi，2026-10-13",
+        "url": "https://www.prnewswire.com/news-releases/gc-america-a-century-of-restorative-material-science-now-on-the-midas-digital-press-302907206.html"
+      }
+    ]
   }
 ]

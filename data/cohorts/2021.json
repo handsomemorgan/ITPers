@@ -670,12 +670,16 @@
           "date": "2026-10-30",
           "kind": "海外产品",
           "title": "QIVIKA · 45 天，1,888 位支持者",
-          "text": "9 月 15 日至 10 月 30 日，Kickstarter 记录 7,886,717 港元支持额，目标 39,227 港元。产品与手机配合，应用扩展到观鸟、月球、户外远摄等。",
+          "text": "9 月 15 日至 10 月 30 日，Kickstarter 记录 7,886,717 港元支持额，目标 39,227 港元。产品可在望远观测和手机拍摄之间切换。品牌产品页还介绍了应用识别鸟类与星体的功能。",
           "match": "众筹页以 QIVIKA 名义发布。RFID 世界网把项目与星识、VIZTA 连接起来。金额按原项目页，未用首日新闻代替结项。",
           "sources": [
             {
               "url": "https://www.kickstarter.com/projects/qivika/turn-your-phone-into-a-smart-scope/description",
               "title": "Kickstarter · QIVIKA，2026-09-15 至 10-30"
+            },
+            {
+              "title": "QIVIKA · 观测、手机拍摄与应用识别功能",
+              "url": "https://qivika.com/products/qivika"
             },
             {
               "title": "RFID 世界网 · QIVIKA 与星识科技、VIZTA 的关系，2026-09-17",

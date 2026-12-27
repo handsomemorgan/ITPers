@@ -3935,5 +3935,143 @@
       }
     ],
     "note": "两届队伍有变动。不能据此把队员全部列为专利发明人，喻文轩的班籍也未获确认。"
+  },
+  {
+    "title": "同一期班刊的四位同班同学",
+    "date": "2005-04",
+    "kind": "编务协作",
+    "text": "2002 级胡恒怡、孔庆丽、范倩蕾和胡凯林一起做了《教务评论》总第 13 期。孔庆丽还为这一期写了一篇讨论如何评价团队贡献的文章。",
+    "members": [
+      {
+        "id": "2002-胡恒怡",
+        "role": "主编",
+        "sources": [
+          {
+            "title": "浙大强化班原站 · 第六期《教务评论》发布通知，2005 年 4 月存档（期次索引）",
+            "url": "https://web.archive.org/web/20050426063811id_/http://ckc.zju.edu.cn:80/qhb/showdetail.asp?id=29"
+          }
+        ]
+      },
+      {
+        "id": "2002-孔庆丽",
+        "role": "编委及作者",
+        "sources": [
+          {
+            "title": "浙大强化班原站 · 第六期《教务评论》发布通知，2005 年 4 月存档（期次索引）",
+            "url": "https://web.archive.org/web/20050426063811id_/http://ckc.zju.edu.cn:80/qhb/showdetail.asp?id=29"
+          }
+        ]
+      },
+      {
+        "id": "2002-范倩蕾",
+        "role": "编委",
+        "sources": [
+          {
+            "title": "浙大强化班原站 · 第六期《教务评论》发布通知，2005 年 4 月存档（期次索引）",
+            "url": "https://web.archive.org/web/20050426063811id_/http://ckc.zju.edu.cn:80/qhb/showdetail.asp?id=29"
+          }
+        ]
+      },
+      {
+        "id": "2002-胡凯林",
+        "role": "设计",
+        "sources": [
+          {
+            "title": "浙大强化班原站 · 第六期《教务评论》发布通知，2005 年 4 月存档（期次索引）",
+            "url": "https://web.archive.org/web/20050426063811id_/http://ckc.zju.edu.cn:80/qhb/showdetail.asp?id=29"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "浙大强化班原站 · 第六期《教务评论》发布通知，2005 年 4 月存档（期次索引）",
+        "url": "https://web.archive.org/web/20050426063811id_/http://ckc.zju.edu.cn:80/qhb/showdetail.asp?id=29"
+      }
+    ],
+    "note": "根据封面与录取表交叉核对。另有一位编委张博，未凭署名直接认定其年级。图片和全文未转载。"
+  },
+  {
+    "title": "同一期求职复盘，写到同一次天津面试",
+    "date": "2004-05",
+    "kind": "班刊与求职",
+    "text": "程柯在文章最后感谢 Lance。翻到下一篇，刘福珉（Lance）写到自己和 Chengke 去天津终面。另一位同班同学沈淼达负责这一期班刊。",
+    "members": [
+      {
+        "id": "2000-程柯",
+        "role": "作者，回忆两家公司的面试",
+        "sources": [
+          {
+            "title": "浙大强化班《教务评论》2004 年 5 月号（总第 9 期） · 第 2 页，程柯的求职回顾",
+            "url": "https://web.archive.org/web/20051125013702id_/http://ckc.zju.edu.cn:80/qhb/downfile/Volume3.pdf#page=2"
+          },
+          {
+            "title": "浙大强化班《教务评论》2004 年 5 月号（总第 9 期） · 第 3 页，程柯谈 ASES 与同伴支持",
+            "url": "https://web.archive.org/web/20051125013702id_/http://ckc.zju.edu.cn:80/qhb/downfile/Volume3.pdf#page=3"
+          }
+        ]
+      },
+      {
+        "id": "2000-刘福珉",
+        "role": "作者，写到与程柯同行",
+        "sources": [
+          {
+            "title": "浙大强化班《教务评论》2004 年 5 月号（总第 9 期） · 第 4 页，刘福珉的求职记",
+            "url": "https://web.archive.org/web/20051125013702id_/http://ckc.zju.edu.cn:80/qhb/downfile/Volume3.pdf#page=4"
+          },
+          {
+            "title": "浙大强化班《教务评论》2004 年 5 月号（总第 9 期） · 第 5 页，刘福珉与程柯赴天津终面",
+            "url": "https://web.archive.org/web/20051125013702id_/http://ckc.zju.edu.cn:80/qhb/downfile/Volume3.pdf#page=5"
+          }
+        ]
+      },
+      {
+        "id": "2000-沈淼达",
+        "role": "当期主编",
+        "sources": [
+          {
+            "title": "浙大强化班《教务评论》2004 年 5 月号（总第 9 期） · 第 1 页，主编、编委与目录",
+            "url": "https://web.archive.org/web/20051125013702id_/http://ckc.zju.edu.cn:80/qhb/downfile/Volume3.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "id": "2000-周洪龑",
+        "role": "同刊旅德手记作者",
+        "sources": [
+          {
+            "title": "浙大强化班《教务评论》2004 年 5 月号（总第 9 期） · 第 6 页，周洪龑的旅德手记",
+            "url": "https://web.archive.org/web/20051125013702id_/http://ckc.zju.edu.cn:80/qhb/downfile/Volume3.pdf#page=6"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "浙大强化班《教务评论》2004 年 5 月号（总第 9 期） · 第 1 页，主编、编委与目录",
+        "url": "https://web.archive.org/web/20051125013702id_/http://ckc.zju.edu.cn:80/qhb/downfile/Volume3.pdf#page=1"
+      },
+      {
+        "title": "浙大强化班《教务评论》2004 年 5 月号（总第 9 期） · 第 2 页，程柯的求职回顾",
+        "url": "https://web.archive.org/web/20051125013702id_/http://ckc.zju.edu.cn:80/qhb/downfile/Volume3.pdf#page=2"
+      },
+      {
+        "title": "浙大强化班《教务评论》2004 年 5 月号（总第 9 期） · 第 3 页，程柯谈 ASES 与同伴支持",
+        "url": "https://web.archive.org/web/20051125013702id_/http://ckc.zju.edu.cn:80/qhb/downfile/Volume3.pdf#page=3"
+      },
+      {
+        "title": "浙大强化班《教务评论》2004 年 5 月号（总第 9 期） · 第 4 页，刘福珉的求职记",
+        "url": "https://web.archive.org/web/20051125013702id_/http://ckc.zju.edu.cn:80/qhb/downfile/Volume3.pdf#page=4"
+      },
+      {
+        "title": "浙大强化班《教务评论》2004 年 5 月号（总第 9 期） · 第 5 页，刘福珉与程柯赴天津终面",
+        "url": "https://web.archive.org/web/20051125013702id_/http://ckc.zju.edu.cn:80/qhb/downfile/Volume3.pdf#page=5"
+      },
+      {
+        "title": "浙大强化班《教务评论》2004 年 5 月号（总第 9 期） · 第 6 页，周洪龑的旅德手记",
+        "url": "https://web.archive.org/web/20051125013702id_/http://ckc.zju.edu.cn:80/qhb/downfile/Volume3.pdf#page=6"
+      }
+    ],
+    "note": "赴天津同行的细节见刘福珉的回忆。主编与旅行文章作者按同刊关系展示。"
   }
 ]

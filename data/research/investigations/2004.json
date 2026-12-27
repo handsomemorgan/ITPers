@@ -3,7 +3,7 @@
     "id": "2004-金良",
     "title": "为什么金良投了反对票，迅实却走进了美国诊所",
     "key": "从卖设备到完成一次诊疗中的制作工序，关键决策发生在客户选择上。",
-    "story": "早年在玉环，金良做的是汽摩配厂要的自动检测设备。轴承订单被退回，技术能否工作与客户愿不愿意买，成了两道不同的题。第二次做打印机，海外众筹给了团队启动需求，却没给出复购理由。2015 年底，金良与合伙人花了三天逐项比较应用场景，最终把目光投向每个患者都要单独制作、牙医又希望尽快交付的产品。后来他主张先卖给技工厂，海外团队主张让牙医自己完成制作。那场他以 1 比 4 落败的表决，比单纯的融资额更能解释产品为何同时需要软件、树脂和后处理。公司的技术转向也留下旧业务的痕迹。2018 年，张靖和金良继续为绍兴中轴开发换向器矫正装置。后来，这家登记过轴承检测专利的公司又出现在柯桥区的项目清单里，成了迅实 3D 智能设备项目的建设单位。",
+    "story": "早年在玉环，金良做的是汽摩配厂要的自动检测设备。轴承订单被退回，技术能否工作与客户愿不愿意买，成了两道不同的题。第二次做打印机，海外众筹给了团队启动需求，却没给出复购理由。2015 年底，金良与合伙人花了三天逐项比较应用场景，最终把目光投向每个患者都要单独制作、牙医又希望尽快交付的产品。后来他主张先卖给技工厂，海外团队主张让牙医自己完成制作。那场他以 1 比 4 落败的表决，比单纯的融资额更能解释产品为何同时需要软件、树脂和后处理。公司的技术转向也留下旧业务的痕迹。2018 年，张靖和金良继续为绍兴中轴开发换向器矫正装置。后来，这家登记过轴承检测专利的公司又出现在柯桥区的项目清单里，成了迅实 3D 智能设备项目的建设单位。 读 2026 年的申报文件，还可以看到第三方材料商如何进入这套系统。SprintRay 的 Crown HT 与 Midas Restore 各有申报编号，两个产品都引用了早期的 Digital Crown。轮到 GC America 提交材料时，GC 又把 Crown HT 选作对比产品，并指定配合 Midas 使用。10 月在迈阿密亮相的 GRADIA PREMi，正是这份文件中的 SRGC-06。",
     "now": "绍兴团队披露自己始于 2013 年，洛杉矶团队从 2014 年讲起。美国法院的企业关系披露填上了两条创业史之间的一块空白。2026 年 SprintRay 公布与 Align 等的培训计划，12 月金良以迅实联合创始人、CEO 身份在浙大校友论坛谈出海。 香港和加拿大的 SprintRay 图形商标都列浙江迅实。美国文字商标记录则列 SprintRay, Inc.。商标与公司股权要分别查。",
     "question": "最值得核实的是每台在用设备每月带来多少材料与设计订单、经销商库存有多少、诊所复购是否持续。企业披露的份额不足以回答这些问题。还需最新股东名册及集团重组文件，才能判断最终权益和控制。",
     "sources": [
@@ -82,6 +82,30 @@
       {
         "title": "Furm · 美国文字商标 87421090，注册人和历年程序",
         "url": "https://furm.com/trademarks/sprintray-87421090"
+      },
+      {
+        "title": "美国 FDA · K242277 · Crown HT 的产品描述与对比产品",
+        "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf24/K242277.pdf#page=5"
+      },
+      {
+        "title": "美国 FDA · K260661 · Midas Restore 的对比产品及材料描述",
+        "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf26/K260661.pdf#page=5"
+      },
+      {
+        "title": "美国 FDA · K261246 · GC 送审的 SRGC-06 材料与配套打印机",
+        "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf26/K261246.pdf#page=5"
+      },
+      {
+        "title": "美国 FDA · 医疗器械登记 · Gradia Premi、SRGC-06，制造商与申报编号",
+        "url": "https://www.accessdata.fda.gov/SCRIPTS/cdrh/cfdocs/cfRL/rl.cfm?lid=1015227&lpcd=EBF"
+      },
+      {
+        "title": "企业发布稿 · GC 在 3DNext 展示为 Midas 设计的 GRADIA PREMi，2026-10-13",
+        "url": "https://www.prnewswire.com/news-releases/gc-america-a-century-of-restorative-material-science-now-on-the-midas-digital-press-302907206.html"
+      },
+      {
+        "title": "SprintRay 发布稿 · 迈阿密 3DNext 的产品组合与上市安排，2026-10-13",
+        "url": "https://www.prnewswire.com/news-releases/sprintray-expands-beyond-3d-printing-with-connected-digital-dentistry-platform-unveiled-at-3dnext-2026-302906373.html"
       }
     ]
   },

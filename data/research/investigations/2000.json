@@ -432,5 +432,55 @@
         "url": "https://cordis.europa.eu/project/id/249025"
       }
     ]
+  },
+  {
+    "id": "2000-刘福珉",
+    "title": "从两地面试到宝洁的一条包装线",
+    "key": "2004 年 5 月，当时还是浙大学生的刘福珉和程柯各写了一篇求职回顾。把两篇连起来读，才知道他们曾经一起去天津参加宝洁终面。",
+    "story": "刘福珉把没有拿到 GE 财务培训生录用通知的经历写在开头。说到宝洁，他记住了面试官如何沿着简历往下追问，连感光器的焊接细节都不放过。后来他又去广州参加市场岗位面试。校友名册上那一格简单的“广州宝洁”，只记录了结果。",
+    "now": "八年后，再次找到刘福珉这个名字是在宝洁的国际专利里。小包装从机器里接连出来，装满一箱却需要时间。团队考虑怎样在换箱和转移时保持进料连贯。国际申请、中国文本和美国授权把同一组发明人的中英文名对应起来。",
+    "question": "工作究竟怎样从求职阶段走向包装工程，尚缺岗位变动和项目分工的直接资料。未由此推断现职。",
+    "sources": [
+      {
+        "title": "强化班教务评论 2003 试行第二期 · 第 1 页，00 级班长 Fumin Liu 与企业平台设想",
+        "url": "https://web.archive.org/web/20050530070004id_/http://ckc.zju.edu.cn:80/qhb/ases/doc/review/AprII2003/review2.pdf#page=1"
+      },
+      {
+        "title": "浙大强化班《教务评论》2004 年 5 月号（总第 9 期） · 第 4 页，刘福珉的求职记",
+        "url": "https://web.archive.org/web/20051125013702id_/http://ckc.zju.edu.cn:80/qhb/downfile/Volume3.pdf#page=4"
+      },
+      {
+        "title": "浙大强化班《教务评论》2004 年 5 月号（总第 9 期） · 第 5 页，刘福珉与程柯赴天津终面",
+        "url": "https://web.archive.org/web/20051125013702id_/http://ckc.zju.edu.cn:80/qhb/downfile/Volume3.pdf#page=5"
+      },
+      {
+        "title": "浙大强化班《教务评论》2004 年 5 月号（总第 9 期） · 第 2 页，程柯的求职回顾",
+        "url": "https://web.archive.org/web/20051125013702id_/http://ckc.zju.edu.cn:80/qhb/downfile/Volume3.pdf#page=2"
+      },
+      {
+        "title": "浙大强化班《教务评论》2004 年 5 月号（总第 9 期） · 第 3 页，程柯谈 ASES 与同伴支持",
+        "url": "https://web.archive.org/web/20051125013702id_/http://ckc.zju.edu.cn:80/qhb/downfile/Volume3.pdf#page=3"
+      },
+      {
+        "title": "世界知识产权组织 · WO2014015477A1 国际公布及英文署名",
+        "url": "https://patentimages.storage.googleapis.com/c6/0a/19/6d0336b91779ea/WO2014015477A1.pdf#page=1"
+      },
+      {
+        "title": "中国发明申请 CN104487353A · 中文文本，收于香港公布文件第 21 页",
+        "url": "https://patentimages.storage.googleapis.com/76/8a/0a/29c08e87c2f4a2/HK1206314A1.pdf#page=21"
+      },
+      {
+        "title": "Google Patents · CN104487353A 申请、发明人、同族及授权事件",
+        "url": "https://patents.google.com/patent/CN104487353A/en"
+      },
+      {
+        "title": "Google Patents · 香港同族 HK1206314B，2018-06-01",
+        "url": "https://patents.google.com/patent/HK1206314B/en"
+      },
+      {
+        "title": "Justia Patents · 美国同族授权 10,737,820，2020-08-11",
+        "url": "https://patents.justia.com/patent/10737820"
+      }
+    ]
   }
 ]

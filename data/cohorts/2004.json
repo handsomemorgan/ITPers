@@ -953,6 +953,77 @@
           ]
         },
         {
+          "date": "2026-10-13",
+          "kind": "业务扩展",
+          "title": "把口扫软件接进设计和生产页面",
+          "text": "美国团队负责人 Amir Mansouri 谈到，诊所过去依靠第三方集成把扫描结果传到打印系统。公司此次发布无线彩色口扫仪 Foundation 和 ScanOS，把扫描入口放到云端设计、生产工具旁。Nano 系列则将打印、清洗和固化三台设备组合起来。",
+          "match": "展会稿列 11 月为预计首批交付时间。没有用预计发货、累计制作的零件数代替真实销量，亦未认定金良个人上台发言。",
+          "sources": [
+            {
+              "title": "SprintRay 发布稿 · 迈阿密 3DNext 的产品组合与上市安排，2026-10-13",
+              "url": "https://www.prnewswire.com/news-releases/sprintray-expands-beyond-3d-printing-with-connected-digital-dentistry-platform-unveiled-at-3dnext-2026-302906373.html"
+            },
+            {
+              "title": "SprintRay · Nano、Foundation 和 ScanOS，2026-10-13",
+              "url": "https://sprintray.com/sprintray-unveils-nano-foundation-scanos/"
+            }
+          ]
+        },
+        {
+          "date": "2026-10-10",
+          "kind": "材料合作",
+          "title": "顺着编号查到 GC 的材料怎样用上 Midas",
+          "text": "GC 在迈阿密的 3DNext 展会上展示 GRADIA PREMi。美国器械登记把 Gradia Premi 和 SRGC-06 列在一起，指向 6 月 18 日通过的 K261246。申报摘要第 5 页写明它配合 SprintRay MIDAS 打印机使用，并把 SprintRay 的 Crown HT 列作对比产品。",
+          "match": "申报人 GC America 与登记制造商 GC Dental Products 分列。可以确认设备适配和材料合作，没有据此认定股权、独家供应或采购金额。",
+          "sources": [
+            {
+              "title": "美国 FDA · 医疗器械登记 · Gradia Premi、SRGC-06，制造商与申报编号",
+              "url": "https://www.accessdata.fda.gov/SCRIPTS/cdrh/cfdocs/cfRL/rl.cfm?lid=1015227&lpcd=EBF"
+            },
+            {
+              "title": "美国 FDA · 510(k) 决定记录 K261246 · GC America 的 SRGC-06",
+              "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261246"
+            },
+            {
+              "title": "美国 FDA · K261246 · GC 送审的 SRGC-06 材料与配套打印机",
+              "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf26/K261246.pdf#page=5"
+            },
+            {
+              "title": "企业发布稿 · GC 在 3DNext 展示为 Midas 设计的 GRADIA PREMi，2026-10-13",
+              "url": "https://www.prnewswire.com/news-releases/gc-america-a-century-of-restorative-material-science-now-on-the-midas-digital-press-302907206.html"
+            },
+            {
+              "title": "Dentistry Today · GC 与 SprintRay 介绍新材料，2026-10-14",
+              "url": "https://www.dentistrytoday.com/gc-and-sprintray-introduce-new-hybrid-ceramic-restorative-material/"
+            }
+          ]
+        },
+        {
+          "date": "2026-04-15",
+          "kind": "材料申报",
+          "title": "Midas 设备与 Midas Restore 材料的时间差",
+          "text": "金良在 2025 年就演示过 Midas 胶囊。FDA 在 2026 年 4 月 15 日作出实质等同决定的 K260661，品名是 Midas Restore。文件将其描述为配合扫描数据和 3D 打印机使用的光聚合树脂。SprintRay 于 9 月 1 日发布材料介绍。",
+          "match": "按官网演示、监管决定和产品介绍三个日期分别核对。K260661 对应材料。",
+          "sources": [
+            {
+              "title": "美国 FDA · 510(k) 决定记录 K260661 · Midas Restore",
+              "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260661"
+            },
+            {
+              "title": "美国 FDA · K260661 · Midas Restore 的对比产品及材料描述",
+              "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf26/K260661.pdf#page=5"
+            },
+            {
+              "title": "SprintRay · Midas Restore 材料介绍，2026-09-01",
+              "url": "https://sprintray.com/midas-restore-definitive-restorative/"
+            },
+            {
+              "title": "迅实科技｜金良演示 Midas 胶囊与椅旁工作流",
+              "url": "https://www.soonsolid.com/news-40"
+            }
+          ]
+        },
+        {
           "date": "2026-01-21",
           "kind": "经营方向",
           "title": "把口扫、设计、打印与后处理放进同一套产品",
@@ -1000,6 +1071,23 @@
           ]
         },
         {
+          "date": "2025-04-29",
+          "kind": "材料申报",
+          "title": "Apex Flex 面向活动局部义齿",
+          "text": "SprintRay 用光聚合树脂配合三维扫描和逐层打印制作局部义齿。K250617 摘要还列出两种热塑性材料作为对比产品，便于核对制造路径的差异。",
+          "match": "以申报摘要及 FDA 实质等同决定为据，不比较临床表现。",
+          "sources": [
+            {
+              "title": "美国 FDA · 510(k) 决定记录 K250617 · Apex Flex",
+              "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K250617"
+            },
+            {
+              "title": "美国 FDA · K250617 · Apex Flex 的适用范围与材料类型",
+              "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf25/K250617.pdf#page=5"
+            }
+          ]
+        },
+        {
           "date": "2025-03",
           "kind": "产品",
           "title": "Midas 把材料和打印耗材做成胶囊",
@@ -1034,12 +1122,41 @@
           ]
         },
         {
+          "date": "2024-11-26",
+          "kind": "材料申报",
+          "title": "Crown HT 与临时冠桥材料分开申报",
+          "text": "Crown HT（K242277）在 10 月 1 日获得实质等同决定。11 月 26 日的另一条记录是 Digital Temp（K242559），分类是临时冠桥树脂。",
+          "match": "两份决定的申请主体都是 SprintRay，产品名、分类和日期分别核对。",
+          "sources": [
+            {
+              "title": "美国 FDA · 510(k) 决定记录 K242277 · Crown HT",
+              "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K242277"
+            },
+            {
+              "title": "美国 FDA · K242277 · Crown HT 的产品描述与对比产品",
+              "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf24/K242277.pdf#page=5"
+            },
+            {
+              "title": "美国 FDA · 510(k) 决定记录 K242559 · Digital Temp",
+              "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K242559"
+            }
+          ]
+        },
+        {
           "date": "2023-07-14",
           "kind": "产品",
           "title": "OnX Tough 的美国监管记录",
-          "text": "FDA 记录 K230445 的申请人为 SprintRay Inc.，产品是 OnX Tough，结论为实质等同。该记录仅支持这一材料及文件所列用途，不能外推至所有树脂、打印机或整个企业。",
-          "match": "美国申报主体与迅实所述海外品牌对应，企业关系另见法院披露。该项为产品事件。",
+          "text": "SprintRay Inc. 的 OnX Tough 获 FDA 实质等同决定（K230445）。申报摘要第 4 页把公司上一年申报的 High Impact Denture Base（K221678）列为主要对比产品，另列 K151142 为次要对比产品。",
+          "match": "可按两份申报摘要追溯对比关系。结论限于文件所列用途，不能外推到所有树脂和打印机。",
           "sources": [
+            {
+              "title": "美国 FDA · K230445 · OnX Tough 申报人、主要与次要对比产品",
+              "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf23/K230445.pdf#page=4"
+            },
+            {
+              "title": "美国 FDA · K221678 · High Impact Denture Base 的主要对比产品",
+              "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf22/K221678.pdf#page=4"
+            },
             {
               "title": "美国 FDA｜OnX Tough 的 510(k) 记录 K230445",
               "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K230445"
@@ -1098,6 +1215,52 @@
             {
               "title": "柯桥区 2025 年现代产业重点项目建设计划",
               "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web2944/site/attach/0/29ae496eaad24ffe8c378f1862521cb5.pdf#page=1"
+            }
+          ]
+        },
+        {
+          "date": "2022-12-14",
+          "kind": "材料申报",
+          "title": "一份 Digital Crown 记录串起后来的两款材料",
+          "text": "FDA 于这一天对 SprintRay 的 Digital Crown 作出实质等同决定，编号 K222623。翻到 2024 年 Crown HT 和 2026 年 Midas Restore 的申报摘要，两份文件都选了它作为对比产品。",
+          "match": "按三次申报的编号核对。选择同一个对比产品不表示三者配方一致。",
+          "sources": [
+            {
+              "title": "美国 FDA · 510(k) 决定记录 K222623 · Digital Crown",
+              "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K222623"
+            },
+            {
+              "title": "美国 FDA · K222623 · Digital Crown 树脂申报摘要",
+              "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf22/K222623.pdf#page=4"
+            },
+            {
+              "title": "美国 FDA · K242277 · Crown HT 的产品描述与对比产品",
+              "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf24/K242277.pdf#page=5"
+            },
+            {
+              "title": "美国 FDA · K260661 · Midas Restore 的对比产品及材料描述",
+              "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf26/K260661.pdf#page=5"
+            }
+          ]
+        },
+        {
+          "date": "2022-11-10",
+          "kind": "材料申报",
+          "title": "义齿基托材料的两份美国记录",
+          "text": "SprintRay 在 9 月 14 日和 11 月 10 日分获两项实质等同决定，对应 Denture Base（K220979）和 High Impact Denture Base（K221678）。后者的申报摘要还把 3D 打印机、固化灯等列为配套设备。",
+          "match": "两个编号分别对应材料，记录本身未涵盖整套设备。",
+          "sources": [
+            {
+              "title": "美国 FDA · 510(k) 决定记录 K220979 · SprintRay Denture Base",
+              "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K220979"
+            },
+            {
+              "title": "美国 FDA · 510(k) 决定记录 K221678 · SprintRay High Impact Denture Base",
+              "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K221678"
+            },
+            {
+              "title": "美国 FDA · K221678 · High Impact Denture Base 的主要对比产品",
+              "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf22/K221678.pdf#page=4"
             }
           ]
         },

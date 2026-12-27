@@ -2238,15 +2238,43 @@
     {
       "name": "胡恒怡",
       "kind": "录取公示",
-      "status": "名单记录",
+      "status": "项目报道",
       "group": "本科生",
       "major": "人文",
       "note": "2004年6月录取。附件列出院系简称，按原表保留。",
-      "summary": "名册所列院系或专业为人文。见竺院录取名单，未核实后续经历。",
+      "summary": "主持编辑这期班刊。它把四份求职或升学复盘、两篇海外见闻、两篇班级协作随笔编在了一起。",
+      "category": "校园项目",
+      "org": "浙大强化班《教务评论》第六期（总第 13 期）",
+      "role": "主编",
+      "asof": "2005-04 班刊",
+      "caution": "只确认当期班刊的署名与工作，现职待核。",
+      "revision": "补充核对",
+      "rank": 66,
       "enroll": [
         {
           "url": "https://web.archive.org/web/20040623215139id_/http://ckc.zju.edu.cn:80/news/ReadNews.asp?NewsID=1164&BigClassID=22&SmallClassID=18&SpecialID=0",
           "title": "公布竺可桢学院2002级创新与创业管理强化班录取名单的通知（原站存档）"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2005-04",
+          "kind": "班刊编辑",
+          "title": "2005 年 4 月号 · 主编",
+          "text": "封面列胡恒怡为主编，张博、孔庆丽和范倩蕾为编委，胡凯林负责设计。目录收录八篇文章。",
+          "match": "封面在同一组编务署名中列四位 2002 级录取者。链接定位校方发布通知，姓名及分工据 2005 年 4 月刊封面原件。",
+          "sources": [
+            {
+              "title": "浙大强化班原站 · 第六期《教务评论》发布通知，2005 年 4 月存档（期次索引）",
+              "url": "https://web.archive.org/web/20050426063811id_/http://ckc.zju.edu.cn:80/qhb/showdetail.asp?id=29"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "历史刊物 · 浙大强化班《教务评论》第六期（总第 13 期），2005 年 4 月，封面编委和目录，PDF 第 1–2 页",
+          "archival": true
         }
       ]
     },
@@ -2314,15 +2342,56 @@
     {
       "name": "孔庆丽",
       "kind": "录取公示",
-      "status": "名单记录",
+      "status": "项目报道",
       "group": "本科生",
       "major": "生仪",
       "note": "2004年6月录取。附件列出院系简称，按原表保留。",
-      "summary": "名册所列院系或专业为生仪。见竺院录取名单，未核实后续经历。",
+      "summary": "参与编务，也把自己对组队、分工、沟通和评价贡献的观察写进班刊。",
+      "category": "校园项目",
+      "org": "浙大强化班《教务评论》第六期（总第 13 期）",
+      "role": "编委及作者",
+      "asof": "2005-04 班刊",
+      "caution": "只确认当期班刊的署名与工作，现职待核。",
+      "revision": "补充核对",
+      "rank": 66,
       "enroll": [
         {
           "url": "https://web.archive.org/web/20040623215139id_/http://ckc.zju.edu.cn:80/news/ReadNews.asp?NewsID=1164&BigClassID=22&SmallClassID=18&SpecialID=0",
           "title": "公布竺可桢学院2002级创新与创业管理强化班录取名单的通知（原站存档）"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2005-04",
+          "kind": "班刊编辑",
+          "title": "2005 年 4 月号 · 编委及作者",
+          "text": "封面列胡恒怡为主编，张博、孔庆丽和范倩蕾为编委，胡凯林负责设计。目录收录八篇文章。",
+          "match": "封面在同一组编务署名中列四位 2002 级录取者。链接定位校方发布通知，姓名及分工据 2005 年 4 月刊封面原件。",
+          "sources": [
+            {
+              "title": "浙大强化班原站 · 第六期《教务评论》发布通知，2005 年 4 月存档（期次索引）",
+              "url": "https://web.archive.org/web/20050426063811id_/http://ckc.zju.edu.cn:80/qhb/showdetail.asp?id=29"
+            }
+          ]
+        },
+        {
+          "date": "2005-04",
+          "kind": "班刊文章",
+          "title": "用一颗真实的心去感受你——强化班",
+          "text": "孔庆丽从同学为什么愿意组队写起，追问大家都在投入时间时，该怎样理解不同人的贡献。文中还谈到讨论时一味赞美和过分挑剔都可能妨碍解决问题。",
+          "match": "录取表、编委栏、目录和正文署名一致。校方链接为期次通知。原刊第 17–18 页，PDF 第 19 页起，见目录及署名。",
+          "sources": [
+            {
+              "title": "浙大强化班原站 · 第六期《教务评论》发布通知，2005 年 4 月存档（期次索引）",
+              "url": "https://web.archive.org/web/20050426063811id_/http://ckc.zju.edu.cn:80/qhb/showdetail.asp?id=29"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "历史刊物 · 浙大强化班《教务评论》第六期（总第 13 期），2005 年 4 月，封面编委和目录，PDF 第 1–2 页",
+          "archival": true
         }
       ]
     },
@@ -2374,12 +2443,18 @@
     {
       "name": "居立",
       "kind": "录取公示",
-      "status": "名单记录",
+      "status": "项目报道",
       "group": "本科生",
       "major": "外国语",
       "note": "2004年6月录取。附件列出院系简称，按原表保留。",
-      "summary": "名册所列院系或专业为外国语。见竺院录取名单，未核实后续经历。",
+      "summary": "居立写到，管理学团队作业最初在嘈杂的食堂讨论。调研慢下来后，实际进度与计划的差距迟迟没能传回组内。直到最后一堂课再谈团队，居立才把这些经历和课堂概念逐一对照。",
+      "category": "校园项目",
+      "org": "《教务评论》班刊",
+      "role": "《这是我的团队》作者",
+      "asof": "2005-04 班刊",
+      "caution": "作者自述第一学期的团队作业。录取表、同年活动名单及目录均有其名。",
       "revision": "补充核对",
+      "rank": 68,
       "enroll": [
         {
           "url": "https://web.archive.org/web/20040623215139id_/http://ckc.zju.edu.cn:80/news/ReadNews.asp?NewsID=1164&BigClassID=22&SmallClassID=18&SpecialID=0",
@@ -2387,6 +2462,19 @@
         }
       ],
       "updates": [
+        {
+          "date": "2005-04",
+          "kind": "班刊文章",
+          "title": "这是我的团队",
+          "text": "居立写到，管理学团队作业最初在嘈杂的食堂讨论。调研慢下来后，实际进度与计划的差距迟迟没能传回组内。直到最后一堂课再谈团队，居立才把这些经历和课堂概念逐一对照。",
+          "match": "作者自述第一学期的团队作业。录取表、同年活动名单及目录均有其名。校方链接为期次通知。原刊第 19–20 页，PDF 第 21 页起，见目录及署名。",
+          "sources": [
+            {
+              "title": "浙大强化班原站 · 第六期《教务评论》发布通知，2005 年 4 月存档（期次索引）",
+              "url": "https://web.archive.org/web/20050426063811id_/http://ckc.zju.edu.cn:80/qhb/showdetail.asp?id=29"
+            }
+          ]
+        },
         {
           "date": "2004-11-30",
           "kind": "班级服务",
@@ -2399,6 +2487,12 @@
               "url": "https://web.archive.org/web/20050418202849id_/http://ckc.zju.edu.cn:80/qhb/alumni/organization.htm"
             }
           ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "历史刊物 · 浙大强化班《教务评论》第六期（总第 13 期），第 19–20 页，PDF 第 21 页起，这是我的团队",
+          "archival": true
         }
       ]
     },
@@ -2450,15 +2544,43 @@
     {
       "name": "胡凯林",
       "kind": "录取公示",
-      "status": "名单记录",
+      "status": "项目报道",
       "group": "本科生",
       "major": "信息",
       "note": "2004年6月录取。附件列出院系简称，按原表保留。",
-      "summary": "名册所列院系或专业为信息。见竺院录取名单，未核实后续经历。",
+      "summary": "列在 2005 年 4 月号的设计栏。本期目录把毕业选择、海外经历和班级协作分成三个栏目。",
+      "category": "校园项目",
+      "org": "浙大强化班《教务评论》第六期（总第 13 期）",
+      "role": "设计",
+      "asof": "2005-04 班刊",
+      "caution": "只确认当期班刊的署名与工作，现职待核。",
+      "revision": "补充核对",
+      "rank": 66,
       "enroll": [
         {
           "url": "https://web.archive.org/web/20040623215139id_/http://ckc.zju.edu.cn:80/news/ReadNews.asp?NewsID=1164&BigClassID=22&SmallClassID=18&SpecialID=0",
           "title": "公布竺可桢学院2002级创新与创业管理强化班录取名单的通知（原站存档）"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2005-04",
+          "kind": "班刊编辑",
+          "title": "2005 年 4 月号 · 设计",
+          "text": "封面列胡恒怡为主编，张博、孔庆丽和范倩蕾为编委，胡凯林负责设计。目录收录八篇文章。",
+          "match": "封面在同一组编务署名中列四位 2002 级录取者。链接定位校方发布通知，姓名及分工据 2005 年 4 月刊封面原件。",
+          "sources": [
+            {
+              "title": "浙大强化班原站 · 第六期《教务评论》发布通知，2005 年 4 月存档（期次索引）",
+              "url": "https://web.archive.org/web/20050426063811id_/http://ckc.zju.edu.cn:80/qhb/showdetail.asp?id=29"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "历史刊物 · 浙大强化班《教务评论》第六期（总第 13 期），2005 年 4 月，封面编委和目录，PDF 第 1–2 页",
+          "archival": true
         }
       ]
     },
@@ -2541,16 +2663,43 @@
     {
       "name": "贺赛",
       "kind": "录取公示",
-      "status": "名单记录",
+      "status": "项目报道",
       "group": "本科生",
       "major": "信息",
       "note": "2004年6月录取。附件列出院系简称，按原表保留。",
-      "summary": "名册所列院系或专业为信息。见竺院录取名单，未核实后续经历。",
+      "summary": "贺赛回顾在英国坐火车、观察天气、走访爱丁堡以及与房东交流的经历。这是一篇从日常小事写起的旅行随笔。",
+      "category": "校园项目",
+      "org": "《教务评论》班刊",
+      "role": "《岛国记行》作者",
+      "asof": "2005-04 班刊",
+      "caution": "录取表与班刊目录、正文均列贺赛。游记不作为留学、学位或工作经历的依据。",
       "revision": "补充核对",
+      "rank": 68,
       "enroll": [
         {
           "url": "https://web.archive.org/web/20040623215139id_/http://ckc.zju.edu.cn:80/news/ReadNews.asp?NewsID=1164&BigClassID=22&SmallClassID=18&SpecialID=0",
           "title": "公布竺可桢学院2002级创新与创业管理强化班录取名单的通知（原站存档）"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2005-04",
+          "kind": "班刊文章",
+          "title": "岛国记行",
+          "text": "贺赛回顾在英国坐火车、观察天气、走访爱丁堡以及与房东交流的经历。这是一篇从日常小事写起的旅行随笔。",
+          "match": "录取表与班刊目录、正文均列贺赛。游记不作为留学、学位或工作经历的依据。校方链接为期次通知。原刊第 15–16 页，PDF 第 17 页起，见目录及署名。",
+          "sources": [
+            {
+              "title": "浙大强化班原站 · 第六期《教务评论》发布通知，2005 年 4 月存档（期次索引）",
+              "url": "https://web.archive.org/web/20050426063811id_/http://ckc.zju.edu.cn:80/qhb/showdetail.asp?id=29"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "历史刊物 · 浙大强化班《教务评论》第六期（总第 13 期），第 15–16 页，PDF 第 17 页起，岛国记行",
+          "archival": true
         }
       ]
     },
@@ -2692,15 +2841,279 @@
     {
       "name": "范倩蕾",
       "kind": "录取公示",
-      "status": "名单记录",
+      "status": "人物资料",
       "group": "本科生",
       "major": "竺可桢",
-      "note": "2004年6月录取。附件列出院系简称，按原表保留。",
-      "summary": "名册所列院系或专业为竺可桢。见竺院录取名单，未核实后续经历。",
+      "note": "浙大录取公示的姓名、2002 级和竺可桢学院，与本人职业页的学校、学院、年份相合。摩根士丹利中英文研究团队表把 Qianlei Fan 与范倩蕾并列，上市公司年报另载雇主和中文姓名。",
+      "summary": "范倩蕾研究货怎样从港口运出去、人为什么愿意订下一张机票。她在华泰联合和银河证券写过集装箱码头、干散货和重吊船研究，后来进入摩根士丹利亚洲。2026 年，她在节目中讨论旅游消费，又与亚洲团队研究原油补库如何影响油轮运力。",
+      "category": "投资研究/交通运输",
+      "org": "摩根士丹利亚洲有限公司（Morgan Stanley Asia Limited）",
+      "role": "中国内地及香港交通运输与基础设施股票分析师，CFA",
+      "asof": "2026-12 公开名册及 2026-08 署名研报",
+      "education": "2002—2006 年就读浙江大学竺可桢学院。2002 级创新与创业管理强化班录取名单列其院系为竺可桢。",
+      "career": "2010 年以华泰联合研报联系人身份出现，2011 年署名分析师，2013 年已有银河证券署名报告。2015 年末进入摩根士丹利亚洲的公开从业记录。此后研究涵盖航运、港口、机场、综合物流与出行需求。",
+      "life": "在校时是强化班《教务评论》2005 年 4 月号编委，和胡恒怡、孔庆丽、胡凯林一起参与这期班刊。",
+      "caution": "研究覆盖、公司调研和股票持有是三件不同的事。未发现足以确认其本人持有这些公司股份或担任董事的披露。节目及研报中的预测按发表时点记录。",
+      "tag": "国际业务",
+      "aliases": [
+        "Qianlei Fan",
+        "Fan Qianlei"
+      ],
+      "revision": "补充核对",
+      "rank": 15,
       "enroll": [
         {
           "url": "https://web.archive.org/web/20040623215139id_/http://ckc.zju.edu.cn:80/news/ReadNews.asp?NewsID=1164&BigClassID=22&SmallClassID=18&SpecialID=0",
           "title": "公布竺可桢学院2002级创新与创业管理强化班录取名单的通知（原站存档）"
+        },
+        {
+          "title": "Qianlei Fan · 个人职业页，摩根士丹利、浙江大学竺可桢学院 2002–2006（公开索引）",
+          "url": "https://hk.linkedin.com/in/qianlei-fan-489b64129"
+        },
+        {
+          "title": "摩根士丹利 · 2025 亚洲研究团队中文名单，运输组中英文对照",
+          "url": "https://www.morganstanley.com/asiaresearch/assets/pdf/morgan-stanley-2025-all-asia-research-team-CN.pdf#page=1"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-08-17",
+          "kind": "国际合作",
+          "title": "从原油补库推演油轮运力",
+          "text": "摩根士丹利亚洲研究手册将油轮运输列为她的代表报告。她和 Takuya Osaka、Mayank Maheshwari、Evan Chen 共同署名，从能源安全、补库存需求和船舶供给讨论运价。",
+          "match": "手册 PDF 第 24 页上半部同时给出肖像、报告日期和首页。2027 是调查年度，报告写于 2026 年。",
+          "sources": [
+            {
+              "title": "摩根士丹利 · 分析师手册，PDF 第 24 页，Qianlei Fan 及油轮运输研究首页",
+              "url": "https://www.morganstanley.com/asiaresearch/assets/pdf/2027/morgan-stanley-2027-all-asia-research-brochure.pdf#page=24"
+            },
+            {
+              "title": "摩根士丹利 · 2027 Extel 亚洲研究团队候选人名单，2026 年 11 月登记说明",
+              "url": "https://www.morganstanley.com/asiaresearch/assets/pdf/2027/morgan-stanley-2027-all-asia-research-team.pdf#page=1"
+            }
+          ]
+        },
+        {
+          "date": "2026-03-03",
+          "kind": "公开节目",
+          "title": "把一次旅行拆成人次、单次消费与国际航线",
+          "text": "她从春节出行讲起，解释旅游总收入如何受出行次数和单次消费共同影响，又讨论假期安排、文体活动、入境与出境客流怎样改变航空需求。",
+          "match": "摩根士丹利配有文字稿，列讲者及其研究领域。",
+          "sources": [
+            {
+              "title": "摩根士丹利 · Thoughts on the Market，2026-03-03，中国旅游和消费",
+              "url": "https://www.morganstanley.com/insights/podcasts/thoughts-on-the-market/china-travel-industry-economic-growth-qianlei-fan"
+            }
+          ]
+        },
+        {
+          "date": "2025-04-24",
+          "kind": "研究覆盖",
+          "title": "两年港口年报都能找到中文姓名",
+          "text": "中远海运港口 2023、2024 年报的投资者关系章节连续列出摩根士丹利亚洲的范倩蕾。东方海外国际和太平洋航运也在各自的研究分析师页面列出 Qianlei Fan。",
+          "match": "公司侧披露印证研究范围。年报发布日期与覆盖年份分开记录。",
+          "sources": [
+            {
+              "title": "港交所 · 中远海运港口 2023 年报，第 49 页，分析员名单",
+              "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0417/11162806/2024041700548_c.pdf#page=4"
+            },
+            {
+              "title": "港交所 · 中远海运港口 2024 年报，第 41 页，分析员名单",
+              "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2025/0424/11639022/2025042401220_c.pdf#page=4"
+            },
+            {
+              "title": "东方海外国际 · 研究分析师名单，Morgan Stanley 栏",
+              "url": "https://www.ooilgroup.com/investorrelations/analystlist/Pages/default.aspx"
+            },
+            {
+              "title": "太平洋航运 · 研究分析员及评级总览，2026 年",
+              "url": "https://www.pacificbasin.com/sc/ir/research.php"
+            },
+            {
+              "title": "摩根士丹利 · 2025 亚洲研究团队中文名单，运输组中英文对照",
+              "url": "https://www.morganstanley.com/asiaresearch/assets/pdf/morgan-stanley-2025-all-asia-research-team-CN.pdf#page=1"
+            }
+          ]
+        },
+        {
+          "date": "2025-02-06",
+          "kind": "公开节目",
+          "title": "客流回来了，为什么还要数交付了几架飞机",
+          "text": "她在摩根士丹利节目中把需求和供给拆开。一边是春节客流和人均飞行频率，一边是新飞机交付变慢及可用座位增长。两边的变化共同影响票价与航空公司盈利。",
+          "match": "本人独白及文字稿。利润预测未用作实际业绩。",
+          "sources": [
+            {
+              "title": "摩根士丹利 · Thoughts on the Market，2025-02-06，航空业供需",
+              "url": "https://www.morganstanley.com/ideas/thoughts-on-the-market-china-outlook"
+            },
+            {
+              "title": "摩根士丹利 · 2025 亚洲研究团队中文名单，运输组中英文对照",
+              "url": "https://www.morganstanley.com/asiaresearch/assets/pdf/morgan-stanley-2025-all-asia-research-team-CN.pdf#page=1"
+            }
+          ]
+        },
+        {
+          "date": "2023-01-16",
+          "kind": "公司调研",
+          "title": "恢复航班后，收入和成本怎样变化",
+          "text": "深圳机场记录范倩蕾、宋天一代表摩根士丹利参加调研，议题包括航班和客流回升后收入如何修复，以及防疫成本、运营成本的变化。",
+          "match": "以机场发布的记录表为准。纪要中的回答是公司口径。",
+          "sources": [
+            {
+              "title": "巨潮资讯 · 深圳机场 2023 年 1 月调研活动记录表",
+              "url": "https://static.cninfo.com.cn/finalpage/2023-01-19/1215665497.PDF#page=1"
+            }
+          ]
+        },
+        {
+          "date": "2021-06-25",
+          "kind": "联合研究",
+          "title": "把中国航空客流放进全球周报",
+          "text": "摩根士丹利的全球航空运力跟踪报告在股票分析师栏列 Qianlei Fan, CFA。报告把中国市场当周客流与 2019 年同期对比，同时跟踪亚太、欧洲等区域航班变化。",
+          "match": "署名只证明参与这份跨地区研究，未给个人分配无署名段落。",
+          "sources": [
+            {
+              "title": "摩根士丹利 · 2021-06-25 全球航空运力跟踪报告首页",
+              "url": "https://advisor.morganstanley.com/the-navigation-group/documents/field/n/na/navigation-group/Global%20Airline%20Capacity%20Tracker.pdf#page=1"
+            },
+            {
+              "title": "摩根士丹利 · 2025 亚洲研究团队中文名单，运输组中英文对照",
+              "url": "https://www.morganstanley.com/asiaresearch/assets/pdf/morgan-stanley-2025-all-asia-research-team-CN.pdf#page=1"
+            }
+          ]
+        },
+        {
+          "date": "2021-02-26",
+          "kind": "公司调研",
+          "title": "传化智联如何管理货物和仓库",
+          "text": "传化智联 2021 年第 1 号记录将她和睿远基金的唐倩列为参与人员。交流包括专线运输如何减少货损、云仓怎样组织运营和整车运输的管理难题。",
+          "match": "按官方记录确认出席及会议主题。纪要没有逐一注明提问者。",
+          "sources": [
+            {
+              "title": "巨潮资讯 · 传化智联 2021-001，仓储、运输及供应链调研",
+              "url": "https://static.cninfo.com.cn/finalpage/2021-03-02/1209320300.PDF#page=1"
+            }
+          ]
+        },
+        {
+          "date": "2015 年末",
+          "kind": "职业变动",
+          "title": "从内地券商到摩根士丹利亚洲",
+          "text": "Webb-site 汇编的从业名单把代表登记起点列为 2015 年 11 月 9 日。MarketScreener 在股票分析师岗位下列 12 月 14 日，两者均指向 Morgan Stanley Asia Limited。",
+          "match": "代表登记、岗位资料和劳动合同的起始日可能不同。这里保留两项来源的口径，只将转换时点记到年末。",
+          "sources": [
+            {
+              "title": "Webb-site · 2026-12-26 截面，摩根士丹利亚洲代表名册，范倩蕾",
+              "url": "https://webb-site.net/dbpub/SFClicensees.asp?a=0&d=2026-12-26&hide=Y&p=1464&sort=namup"
+            },
+            {
+              "title": "MarketScreener · 范倩蕾在摩根士丹利亚洲、银河证券和华泰联合的履历",
+              "url": "https://www.marketscreener.com/insider/QIANLEI-FAN-A1G8KY/"
+            },
+            {
+              "title": "摩根士丹利 · 2025 亚洲研究团队中文名单，运输组中英文对照",
+              "url": "https://www.morganstanley.com/asiaresearch/assets/pdf/morgan-stanley-2025-all-asia-research-team-CN.pdf#page=1"
+            }
+          ]
+        },
+        {
+          "date": "2013-10-14",
+          "kind": "研究合作",
+          "title": "关注农产品交易从线下物流延伸到线上",
+          "text": "与李军、周晔和吴立共同署名，跟踪深圳市农产品股份有限公司筹建交易平台的进度，讨论批发市场、线上交易与供应链的协同。",
+          "match": "银河证券首页列四名分析师。未把公司的项目写成分析师个人创业。",
+          "sources": [
+            {
+              "title": "中国银河证券 · 2013-10-14 农产品线上交易平台及物流，四名分析师",
+              "url": "https://pdf.dfcfw.com/pdf/H3_AP201310160004507873_1.pdf?1634902631000.pdf=#page=1"
+            }
+          ]
+        },
+        {
+          "date": "2013-02-18",
+          "kind": "研报",
+          "title": "把干散货运价拆到中远航运的船型",
+          "text": "银河证券报告从船队构成出发，重点看多用途船与重吊船的散杂货收入，再测算不同运价下的盈利变化。同年她还连续跟进中海发展一季报和中报，讨论油运价格、散货运价和成本。",
+          "match": "三篇报告的分析师与执业编号一致。中远航运、中国远洋、中海发展按当年的不同上市主体区分。",
+          "sources": [
+            {
+              "title": "中国银河证券 · 2013-02-18 中远航运公司深度报告",
+              "url": "https://pdf.dfcfw.com/pdf/H3_AP201302190005740018_1.pdf?1601212841000.pdf=#page=1"
+            },
+            {
+              "title": "中国银河证券 · 2013-04-29 中海发展一季报点评",
+              "url": "https://pdf.dfcfw.com/pdf/H3_AP201305060003229665_1.pdf#page=1"
+            },
+            {
+              "title": "中国银河证券 · 2013-08-19 中海发展中报点评",
+              "url": "https://pdf.dfcfw.com/pdf/H3_AP201308200004234059_1.pdf#page=1"
+            },
+            {
+              "title": "MarketScreener · 范倩蕾在摩根士丹利亚洲、银河证券和华泰联合的履历",
+              "url": "https://www.marketscreener.com/insider/QIANLEI-FAN-A1G8KY/"
+            }
+          ]
+        },
+        {
+          "date": "2011-03-28",
+          "kind": "研报",
+          "title": "同一周里，分别从码头和船公司看集装箱",
+          "text": "她在上港集团首次覆盖报告里从长三角货源、外高桥码头投产和洋山产能利用率估算港口吞吐量。两天后的中国远洋年报点评又分开看集装箱业务和干散货业务的风险。",
+          "match": "两篇报告均在第一页列范倩蕾为分析师，执业编号一致。",
+          "sources": [
+            {
+              "title": "华泰联合证券 · 2011-03-28 上港集团首次覆盖报告",
+              "url": "https://pdf.dfcfw.com/pdf/H3_AS201202260003969832_1.pdf?1601212946000.pdf=#page=1"
+            },
+            {
+              "title": "华泰联合证券 · 2011-03-30 中国远洋年报点评",
+              "url": "https://pdf.dfcfw.com/pdf/H3_AS201202260003979402_1.pdf?1369335525000.pdf=#page=1"
+            }
+          ]
+        },
+        {
+          "date": "2010-04-26",
+          "kind": "早期经历",
+          "title": "初次见于航运研究，署名栏写的是联系人",
+          "text": "华泰联合首次覆盖中国远洋时，封面把李军列为分析师，将范倩蕾列为联系人。一年之后，仍是中国远洋的报告，分析师一栏已经变成了她的名字。",
+          "match": "两次报告机构、行业和覆盖对象一致。2010 年这篇未计入个人署名作品。",
+          "sources": [
+            {
+              "title": "华泰联合证券 · 2010-04-26 中国远洋首次评级，分析师与联系人",
+              "url": "https://pdf.dfcfw.com/pdf/H3_AS201202240003298755_1.pdf?1601212841000.pdf=#page=1"
+            },
+            {
+              "title": "华泰联合证券 · 2011-03-30 中国远洋年报点评",
+              "url": "https://pdf.dfcfw.com/pdf/H3_AS201202260003979402_1.pdf?1369335525000.pdf=#page=1"
+            },
+            {
+              "title": "MarketScreener · 范倩蕾在摩根士丹利亚洲、银河证券和华泰联合的履历",
+              "url": "https://www.marketscreener.com/insider/QIANLEI-FAN-A1G8KY/"
+            }
+          ]
+        },
+        {
+          "date": "2005-04",
+          "kind": "班刊编辑",
+          "title": "2005 年 4 月号 · 编委",
+          "text": "封面列胡恒怡为主编，张博、孔庆丽和范倩蕾为编委，胡凯林负责设计。目录收录八篇文章。",
+          "match": "封面在同一组编务署名中列四位 2002 级录取者。链接定位校方发布通知，姓名及分工据 2005 年 4 月刊封面原件。",
+          "sources": [
+            {
+              "title": "浙大强化班原站 · 第六期《教务评论》发布通知，2005 年 4 月存档（期次索引）",
+              "url": "https://web.archive.org/web/20050426063811id_/http://ckc.zju.edu.cn:80/qhb/showdetail.asp?id=29"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Qianlei Fan · 个人职业页，摩根士丹利、浙江大学竺可桢学院 2002–2006（公开索引）",
+          "url": "https://hk.linkedin.com/in/qianlei-fan-489b64129"
+        },
+        {
+          "title": "历史刊物 · 浙大强化班《教务评论》第六期（总第 13 期），2005 年 4 月，封面编委和目录，PDF 第 1–2 页",
+          "archival": true
         }
       ]
     }
