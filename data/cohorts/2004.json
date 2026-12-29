@@ -15,7 +15,7 @@
       "category": "创业/企业管理",
       "org": "汇量科技 Mobvista",
       "role": "联合创始人、执行董事",
-      "asof": "2026-11-27 季度公告",
+      "asof": "2026-12-28 公司回购报道，11 月 27 日季度公告",
       "education": "浙大系统科学系，2004 级 ITP。",
       "career": "2008 年 8 月进入华为，2010 年 1 月至 2013 年 3 月任职优视科技。2013 年创办 Mobvista 业务，2015 年推进境内重组，2018 年在香港上市。后续董事职务、持股平台与本人股份分别追踪。",
       "life": "在校报访谈中，他谈到跨专业同学之间的讨论让自己接触到经管和人文知识，也锻炼了与人沟通的能力。",
@@ -34,6 +34,35 @@
         }
       ],
       "updates": [
+        {
+          "date": "2026-12-28",
+          "kind": "公司资本变动",
+          "title": "同样回购 25.2 万股，两天的支出和库存股数不同",
+          "text": "港交所披露，汇量科技 12 月 15 日与 18 日各买入 252,000 股，分别支付 1,898,694 和 1,862,179.20 港元，均拟留作库存。18 日库存股为 2,139 万股，含库存的已发行总数为 1,709,789,487 股。另据 28 日公告报道，当天再购入 238,000 股，支付约 184.05 万港元。",
+          "match": "15 日和 18 日按交易所原表，28 日采用媒体转述。公司回购并持作库存与董事个人增减持、股份注销分列。",
+          "sources": [
+            {
+              "title": "港交所｜汇量科技 12 月 18 日股本变动，回购与库存股",
+              "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1218/2026121800909_c.pdf#page=3"
+            },
+            {
+              "title": "港交所｜汇量科技 12 月 18 日股本变动，第 2 页库存股明细",
+              "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1218/2026121800909_c.pdf#page=2"
+            },
+            {
+              "title": "港交所｜汇量科技 12 月 15 日股本变动，回购与库存股",
+              "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1215/2026121501126_c.pdf#page=3"
+            },
+            {
+              "title": "证券之星｜汇量科技 12 月 28 日回购公告摘要",
+              "url": "https://hk.stockstar.com/IG2026122800030862.shtml"
+            },
+            {
+              "title": "智通财经｜汇量科技 12 月 28 日回购，英为财情转载",
+              "url": "https://cn.investing.com/news/stock-market-news/article-3729695"
+            }
+          ]
+        },
         {
           "date": "2026-11-27",
           "kind": "经营与任职",
@@ -276,6 +305,23 @@
       ],
       "updates": [
         {
+          "date": "2026-12-19",
+          "kind": "交易进度",
+          "title": "董事会提请股东会延长交易授权",
+          "text": "天亿马董事会通过提请延长本次交易授权的议案，并决定召开 2027 年第一次临时股东会。",
+          "match": "提请延长授权不能证明已完成股权交割或支付。",
+          "sources": [
+            {
+              "title": "天亿马 12 月 19 日董事会公告｜提请延长交易授权",
+              "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12771246&stockid=301178"
+            },
+            {
+              "title": "天亿马 9 月 29 日重组草案摘要（四次修订稿）｜交易对方与对价",
+              "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12628232&stockid=301178"
+            }
+          ]
+        },
+        {
           "date": "2026-12-07",
           "kind": "投资判断",
           "title": "用客户愿意付钱的结果评估 AI 应用",
@@ -285,6 +331,31 @@
             {
               "title": "投资界｜AI 应用圆桌实录",
               "url": "https://news.pedaily.cn/202612/572864.shtml"
+            }
+          ]
+        },
+        {
+          "date": "2026-09-29",
+          "kind": "拟议交易",
+          "title": "上海德盾列为天亿马拟收购星云开物的交易对方",
+          "text": "天亿马拟向 21 名交易对方购买星云开物 98.5632% 的股权。上海德盾的 0.0300% 拟作价 23.98 万元，其中现金对价 12.23 万元，股份对价 11.75 万元。1 月和 9 月两份文件中该行金额相同。",
+          "match": "这是对平台所持股权的报价。文件没有给出郑凯还个人的分配安排。",
+          "sources": [
+            {
+              "title": "天亿马 2026 年 1 月重组草案｜星云开物的两层持股主体",
+              "url": "https://pdf.dfcfw.com/pdf/H2_AN202601271818474624_1.pdf#page=542"
+            },
+            {
+              "title": "天亿马 2026 年 1 月重组草案｜基金管理人及员工跟投关系",
+              "url": "https://pdf.dfcfw.com/pdf/H2_AN202601271818474624_1.pdf#page=159"
+            },
+            {
+              "title": "天亿马 2026 年 1 月重组草案｜逐笔支付安排",
+              "url": "https://pdf.dfcfw.com/pdf/H2_AN202601271818474624_1.pdf#page=18"
+            },
+            {
+              "title": "天亿马 9 月 29 日重组草案摘要（四次修订稿）｜交易对方与对价",
+              "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12628232&stockid=301178"
             }
           ]
         },
@@ -302,6 +373,35 @@
             {
               "title": "轻松健康 2026 年中报｜授权书对应的具体股份",
               "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0824/2026082401505.pdf#page=35"
+            }
+          ]
+        },
+        {
+          "date": "2026-01-27",
+          "kind": "员工跟投",
+          "title": "从天亿马重组文件找到德同的员工跟投平台",
+          "text": "上海德盾是德同基金管理人的员工跟投平台。郑凯还是执行事务合伙人。草案列有八名合伙人，各认缴 100 万元，合计 800 万元。平台与同由德同管理的苏州市德同合心分别出现在星云开物的股东名单中。",
+          "match": "郑凯还的 12.50% 是在合伙企业的认缴比例。执行事务合伙人身份、出资份额和基金对外持股分别记录。",
+          "sources": [
+            {
+              "title": "天亿马 2026 年 1 月重组草案｜上海德盾的执行事务合伙人",
+              "url": "https://pdf.dfcfw.com/pdf/H2_AN202601271818474624_1.pdf#page=152"
+            },
+            {
+              "title": "天亿马 2026 年 1 月重组草案｜八名合伙人认缴表",
+              "url": "https://pdf.dfcfw.com/pdf/H2_AN202601271818474624_1.pdf#page=154"
+            },
+            {
+              "title": "天亿马 2026 年 1 月重组草案｜上海德盾业务情况",
+              "url": "https://pdf.dfcfw.com/pdf/H2_AN202601271818474624_1.pdf#page=153"
+            },
+            {
+              "title": "天亿马 2026 年 1 月重组草案｜基金管理人及员工跟投关系",
+              "url": "https://pdf.dfcfw.com/pdf/H2_AN202601271818474624_1.pdf#page=159"
+            },
+            {
+              "title": "天亿马 2026 年 1 月重组草案｜星云开物的两层持股主体",
+              "url": "https://pdf.dfcfw.com/pdf/H2_AN202601271818474624_1.pdf#page=542"
             }
           ]
         },
@@ -397,6 +497,19 @@
             {
               "title": "IT之家｜朱挺介绍飞牛自研硬件与 ARM 版计划，2025-10-30",
               "url": "https://www.ithome.com/0/893/547.htm"
+            }
+          ]
+        },
+        {
+          "date": "2025-05-26",
+          "kind": "创业访谈",
+          "title": "飞牛不只服务个人用户，也从区里的对接会寻找企业客户",
+          "text": "朱挺回顾，飞牛从 2024 年 9 月开始公测，早期用户自发推荐产品。受访时他表示安装量已超过 70 万，月活超过 50 万，团队还没有引入外部投资。通过海珠区的企业对接会，团队接触到缺少专职运维人员的中小企业，开始考虑把软件和硬件一起交付。",
+          "match": "安装量、月活均为创始人披露，与付费人数不同。未引入外部投资的说法限于采访时点。",
+          "sources": [
+            {
+              "title": "广州市海珠区政府｜朱挺介绍飞牛公测、运营数据与企业用户，2025-05-26",
+              "url": "https://www.haizhu.gov.cn/hzdt/ztlm/tzhz/yshj/yshl/content/post_10285097.html"
             }
           ]
         },
@@ -613,6 +726,23 @@
             {
               "title": "《课代表立正》对话 313 · 联合创始人访谈与 03:15 运营数据",
               "url": "https://pod.lizheng.ai/episodes/ai-jobright"
+            }
+          ]
+        },
+        {
+          "date": "2026-04-30",
+          "kind": "前创业项目",
+          "title": "亿方云被收购后，原公司以什么名字继续经营",
+          "text": "三六零 2020 年报记载对亿方云的全资收购。五年后，其 2025 年度报告材料仍用“亿方云”指代子公司杭州三六零亿方智能有限公司，前身是杭州奇亿云计算有限公司。报告披露该子公司在报告期通过了 ISO 9001 质量管理体系认证。",
+          "match": "按报告披露日著录。这是被收购企业的后续记录，不能据此把程远列为现任负责人。",
+          "sources": [
+            {
+              "title": "三六零《2025 年度环境、社会和公司治理报告》PDF 第 28 页，亿方云曾用名和认证",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225257304.PDF#page=28"
+            },
+            {
+              "title": "三六零 2020 年年度报告 PDF 第 16 页，收购企业协作产品亿方云",
+              "url": "https://static.cninfo.com.cn/finalpage/2021-04-22/1209760301.PDF#page=16"
             }
           ]
         },
@@ -869,9 +999,9 @@
       "category": "创业/企业管理/科研",
       "org": "浙江迅实科技有限公司（SprintRay China）",
       "role": "联合创始人、首席执行官",
-      "asof": "2026-12",
+      "asof": "2026-12-20 材料报道，10 月 26 日本人在杭州发言",
       "education": "浙大机械工程及其自动化专业本科，入选竺可桢学院 ITP，保送读研并获硕士学位。公司介绍另列企业管理和机械设计双学位。",
-      "career": "研究生阶段在浙大台州研究院参与设备定制，毕业后在玉环独立做原型。经历轴承检测业务遇挫后转向 3D 打印，2013 年在绍兴创办迅实，2015 年底确定聚焦牙科。2024 年入选《财富》中国 40 位 40 岁以下商界精英。 2018 年后仍参与绍兴中轴的检测设备研发和金属 3D 打印技术规范起草。2026 年在绍兴与上海介绍数字齿科业务。",
+      "career": "研究生阶段在浙大台州研究院参与设备定制，毕业后在玉环独立做原型。经历轴承检测业务遇挫后转向 3D 打印，2013 年在绍兴创办迅实，2015 年底确定聚焦牙科。2024 年入选《财富》中国 40 位 40 岁以下商界精英。 2018 年后仍参与绍兴中轴的检测设备研发和金属 3D 打印技术规范起草。2026 年在绍兴与上海介绍数字齿科业务。 2020 年度，他在浙江迅实与浙大口腔医院获省科技进步奖的七名完成人中列首位。2026 年 10 月在杭州介绍亚太业务布局，12 月有其参与的切片路径分案获授权。",
       "life": "在玉环做设备时，他还要谈价格、排工期、做售后。后来在海外团队主张服务诊所、自己倾向技工厂时，他接受了团队表决的结果。",
       "caution": "金良的职务对应浙江迅实。美国公司的创办史和管理团队另有记录。市场占比来自企业与专访，缺少可复算的第三方统计。",
       "tag": "国际业务",
@@ -884,6 +1014,19 @@
         }
       ],
       "updates": [
+        {
+          "date": "2026-12-20",
+          "kind": "材料注册",
+          "title": "哪些材料有中国境内第三类医疗器械注册记录",
+          "text": "中新网报道列举浙江迅实的三种增材制造用光固化树脂，分别用于临时冠桥、冠桥和义齿基托。报道将它们列为公司已持有第三类医疗器械注册证的产品。",
+          "match": "采用报道中的产品类别和报道日期。未据此推断公司所有设备、软件、材料均获注册，境外产品另查各自记录。",
+          "sources": [
+            {
+              "title": "中国新闻网｜浙江迅实三类材料注册证，2026 年 12 月 20 日",
+              "url": "https://www.chinanews.com.cn/cj/2026/12-20/10751980.shtml"
+            }
+          ]
+        },
         {
           "date": "2026-12-16",
           "kind": "加拿大商标",
@@ -902,6 +1045,69 @@
           ]
         },
         {
+          "date": "2026-12-07",
+          "kind": "公司诉讼",
+          "title": "统一专利法院另有涉及 Schmid 的程序裁定",
+          "text": "SprintRay, Inc. 另就 EP 3 762 212 提起撤销和确认不侵权之诉。围绕追加 SprintRay Europe GmbH 的争议进入上诉程序。上诉庭准许对方答辩期限追溯延长一天。",
+          "match": "EPLAW 所列案号为 UPC-CoA-199/2026、200/2026。该命令仅处理答辩期限。这组程序的专利、相对方和先临三维案不同。",
+          "sources": [
+            {
+              "title": "EPLAW · 12 月 7 日统一专利法院上诉庭答辩期限命令及裁定链接",
+              "url": "https://www.eplaw.org/blog/detail/upc-sprintray-v-schmids-appeal-retrospective-extension-of-deadline/"
+            },
+            {
+              "title": "UPC Intelligence · 上诉 199 与 200 号案，SprintRay 与 Schmid",
+              "url": "https://upcintelligence.hoyngrokhmonegier.com/cases/upc-coa-199-2026-upc-coa-200-2026-sprintray-v-schmid"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-03",
+          "kind": "产品更新",
+          "title": "诊室可以分别看到预热、打印和设计流转进度",
+          "text": "SprintRay Cloud 的版本记录把预热和打印拆成两个可见阶段，设备处于预热或保温阶段时仍可排队。设计端新增了已批准、已送交打印等状态，让诊所知道一个病例走到了哪一步。",
+          "match": "公司产品版本记录。没有按个人拆分的研发贡献说明。",
+          "sources": [
+            {
+              "title": "SprintRay Cloud｜产品更新说明，2026 年 12 月 3 日",
+              "url": "https://support.sprintray.com/en_US/cloud-release-notes/sprintray-cloud-release-notes"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-01",
+          "kind": "切片软件",
+          "title": "五件同名专利如何追溯到同一件切片申请",
+          "text": "苏彦、谢瑜、叶航、陈明、张靖和金良共同署名的原申请，研究如何选取切片上的打印点并连接成平滑路径，2025 年 12 月获授权。五份同名分案在 2026 年的 2 月、4 月、7 月和 12 月陆续获授权。",
+          "match": "CN117183338B 至 CN117183342B 各有独立申请号，均列 CN116373307B 为原案。按六件中国文献收录，避免把分案当成六次产品发布。",
+          "sources": [
+            {
+              "url": "https://patents.google.com/patent/CN116373307B/zh",
+              "title": "CN116373307B · 基于3d打印的三维模型切片路径的处理方法和装置"
+            },
+            {
+              "url": "https://patents.google.com/patent/CN117183338B/zh",
+              "title": "CN117183338B · 3d打印路径的处理方法和装置"
+            },
+            {
+              "url": "https://patents.google.com/patent/CN117183339B/zh",
+              "title": "CN117183339B · 3d打印路径的处理方法和装置"
+            },
+            {
+              "url": "https://patents.google.com/patent/CN117183340B/zh",
+              "title": "CN117183340B · 3d打印路径的处理方法和装置"
+            },
+            {
+              "url": "https://patents.google.com/patent/CN117183341B/zh",
+              "title": "CN117183341B · 3d打印路径的处理方法和装置"
+            },
+            {
+              "url": "https://patents.google.com/patent/CN117183342B/zh",
+              "title": "CN117183342B · 3d打印路径的处理方法和装置"
+            }
+          ]
+        },
+        {
           "date": "2026-12",
           "kind": "公开演讲",
           "title": "第八届浙大校友创新创业大赛东部赛区科创论坛",
@@ -911,6 +1117,23 @@
             {
               "title": "品玩｜第八届浙大校友创新创业大赛东部赛区科创论坛，2026-12",
               "url": "https://www.pingwest.com/a/320286"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-02",
+          "kind": "公司诉讼",
+          "title": "加州起诉书撤下一项专利，再增加五项",
+          "text": "先临三维披露，SprintRay, Inc. 在美国加州北区案 5:26-cv-06026-BLF 中修订起诉材料。原 5 项中移除 1 项、补入 5 项，修订后合计 9 项。产品范围新增 Ceramix-Nano。",
+          "match": "美国原告与中国原告分别记录。修订说明主张变化，未证明主张获支持。",
+          "sources": [
+            {
+              "title": "北交所 · 天册补充法律意见书（四）PDF 第 109 页，美国起诉书修订记录",
+              "url": "https://www.bse.cn/uploads/6/file/public/202611/20261123175610_pnv9121e6c.pdf#page=109"
+            },
+            {
+              "title": "先临三维与中金公司 · 第二轮问询回复 2026 年半年报财务数据更新版",
+              "url": "https://xinsanban.eastmoney.com/Article/NoticeContent?id=AN202611271832082524&pageIndex=82"
             }
           ]
         },
@@ -932,6 +1155,40 @@
           ]
         },
         {
+          "date": "2026-11",
+          "kind": "交易核查",
+          "title": "为什么不能用 610.87 万元抵减 5,200 万元",
+          "text": "先临三维披露，截至 9 月 30 日其对中美三案的预计赔偿金额上限为 610.87 万元，约占最近一期经审计净资产的 0.27%，已计提预计负债。另据其披露，2023 至 2025 年各年及 2026 年上半年，涉诉产品在所涉地区的收入占各期营业收入均不超过 2%。",
+          "match": "5,200 万元仅为深圳两案的请求合计，610.87 万元是对手方对三案的会计估计。两者的范围、时点与性质不同，均不代表判赔或回款。",
+          "sources": [
+            {
+              "title": "北交所 · 同一法律意见书 PDF 第 112 页，涉诉产品与预计负债口径",
+              "url": "https://www.bse.cn/uploads/6/file/public/202611/20261123175610_pnv9121e6c.pdf#page=112"
+            },
+            {
+              "title": "北交所 · 同一法律意见书 PDF 第 110 页，深圳两案案号、产品与诉请",
+              "url": "https://www.bse.cn/uploads/6/file/public/202611/20261123175610_pnv9121e6c.pdf#page=110"
+            },
+            {
+              "title": "先临三维与中金公司 · 第二轮问询回复 2026 年半年报财务数据更新版",
+              "url": "https://xinsanban.eastmoney.com/Article/NoticeContent?id=AN202611271832082524&pageIndex=82"
+            }
+          ]
+        },
+        {
+          "date": "2026-10-26",
+          "kind": "业务进展",
+          "title": "从美国和欧洲拓展到亚太，金良把重点放在哪里",
+          "text": "金良在杭州 3DNext APAC 峰会上介绍，公司未来将加强亚太本地团队、服务和合作网络。现场展示的 NanoPrint 面向单个病例，搭配 NanoWash 清洗设备。亚太云平台则让诊所对接设计和质检团队。",
+          "match": "潮新闻 10 月 28 日报道。百余名设计师和质检师是平台连接人数，不能当作公司员工总数。",
+          "sources": [
+            {
+              "title": "潮新闻｜杭州 3DNext APAC 峰会与金良访谈，2026 年 10 月 28 日",
+              "url": "https://tidenews.com.cn/news.html?id=3598847"
+            }
+          ]
+        },
+        {
           "date": "2026-10-23",
           "kind": "公司结构",
           "title": "美国诉讼文件披露三家母公司名称",
@@ -949,6 +1206,27 @@
             {
               "title": "36氪项目库｜浙江迅实登记摘要、部分股东与团队",
               "url": "https://pitchhub.36kr.com/project/1817529427658625"
+            }
+          ]
+        },
+        {
+          "date": "2026-10-23",
+          "kind": "公司诉讼",
+          "title": "德国临时禁令申请涉及另外两款设备",
+          "text": "SprintRay 在慕尼黑第一地方法院申请临时禁令，涉及 AccuFab-Aris、Ceramix-Nano 和配套软件 AccuWare，对应欧洲专利 EP 1 849 586 B1 在德国的部分。",
+          "match": "据先临三维律师披露，截至文件出具日尚未作出裁定。德国程序和两宗深圳诉讼单列。",
+          "sources": [
+            {
+              "title": "北交所 · 同一法律意见书 PDF 第 111 页，慕尼黑临时禁令申请及处理阶段",
+              "url": "https://www.bse.cn/uploads/6/file/public/202611/20261123175610_pnv9121e6c.pdf#page=111"
+            },
+            {
+              "title": "北交所 · 同一法律意见书 PDF 第 112 页，涉诉产品与预计负债口径",
+              "url": "https://www.bse.cn/uploads/6/file/public/202611/20261123175610_pnv9121e6c.pdf#page=112"
+            },
+            {
+              "title": "先临三维与中金公司 · 第二轮问询回复 2026 年半年报财务数据更新版",
+              "url": "https://xinsanban.eastmoney.com/Article/NoticeContent?id=AN202611271832082524&pageIndex=82"
             }
           ]
         },
@@ -999,6 +1277,44 @@
           ]
         },
         {
+          "date": "2026-10",
+          "kind": "公司诉讼",
+          "title": "深圳两案的 2,600 万元各包括什么",
+          "text": "北交所网站披露的对方律师文件列深圳中院（2026）粤03民初7057号、7175号。浙江迅实针对 AccuFab-F1 提起两案，各暂计经济损失 2,500 万元、合理费用 100 万元，合计诉请 5,200 万元，另有停止相关行为等请求。",
+          "match": "两案共同被告为先临三维和深圳市德晟医疗科技。金额为原告诉请，未认定侵权或形成应收款。",
+          "sources": [
+            {
+              "title": "北交所 · 同一法律意见书 PDF 第 110 页，深圳两案案号、产品与诉请",
+              "url": "https://www.bse.cn/uploads/6/file/public/202611/20261123175610_pnv9121e6c.pdf#page=110"
+            },
+            {
+              "title": "先临三维与中金公司 · 第二轮问询回复 2026 年半年报财务数据更新版",
+              "url": "https://xinsanban.eastmoney.com/Article/NoticeContent?id=AN202611271832082524&pageIndex=82"
+            }
+          ]
+        },
+        {
+          "date": "2026-07-03",
+          "kind": "硬件研发",
+          "title": "高黏度材料打印时，刮刀如何在槽内往返",
+          "text": "朱陈军、张靖、金良提出让滑块触到槽壁后反向移动，带动刮刀换向，减少树脂堆到一侧的现象。刮刀组件的实用新型在 2023 年公告，发明在 2025 年 10 月授权。自动刮刀装置随后在 2026 年 7 月获发明授权。",
+          "match": "后一件说明书列明它由刮刀组件原申请分出，沿用 2023 年 2 月 8 日原申请日。三份文献属于相近技术路线。",
+          "sources": [
+            {
+              "url": "https://patents.google.com/patent/CN219276135U/zh",
+              "title": "CN219276135U · 一种刮刀组件"
+            },
+            {
+              "url": "https://patents.google.com/patent/CN116277376B/zh",
+              "title": "CN116277376B · 一种刮刀组件"
+            },
+            {
+              "url": "https://patents.google.com/patent/CN121132846B/zh",
+              "title": "CN121132846B · 一种自动刮刀装置"
+            }
+          ]
+        },
+        {
           "date": "2026-04-15",
           "kind": "材料申报",
           "title": "Midas 设备与 Midas Restore 材料的时间差",
@@ -1037,6 +1353,27 @@
           ]
         },
         {
+          "date": "2026-01-13",
+          "kind": "硬件维护",
+          "title": "同一天，一项液晶屏更换方案获授权，一项主动放弃",
+          "text": "朱陈军、张靖、金良在 2022 年 10 月 28 日为打印机液晶屏的快换结构同时提交发明和实用新型。结构利用压圈在底板上固定屏幕。2026 年 1 月 13 日，发明授权公告与实用新型主动放弃记录同日出现。",
+          "match": "两个文献号对应不同权利类型。两件记录不能同时算作持续有效的授权。另有一件脱模结构申请在 3 月显示驳回。",
+          "sources": [
+            {
+              "url": "https://patents.google.com/patent/CN115674673B/zh",
+              "title": "CN115674673B · 一种快速更换液晶屏的机械结构及3d打印机"
+            },
+            {
+              "url": "https://patents.google.com/patent/CN218804038U/zh",
+              "title": "CN218804038U · 一种快速更换液晶屏的机械结构及3d打印机"
+            },
+            {
+              "url": "https://patents.google.com/patent/CN115157676A/zh",
+              "title": "CN115157676A · 脱模结构总成、3d打印设备及3d打印脱模方法"
+            }
+          ]
+        },
+        {
           "date": "2025-10-03",
           "kind": "香港商标",
           "title": "SprintRay 的香港商标记录列浙江迅实",
@@ -1071,6 +1408,35 @@
           ]
         },
         {
+          "date": "2025-05-28",
+          "kind": "生产与融资",
+          "title": "从腾出来的印染厂房到智能设备工程",
+          "text": "2018 年浙江在线报道过迅实的场地瓶颈，一家印染企业搬迁后留下的厂房成了打印设备生产场地。到 2021 年，柯桥年鉴记录迅实孵化成功、购地和智能设备项目落户。2025 年浙江日报披露，兴业银行绍兴柯桥支行为智能设备工程提供超亿元授信贷款，评估时考虑了企业专利及研发情况。",
+          "match": "报道没有披露具体提款余额、借款合同主体或资金成本。与中行专利质押分两笔查验，项目投资额、银行授信和融资轮次不混算。",
+          "sources": [
+            {
+              "title": "浙江在线｜搬迁印染厂的厂房改产 3D 打印设备，2018 年 5 月 27 日",
+              "url": "https://zjnews.zjol.com.cn/zjnews/sxnews/201805/t20180527_7394968.shtml"
+            },
+            {
+              "title": "《柯桥年鉴（2022）》科技企业孵化及购买土地，印刷页 46",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3192/site/attach/0/ec7c189a5f744ec087ecd8d3380f1fab.pdf#page=76"
+            },
+            {
+              "title": "《柯桥年鉴（2022）》迅实科技 3D 智能设备项目落户，第 407 页",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3192/site/attach/0/ec7c189a5f744ec087ecd8d3380f1fab.pdf#page=407"
+            },
+            {
+              "title": "浙江日报｜兴业银行杭州分行发展回顾，绍兴柯桥支行授信案例，2025 年 5 月 28 日",
+              "url": "https://tidenews.com.cn/news.html?id=3136506"
+            },
+            {
+              "url": "https://patents.google.com/patent/CN103448248B/zh",
+              "title": "CN103448248B · 用于光固化3d打印机的压板装置及面成型3d打印机"
+            }
+          ]
+        },
+        {
           "date": "2025-04-29",
           "kind": "材料申报",
           "title": "Apex Flex 面向活动局部义齿",
@@ -1084,6 +1450,31 @@
             {
               "title": "美国 FDA · K250617 · Apex Flex 的适用范围与材料类型",
               "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf25/K250617.pdf#page=5"
+            }
+          ]
+        },
+        {
+          "date": "2025-04-03",
+          "kind": "股东信息核对",
+          "title": "两份企业资料显示的股东范围不同",
+          "text": "金融界一篇高新技术企业报道援引企业数据库，称迅实（香港）有限公司持有浙江迅实全部股权。36氪项目库部分股东栏还列出锦聚创投和杭州西创。锦聚历史上确实出资，省产业基金季报可核。",
+          "match": "两处数据缺少可对照的同日股东名册。暂不认定其当前全资持有，也不凭译名将这家香港公司与英文登记合并。",
+          "sources": [
+            {
+              "title": "金融界经新浪财经转载｜浙江迅实高新技术企业认定及股东信息，2025 年 4 月 3 日",
+              "url": "https://cj.sina.com.cn/articles/view/1704103183/65928d0f02007f3nm?froms=ggmp"
+            },
+            {
+              "title": "36氪项目库｜浙江迅实工商信息与部分股东，未标股东快照时间",
+              "url": "https://pitchhub.36kr.com/project/1817529427658625"
+            },
+            {
+              "title": "浙江省转型升级产业基金｜2018 年一季度工作情况报告，子基金新增项目，2018 年 7 月 17 日",
+              "url": "https://www.zjkim.com/details_2957"
+            },
+            {
+              "title": "香港公司注册处｜2021 年 11 月 1 至 7 日新成立或更名公司，第 2064 项",
+              "url": "https://www.cr.gov.hk/docs/wrpt/wk_new%26changednamecoys_20211101.pdf#page=183"
             }
           ]
         },
@@ -1139,6 +1530,36 @@
             {
               "title": "美国 FDA · 510(k) 决定记录 K242559 · Digital Temp",
               "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K242559"
+            }
+          ]
+        },
+        {
+          "date": "2023-12-04",
+          "kind": "产品与用户",
+          "title": "牙医的使用反馈怎样回到研发团队",
+          "text": "在介绍金良获未来医疗科技大会 CEO 表彰的文章中，迅实谈到一个产品改进渠道。牙医在 SprintRay Dental Users 群交流病例流程和操作体验，团队从中了解诊室里的实际困难，再决定下一次迭代。",
+          "match": "公司当时称有逾万家诊所客户、用户群中近 9,000 名注册牙医。诊所和群成员是两个指标，均非经审计的装机量或活跃用户量。",
+          "sources": [
+            {
+              "title": "浙江迅实｜金良在未来医疗科技大会获表彰及用户群反馈，2023 年 12 月 4 日",
+              "url": "https://soonsolid.com/news-36"
+            }
+          ]
+        },
+        {
+          "date": "2023-10-10",
+          "kind": "跨国专利",
+          "title": "从陈勇、张靖和金良的中英文署名核对一件美国授权",
+          "text": "中国专利 CN110815818B 和美国专利 US11780158B2 均涉及打印后的脱膜与盛液机构。陈勇、张靖、金良、谢建焕、陈明对应 Yong Chen、Jing Zhang、Liang Jin、Jianhuan Xie 和 Ming Chen。两份文献能沿 PCT/CN2019/100567 回到同一件中国申请。",
+          "match": "中国授权公告日为 2023 年 4 月 7 日，美国授权日为同年 10 月 10 日。按两个法域列文献，共有的研发来源只讲一次。",
+          "sources": [
+            {
+              "url": "https://patents.google.com/patent/CN110815818B/zh",
+              "title": "CN110815818B · 一种3d打印装置以及其脱膜方法和盛液机构"
+            },
+            {
+              "url": "https://patents.google.com/patent/US11780158B2/en",
+              "title": "US11780158B2 · 3D printing device, and release method and liquid containing mechanism therefor"
             }
           ]
         },
@@ -1215,6 +1636,19 @@
             {
               "title": "柯桥区 2025 年现代产业重点项目建设计划",
               "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web2944/site/attach/0/29ae496eaad24ffe8c378f1862521cb5.pdf#page=1"
+            }
+          ]
+        },
+        {
+          "date": "2023",
+          "kind": "知识产权管理",
+          "title": "绍兴“知管家”项目列出迅实合作机构",
+          "text": "绍兴市市场监管局公布的企业知识产权服务项目第 89 项，将浙江迅实与绍兴普华联合专利代理事务所（普通合伙）对应列出。",
+          "match": "仅对应这次项目入选。逐件专利的代理机构仍以专利扉页为准。",
+          "sources": [
+            {
+              "title": "绍兴市市场监督管理局｜2023 年度企业“知管家”项目，第 89 项",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web2977/site/attach/0/f8bdcf8836c4494cabc42dca0b665c7b.pdf#page=7"
             }
           ]
         },
@@ -1328,6 +1762,96 @@
           ]
         },
         {
+          "date": "2021-11-02",
+          "kind": "主体核对",
+          "title": "香港注册处与美国公司披露中的同一个英文名",
+          "text": "香港公司注册处的当周名单第 2064 项为 Soonsolid HK Technology Co., Limited，注册编号 3098477。五年后，SprintRay, Inc. 在美国案卷的公司关系披露中列出该英文名。",
+          "match": "成立日和在美国被列为母公司的日期不同。美国披露同时列出多家公司，不能仅据排列顺序判定哪一层直接持股。",
+          "sources": [
+            {
+              "title": "香港公司注册处｜2021 年 11 月 1 至 7 日新成立或更名公司，第 2064 项",
+              "url": "https://www.cr.gov.hk/docs/wrpt/wk_new%26changednamecoys_20211101.pdf#page=183"
+            },
+            {
+              "title": "美国特拉华联邦地区法院案卷｜1:26-cv-01367，公司关系披露，2026 年 10 月 23 日",
+              "url": "https://dockets.justia.com/docket/delaware/dedce/1%3A2026cv01367/95116"
+            }
+          ]
+        },
+        {
+          "date": "2021-09-25",
+          "kind": "地方荣誉",
+          "title": "入选柯桥区第五届十佳优秀科技工作者",
+          "text": "柯桥区科协的年度记录列出十位入选者，金良以浙江迅实科技有限公司的单位名称列名。",
+          "match": "名单载明评选日期和工作单位。",
+          "sources": [
+            {
+              "title": "《柯桥年鉴（2022）》第五届十佳优秀科技工作者，印刷页 136",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3192/site/attach/0/ec7c189a5f744ec087ecd8d3380f1fab.pdf#page=166"
+            }
+          ]
+        },
+        {
+          "date": "2021-09-10 至 2023-12-22",
+          "kind": "知识产权融资",
+          "title": "2013 年的压板发明后来用于银行质押",
+          "text": "发明 CN103448248B 在 2016 年 2 月获授权。2021 年 9 月 28 日的登记公告显示，浙江迅实向中国银行柯桥支行出质专利权，登记于当月 10 日生效。2024 年 1 月 9 日的公告显示，该合同登记已在 2023 年 12 月 22 日注销。",
+          "match": "两项公告的登记编号相同。登记没有给出授信或提款金额，注销也无法说明归还贷款的具体日期。",
+          "sources": [
+            {
+              "url": "https://patents.google.com/patent/CN103448248B/zh",
+              "title": "CN103448248B · 用于光固化3d打印机的压板装置及面成型3d打印机"
+            }
+          ]
+        },
+        {
+          "date": "2021-03-29",
+          "kind": "临床合作",
+          "title": "张靖和金良参加上海示范中心的成立活动",
+          "text": "据迅实当时的活动稿，董事长张靖与首席执行官金良带队，和上海优德口腔门诊部共同见证 SprintRay 椅旁数字化示范中心成立。",
+          "match": "活动发生在 3 月 29 日，报道刊于 4 月 2 日。职务按该次公开活动记载。",
+          "sources": [
+            {
+              "title": "新材料在线刊迅实科技稿｜上海优德口腔与迅实共建示范中心，2021 年 4 月 2 日",
+              "url": "https://www.xincailiao.com/news/news_detail_new.aspx?id=591712"
+            }
+          ]
+        },
+        {
+          "date": "2021-02-23",
+          "kind": "跨国专利",
+          "title": "多光源打印机在美国获授权",
+          "text": "美国专利 US10926467B2 涉及多光源打印机及其控制，列 Jing Zhang、Liang Jin、Haijun Pan 与 Lusheng Gao。申请于 2019 年 4 月提交，2024 年 2 月另有维持费记录。",
+          "match": "浙江迅实的英文主体与张靖、金良的共同署名相符。维持费对应这件美国文献。",
+          "sources": [
+            {
+              "url": "https://patents.google.com/patent/US10926467B2/en",
+              "title": "US10926467B2 · 3D printer with multiple light sources and its controlling method"
+            }
+          ]
+        },
+        {
+          "date": "2021-01-26",
+          "kind": "投资机构",
+          "title": "昆仑的香港披露能把哪两层公司联系起来",
+          "text": "一份在港交所披露的基石投资者介绍写明，Kunlun Group Limited 是昆仑万维的全资子公司，并在 Kunlun 及其关联方、联营机构历次投资的公司中列出 SprintRay。",
+          "match": "这与迅实及领投方此前使用的两种机构称谓相互补充。披露没有单独指出究竟由哪一家实体持有 SprintRay 股份。",
+          "sources": [
+            {
+              "title": "港交所披露易｜基石投资者 Kunlun 介绍，2021 年 1 月 26 日，印刷页 304",
+              "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2021/0126/9597262/2021012600191.pdf#page=7"
+            },
+            {
+              "title": "浙江迅实｜数亿元 C 轮融资公告，2020 年 11 月 2 日",
+              "url": "https://www.soonsolid.com/news-7"
+            },
+            {
+              "title": "国寿股权｜国寿大健康基金领投迅实 C 轮，2020-11-02",
+              "url": "https://www.chinalifepe.com/en/275.html"
+            }
+          ]
+        },
+        {
           "date": "2021 年度",
           "kind": "客户采购",
           "title": "一家扫描仪厂商为何把打印机订单换给广东魔打",
@@ -1360,9 +1884,17 @@
           "date": "2020-11-02",
           "kind": "融资",
           "title": "国寿大健康基金领投数亿元 C 轮",
-          "text": "据领投方，柯桥产投基金、昆仑万维、前海母基金、国药资本与中科创星共同参与。该轮公告介绍了将北美经验拓展到更多市场的计划。",
-          "match": "国寿股权点名浙江迅实及创始人兼总经理金良。",
+          "text": "国寿大健康基金领投，柯桥产投基金、前海母基金、国药资本与中科创星等参与。领投方另写“昆仑万维”，迅实写“昆仑资本”。当年柯桥财政条目记载以直投方式向迅实科技项目投资 5,000 万元。",
+          "match": "两份公告均写浙江迅实。地方年鉴未注明轮次，5,000 万元与 C 轮可能重叠，不把它另计为一轮。",
           "sources": [
+            {
+              "title": "浙江迅实｜数亿元 C 轮融资公告，2020 年 11 月 2 日",
+              "url": "https://www.soonsolid.com/news-7"
+            },
+            {
+              "title": "《柯桥年鉴（2021）》财政｜政府产业基金运作，印刷页 201",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3192/site/attach/0/669e8dd557484bbc84ba282230a26358.pdf#page=231"
+            },
             {
               "title": "国寿股权｜国寿大健康基金领投迅实 C 轮，2020-11-02",
               "url": "https://www.chinalifepe.com/en/275.html"
@@ -1387,6 +1919,40 @@
             {
               "title": "国寿股权｜国寿大健康基金领投迅实 C 轮，2020-11-02",
               "url": "https://www.chinalifepe.com/en/275.html"
+            }
+          ]
+        },
+        {
+          "date": "2020 年度",
+          "kind": "产学研",
+          "title": "谁和金良一起做了获得省科技进步奖的齿科打印机",
+          "text": "《基于数字光处理技术的齿科 3D 打印机开发与产业化》获浙江省科学技术进步奖三等奖。两家申报单位是浙江迅实与浙江大学医学院附属口腔医院。七位完成人按表中顺序为金良、陈勇、金伟刚、陈悦、包海峰、张靖、张思财。",
+          "match": "市、区年鉴对照。公布名单没有逐人划分研发、试验和产业化任务。",
+          "sources": [
+            {
+              "title": "《柯桥年鉴（2021）》表 21 第 3 项，单位及七名完成人，印刷页 271",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3192/site/attach/0/669e8dd557484bbc84ba282230a26358.pdf#page=301"
+            },
+            {
+              "title": "绍兴市年鉴｜2020 年度省科技进步奖项目与完成人，第 5 页",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web2247/site/attach/0/844173348a6d47b0bcab0b37a1646ace.pdf#page=5"
+            }
+          ]
+        },
+        {
+          "date": "2019-10-31",
+          "kind": "融资",
+          "title": "辰德和远毅共同投资过亿元 B 轮",
+          "text": "迅实披露，辰德资本和远毅资本共同投资，丛登资本任独家财务顾问。公司计划把钱用于齿科数字化研发及市场拓展，并回顾此前已完成天使轮和 A 轮融资。",
+          "match": "公告按投资机构品牌披露，年鉴按外资受让企业列名。现有信息不能把两组名字一一对应，也不把两条记录相加。",
+          "sources": [
+            {
+              "title": "浙江迅实｜辰德资本与远毅资本共同投资 B 轮，2019 年 10 月 31 日",
+              "url": "https://www.soonsolid.com/news-23"
+            },
+            {
+              "title": "《柯桥年鉴（2020）》开放型经济｜外资部分收购，印刷页 107",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3192/site/attach/0/671ad3dc73e04fda96abe8e88e783cdc.pdf#page=139"
             }
           ]
         },
@@ -1425,6 +1991,19 @@
           ]
         },
         {
+          "date": "2019",
+          "kind": "股权变更",
+          "title": "一份地方年鉴记录两家受让公司",
+          "text": "柯桥的开放型经济条目记载，博科码（香港）投资有限公司和衡卓有限公司收购了浙江迅实部分股权。同一段落给出项目总投资 1,474 万美元、合同外资 749 万美元。",
+          "match": "两项都是外资项目统计口径。年鉴没有写成交价、各自比例或基金品牌。",
+          "sources": [
+            {
+              "title": "《柯桥年鉴（2020）》开放型经济｜外资部分收购，印刷页 107",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3192/site/attach/0/671ad3dc73e04fda96abe8e88e783cdc.pdf#page=139"
+            }
+          ]
+        },
+        {
           "date": "2018-12 至 2024-09",
           "kind": "技术轨迹",
           "title": "开拓齿科后，为什么还能在换向器专利里看到两位创始人",
@@ -1442,6 +2021,86 @@
             {
               "title": "迅实科技｜D 轮、C+ 轮和中美团队分工，2022-10-10",
               "url": "https://www.soonsolid.com/news-31"
+            }
+          ]
+        },
+        {
+          "date": "2018-09-14",
+          "kind": "产品方向",
+          "title": "同一天递交的两条牙齿贴面路线",
+          "text": "一份申请写临时贴面的数字化生产，另一份写陶瓷贴面的加工。两份均依次列张靖、包海峰、金良、金伟刚和刘凯凯。两年后，前四个名字都出现在省科技进步奖的齿科打印机团队中。",
+          "match": "临时贴面申请在 2022 年 7 月、陶瓷贴面申请在 2021 年 12 月记录驳回。两份申请只能说明当时在探索的方向。",
+          "sources": [
+            {
+              "url": "https://patents.google.com/patent/CN109091251A/zh",
+              "title": "CN109091251A · 一种口腔数字化临时贴面生产方法"
+            },
+            {
+              "url": "https://patents.google.com/patent/CN109091252A/zh",
+              "title": "CN109091252A · 一种3d打印陶瓷贴面的加工方法"
+            },
+            {
+              "title": "《柯桥年鉴（2021）》表 21 第 3 项，单位及七名完成人，印刷页 271",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3192/site/attach/0/669e8dd557484bbc84ba282230a26358.pdf#page=301"
+            }
+          ]
+        },
+        {
+          "date": "2018—2019",
+          "kind": "创业竞赛与研发",
+          "title": "确定齿科方向后，团队仍有金属打印课题",
+          "text": "2018 年，迅实获第七届中国创新创业大赛浙江赛区暨第五届浙江省“火炬杯”成长组优胜奖。2019 年，年鉴又将迅实的选择性抑制烧结金属 3D 打印工艺与设备列入省重点研发计划。",
+          "match": "科技部门按企业列名，未公布个人在该项目中的分工。另两份由金良参与的 2018 年设备申请在 2021 年、2019 年分别有撤回和视为撤回记录。",
+          "sources": [
+            {
+              "title": "《柯桥区年鉴》2018 年企业参赛｜成长组优胜奖，印刷页 278",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3192/site/attach/0/68c85366ef8a4870a10947968fcc5d7d.pdf#page=308"
+            },
+            {
+              "title": "《柯桥年鉴（2020）》省重点研发计划项目，第 311 页",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3192/site/attach/0/671ad3dc73e04fda96abe8e88e783cdc.pdf#page=311"
+            },
+            {
+              "url": "https://patents.google.com/patent/CN108525890A/zh",
+              "title": "CN108525890A · 一种精确供料的浆料喷头、输送系统及方法"
+            },
+            {
+              "url": "https://patents.google.com/patent/CN108748982A/zh",
+              "title": "CN108748982A · 一种3d打印装置"
+            }
+          ]
+        },
+        {
+          "date": "2018 年一季度",
+          "kind": "早期股权",
+          "title": "锦聚创投投了 800 万元，投后占 2.7%",
+          "text": "浙江省转型升级产业基金的季度报告将迅实列为柯桥子基金锦聚创投当季新增的一个项目，披露出资额和投后比例。区人大专题询问也提到迅实，回答中的 2,650 万元是数家企业的累计投资。",
+          "match": "季度报告直接写出浙江迅实全名。2.7% 只对应当时的投后时点，披露没有写这一笔的轮次或是否包含老股。",
+          "sources": [
+            {
+              "title": "浙江省转型升级产业基金｜2018 年一季度工作情况报告，子基金新增项目，2018 年 7 月 17 日",
+              "url": "https://www.zjkim.com/details_2957"
+            },
+            {
+              "title": "柯桥人大｜科技局答科技金融专题询问，所投企业与合并金额，第 21 页",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3192/site/attach/sxxmhw/zt/28/zlzx/kqrd/2015_21543/kqrd/201808/P020180801597968162947.pdf#page=21"
+            }
+          ]
+        },
+        {
+          "date": "2018",
+          "kind": "境外投资",
+          "title": "同一份境外投资名录还列出一笔生产企业并购",
+          "text": "在增资记录的前一页，浙江迅实另有一家美国投资企业，中文名为“乐博酷乐公司”。该行归为生产性并购，项目总投资 37.5 万美元，其中中方投资 30 万美元。",
+          "match": "年鉴没有披露英文注册名、卖方、交易完成日或收购比例。单独记为并购项目，不并入美国品牌主体。",
+          "sources": [
+            {
+              "title": "《绍兴年鉴（2019）》表 45｜2018 年新批境外投资企业，乐博酷乐公司",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web2247/site/attach/0/e538f5656b45462498958f61403e8cab.pdf#page=10"
+            },
+            {
+              "title": "《绍兴年鉴（2019）》表 45 续｜美国斯柏林特瑞公司增资，印刷页 113",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web2247/site/attach/0/e538f5656b45462498958f61403e8cab.pdf#page=11"
             }
           ]
         },
@@ -1467,6 +2126,81 @@
           ]
         },
         {
+          "date": "2017—2021",
+          "kind": "基金穿透",
+          "title": "从两个被投企业的披露核对锦聚创投的出资人",
+          "text": "锦聚创投还投了新锐传媒和大地海洋。两份发行文件显示，柯桥转型升级产业基金的出资从 900 万元变为 774 万元，同期合伙企业出资总额从 3,000 万元变为 2,580 万元，这家基金的比例两次均为 30%。杭州锦聚投资是执行事务合伙人。",
+          "match": "2021 年文件对袁强的实际控制人认定限于锦聚创投。两次出资表夹在 2018 年投资的前后，未取得交易当天的合伙协议或收益分配条款。",
+          "sources": [
+            {
+              "title": "新锐传媒公开转让说明书｜锦聚创投的设立和执行事务合伙人，第 20 页",
+              "url": "https://pdf.dfcfw.com/pdf/H2_AN201707310758952242_1.pdf#page=20"
+            },
+            {
+              "title": "新锐传媒公开转让说明书｜锦聚创投合伙人出资表，第 21 页",
+              "url": "https://pdf.dfcfw.com/pdf/H2_AN201707310758952242_1.pdf#page=21"
+            },
+            {
+              "title": "浙江省转型升级产业基金｜2018 年一季度工作情况报告，子基金新增项目，2018 年 7 月 17 日",
+              "url": "https://www.zjkim.com/details_2957"
+            },
+            {
+              "title": "大地海洋招股说明书｜第 9 项锦聚创投出资表及执行事务合伙人，第 116 页",
+              "url": "https://static.cninfo.com.cn/finalpage/2021-09-22/1211121117.PDF#page=116"
+            }
+          ]
+        },
+        {
+          "date": "2017—2018",
+          "kind": "境外投资",
+          "title": "绍兴的两张表里，美国项目已有研发和销售两项职能",
+          "text": "2017 年，绍兴在新批境外投资企业表中把浙江迅实和“美国斯柏林特瑞公司”列在同一行，业务为研发、销售。总投资和中方投资分别列 187.5 万、105 万美元。次年的同名项目两栏均标注增资，分别列 217.4 万、121.7 万美元。柯桥年鉴同时记载，迅实的境外研发机构在 2018 年首次研发出新产品。",
+          "match": "保留年鉴中的中文译名。表内没有美国注册号，研发条目也没有产品型号。两年数字不累加，中方投资额占项目总投资的比例不能代替股权比例。",
+          "sources": [
+            {
+              "title": "《绍兴年鉴（2018）》表 57｜2017 年新批境外投资企业，印刷页 135",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web2247/site/attach/0/97e96864baeb4cff9362921bc04066d9.pdf#page=12"
+            },
+            {
+              "title": "《绍兴年鉴（2019）》表 45 续｜美国斯柏林特瑞公司增资，印刷页 113",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web2247/site/attach/0/e538f5656b45462498958f61403e8cab.pdf#page=11"
+            },
+            {
+              "title": "《柯桥区年鉴》2018 年对外投资合作活动｜境外研发机构，第 132 页",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3192/site/attach/0/68c85366ef8a4870a10947968fcc5d7d.pdf#page=132"
+            }
+          ]
+        },
+        {
+          "date": "2016—2020",
+          "kind": "研发记录",
+          "title": "桌面扫描、打印精度和整机开发同时推进",
+          "text": "2016 年，金良和张靖在桌面扫描仪、高精度打印方案、整机实用新型的发明人栏连续出现。2017 年，陈勇等人也参与了移动式打印机及其盛液机构，两份实用新型在 2018 年 1 月同日公告。",
+          "match": "桌面扫描仪和高精度打印的两件发明申请分别在 2020 年 2 月、2019 年 12 月出现驳回记录。整机实用新型另于 2026 年记录期限届满。",
+          "sources": [
+            {
+              "url": "https://patents.google.com/patent/CN106066162A/zh",
+              "title": "CN106066162A · 一种桌面扫描仪"
+            },
+            {
+              "url": "https://patents.google.com/patent/CN106273507A/zh",
+              "title": "CN106273507A · 一种高精度3d打印装置及方法"
+            },
+            {
+              "url": "https://patents.google.com/patent/CN205631401U/zh",
+              "title": "CN205631401U · 一种3d打印装置"
+            },
+            {
+              "url": "https://patents.google.com/patent/CN206870381U/zh",
+              "title": "CN206870381U · 移动式3d打印机盛液机构"
+            },
+            {
+              "url": "https://patents.google.com/patent/CN206870382U/zh",
+              "title": "CN206870382U · 移动式3d打印机"
+            }
+          ]
+        },
+        {
           "date": "2014",
           "kind": "专利",
           "title": "面曝光打印的切片与支撑生成",
@@ -1480,6 +2214,27 @@
             {
               "title": "迅实科技｜D 轮、C+ 轮和中美团队分工，2022-10-10",
               "url": "https://www.soonsolid.com/news-31"
+            }
+          ]
+        },
+        {
+          "date": "2013-09-13",
+          "kind": "创业团队",
+          "title": "五名发明人一天内递交了几种设备方案",
+          "text": "绍兴迅实电子科技名下两项发明，压板装置首列金良，面成型设备首列王彬。两份文件中的另外三名发明人均为宋轩、潘亚月、张靖。团队还为压板提交了同日的实用新型。",
+          "match": "发明人以公告各自的顺序为准，同一天申请的两个压板方案分别有发明和实用新型文献号。署名次序不说明股权或职务。",
+          "sources": [
+            {
+              "url": "https://patents.google.com/patent/CN103448248B/zh",
+              "title": "CN103448248B · 用于光固化3d打印机的压板装置及面成型3d打印机"
+            },
+            {
+              "url": "https://patents.google.com/patent/CN103465641B/zh",
+              "title": "CN103465641B · 一种面成型3d打印设备"
+            },
+            {
+              "url": "https://patents.google.com/patent/CN203485447U/zh",
+              "title": "CN203485447U · 用于光固化3d打印机的压板装置及面成型3d打印机"
             }
           ]
         },
@@ -1526,6 +2281,23 @@
             {
               "title": "浙江迅实｜公司概况、办公网络和发展历程",
               "url": "https://soonsolid.com/about-us"
+            }
+          ]
+        },
+        {
+          "date": "2012—2013",
+          "kind": "早期研发",
+          "title": "他先做位移传感器，接着用两个方向量轴承孔径",
+          "text": "绍兴中轴 2012 年 7 月申请一项 LVDT 位移传感器调理电路，列金良、屠斌杰、马少军为发明人。次年 4 月提交的轴承检测发明只列金良一人。后一份图文显示，装置沿两个方向安排测量爪和位移传感器，读出轴承内圈尺寸。",
+          "match": "两项发明分别于 2015 年 4 月、7 月授权，2025 年 7 月和 2026 年 4 月各有未缴年费终止的记录。轴承实用新型另有编号和届满日。",
+          "sources": [
+            {
+              "url": "https://patents.google.com/patent/CN102768008B/zh",
+              "title": "CN102768008B · Lvdt位移传感器调理电路"
+            },
+            {
+              "url": "https://patents.google.com/patent/CN103225999B/zh",
+              "title": "CN103225999B · 一种轴承内圈孔径检测机构及其检测方法"
             }
           ]
         },
@@ -1591,7 +2363,7 @@
       "category": "创业/教育",
       "org": "皓石教育／假日小队",
       "role": "创始人、总裁（2026 年报道）",
-      "asof": "2026-08",
+      "asof": "2026-09-09 潮新闻采访",
       "education": "2004 至 2008 年就读浙大电子信息工程，获工学学士及创业管理荣誉学位。协会履历记载其 2008 年进入公共管理学院教育经济管理直博项目，校方后称宋扬博士。",
       "career": "曾任杭州硕微生态农业董事长兼市场总监、求是强鹰创业俱乐部副秘书长，创办好吃网。2011 至 2015 年在浙大继续教育学院文化与管理培训中心挂职，曾任杭州学习生活促进会秘书长。后创办皓石教育，担任 ITP 创业导师，参与高校研学课程教学。",
       "life": "企业资料记载曾赴美国、瑞士及俄罗斯访学。",
@@ -1623,6 +2395,23 @@
             {
               "title": "泉州晚报数字报",
               "url": "https://szb.qzwb.com/qzwb/pc/cons/202608/07/content_195712.html"
+            }
+          ]
+        },
+        {
+          "date": "2024-10 至 2026-09",
+          "kind": "业务演变",
+          "title": "把活动复制到更多城市，为什么还需要校外伙伴",
+          "text": "2024 年宋扬谈扩展城市覆盖，也谈开发课程衍生产品。2026 年潮新闻再访时，他提出一个难点，家庭和学生愿意花时间深入学习，单个企业或场馆却难以独自提供足够的动手实践机会，需要多方组织资源。",
+          "match": "对读两次采访，分别记发展计划和供给判断。没有把设想计为落地城市、合作合同或融资。",
+          "sources": [
+            {
+              "title": "经济观察网｜宋扬谈营地研学供给及扩张计划，2024 年 10 月 18 日",
+              "url": "https://www.eeo.com.cn/2024/1018/691996.shtml"
+            },
+            {
+              "title": "潮新闻｜前沿周刊采访浙江皓石教育科技有限公司总裁宋扬，2026 年 9 月 9 日",
+              "url": "https://tidenews.com.cn/news.html?from_channel=5d8b4d25cf8dfd0001a4143c&id=3553257&top_id=3553278"
             }
           ]
         },

@@ -4,7 +4,7 @@
     "title": "教培创业者为何关心一段录音里的背景声",
     "key": "梅杰既做过教育软件，又要决定语音模型先替哪些用户解决问题。",
     "story": "教育工具要服务教师和家长，语音产品也要面对不同年龄、环境和表达习惯的人。梅杰在采访中提到，清理得过于干净的音频，在真实场景的效果可能反而下降。与上海交大语音研究者钱彦旻合作后，他承担从研究走到客户的商业化工作。",
-    "now": "2026 年 8 月，团队披露了 Luna-TTS。12 月在临平签约时，梅杰又用机器人看到用户提着重物后主动帮忙的例子，解释语音系统为什么要能听懂环境、及时回应。他同时给出了后续版本计划。",
+    "now": "2026 年 8 月，团队披露了 Luna-TTS。12 月在临平签约时，梅杰又用机器人看到用户提着重物后主动帮忙的例子，解释语音系统为什么要能听懂环境、及时回应。他同时给出了后续版本计划。 在 Luna 同传应用上，杭州的开发者把语音识别、翻译和合成明确归给上海公司。11 月披露的新增投资方包括云启资本和交大 AI 未来基金。",
     "question": "临平总部计划是否完成、香港服务主体和上海公司的股权关系、下一版产品正式发布时间，均需后续独立文件。",
     "sources": [
       {
@@ -42,6 +42,76 @@
       {
         "title": "Luna-TTS Family Technical Report · 作者表及论文索引",
         "url": "https://huggingface.co/papers/2608.11593"
+      },
+      {
+        "title": "水滴点评｜宇生月伴（杭州）人工智能有限公司，股东及主要成员",
+        "url": "https://www.shuididp.cn/yp-39c1506558a0912cb154fd7cac1bf901.html"
+      },
+      {
+        "title": "SaySo 官方用户协议｜2026 年 3 月 17 日更新",
+        "url": "https://sayso.cn/terms-of-service"
+      },
+      {
+        "title": "Apple App Store｜Luna 同传，开发者及语音服务提供方说明",
+        "url": "https://apps.apple.com/hk/app/luna-%E5%90%8C%E5%82%B3/id6806330215"
+      },
+      {
+        "title": "证券之星引天眼查｜上海宇生月伴新一轮融资，2026 年 12 月 2 日",
+        "url": "https://stock.stockstar.com/RB2026120200035406.shtml"
+      },
+      {
+        "title": "投资界｜2026 年 11 月 27 日交易详情，首段与表格轮次不同",
+        "url": "https://vc.pedaily.cn/invest/467423.html"
+      }
+    ]
+  },
+  {
+    "id": "2003-罗佳驹",
+    "title": "罗佳驹为什么给同一门英语课做两种班型",
+    "key": "在地方培训学校之外，潘哒团队又尝试让线上课程兼顾互动和覆盖面。",
+    "story": "直播课堂能让外教和学生及时交流，但老师同一时间能照顾的人有限。罗佳驹介绍他们如何把单词学习拆成按天推进的主题，先让更多孩子以较低门槛进入课程。另一条线保留一对四课堂，提供密集交流。此前的线下办学、小麦助教所积累的机构经验，也出现在这支创业团队的履历中。",
+    "now": "浙江大学的报道和强鹰招募材料可以把他从受训者追到导师。项目数据库中的杭州潘哒教育法定代表人另列马梅芳，早期董事长履历不能代替现代登记资料。",
+    "question": "本科年级已依据当年的选拔条件和面试表推定。潘哒两个公司名称的沿革、学智被收购的法律主体、A 轮交割日期及个人后续职务仍待核。",
+    "sources": [
+      {
+        "title": "投资界 · Panda ABC 的三位浙大强化班创业者与课程设计，2019-04-29",
+        "url": "https://m.pedaily.cn/news/442679"
+      },
+      {
+        "title": "杭州潘哒教育科技 · 企业介绍与三位高管的 ITP 履历",
+        "url": "https://m.zhipin.com/companys/00f116bafad0fe1e1nN83dm9E1Y~.html"
+      },
+      {
+        "title": "浙江大学 · 强鹰创新创业新力量迎春会，2020-01-09",
+        "url": "https://www.zju.edu.cn/2020/0109/c32862a1947443/pagem.htm"
+      },
+      {
+        "title": "求是强鹰招募介绍 · 从学员转为导师的四位校友",
+        "url": "https://www.sohu.com/a/347730217_689025"
+      },
+      {
+        "title": "36氪项目库 · AirCourse 和潘哒教育的团队、融资与工商摘要",
+        "url": "https://pitchhub.36kr.com/project/2144959341937928"
+      },
+      {
+        "title": "冲盈资本融资介绍转载 · 罗佳驹谈小班课与转介绍",
+        "url": "https://www.jinglingshuju.com/article/88351847013"
+      },
+      {
+        "title": "国家高等教育智慧教育平台 · 罗佳驹的互联网教育创业课程",
+        "url": "https://chinaooc.com.cn/course/69052cde5345b68214577096"
+      },
+      {
+        "url": "https://web.archive.org/web/20060105025908id_/http://ckc.zju.edu.cn:80/qhb/downfile/2005%C7%BF%BB%AF%B0%E0%D5%D0%C9%FA%B5%DA%D2%BB%C2%D6%C3%E6%CA%D4%C3%FB%B5%A5.doc",
+        "title": "强化班官网原附件 · 137 名首轮面试者与院系，Word 文档"
+      },
+      {
+        "url": "https://web.archive.org/web/20051201032703id_/http://ckc.zju.edu.cn:80/qhb/showdetail.asp?id=41",
+        "title": "强化班官网原站 · 2005 年 5 月 30 日第一轮面试通知"
+      },
+      {
+        "url": "https://web.archive.org/web/20050526100802id_/http://ckc.zju.edu.cn:80/news/ReadNews.asp?NewsID=1623&BigClassID=22&SmallClassID=18&SpecialID=0",
+        "title": "竺可桢学院 · 2005 年招生条件，限 2003 级非管理类本科生"
       }
     ]
   },
@@ -200,6 +270,74 @@
       {
         "url": "https://doi.org/10.1177/08933189261486032",
         "title": "A Mixed-Method Approach to Exploring the Role of Strategic Internal Communication in Fostering Employee Passion at Work"
+      }
+    ]
+  },
+  {
+    "id": "2003-甘滔滔",
+    "title": "先回台州做银行业务，八年后走上创业路",
+    "key": "一份 2005 年的面试附件只给了姓名和“建工”二字。十二年后，台州当地报道把土木工程建筑经济、浙大毕业年份和强化班经历补齐。",
+    "story": "2007 年毕业后他回到台州，第一份工作在银行。报道回顾了置顶信息的挂牌过程。次年颁发的台州市首届网络风云榜，把他列在网络创业人物中。",
+    "now": "2017 年夏天，青桐计划向在外就读的大学生介绍返乡创业，报道列明他在信息企业和资产管理公司的不同身份。",
+    "question": "下一份能解决关键问题的材料是交易中心的挂牌文件。它有助于确认公司登记全名、当时的资本结构和后续变动。",
+    "sources": [
+      {
+        "title": "浙江在线台州频道 · 甘滔滔参加竺院强化班、毕业及返乡创业经历",
+        "url": "https://tz.zjol.com.cn/07tztk/system/2017/08/18/030330246.shtml"
+      },
+      {
+        "title": "《台州商报》 · 首届网络风云榜，甘滔滔入选网络创业人物",
+        "url": "https://town.zjol.com.cn/czjsb/201703/t20170309_3495426.shtml"
+      },
+      {
+        "url": "https://web.archive.org/web/20060105025908id_/http://ckc.zju.edu.cn:80/qhb/downfile/2005%C7%BF%BB%AF%B0%E0%D5%D0%C9%FA%B5%DA%D2%BB%C2%D6%C3%E6%CA%D4%C3%FB%B5%A5.doc",
+        "title": "强化班官网原附件 · 137 名首轮面试者与院系，Word 文档"
+      },
+      {
+        "url": "https://web.archive.org/web/20051201032703id_/http://ckc.zju.edu.cn:80/qhb/showdetail.asp?id=41",
+        "title": "强化班官网原站 · 2005 年 5 月 30 日第一轮面试通知"
+      },
+      {
+        "url": "https://web.archive.org/web/20050526100802id_/http://ckc.zju.edu.cn:80/news/ReadNews.asp?NewsID=1623&BigClassID=22&SmallClassID=18&SpecialID=0",
+        "title": "竺可桢学院 · 2005 年招生条件，限 2003 级非管理类本科生"
+      }
+    ]
+  },
+  {
+    "id": "2003-向骞",
+    "title": "驭光团队的两个名单与一次分成讨论",
+    "key": "校赛、国赛和学院的回顾回答了不同问题。学院把向骞列为整体方案的设计参与者，校档案馆确认了项目的全国金奖。",
+    "story": "2006 年 6 月 1 日《都市快报》采访张皓，列出的五人为张皓、朱鹂、李冠文、任思恩和邱春娜。省赛答辩中，评委董绍林建议按销售额向技术提供者分成。6 月 10 日浙大蒲公英决赛，驭光获特等奖。10 月 17 日，全国挑战杯决赛揭晓，驭光获金奖。",
+    "now": "2007 年 11 月，信息学院从实验室指导本科生的角度回顾这一项目，点名朱鹂、王辛、向骞。两份报道涉及的阶段及角色各异，现有证据足以将向骞列入整体方案设计环节。",
+    "question": "评委当场提出的分成建议是否被采纳、后续是否成立公司、个人有无出资，仍缺合同或工商资料。",
+    "sources": [
+      {
+        "title": "浙江大学信息学院 · 本科教学工作特色，朱鹂、王辛、向骞所在课题，2007-11-13",
+        "url": "https://www.zju.edu.cn/2007/1113/c32861a1516191/pagem.htm"
+      },
+      {
+        "title": "浙江大学档案馆 · 2006 年 10 月 17 日「驭光」全国金奖大事记，第 1246 条",
+        "url": "https://acv.zju.edu.cn/site/ztby_dsj_view.html?content=&currow=1240&pagesize=10&searchday=&searchmonth=&searchyear="
+      },
+      {
+        "url": "https://web.archive.org/web/20060105025908id_/http://ckc.zju.edu.cn:80/qhb/downfile/2005%C7%BF%BB%AF%B0%E0%D5%D0%C9%FA%B5%DA%D2%BB%C2%D6%C3%E6%CA%D4%C3%FB%B5%A5.doc",
+        "title": "强化班官网原附件 · 2005 年首轮面试名单中的信息学院学生"
+      },
+      {
+        "title": "浙大一百二十周年校庆主打歌演唱名单 · 姓名、年级、专业与 ITP",
+        "url": "https://www.sohu.com/a/140445884_329003"
+      },
+      {
+        "title": "都市快报经搜狐转载 · 校赛前采访张皓及当时公布的团队成员，2006-06-01",
+        "url": "https://news.sohu.com/20060601/n243514767.shtml"
+      },
+      {
+        "title": "每日商报经搜狐转载 · 浙江省第五届挑战杯答辩中评委的现场建议，2006-06-05",
+        "url": "https://news.sohu.com/20060605/n243559466.shtml"
+      },
+      {
+        "title": "浙江大学 · 第五届蒲公英创业计划竞赛校赛结果，2006-06-12",
+        "url": "https://www.zju.edu.cn/2006/0612/c32859a91597/page.htm"
       }
     ]
   }

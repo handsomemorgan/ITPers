@@ -152,6 +152,10 @@
       {
         "title": "浙大电气学院耿光超教授 · 教学工作与竞赛指导",
         "url": "https://www.genggc.org/cn/teaching.html"
+      },
+      {
+        "title": "浙音、浙大古琴之夜节目单转载 · 演奏者学院",
+        "url": "https://www.sohu.com/a/831560101_121124008"
       }
     ]
   },
@@ -408,6 +412,302 @@
       {
         "title": "第四届开放原子大赛 · 2026 获奖项目和负责人",
         "url": "https://www.oschina.net/oa2026/winners"
+      }
+    ]
+  },
+  {
+    "id": "2022-罗常昊",
+    "other": "2022-熊周智",
+    "date": "2024-11",
+    "a": "罗常昊",
+    "relation": "同赛项、同一指导教师",
+    "b": "熊周智",
+    "text": "两支队伍都参加智能物流搬运赛项，分别获公示银奖、铜奖，指导教师均为孙磊。两人分属不同队。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "第十一届浙江省大学生工程实践与创新能力大赛 · 智能物流搬运公示，第 5 页",
+        "url": "https://oss.moocollege.com/26388/edit/Cs5zq61S_1732690208254.pdf#page=5"
+      },
+      {
+        "title": "第十一届浙江省大学生工程实践与创新能力大赛 · 智能物流搬运公示，第 6 页",
+        "url": "https://oss.moocollege.com/26388/edit/Cs5zq61S_1732690208254.pdf#page=6"
+      }
+    ]
+  },
+  {
+    "id": "2022-叶骏豪",
+    "other": "",
+    "date": "2025",
+    "a": "叶骏豪",
+    "relation": "运营组组长",
+    "b": "浙江大学启真车队",
+    "text": "2025 赛季成员页明确列职，车队首页还提到商业经理角色。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙大启真车队 · 2025 赛季各组成员与分工",
+        "url": "https://zjuqzracing.top/members.html"
+      },
+      {
+        "title": "浙大启真车队 · 项目沿革、组织架构和商业经理",
+        "url": "https://zjuqzracing.top/index.html"
+      }
+    ]
+  },
+  {
+    "id": "2022-留陈静",
+    "other": "",
+    "date": "2024-05-24",
+    "a": "留陈静",
+    "relation": "播客访谈",
+    "b": "伍蓓",
+    "text": "浙大图书馆《求是音波》列留陈静为主播，伍蓓为嘉宾。",
+    "level": "直载",
+    "sources": [
+      {
+        "url": "https://www.xiaoyuzhoufm.com/episode/664ff52ce0a5fdaf95f67fd8",
+        "title": "求是音波 · 留陈静对谈管院博士校友伍蓓"
+      }
+    ]
+  },
+  {
+    "id": "2022-邵佳怡",
+    "other": "",
+    "date": "2026 届",
+    "a": "邵佳怡",
+    "relation": "本科生指导名单",
+    "b": "浙江大学陈铭生物信息学课题组",
+    "text": "课题组成员页将中英文名并列于 2026 年接受指导的本科生中。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙江大学生命科学学院 · 陈铭课题组本科指导名单",
+        "url": "https://bis.zju.edu.cn/binfo/members/index.htm"
+      }
+    ]
+  },
+  {
+    "id": "2022-余卓耘",
+    "other": "",
+    "date": "2026",
+    "a": "Zhuoyun Yu",
+    "relation": "共同第一作者",
+    "b": "Xin Xie",
+    "text": "SkillAdaptor 首页以星号标记两位作者同等贡献。",
+    "level": "直载",
+    "sources": [
+      {
+        "url": "https://arxiv.org/pdf/2606.01311",
+        "title": "SkillAdaptor 全文 · 作者贡献脚注及联合实验室署名"
+      }
+    ]
+  },
+  {
+    "id": "2022-余卓耘",
+    "other": "",
+    "date": "2026",
+    "a": "Zhuoyun Yu",
+    "relation": "连续共同署名",
+    "b": "Chenxi Wang",
+    "text": "SkillX 中前两位作者，SkillAdaptor 中列第一及第四。",
+    "level": "直载",
+    "sources": [
+      {
+        "url": "https://arxiv.org/pdf/2604.04804",
+        "title": "SkillX 全文 · 作者排序、机构、方法与评测"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2606.01311",
+        "title": "SkillAdaptor 全文 · 作者贡献脚注及联合实验室署名"
+      }
+    ]
+  },
+  {
+    "id": "2022-汤坤逸",
+    "other": "",
+    "date": "2026-12",
+    "a": "Kunyi Tang",
+    "relation": "第一作者与通讯作者",
+    "b": "Qiuguo Zhu",
+    "text": "机器人操作研究预印本，七位作者归属同一浙大控制学科单位。",
+    "level": "直载",
+    "sources": [
+      {
+        "url": "https://arxiv.org/pdf/2612.39328",
+        "title": "论文全文 · 浙江大学控制学科团队和实验设计"
+      }
+    ]
+  },
+  {
+    "id": "2022-欧阳宗谦",
+    "other": "2022-余卓耘",
+    "date": "2022-11-26",
+    "a": "欧阳宗谦",
+    "relation": "混合接力同队",
+    "b": "余卓耘",
+    "text": "校运会本科生 10×50 米接力决赛，两人都列在云峰学园的十人名单中。只记录公开的参赛关系。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙江大学 2022 年运动会成绩册 · PDF 第 8 页",
+        "url": "https://www.zju.edu.cn/_upload/article/files/1a/d1/b0cf38754cacacdbf737ce13b849/bfdef407-c76f-4493-ace9-5841f090e710.pdf#page=8"
+      }
+    ]
+  },
+  {
+    "id": "2022-丁佳盈",
+    "other": "",
+    "date": "2024",
+    "a": "丁佳盈",
+    "relation": "与杜俐鋆、胡若阳、袁茂文、周倩茜共同创作",
+    "b": "两份策划案与一条影视广告",
+    "text": "核对省赛三行、国赛作品编号和作者顺序。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙江省第十二届大学生广告创意设计竞赛 · 影视广告第 17 项",
+        "url": "https://oss.moocollege.com/unknow/edit/5GcB1LWE_1722327265331.pdf#page=35"
+      },
+      {
+        "title": "浙江省第十二届大学生广告创意设计竞赛 · 策划案第 14、15、25 项",
+        "url": "https://oss.moocollege.com/unknow/edit/5GcB1LWE_1722327265331.pdf#page=80"
+      },
+      {
+        "title": "浙江省第十二届大学生广告创意设计竞赛 · 策划案第 86 项",
+        "url": "https://oss.moocollege.com/unknow/edit/5GcB1LWE_1722327265331.pdf#page=84"
+      },
+      {
+        "title": "第 16 届大广赛全国总评审 · 影视广告 Ba17-11-001-0001",
+        "url": "https://www.sun-ada.net/home/search/awards?class=Ba+%E8%A7%86%E9%A2%91%E7%B1%BB%E5%BD%B1%E8%A7%86%E5%B9%BF%E5%91%8A&matchsename=11TH+Competition&name=%E7%AC%AC16%E5%B1%8A%E5%A4%A7%E5%B9%BF%E8%B5%9B+%E5%85%A8%E5%9B%BD%E6%80%BB%E8%AF%84%E5%AE%A1&page=8&prize="
+      },
+      {
+        "title": "第 16 届大广赛全国总评审 · 策划案 F17-11-001-0004",
+        "url": "https://www.sun-ada.net/home/search/awards?class=F+%E7%AD%96%E5%88%92%E6%A1%88%E7%B1%BB&code=1601&matchsename=16TH+Competition&name=%E7%AC%AC16%E5%B1%8A%E5%A4%A7%E5%B9%BF%E8%B5%9B+%E5%85%A8%E5%9B%BD%E6%80%BB%E8%AF%84%E5%AE%A1&page=40&prize="
+      }
+    ]
+  },
+  {
+    "id": "2022-陈伊朵",
+    "other": "",
+    "date": "2024",
+    "a": "陈伊朵",
+    "relation": "与赵芳萱、蔡雅琪、励宜芹、杨子伊共同署名",
+    "b": "大广赛策划案《“轻”觅无间》",
+    "text": "按作品编号及证书核对。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "第 16 届大广赛全国总评审 · 策划案 F11-11-001-0001",
+        "url": "https://www.sun-ada.net/home/search/awards?class=F+%E7%AD%96%E5%88%92%E6%A1%88%E7%B1%BB&code=1601&name=%E7%AC%AC16%E5%B1%8A%E5%A4%A7%E5%B9%BF%E8%B5%9B+%E5%85%A8%E5%9B%BD%E6%80%BB%E8%AF%84%E5%AE%A1&prize=%E4%BA%8C%E7%AD%89%E5%A5%96"
+      },
+      {
+        "title": "第 16 届大广赛电子证书查询 · 《“轻”觅无间》",
+        "url": "https://cert.sun-ada.net/d.html?id=84582"
+      }
+    ]
+  },
+  {
+    "id": "2022-黄恩浩",
+    "other": "2013-倪王泽",
+    "date": "2026-10—12",
+    "a": "黄恩浩",
+    "relation": "两次共同署名",
+    "b": "倪王泽",
+    "text": "ExhibitionBench 与 CertMem。两份作者表的次序不同。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "ACL Anthology｜2026 年 EMNLP Industry Track 正式论文，第 3814–3825 页",
+        "url": "https://aclanthology.org/2026.emnlp-industry.228/"
+      },
+      {
+        "title": "arXiv｜CertMem 首次提交与八人署名，2026-12-15",
+        "url": "https://arxiv.org/abs/2612.24625"
+      },
+      {
+        "title": "浙江大学研究人员主页｜倪王泽",
+        "url": "https://person.zju.edu.cn/niwangze"
+      },
+      {
+        "title": "黄恩浩个人主页检索摘要｜创办烛龙智元、DMind 项目职责和报告奖项",
+        "url": "https://enhaohuang.com/"
+      }
+    ]
+  },
+  {
+    "id": "2022-金芮羽",
+    "other": "2021-李广琳",
+    "date": "2024",
+    "a": "金芮羽",
+    "relation": "两个电池项目同队",
+    "b": "李广琳",
+    "text": "精材能源在研究生创意组，低温汽车动力电池在产教协同创新组。按同场赛事两份表记录，同队不代表企业职务。",
+    "level": "直载",
+    "sources": [
+      {
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/39a780eaf6d14b24ae23a57c3a1569c6.pdf#page=38",
+        "title": "浙江省教育厅 · 2024 年省赛 · PDF 第 38 页，序号 136 精材能源"
+      },
+      {
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/39a780eaf6d14b24ae23a57c3a1569c6.pdf#page=58",
+        "title": "浙江省教育厅 · 2024 年省赛 · PDF 第 58 页，序号 316 低温极端环境下新型汽车动"
+      }
+    ]
+  },
+  {
+    "id": "2022-金芮羽",
+    "other": "2021-卢煜祺",
+    "date": "2024",
+    "a": "金芮羽",
+    "relation": "两个电池项目同队",
+    "b": "卢煜祺",
+    "text": "精材能源在研究生创意组，低温汽车动力电池在产教协同创新组。按同场赛事两份表记录，同队不代表企业职务。",
+    "level": "直载",
+    "sources": [
+      {
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/39a780eaf6d14b24ae23a57c3a1569c6.pdf#page=38",
+        "title": "浙江省教育厅 · 2024 年省赛 · PDF 第 38 页，序号 136 精材能源"
+      },
+      {
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/39a780eaf6d14b24ae23a57c3a1569c6.pdf#page=58",
+        "title": "浙江省教育厅 · 2024 年省赛 · PDF 第 58 页，序号 316 低温极端环境下新型汽车动"
+      }
+    ]
+  },
+  {
+    "id": "2022-吴翔翔",
+    "other": "",
+    "date": "2025-09",
+    "a": "吴翔翔",
+    "relation": "本科毕业设计导师",
+    "b": "秦发祥",
+    "text": "以功能与结构复合材料团队公开的开题安排为据。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙大功能与结构复合材料团队｜2026 届本科生毕设开题答辩安排，2025 年 9 月 28 日",
+        "url": "https://composites.zju.edu.cn/2025/0928/c81211a3087138/page.htm"
+      }
+    ]
+  },
+  {
+    "id": "2022-沈郁蓊",
+    "other": "2023-朱熠烁",
+    "date": "2025-07",
+    "a": "沈郁蓊",
+    "relation": "省赛同队",
+    "b": "朱熠烁",
+    "text": "沈郁蓊和下一届的朱熠烁、木晨璋同在药学院推荐的 ImmuneFlow 省赛团队。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "强化班省赛回顾转载 · 按年级列出的十项金奖团队及分工，2025-07-16",
+        "url": "https://www.sohu.com/a/914486193_121124334"
+      },
+      {
+        "title": "浙大省赛获奖回顾转载 · 32 支金奖队伍及推荐院系，2025-07-13",
+        "url": "https://www.sohu.com/a/914229497_121117455"
       }
     ]
   }

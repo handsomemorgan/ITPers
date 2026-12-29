@@ -54,5 +54,137 @@
         "title": "IEEE CIEEC 2025 · 两类电动汽车协同削峰"
       }
     ]
+  },
+  {
+    "id": "2023-吴与伦",
+    "date": "2025-11-17",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://arxiv.org/abs/2511.13612",
+    "orcid": "",
+    "title": "P1: Mastering Physics Olympiads with Reinforcement Learning",
+    "author": "Yulun Wu",
+    "position": 18,
+    "total": 28,
+    "journal": "arXiv 2511.13612",
+    "type": "技术报告",
+    "why": "姓名、论文题名与本人主页实习说明相合。",
+    "sources": [
+      {
+        "title": "ICPC 北京总部 · 第 49 届 EC-Final 成绩表第 4 行，队伍排名与学校排名",
+        "url": "https://icpc.pku.edu.cn/docs/20250313164218706132.pdf#page=1"
+      },
+      {
+        "title": "CCF 2025 年优秀大学生启航计划 · 入选公示与年级",
+        "url": "https://www.ccf.org.cn/Awards/Awards/2025-08-04/847062.shtml"
+      },
+      {
+        "title": "Yulun Wu 个人主页 · 学历、竞赛、论文及两段科研实习",
+        "url": "https://mem.ac/"
+      },
+      {
+        "title": "P1 物理推理模型技术报告 · arXiv 2511.13612",
+        "url": "https://arxiv.org/abs/2511.13612"
+      }
+    ]
+  },
+  {
+    "id": "2023-吴与伦",
+    "date": "2026-07",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://proceedings.mlr.press/v306/yin26h.html",
+    "orcid": "",
+    "title": "Evaluating Parameter Efficient Methods for RLVR",
+    "author": "Yulun Wu",
+    "position": 2,
+    "total": 9,
+    "journal": "ICML 2026 · PMLR 306",
+    "type": "会议论文",
+    "why": "正式会议录与本人主页对应。预印本首发于 2025 年 12 月 29 日。",
+    "sources": [
+      {
+        "title": "Yulun Wu 个人主页 · 学历、竞赛、论文及两段科研实习",
+        "url": "https://mem.ac/"
+      },
+      {
+        "title": "ICML 2026 会议录 · PMLR 第 306 卷，第 149104 至 149119 页",
+        "url": "https://proceedings.mlr.press/v306/yin26h.html"
+      },
+      {
+        "title": "RLVR 研究的 2025 年 12 月预印本及修订记录",
+        "url": "https://arxiv.org/abs/2512.23165"
+      }
+    ]
+  },
+  {
+    "id": "2023-吴佳米",
+    "date": "2026-02-16",
+    "online": "2026-02-16",
+    "print": "2026-03-11",
+    "doi": "10.1093/nsr/nwag113",
+    "url": "https://doi.org/10.1093/nsr/nwag113",
+    "orcid": "",
+    "title": "Asymmetry of safeguarding regional air and water nitrogen boundaries in China",
+    "author": "Jiami Wu",
+    "position": 4,
+    "total": 14,
+    "journal": "National Science Review",
+    "type": "期刊论文",
+    "why": "Jiami Wu 与农业资源与环境专业吴佳米的姓名拼音吻合。第一篇的作者单位是浙江大学环境与资源学院，第二篇标注浙大土壤污染防控与安全全国重点实验室。两篇均与 Yiyang Zou、Xin Xu 和 Baojing Gu 等共同署名。",
+    "sources": [
+      {
+        "title": "National Science Review · 区域大气和水体氮边界，PubMed 作者与单位",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41908310/"
+      },
+      {
+        "title": "Science Advances · 维持中国地表水质的动态氮安全边界，PubMed 记录",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42066090/"
+      },
+      {
+        "title": "Science Advances · 论文首页的十位作者及单位编号",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13134628/pdf/#page=1"
+      },
+      {
+        "title": "浙大本科生院 · 康奈尔大学交流推荐及候补，农业资源与环境专业",
+        "url": "https://ugrs.zju.edu.cn/dwjlfwpt/2025/0919/c42842a3083174/page.htm"
+      }
+    ]
+  },
+  {
+    "id": "2023-吴佳米",
+    "date": "2026-05-01",
+    "online": "",
+    "print": "",
+    "doi": "10.1126/sciadv.aeb4368",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42066090/",
+    "orcid": "",
+    "title": "Dynamic safe nitrogen boundary for maintaining surface water quality in China",
+    "author": "Jiami Wu",
+    "position": 2,
+    "total": 10,
+    "journal": "Science Advances",
+    "type": "期刊论文",
+    "why": "Jiami Wu 与农业资源与环境专业吴佳米的姓名拼音吻合。第一篇的作者单位是浙江大学环境与资源学院，第二篇标注浙大土壤污染防控与安全全国重点实验室。两篇均与 Yiyang Zou、Xin Xu 和 Baojing Gu 等共同署名。",
+    "sources": [
+      {
+        "title": "National Science Review · 区域大气和水体氮边界，PubMed 作者与单位",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41908310/"
+      },
+      {
+        "title": "Science Advances · 维持中国地表水质的动态氮安全边界，PubMed 记录",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42066090/"
+      },
+      {
+        "title": "Science Advances · 论文首页的十位作者及单位编号",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13134628/pdf/#page=1"
+      },
+      {
+        "title": "浙大本科生院 · 康奈尔大学交流推荐及候补，农业资源与环境专业",
+        "url": "https://ugrs.zju.edu.cn/dwjlfwpt/2025/0919/c42842a3083174/page.htm"
+      }
+    ]
   }
 ]

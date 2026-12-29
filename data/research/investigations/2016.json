@@ -354,5 +354,275 @@
         "url": "https://cn.linkedin.com/in/luoqiu-li-6b4259177"
       }
     ]
+  },
+  {
+    "id": "2016-王镇海龙",
+    "title": "从土木工程转到人工智能，他先后读了两个硕士",
+    "key": "2020 年从浙大土木工程毕业以后，王镇海龙没有在第一步就换专业。西湖大学的简历在 UIUC 一栏连续列出 2021、2023 和 2026 三个年份。",
+    "story": "按论文往回看，换专业的过程比学位表更早开始。第一个硕士毕业那年，他已和 Heng Ji 合作研究文本中的事件。随后他把一段视频拆成对象、动作与次序，让模型面对更具体的问题。研究团队后来公开订正了另一项脑电转文字研究的评估代码。读那篇论文时，仓库的说明也值得一起看。",
+    "now": "2026 年的博士答辩把感知、推理和行动连在一起。工作履历已到 Apodex，个人网站和西湖大学都列出下一步的任教安排。",
+    "question": "后续可核对 2027 年实际到岗时间、首批招收成员及中心公开项目。",
+    "sources": [
+      {
+        "title": "西湖大学工学院 · 四段学位、Apodex 及拟于 2027 年到校的说明",
+        "url": "https://en.westlake.edu.cn/faculty/zhenhailong-wang.html"
+      },
+      {
+        "url": "https://mikewangwzhl.github.io/",
+        "title": "王镇海龙个人主页 · 学位、合作、亚马逊 AICE 奖学金与研究作品"
+      },
+      {
+        "title": "伊利诺伊大学厄巴纳－香槟分校 · 2026 年 3 月 16 日博士答辩日程",
+        "url": "https://calendars.illinois.edu/detail/6927/33544286"
+      },
+      {
+        "title": "拟建实验室主页 · 研究方向、实习经历与 2027 年招生安排",
+        "url": "https://mikewangwzhl.github.io/lab/"
+      },
+      {
+        "title": "ACL Anthology · Zhenhailong Wang 的作者页与会议论文",
+        "url": "https://aclanthology.org/people/zhenhailong-wang/"
+      },
+      {
+        "title": "行业报道 · 中文姓名、UIUC 和西湖大学计划",
+        "url": "https://www.sohu.com/a/1081668878_122980439"
+      },
+      {
+        "url": "https://aclanthology.org/2024.naacl-long.15/",
+        "title": "NAACL 2024 · 让同一模型利用不同角色共同解题"
+      },
+      {
+        "title": "ICLR 2026 · PAPO 的作者顺序、单位和同等贡献脚注",
+        "url": "https://openreview.net/pdf/a56ca82b40764d1a837f5c327fedc25b48808cfe.pdf#page=1"
+      },
+      {
+        "title": "作者公开代码仓库 · 2024 年 6 月 29 日关于早期实验评估的修正说明",
+        "url": "https://github.com/mikewangwzhl/eeg-to-text"
+      }
+    ]
+  },
+  {
+    "id": "2016-刘子岩",
+    "title": "一艘船上的三道调度题",
+    "key": "2020 年参赛时，刘子岩处理的是涂装工位。同一船体分段有时要反复回到工位，只按先后顺序排队容易拖延后续工期。",
+    "story": "下一篇能核到的会议论文换了对象。等着调度的变成舾装托盘，问题也从怎样排作业变成计划被打乱后怎样重新分拣。到两人合著的期刊论文，目标又多了一项，配送线路还要计入碳排放。最早的指导教师蒋祖华在后两篇论文中都排第二。",
+    "now": "期刊题录将这项成果编入 2026 年第 2 期，首发时间在 2024 年。",
+    "question": "公开资料没有交代相关排程系统是否进入船厂日常运营，也未确认毕业后的具体任职。",
+    "sources": [
+      {
+        "title": "浙大校报 · 2017 年 9 月 28 日，赴贵州考察的学生感悟",
+        "url": "https://www.zju.edu.cn/2017/0928/c33205a1515038/pagem.htm"
+      },
+      {
+        "title": "浙大校报 · 《安顺：这一次不再错过》，同批考察中的专家分工",
+        "url": "https://www.zju.edu.cn/2017/0928/c33205a1515048/pagem.htm"
+      },
+      {
+        "title": "上海交大机械与动力工程学院 · 2020 级硕士推免拟录取名单，第 94 项",
+        "url": "https://me.sjtu.edu.cn/index-tzgg/70867.html"
+      },
+      {
+        "title": "上海交大工业工程与管理系 · 第四届上海市工程管理创新大赛一等奖及项目简介",
+        "url": "https://ieem.sjtu.edu.cn/sd/3115.html"
+      },
+      {
+        "title": "上海交通大学学报英文版 · 舾装托盘配送，2026 年第 2 期，440–457 页",
+        "url": "https://xuebao.sjtu.edu.cn/sjtu_en/EN/10.1007/s12204-024-2719-y"
+      },
+      {
+        "url": "https://doi.org/10.1007/s12204-024-2719-y",
+        "title": "Springer · 兼顾碳排放的船舶舾装托盘取送路径"
+      },
+      {
+        "url": "https://doi.org/10.1145/3613347.3613369",
+        "title": "ACM 会议题录 · 船舶舾装托盘分拣作业重新调度"
+      }
+    ]
+  },
+  {
+    "id": "2016-张润辉",
+    "title": "真实的颗粒很少是规则的球",
+    "key": "张润辉的多篇文章从同一个难处出发。实际投入设备的材料有长有短，如果都用圆球来代替，计算结果能保留多少真实运动的特征。",
+    "story": "从浙大能源工程学院到工程力学系，他和库晓珂等人先研究非球形颗粒在反应器里的表现，之后把颗粒朝向、运动和气泡变化纳入研究。",
+    "now": "2022 年提交的浙大发明讨论如何处理形状复杂的大颗粒。到 2025 年的合作论文里，湿纤维在设备中可能弯折和断开，又给这组问题增加了难度。",
+    "question": "论文与发明中有相同作者，仍需软件交付或许可记录才能判断有没有面向企业应用。",
+    "sources": [
+      {
+        "url": "https://orcid.org/0000-0002-5990-0631",
+        "title": "Runhui Zhang · ORCID 浙大能源本科、工程力学硕士记录"
+      },
+      {
+        "title": "《力学与实践》· 2021 年中英文署名对照",
+        "url": "https://pubs.cstam.org.cn/article/doi/10.6052/1000-0879-20-475"
+      },
+      {
+        "title": "国家知识产权局 · 热解仿真发明的授权扉页",
+        "url": "https://patentimages.storage.googleapis.com/ee/6f/21/c8f29a7de8e931/CN114781285B.pdf#page=1"
+      },
+      {
+        "title": "《力学与实践》· 2022 年第 4 期专题序全文",
+        "url": "https://lxsj.cstam.org.cn/cn/article/pdf/preview/10.6052/1000-0879-22-433.pdf#page=1"
+      },
+      {
+        "title": "Energy & Fuels · 颗粒运动与气化模拟",
+        "url": "https://pubs.acs.org/doi/abs/10.1021/acs.energyfuels.0c03440"
+      },
+      {
+        "url": "https://doi.org/10.1021/acs.energyfuels.3c01069",
+        "title": "Energy & Fuels · 2023 年对前一篇文章的更正"
+      },
+      {
+        "url": "https://doi.org/10.1016/j.partic.2025.09.001",
+        "title": "Particuology · 湿纤维运动与断裂，在线题录"
+      }
+    ]
+  },
+  {
+    "id": "2016-刘冠辰",
+    "title": "从一块采集卡到整个电网",
+    "key": "两条研究路线在华东院与浙大联合培养阶段交会。",
+    "story": "2020 年的两篇论文把视角放在变电站内部。设备一旦受到高频电磁干扰，采集到的数据还能信赖吗？2021 年的论文把问题向前推了一步，开始讨论如何改善设备防护。",
+    "now": "2023 年，同一期期刊中，刘冠辰一篇排第一，另一篇排第五。两篇分别研究区域能源协调和低碳运行。到 2025 年，研究继续扩展到储能如何支撑电网。Jianping Yuan 在三个时期的研究中都有署名。",
+    "question": "这些题录与作者介绍可以追到联合培养和研究的变化，尚无后来任职公告，也不能凭论文确认哪座电站用了研究成果。",
+    "sources": [
+      {
+        "url": "https://doi.org/10.3390/electronics9081293",
+        "title": "Electronics · Guanchen Liu 等，五位作者的浙江大学电气学院署名"
+      },
+      {
+        "url": "https://doi.org/10.1109/ei252483.2021.9713149",
+        "title": "IEEE · 浙江大学与华东院联合培养阶段的第一作者论文"
+      },
+      {
+        "title": "Sensors and Materials · 2023 年第 35 卷，刘冠辰作者简历见第 4456 至 4457 页",
+        "url": "https://sensors.myu-group.co.jp/sm_pdf/SM3490.pdf#page=18"
+      },
+      {
+        "title": "Sensors and Materials · 低碳调度研究，文末作者简历",
+        "url": "https://sensors.myu-group.co.jp/sm_pdf/SM3489.pdf#page=21"
+      },
+      {
+        "url": "https://doi.org/10.1007/978-981-96-1868-2_69",
+        "title": "Springer · 构网型储能章节及六名作者"
+      }
+    ]
+  },
+  {
+    "id": "2016-胡春永",
+    "title": "从识别一张麻将牌到识别路上的障碍物",
+    "key": "本科竞赛、硕士阶段的发明申请和企业论文留下三种不同的记录。",
+    "story": "2019 年的比赛中，作品要看清麻将牌，才能让机械手去拿。浙大赛后报道没有逐个列作者。在这届比赛的获奖作品集目录中，可以看到三位机械学院学生的名字。",
+    "now": "后来，生物医学工程专业的拟录取表和磁定位发明给出了下一段经历。到 2025 年，胡春永在菜鸟无人车团队与几名研究者合作，关注连续画面和激光点云里的物体。次年，在多名老搭档共同完成的 GUIDE 中，胡春永排在第一。",
+    "question": "能确认三阶段的署名与方向变化。没有材料表明比赛作品直接转化成了医疗或自动驾驶产品，也未发现胡春永持有这些项目的股权。",
+    "sources": [
+      {
+        "title": "浙江大学本科生院 · GEAR 2020 冬季科研项目 Session 3 第 8 项",
+        "url": "https://ugrs.zju.edu.cn/dwjlfwpt/2019/1104/c42992a1866298/page.htm"
+      },
+      {
+        "title": "2020 年浙大推免硕士拟录取表转载 · 第 17 页生物医学工程与仪器科学学院",
+        "url": "https://m.kyzyk.com/upload/201911/01/201911010955201359.pdf#page=17"
+      },
+      {
+        "url": "https://openreview.net/profile?id=~Chunyong_Hu1",
+        "title": "Chunyong Hu 的 OpenReview 主页 · 机械本科、生医工硕士、ADLab 及论文状态"
+      },
+      {
+        "title": "国家知识产权局 · 该申请的发明人、申请日与申请人原文",
+        "url": "https://patentimages.storage.googleapis.com/81/90/a8/3261d7ef29a0d4/CN113367795A.pdf#page=1"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN113367795A/zh",
+        "title": "浙江大学 · CN113367795A 发明公开及 2025 年驳回记录"
+      },
+      {
+        "title": "浙江大学 · 第二届高校智能机器人创意大赛回顾，家用麻将陪伴机器人",
+        "url": "https://rob.zju.edu.cn/2019/0508/c61561a2394944/page.htm"
+      },
+      {
+        "title": "陆国栋编 · 第二届中国高校智能机器人创意大赛获奖作品精选，目录中三名作者",
+        "url": "https://diary.schoolbus.jp/frelax/dml/566/DEJZ930566d1.html"
+      },
+      {
+        "title": "ICCV 2025 正文 · SAM4D 作者单位与共同贡献脚注",
+        "url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Xu_SAM4D_Segment_Anything_in_Camera_and_LiDAR_Streams_ICCV_2025_paper.pdf#page=11"
+      },
+      {
+        "title": "计算机文献库 DBLP · Chunyong Hu 及多篇共同署名",
+        "url": "https://dblp.org/pid/288/2242.html"
+      },
+      {
+        "url": "https://doi.org/10.1609/aaai.v40i6.42484",
+        "title": "AAAI 2026 · GUIDE，第 4816 至 4824 页"
+      }
+    ]
+  },
+  {
+    "id": "2016-符浩栾",
+    "title": "参加过创赛，后来研究了 145 支学生创新团队",
+    "key": "2017 年，符浩栾是校赛队员。九年后，他在一篇考察大学生创新团队的论文上担任通讯作者，研究团队成员犯错后，大家怎样一起学习。",
+    "story": "早年除了做 IT 教育项目，他还作为校园记者采访了快递机器人的设计者。2020 年心理系迎新报道又留下心理帮扶团负责人的记录。2022 年，他与合作者分析企业员工和主管问卷，并在作者贡献中列明自己参与了研究设计、调查和初稿写作。",
+    "now": "2025 年的论文研究 45 个团队，次年的论文转向学生科研训练，从 145 支创新团队的数据中考察包容失误、团队学习与创新表现的关系。Honghao Hu 在两篇中均有署名。",
+    "question": "2026 年论文只把样本学校界定为华东一所综合性大学。无法由此断定 ITP 或当年的参赛伙伴属于样本。",
+    "sources": [
+      {
+        "title": "声像浙大｜采访 GPlus 设计者，2017 年 11 月 18 日，采访和摄像分工",
+        "url": "https://www.sohu.com/a/205228725_656903"
+      },
+      {
+        "title": "浙江大学心理与行为科学系｜研究生新生始业教育，2020 年 9 月 14 日",
+        "url": "https://psymap.zju.edu.cn/2020/0914/c63184a2427613/page.htm"
+      },
+      {
+        "title": "IJERPH 19, 5492｜心理与行为科学系和全球创业研究中心署名，PDF 第 1 页",
+        "url": "https://pdfs.semanticscholar.org/4716/8d042dbc8041a327050bb4d900e224f94773.pdf#page=1"
+      },
+      {
+        "title": "IJERPH 19, 5492｜作者贡献声明，PDF 第 13 页",
+        "url": "https://pdfs.semanticscholar.org/4716/8d042dbc8041a327050bb4d900e224f94773.pdf#page=13"
+      },
+      {
+        "title": "ScienceDirect｜Power hierarchy and followership behavior，三名作者、日期和页码",
+        "url": "https://www.sciencedirect.com/org/science/article/abs/pii/S1746526525000081"
+      },
+      {
+        "title": "ResearchGate｜2025 年论文摘要，45 个团队与 273 份问卷",
+        "url": "https://www.researchgate.net/publication/392864836_Power_hierarchy_and_followership_behavior_felt_responsibility_for_constructive_change_as_a_mediator_and_status_hierarchy_as_a_moderator"
+      },
+      {
+        "title": "BMC Psychology｜大学生创新团队研究，作者分工与项目资助",
+        "url": "https://link.springer.com/article/10.1186/s40359-026-04688-y"
+      },
+      {
+        "title": "PubMed｜145 支大学生创新团队研究，PMID 42069705",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42069705/"
+      }
+    ]
+  },
+  {
+    "id": "2016-孔唯洁",
+    "title": "从校赛代表查到一页四人署名的发明申请",
+    "key": "2018 年浙大护眼应用 EYEC 进入校赛决赛，通知只列出代表孔唯洁。次年，另一份公开文件让合作者也有了名字。",
+    "story": "孔唯洁在 2017 年的有机汇团队已参加过一次比赛。2018 年的新项目是护眼应用，决赛表把她列在第 8 项。同期获奖表中间一个字显示异常，现阶段只采用姓名完整的决赛表。",
+    "now": "2019 年 9 月，浙大护眼系统的发明申请公布，孔唯洁列第一，后面依次是李泺秋、杨怿恒和孟濬。前面三位可以在两届 ITP 名录中分别找到。",
+    "question": "校赛项目与申请主题相近，但二者是否为同一产品的不同阶段、谁曾参加校赛、项目是否商业化，仍需分别核实。",
+    "sources": [
+      {
+        "title": "浙江大学就业指导中心｜第六届校赛决赛项目第 8 项，2018 年 5 月 30 日",
+        "url": "https://www.career.zju.edu.cn/jyxt/jygz/new/newsDetail.zf?lmtype=2&xwid=78D16D3485ED13A5E055000000000001"
+      },
+      {
+        "title": "浙江大学就业指导中心｜第六届校赛获奖公示，2018 年 6 月 5 日",
+        "url": "https://www.career.zju.edu.cn/jyxt/jygz/new/newsDetail.zf?lmtype=2&xwid=78DB5B76E4691F0EE055000000000001"
+      },
+      {
+        "title": "国家知识产权局｜CN110213568A 发明专利申请公布，首页，2019 年 9 月 6 日",
+        "url": "https://patentimages.storage.googleapis.com/de/6f/25/af515ca64787b2/CN110213568A.pdf#page=1"
+      },
+      {
+        "title": "Google Patents｜CN110213568A 的申请人、发明人与日期索引",
+        "url": "https://patents.google.com/patent/CN110213568A/zh"
+      }
+    ]
   }
 ]

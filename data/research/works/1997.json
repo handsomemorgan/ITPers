@@ -556,5 +556,315 @@
         "url": "https://www.zju.edu.cn/deb_66738/listm.htm"
       }
     ]
+  },
+  {
+    "id": "1997-郑泳凌",
+    "date": "2002-12",
+    "online": "",
+    "print": "",
+    "doi": "10.12011/1000-6788(2002)12-33",
+    "url": "https://sysengi.cjoe.ac.cn/CN/Y2002/V22/I12",
+    "orcid": "",
+    "title": "SGA(Simplex-Genetic Algorithm):一类求解 Minimax 问题的通用算法",
+    "author": "郑泳凌",
+    "position": 1,
+    "total": 3,
+    "journal": "系统工程理论与实践 22(12)，33–38",
+    "type": "期刊论文",
+    "why": "期刊目录与次年英文作品中两名共同作者相合。",
+    "sources": [
+      {
+        "title": "《系统工程理论与实践》2002 年 12 期 · 郑泳凌、马龙华、钱积新，33–38 页",
+        "url": "https://sysengi.cjoe.ac.cn/CN/Y2002/V22/I12"
+      },
+      {
+        "url": "https://doi.org/10.1109/isic.2003.1254769",
+        "title": "IEEE · 2003 年四人共同署名的控制器设计会议论文"
+      }
+    ]
+  },
+  {
+    "id": "1997-郑泳凌",
+    "date": "2003",
+    "online": "",
+    "print": "2003",
+    "doi": "10.1109/isic.2003.1254769",
+    "url": "https://doi.org/10.1109/isic.2003.1254769",
+    "orcid": "",
+    "title": "Robust PID controller design using particle swarm optimizer",
+    "author": "Yongling Zheng",
+    "position": 1,
+    "total": 4,
+    "journal": "Proceedings of the 2003 IEEE International Symposium on Intelligent Control ISIC-03",
+    "type": "会议论文",
+    "why": "中文与英文期刊、会议书目有两名共同合著者。",
+    "sources": [
+      {
+        "title": "《系统工程理论与实践》2002 年 12 期 · 郑泳凌、马龙华、钱积新，33–38 页",
+        "url": "https://sysengi.cjoe.ac.cn/CN/Y2002/V22/I12"
+      },
+      {
+        "url": "https://doi.org/10.1109/isic.2003.1254769",
+        "title": "IEEE · 2003 年四人共同署名的控制器设计会议论文"
+      }
+    ]
+  },
+  {
+    "id": "1997-郑泳凌",
+    "date": "2007-03-08",
+    "online": "2007-03-08",
+    "print": "2007-09-01",
+    "doi": "10.1115/1.2764506",
+    "url": "https://doi.org/10.1115/1.2764506",
+    "orcid": "",
+    "title": "A Composite Model for Vehicle Formation and Path Selection on a Cellular Structured Map",
+    "author": "Yongling Zheng",
+    "position": 1,
+    "total": 2,
+    "journal": "Journal of Dynamic Systems, Measurement, and Control",
+    "type": "期刊论文",
+    "why": "俄亥俄州立大学系年报中的导师与论文作者相合，另以车辆研究主题核对。",
+    "sources": [
+      {
+        "title": "俄亥俄州立大学电气与计算机工程系年报 · 2005–06 学年硕士名单及指导教师",
+        "url": "https://ece.osu.edu/sites/default/files/uploads/ece/annual_06.pdf#page=27"
+      },
+      {
+        "title": "俄亥俄州立大学 2006 年春季毕业典礼册 · Yongling Zheng，印刷页 41",
+        "url": "https://registrar.osu.edu/media/1777/sp2006_commence.pdf#page=43"
+      },
+      {
+        "url": "https://doi.org/10.1115/1.2764506",
+        "title": "ASME · 2007 年车队与路径选择论文"
+      }
+    ]
+  },
+  {
+    "id": "1997-郑泳凌",
+    "date": "2006",
+    "online": "",
+    "print": "2006",
+    "doi": "10.1109/acc.2006.1657505",
+    "url": "https://doi.org/10.1109/acc.2006.1657505",
+    "orcid": "",
+    "title": "Modelling of grouped vehicles within a cellular spatial structure",
+    "author": "Yongling Zheng",
+    "position": 1,
+    "total": 2,
+    "journal": "2006 American Control Conference",
+    "type": "会议论文",
+    "why": "俄亥俄州立大学系年报中的导师与论文作者相合，另以车辆研究主题核对。",
+    "sources": [
+      {
+        "title": "俄亥俄州立大学电气与计算机工程系年报 · 2005–06 学年硕士名单及指导教师",
+        "url": "https://ece.osu.edu/sites/default/files/uploads/ece/annual_06.pdf#page=27"
+      },
+      {
+        "title": "俄亥俄州立大学 2006 年春季毕业典礼册 · Yongling Zheng，印刷页 41",
+        "url": "https://registrar.osu.edu/media/1777/sp2006_commence.pdf#page=43"
+      },
+      {
+        "url": "https://doi.org/10.1115/1.2764506",
+        "title": "ASME · 2007 年车队与路径选择论文"
+      }
+    ]
+  },
+  {
+    "id": "1997-郑泳凌",
+    "date": "2006",
+    "online": "",
+    "print": "2006",
+    "doi": "10.1109/cdc.2006.376958",
+    "url": "https://doi.org/10.1109/cdc.2006.376958",
+    "orcid": "",
+    "title": "Path Routing with Switch-back Avoidance for Autonomous Vehicles",
+    "author": "Yongling Zheng",
+    "position": 1,
+    "total": 2,
+    "journal": "Proceedings of the 45th IEEE Conference on Decision and Control",
+    "type": "会议论文",
+    "why": "俄亥俄州立大学系年报中的导师与论文作者相合，另以车辆研究主题核对。",
+    "sources": [
+      {
+        "title": "俄亥俄州立大学电气与计算机工程系年报 · 2005–06 学年硕士名单及指导教师",
+        "url": "https://ece.osu.edu/sites/default/files/uploads/ece/annual_06.pdf#page=27"
+      },
+      {
+        "title": "俄亥俄州立大学 2006 年春季毕业典礼册 · Yongling Zheng，印刷页 41",
+        "url": "https://registrar.osu.edu/media/1777/sp2006_commence.pdf#page=43"
+      },
+      {
+        "url": "https://doi.org/10.1115/1.2764506",
+        "title": "ASME · 2007 年车队与路径选择论文"
+      }
+    ]
+  },
+  {
+    "id": "1997-鲍可捷",
+    "date": "2003",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://proceedings.mlr.press/r4/brochu03a.html",
+    "orcid": "",
+    "title": "The Sound of an Album Cover: Probabilistic Multimedia and IR",
+    "author": "Kejie Bao",
+    "position": 3,
+    "total": 3,
+    "journal": "AISTATS 2003, PMLR R4, 49–56",
+    "type": "会议论文",
+    "why": "校友会去向表列多伦多大学。Kejie Bao 的拼音及 2004 年计算机系署名吻合。此前硕士学校和此后的研究单位不同，两篇作品的三位作者及排序完全一致，硕士目录还列相同的导师。",
+    "sources": [
+      {
+        "title": "PMLR · 2003 年人工智能与统计国际研讨会论文集，R4 卷 49–56 页",
+        "url": "https://proceedings.mlr.press/r4/brochu03a.html"
+      },
+      {
+        "title": "论文原文 · 封面题名、三位作者与英属哥伦比亚大学计算机系",
+        "url": "https://proceedings.mlr.press/r4/brochu03a/brochu03a.pdf#page=1"
+      },
+      {
+        "title": "英属哥伦比亚大学技术报告 TR-2004-08 · Kejie Bao 署名多伦多大学计算机系",
+        "url": "https://www.cs.ubc.ca/~nando/papers/oem.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "1997-鲍可捷",
+    "date": "2004-09-11",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://www.cs.ubc.ca/~nando/papers/oem.pdf#page=1",
+    "orcid": "",
+    "title": "Owed to a Martingale: A Fast Bayesian On-Line EM Algorithm for Multinomial Models",
+    "author": "Kejie Bao",
+    "position": 3,
+    "total": 3,
+    "journal": "University of British Columbia, TR-2004-08",
+    "type": "技术报告",
+    "why": "校友会去向表列多伦多大学。Kejie Bao 的拼音及 2004 年计算机系署名吻合。此前硕士学校和此后的研究单位不同，两篇作品的三位作者及排序完全一致，硕士目录还列相同的导师。",
+    "sources": [
+      {
+        "title": "英属哥伦比亚大学技术报告 TR-2004-08 · Kejie Bao 署名多伦多大学计算机系",
+        "url": "https://www.cs.ubc.ca/~nando/papers/oem.pdf#page=1"
+      },
+      {
+        "title": "论文原文 · 封面题名、三位作者与英属哥伦比亚大学计算机系",
+        "url": "https://proceedings.mlr.press/r4/brochu03a/brochu03a.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "1997-郑泳凌",
+    "date": "2007",
+    "online": "",
+    "print": "",
+    "doi": "10.1007/978-3-540-74356-9_12",
+    "url": "https://doi.org/10.1007/978-3-540-74356-9_12",
+    "orcid": "",
+    "title": "Waypoint Selection in Constrained Domains (for Cooperative Systems)",
+    "author": "Yongling Zheng",
+    "position": 2,
+    "total": 3,
+    "journal": "Advances in Cooperative Control and Optimization, LNCIS 369, pp. 191–202",
+    "type": "专著章节",
+    "why": "出版方列 Yongjie Zhu、Yongling Zheng、Ümit Özgüner。姓名、导师及同期车队研究对应。年份由第一作者履历和书目索引核对。",
+    "sources": [
+      {
+        "url": "https://doi.org/10.1007/978-3-540-74356-9_12",
+        "title": "Springer｜Waypoint Selection in Constrained Domains (for Cooperative Systems)"
+      },
+      {
+        "title": "俄亥俄州立大学｜Yongjie Zhu 博士论文所附合著书目",
+        "url": "https://etd.ohiolink.edu/acprod/odb_etd/ws/send_file/send?accession=osu1222177849&disposition=inline#page=8"
+      },
+      {
+        "title": "Springer 专著目录｜三名合著者及章节名",
+        "url": "https://link.springer.com/book/10.1007/978-3-540-74356-9"
+      },
+      {
+        "title": "SciX 学术索引｜2007 年、卷 369、页 191–202",
+        "url": "https://scixplorer.org/abs/2007LNCIS.369..191Z/abstract?ads_compat=1&fromADS=true"
+      }
+    ]
+  },
+  {
+    "id": "1997-徐颂华",
+    "date": "2021-03-05",
+    "online": "2021-03-05",
+    "print": "",
+    "doi": "10.2196/26482",
+    "url": "https://doi.org/10.2196/26482",
+    "orcid": "0000-0002-2276-2538",
+    "title": "Understanding Concerns, Sentiments, and Disparities Among Population Groups During the COVID-19 Pandemic Via Twitter Data Mining: Large-scale Cross-sectional Study",
+    "author": "Songhua Xu",
+    "position": 2,
+    "total": 4,
+    "journal": "Journal of Medical Internet Research",
+    "type": "期刊论文",
+    "why": "三篇期刊文章中的 Songhua Xu 使用同一研究者标识，并与 Chunyan Zhang 连续合著。仅收正式期刊版本。",
+    "sources": [
+      {
+        "url": "https://doi.org/10.2196/26482",
+        "title": "出版记录｜Understanding Concerns, Sentiments, and Disparities Among Populat"
+      },
+      {
+        "title": "西安交大教师页｜徐颂华与医学人工智能研究院",
+        "url": "https://www.xjtu.edu.cn/jsnr.jsp?urltype=tree.TreeTempUrl&wbtreeid=1632&wbwbxjtuteacherid=1957"
+      }
+    ]
+  },
+  {
+    "id": "1997-徐颂华",
+    "date": "2022-01-21",
+    "online": "2022-01-21",
+    "print": "",
+    "doi": "10.2196/32394",
+    "url": "https://doi.org/10.2196/32394",
+    "orcid": "0000-0002-2276-2538",
+    "title": "The Evolution and Disparities of Online Attitudes Toward COVID-19 Vaccines: Year-long Longitudinal and Cross-sectional Study",
+    "author": "Songhua Xu",
+    "position": 2,
+    "total": 6,
+    "journal": "Journal of Medical Internet Research",
+    "type": "期刊论文",
+    "why": "三篇期刊文章中的 Songhua Xu 使用同一研究者标识，并与 Chunyan Zhang 连续合著。仅收正式期刊版本。",
+    "sources": [
+      {
+        "url": "https://doi.org/10.2196/32394",
+        "title": "出版记录｜The Evolution and Disparities of Online Attitudes Toward COVID-19"
+      },
+      {
+        "title": "西安交大教师页｜徐颂华与医学人工智能研究院",
+        "url": "https://www.xjtu.edu.cn/jsnr.jsp?urltype=tree.TreeTempUrl&wbtreeid=1632&wbwbxjtuteacherid=1957"
+      }
+    ]
+  },
+  {
+    "id": "1997-徐颂华",
+    "date": "2025-03-05",
+    "online": "2025-03-05",
+    "print": "",
+    "doi": "10.2196/54543",
+    "url": "https://doi.org/10.2196/54543",
+    "orcid": "0000-0002-2276-2538",
+    "title": "Exploring Psychological Trends in Populations With Chronic Obstructive Pulmonary Disease During COVID-19 and Beyond: Large-Scale Longitudinal Twitter Mining Study",
+    "author": "Songhua Xu",
+    "position": 7,
+    "total": 7,
+    "journal": "Journal of Medical Internet Research",
+    "type": "期刊论文",
+    "why": "三篇期刊文章中的 Songhua Xu 使用同一研究者标识，并与 Chunyan Zhang 连续合著。仅收正式期刊版本。",
+    "sources": [
+      {
+        "url": "https://doi.org/10.2196/54543",
+        "title": "出版记录｜Exploring Psychological Trends in Populations With Chronic Obstru"
+      },
+      {
+        "title": "西安交大教师页｜徐颂华与医学人工智能研究院",
+        "url": "https://www.xjtu.edu.cn/jsnr.jsp?urltype=tree.TreeTempUrl&wbtreeid=1632&wbwbxjtuteacherid=1957"
+      }
+    ]
   }
 ]

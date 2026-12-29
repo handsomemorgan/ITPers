@@ -100,7 +100,11 @@ export function validateCohort(y) {
           'org',
           'role',
           'career',
-          'education',
+          ...(p.status === '名单记录' &&
+          (p.sources?.some((s) => s.url) ||
+            p.updates?.some((e) => ['学业安排', '学业荣誉', '班级记忆'].includes(e.kind)))
+            ? []
+            : ['education']),
           ...(p.updates || p.sources ? [] : ['life']),
           'projects',
           'category',

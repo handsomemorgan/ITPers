@@ -811,7 +811,7 @@
     "author": "Hangyu Chen",
     "position": 3,
     "total": 6,
-    "journal": "2025 IEEE Power &amp; Energy Society General Meeting (PESGM)",
+    "journal": "2025 IEEE Power & Energy Society General Meeting (PESGM)",
     "type": "会议论文",
     "why": "英文作者、浙大电气单位或其共同作者，与中英文全文简介、同一研究主题交叉核对。",
     "sources": [
@@ -841,7 +841,7 @@
     "author": "Hangyu Chen",
     "position": 3,
     "total": 6,
-    "journal": "2025 IEEE Power &amp; Energy Society General Meeting (PESGM)",
+    "journal": "2025 IEEE Power & Energy Society General Meeting (PESGM)",
     "type": "会议论文",
     "why": "英文作者、浙大电气单位或其共同作者，与中英文全文简介、同一研究主题交叉核对。",
     "sources": [
@@ -982,6 +982,1530 @@
       {
         "title": "日本科学技术振兴机构 J-GLOBAL · 万方题录和摘要，5 位作者与单位",
         "url": "https://jglobal.jst.go.jp/detail?JGLOBAL_ID=202402230098156004"
+      }
+    ]
+  },
+  {
+    "id": "2019-应夏寅",
+    "date": "2018",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://competition.adesignaward.com/design.php?ID=62179",
+    "orcid": "",
+    "title": "Rotal · Shape Shifting Light Installation",
+    "author": "Xiayin Ying",
+    "position": 6,
+    "total": 10,
+    "journal": "A’ Design Award · Lighting Products and Fixtures Design 2017–2018",
+    "type": "设计作品",
+    "why": "官网列六名学生和四名教师，序号按官网团队栏次序。",
+    "sources": [
+      {
+        "url": "https://competition.adesignaward.com/design.php?ID=62179",
+        "title": "A’ Design Award 作品 62179 · Rotal，六名学生与四位教师"
+      },
+      {
+        "title": "Xiayin Ying 的个人公开职业页 · 弦计划、设计项目、奖项与教育经历",
+        "url": "https://cn.linkedin.com/in/xiayin-ying-820b70118"
+      }
+    ]
+  },
+  {
+    "id": "2019-应夏寅",
+    "date": "2018-01",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://www.zju.edu.cn/_upload/article/files/6c/91/d44d46a64b2ca561b073273c31bb/47dd331d-13a8-4928-83f4-80b6d69a3ecd.pdf#page=2",
+    "orcid": "",
+    "title": "Connection 2018 年 1 月刊 · 视觉设计",
+    "author": "Ying Xiayin",
+    "position": 3,
+    "total": 3,
+    "journal": "浙江大学 Connection，设计署名页",
+    "type": "期刊设计",
+    "why": "版权页另列编辑，作品索引只取设计栏。",
+    "sources": [
+      {
+        "title": "浙江大学 Connection 2018 年 1 月刊 · 第 2 页设计署名",
+        "url": "https://www.zju.edu.cn/_upload/article/files/6c/91/d44d46a64b2ca561b073273c31bb/47dd331d-13a8-4928-83f4-80b6d69a3ecd.pdf#page=2"
+      },
+      {
+        "url": "https://www.zju.edu.cn/english/_t874/2018/0117/c19573a811190/page.htm",
+        "title": "浙江大学英文网 · YING Xiayin，工业设计专业大二学生及设计署名"
+      }
+    ]
+  },
+  {
+    "id": "2019-应夏寅",
+    "date": "2018-08-06",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://www.xinjiapo.news/index.php/news/129168/amp",
+    "orcid": "",
+    "title": "从零到蛋 · From Zero to Egg",
+    "author": "应夏寅",
+    "position": 2,
+    "total": 3,
+    "journal": "浙江大学与新加坡国立大学课程展 · 报道日期",
+    "type": "课程设计",
+    "why": "署名按报道中作品标题下的设计者顺序。",
+    "sources": [
+      {
+        "title": "新加坡新闻转载 · 浙江大学与新加坡国立大学设计课程作品集",
+        "url": "https://www.xinjiapo.news/index.php/news/129168/amp"
+      },
+      {
+        "url": "https://www.zju.edu.cn/english/_t874/2018/0117/c19573a811190/page.htm",
+        "title": "浙江大学英文网 · YING Xiayin，工业设计专业大二学生及设计署名"
+      }
+    ]
+  },
+  {
+    "id": "2019-汤俊飞",
+    "date": "2022-04-15",
+    "online": "",
+    "print": "2022-04-15",
+    "doi": "10.1109/icsp54964.2022.9778297",
+    "url": "https://doi.org/10.1109/icsp54964.2022.9778297",
+    "orcid": "",
+    "title": "Design of Hardware Accelerator for Discrete Wavelet Transform Algorithm : Used for the extraction of power grid arc fault characteristics",
+    "author": "Junfei Tang",
+    "position": 1,
+    "total": 1,
+    "journal": "2022 7th International Conference on Intelligent Computing and Signal Processing (ICSP)",
+    "type": "会议论文",
+    "why": "浙大导师页将两篇题名列于汤俊飞名下，会议题录中的 Junfei Tang 及浙大单位一致。",
+    "sources": [
+      {
+        "title": "浙大工程师学院 · 赵梦恋导师页列汤俊飞的学位论文、两篇会议论文及发明专利受理情况",
+        "url": "https://pi.zju.edu.cn/2022/0711/c68814a2603350/page.psp"
+      }
+    ]
+  },
+  {
+    "id": "2019-汤俊飞",
+    "date": "2022-03-18",
+    "online": "2022-07-13",
+    "print": "2022-03-18",
+    "doi": "10.1145/3532213.3532269",
+    "url": "https://doi.org/10.1145/3532213.3532269",
+    "orcid": "",
+    "title": "An Adaptive Feature Recognition Algorithm and Its Hardware Accelerator for Arc Fault Recognition",
+    "author": "Junfei Tang",
+    "position": 1,
+    "total": 2,
+    "journal": "Proceedings of the 8th International Conference on Computing and Artificial Intelligence",
+    "type": "会议论文",
+    "why": "浙大导师页将两篇题名列于汤俊飞名下，会议题录中的 Junfei Tang 及浙大单位一致。",
+    "sources": [
+      {
+        "title": "浙大工程师学院 · 赵梦恋导师页列汤俊飞的学位论文、两篇会议论文及发明专利受理情况",
+        "url": "https://pi.zju.edu.cn/2022/0711/c68814a2603350/page.psp"
+      }
+    ]
+  },
+  {
+    "id": "2019-姚洁",
+    "date": "2026-09-15",
+    "online": "2026-09-15",
+    "print": "2026-10-05",
+    "doi": "10.1093/plcell/koag282",
+    "url": "https://doi.org/10.1093/plcell/koag282",
+    "orcid": "0000-0002-7898-1799",
+    "title": "Unlocking the full potential of spatial omics in plants: practical challenges, solutions, and a path forward",
+    "author": "Jie Yao",
+    "position": 5,
+    "total": 23,
+    "journal": "The Plant Cell",
+    "type": "期刊论文",
+    "why": "本人中英文主页列出标题和 DOI，按出版记录核作者顺位。卷期年份可能晚于首次上线。",
+    "sources": [
+      {
+        "title": "姚洁 · 个人学术履历、14 项成果和投资研究经历",
+        "url": "https://yaoj-bioin.github.io/Jie_academic_homepage/"
+      }
+    ]
+  },
+  {
+    "id": "2019-姚洁",
+    "date": "2026-04-28",
+    "online": "2026-04-28",
+    "print": "",
+    "doi": "10.1038/s41477-026-02289-6",
+    "url": "https://doi.org/10.1038/s41477-026-02289-6",
+    "orcid": "",
+    "title": "Single-cell chromatin accessibility and cis-regulatory element analyses in plants using the scPlantReg platform",
+    "author": "Jie Yao",
+    "position": 17,
+    "total": 20,
+    "journal": "Nature Plants",
+    "type": "期刊论文",
+    "why": "本人中英文主页列出标题和 DOI，按出版记录核作者顺位。卷期年份可能晚于首次上线。",
+    "sources": [
+      {
+        "title": "姚洁 · 个人学术履历、14 项成果和投资研究经历",
+        "url": "https://yaoj-bioin.github.io/Jie_academic_homepage/"
+      }
+    ]
+  },
+  {
+    "id": "2019-姚洁",
+    "date": "2026-03",
+    "online": "",
+    "print": "2026-03",
+    "doi": "10.1016/j.molp.2025.12.025",
+    "url": "https://doi.org/10.1016/j.molp.2025.12.025",
+    "orcid": "",
+    "title": "The plant ontology of cell types",
+    "author": "Jie Yao",
+    "position": 9,
+    "total": 38,
+    "journal": "Molecular Plant",
+    "type": "期刊论文",
+    "why": "本人中英文主页列出标题和 DOI，按出版记录核作者顺位。卷期年份可能晚于首次上线。",
+    "sources": [
+      {
+        "title": "姚洁 · 个人学术履历、14 项成果和投资研究经历",
+        "url": "https://yaoj-bioin.github.io/Jie_academic_homepage/"
+      }
+    ]
+  },
+  {
+    "id": "2019-姚洁",
+    "date": "2026-03",
+    "online": "",
+    "print": "2026-03",
+    "doi": "10.1016/j.molp.2025.12.026",
+    "url": "https://doi.org/10.1016/j.molp.2025.12.026",
+    "orcid": "",
+    "title": "PlantscRNAdb 4.0: Improved marker identification and annotation under a cell-type uniformity for plants",
+    "author": "Jie Yao",
+    "position": 7,
+    "total": 11,
+    "journal": "Molecular Plant",
+    "type": "期刊论文",
+    "why": "本人中英文主页列出标题和 DOI，按出版记录核作者顺位。卷期年份可能晚于首次上线。",
+    "sources": [
+      {
+        "title": "姚洁 · 个人学术履历、14 项成果和投资研究经历",
+        "url": "https://yaoj-bioin.github.io/Jie_academic_homepage/"
+      }
+    ]
+  },
+  {
+    "id": "2019-姚洁",
+    "date": "2026-03",
+    "online": "",
+    "print": "2026-03",
+    "doi": "10.1016/j.tplants.2025.10.005",
+    "url": "https://doi.org/10.1016/j.tplants.2025.10.005",
+    "orcid": "",
+    "title": "Advances in plant spatial multi-omics data analysis",
+    "author": "Jie Yao",
+    "position": 1,
+    "total": 5,
+    "journal": "Trends in Plant Science",
+    "type": "期刊论文",
+    "why": "本人中英文主页列出标题和 DOI，按出版记录核作者顺位。卷期年份可能晚于首次上线。",
+    "sources": [
+      {
+        "title": "姚洁 · 个人学术履历、14 项成果和投资研究经历",
+        "url": "https://yaoj-bioin.github.io/Jie_academic_homepage/"
+      }
+    ]
+  },
+  {
+    "id": "2019-姚洁",
+    "date": "2025-05-01",
+    "online": "2025-05-23",
+    "print": "2025-05-01",
+    "doi": "10.1093/bib/bbaf227",
+    "url": "https://doi.org/10.1093/bib/bbaf227",
+    "orcid": "",
+    "title": "mKmer: an unbiased K -mer embedding of microbiomic single-microbe RNA sequencing data",
+    "author": "Jie Yao",
+    "position": 6,
+    "total": 15,
+    "journal": "Briefings in Bioinformatics",
+    "type": "期刊论文",
+    "why": "本人中英文主页列出标题和 DOI，按出版记录核作者顺位。卷期年份可能晚于首次上线。",
+    "sources": [
+      {
+        "title": "姚洁 · 个人学术履历、14 项成果和投资研究经历",
+        "url": "https://yaoj-bioin.github.io/Jie_academic_homepage/"
+      }
+    ]
+  },
+  {
+    "id": "2019-姚洁",
+    "date": "2024-09",
+    "online": "",
+    "print": "2024-09",
+    "doi": "10.1016/j.devcel.2024.05.016",
+    "url": "https://doi.org/10.1016/j.devcel.2024.05.016",
+    "orcid": "0000-0002-7898-1799",
+    "title": "Spatiotemporal transcriptomic landscape of rice embryonic cells during seed germination",
+    "author": "Jie Yao",
+    "position": 1,
+    "total": 19,
+    "journal": "Developmental Cell",
+    "type": "期刊论文",
+    "why": "本人中英文主页列出标题和 DOI，按出版记录核作者顺位。卷期年份可能晚于首次上线。四位共同第一作者，姚洁署名第一。",
+    "sources": [
+      {
+        "title": "姚洁 · 个人学术履历、14 项成果和投资研究经历",
+        "url": "https://yaoj-bioin.github.io/Jie_academic_homepage/"
+      },
+      {
+        "title": "浙江大学农业与生物技术学院供稿 · 水稻种胚研究的共同第一作者",
+        "url": "https://www.ebiotrade.com/newsf/2024-6/20240608064135074.htm"
+      }
+    ]
+  },
+  {
+    "id": "2019-姚洁",
+    "date": "2023-04",
+    "online": "",
+    "print": "2023-04",
+    "doi": "10.1016/j.jid.2022.10.008",
+    "url": "https://doi.org/10.1016/j.jid.2022.10.008",
+    "orcid": "0000-0002-7898-1799",
+    "title": "A Manually Curated Database and Analysis Platform of Cell Markers of Scars",
+    "author": "Jie Yao",
+    "position": 2,
+    "total": 8,
+    "journal": "Journal of Investigative Dermatology",
+    "type": "期刊论文",
+    "why": "本人中英文主页列出标题和 DOI，按出版记录核作者顺位。卷期年份可能晚于首次上线。",
+    "sources": [
+      {
+        "title": "姚洁 · 个人学术履历、14 项成果和投资研究经历",
+        "url": "https://yaoj-bioin.github.io/Jie_academic_homepage/"
+      }
+    ]
+  },
+  {
+    "id": "2019-姚洁",
+    "date": "2021-06",
+    "online": "",
+    "print": "2021-06",
+    "doi": "10.1016/j.molp.2021.05.002",
+    "url": "https://doi.org/10.1016/j.molp.2021.05.002",
+    "orcid": "",
+    "title": "PlantscRNAdb: A database for plant single-cell RNA analysis",
+    "author": "Jie Yao",
+    "position": 4,
+    "total": 10,
+    "journal": "Molecular Plant",
+    "type": "期刊论文",
+    "why": "本人中英文主页列出标题和 DOI，按出版记录核作者顺位。卷期年份可能晚于首次上线。",
+    "sources": [
+      {
+        "title": "姚洁 · 个人学术履历、14 项成果和投资研究经历",
+        "url": "https://yaoj-bioin.github.io/Jie_academic_homepage/"
+      }
+    ]
+  },
+  {
+    "id": "2019-姚洁",
+    "date": "2021-08-18",
+    "online": "2021-08-18",
+    "print": "",
+    "doi": "10.1038/s41598-021-95938-z",
+    "url": "https://doi.org/10.1038/s41598-021-95938-z",
+    "orcid": "",
+    "title": "Signaling pathway perturbation analysis for assessment of biological impact of cigarette smoke on lung cells",
+    "author": "Jie Yao",
+    "position": 7,
+    "total": 13,
+    "journal": "Scientific Reports",
+    "type": "期刊论文",
+    "why": "本人中英文主页列出标题和 DOI，按出版记录核作者顺位。卷期年份可能晚于首次上线。期刊实际列名位置与个人简历的缩写作者表有差异，以出版记录为准。",
+    "sources": [
+      {
+        "title": "姚洁 · 个人学术履历、14 项成果和投资研究经历",
+        "url": "https://yaoj-bioin.github.io/Jie_academic_homepage/"
+      }
+    ]
+  },
+  {
+    "id": "2019-姚洁",
+    "date": "2026-07-22",
+    "online": "",
+    "print": "",
+    "doi": "10.64898/2026.07.22.740070",
+    "url": "https://doi.org/10.64898/2026.07.22.740070",
+    "orcid": "",
+    "title": "Sequence-based modeling of plant epigenomes reveals cell-type-specific cis-regulatory grammar",
+    "author": "Jie Yao",
+    "position": 1,
+    "total": 7,
+    "journal": "bioRxiv",
+    "type": "预印本",
+    "why": "本人中英文主页列出标题和 DOI，按出版记录核作者顺位。卷期年份可能晚于首次上线。",
+    "sources": [
+      {
+        "title": "姚洁 · 个人学术履历、14 项成果和投资研究经历",
+        "url": "https://yaoj-bioin.github.io/Jie_academic_homepage/"
+      },
+      {
+        "url": "https://doi.org/10.64898/2026.07.22.740070",
+        "title": "bioRxiv · Sequence-based modeling of plant epigenomes reveals"
+      }
+    ]
+  },
+  {
+    "id": "2019-姚洁",
+    "date": "2024-12-17",
+    "online": "",
+    "print": "",
+    "doi": "10.1101/2024.12.14.628512",
+    "url": "https://doi.org/10.1101/2024.12.14.628512",
+    "orcid": "",
+    "title": "Sub-clustering, marker identification and multi-omics integration influenced by protoplasting in plant scRNA-seq data analysis",
+    "author": "Jie Yao",
+    "position": 1,
+    "total": 8,
+    "journal": "bioRxiv",
+    "type": "预印本",
+    "why": "本人中英文主页列出标题和 DOI，按出版记录核作者顺位。卷期年份可能晚于首次上线。",
+    "sources": [
+      {
+        "title": "姚洁 · 个人学术履历、14 项成果和投资研究经历",
+        "url": "https://yaoj-bioin.github.io/Jie_academic_homepage/"
+      },
+      {
+        "url": "https://doi.org/10.1101/2024.12.14.628512",
+        "title": "bioRxiv · Sub-clustering, marker identification and multi-omic"
+      }
+    ]
+  },
+  {
+    "id": "2019-姚洁",
+    "date": "2019",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://publicatio.bibl.u-szeged.hu/19817/2/publicatio_tartalomjegyzek.pdf#page=1",
+    "orcid": "",
+    "title": "Isolation endophytic microorganisms from different tea cultivars",
+    "author": "Jie Yao",
+    "position": 2,
+    "total": 6,
+    "journal": "Journal of International Scientific Publications 7, 11–19",
+    "type": "期刊论文",
+    "why": "本人列出，另核刊物和作者顺位。",
+    "sources": [
+      {
+        "title": "姚洁 · 个人学术履历、14 项成果和投资研究经历",
+        "url": "https://yaoj-bioin.github.io/Jie_academic_homepage/"
+      },
+      {
+        "title": "2019 年期刊第 7 卷 · 茶学研究署名及页码",
+        "url": "https://publicatio.bibl.u-szeged.hu/19817/2/publicatio_tartalomjegyzek.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "2019-姚洁",
+    "date": "2024",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://yaoj-bioin.github.io/Jie_academic_homepage/",
+    "orcid": "",
+    "title": "Fundamentals of single-cell omics (1st ed.)",
+    "author": "Jie Yao",
+    "position": 7,
+    "total": 16,
+    "journal": "Science Press · ISBN 978-7-03-079344-7",
+    "type": "参编著作",
+    "why": "英文题名和署名顺序依本人列出的参与者。尚未核得扉页的编委分工。",
+    "sources": [
+      {
+        "title": "姚洁 · 个人学术履历、14 项成果和投资研究经历",
+        "url": "https://yaoj-bioin.github.io/Jie_academic_homepage/"
+      }
+    ]
+  },
+  {
+    "id": "2019-郑潜",
+    "date": "2023-08",
+    "online": "",
+    "print": "2023-08",
+    "doi": "10.1016/j.bspc.2023.105043",
+    "url": "https://doi.org/10.1016/j.bspc.2023.105043",
+    "orcid": "",
+    "title": "Sinusoidal-assisted synchrosqueezing transform: Algorithms and biomedical applications",
+    "author": "Qian Zheng",
+    "position": 2,
+    "total": 4,
+    "journal": "Biomedical Signal Processing and Control",
+    "type": "期刊论文",
+    "why": "按谢磊、郎恂或潘毅的连续共同署名和研究方向交叉匹配。不同论文的作者标识号有差异，分别按原文保留。",
+    "sources": [
+      {
+        "title": "ADCHEM 2018 · 浙大工业控制技术国家重点实验室作者及单位",
+        "url": "https://skoge.folk.ntnu.no/prost/proceedings/ADCHEM-2018/media/files/0093.pdf#page=1"
+      },
+      {
+        "title": "浙大 CN107368059B · 谢磊、张志铭、郎恂、郑潜、苏宏业",
+        "url": "https://patents.google.com/patent/CN107368059B/zh"
+      },
+      {
+        "title": "深圳大学智能服务计算研究中心 · 郑潜及研究领域",
+        "url": "https://aisc.szu.edu.cn/info/1043/1378.htm"
+      },
+      {
+        "url": "https://doi.org/10.1145/3698587.3701382",
+        "title": "ACM · 2024 PMSA-Net 作者与机构"
+      },
+      {
+        "url": "https://doi.org/10.1007/s00422-024-00984-1",
+        "title": "Biological Cybernetics · Jiao、Zheng、Qiao、Lang、Xie、Pan 合著"
+      }
+    ]
+  },
+  {
+    "id": "2019-郑潜",
+    "date": "2022",
+    "online": "",
+    "print": "",
+    "doi": "10.2139/ssrn.4080800",
+    "url": "https://doi.org/10.2139/ssrn.4080800",
+    "orcid": "",
+    "title": "Short-Time Variational Mode Decomposition: Algorithms, Extensions and Properties",
+    "author": "Qian Zheng",
+    "position": 1,
+    "total": 4,
+    "journal": "SSRN",
+    "type": "预印本",
+    "why": "按谢磊、郎恂或潘毅的连续共同署名和研究方向交叉匹配。不同论文的作者标识号有差异，分别按原文保留。",
+    "sources": [
+      {
+        "title": "ADCHEM 2018 · 浙大工业控制技术国家重点实验室作者及单位",
+        "url": "https://skoge.folk.ntnu.no/prost/proceedings/ADCHEM-2018/media/files/0093.pdf#page=1"
+      },
+      {
+        "title": "浙大 CN107368059B · 谢磊、张志铭、郎恂、郑潜、苏宏业",
+        "url": "https://patents.google.com/patent/CN107368059B/zh"
+      },
+      {
+        "title": "深圳大学智能服务计算研究中心 · 郑潜及研究领域",
+        "url": "https://aisc.szu.edu.cn/info/1043/1378.htm"
+      },
+      {
+        "url": "https://doi.org/10.1145/3698587.3701382",
+        "title": "ACM · 2024 PMSA-Net 作者与机构"
+      },
+      {
+        "url": "https://doi.org/10.1007/s00422-024-00984-1",
+        "title": "Biological Cybernetics · Jiao、Zheng、Qiao、Lang、Xie、Pan 合著"
+      }
+    ]
+  },
+  {
+    "id": "2019-郑潜",
+    "date": "2020-11",
+    "online": "",
+    "print": "2020-11",
+    "doi": "10.1109/tcst.2019.2940374",
+    "url": "https://doi.org/10.1109/tcst.2019.2940374",
+    "orcid": "0000-0001-8696-158X",
+    "title": "Direct Multivariate Intrinsic Time-Scale Decomposition for Oscillation Monitoring",
+    "author": "Qian Zheng",
+    "position": 2,
+    "total": 5,
+    "journal": "IEEE Transactions on Control Systems Technology",
+    "type": "期刊论文",
+    "why": "按谢磊、郎恂或潘毅的连续共同署名和研究方向交叉匹配。不同论文的作者标识号有差异，分别按原文保留。",
+    "sources": [
+      {
+        "title": "ADCHEM 2018 · 浙大工业控制技术国家重点实验室作者及单位",
+        "url": "https://skoge.folk.ntnu.no/prost/proceedings/ADCHEM-2018/media/files/0093.pdf#page=1"
+      },
+      {
+        "title": "浙大 CN107368059B · 谢磊、张志铭、郎恂、郑潜、苏宏业",
+        "url": "https://patents.google.com/patent/CN107368059B/zh"
+      },
+      {
+        "title": "深圳大学智能服务计算研究中心 · 郑潜及研究领域",
+        "url": "https://aisc.szu.edu.cn/info/1043/1378.htm"
+      },
+      {
+        "url": "https://doi.org/10.1145/3698587.3701382",
+        "title": "ACM · 2024 PMSA-Net 作者与机构"
+      },
+      {
+        "url": "https://doi.org/10.1007/s00422-024-00984-1",
+        "title": "Biological Cybernetics · Jiao、Zheng、Qiao、Lang、Xie、Pan 合著"
+      }
+    ]
+  },
+  {
+    "id": "2019-郑潜",
+    "date": "2024-11-22",
+    "online": "2024-12-16",
+    "print": "2024-11-22",
+    "doi": "10.1145/3698587.3701382",
+    "url": "https://doi.org/10.1145/3698587.3701382",
+    "orcid": "0009-0002-8828-5081",
+    "title": "PMSA-Net: A parallel multi-scale attention network for MI-BCI classification",
+    "author": "Qian Zheng",
+    "position": 4,
+    "total": 6,
+    "journal": "Proceedings of the 15th ACM International Conference on Bioinformatics, Computational Biology and Health Informatics",
+    "type": "会议论文",
+    "why": "按谢磊、郎恂或潘毅的连续共同署名和研究方向交叉匹配。不同论文的作者标识号有差异，分别按原文保留。",
+    "sources": [
+      {
+        "title": "ADCHEM 2018 · 浙大工业控制技术国家重点实验室作者及单位",
+        "url": "https://skoge.folk.ntnu.no/prost/proceedings/ADCHEM-2018/media/files/0093.pdf#page=1"
+      },
+      {
+        "title": "浙大 CN107368059B · 谢磊、张志铭、郎恂、郑潜、苏宏业",
+        "url": "https://patents.google.com/patent/CN107368059B/zh"
+      },
+      {
+        "title": "深圳大学智能服务计算研究中心 · 郑潜及研究领域",
+        "url": "https://aisc.szu.edu.cn/info/1043/1378.htm"
+      },
+      {
+        "url": "https://doi.org/10.1145/3698587.3701382",
+        "title": "ACM · 2024 PMSA-Net 作者与机构"
+      },
+      {
+        "url": "https://doi.org/10.1007/s00422-024-00984-1",
+        "title": "Biological Cybernetics · Jiao、Zheng、Qiao、Lang、Xie、Pan 合著"
+      }
+    ]
+  },
+  {
+    "id": "2019-郑潜",
+    "date": "2018",
+    "online": "",
+    "print": "2018",
+    "doi": "10.1016/j.ifacol.2018.09.261",
+    "url": "https://doi.org/10.1016/j.ifacol.2018.09.261",
+    "orcid": "",
+    "title": "Extraction of Plant-wide Oscillations using Fast Multivariate Empirical Mode Decomposition",
+    "author": "Qian Zheng",
+    "position": 3,
+    "total": 6,
+    "journal": "IFAC-PapersOnLine",
+    "type": "期刊论文",
+    "why": "按谢磊、郎恂或潘毅的连续共同署名和研究方向交叉匹配。不同论文的作者标识号有差异，分别按原文保留。",
+    "sources": [
+      {
+        "title": "ADCHEM 2018 · 浙大工业控制技术国家重点实验室作者及单位",
+        "url": "https://skoge.folk.ntnu.no/prost/proceedings/ADCHEM-2018/media/files/0093.pdf#page=1"
+      },
+      {
+        "title": "浙大 CN107368059B · 谢磊、张志铭、郎恂、郑潜、苏宏业",
+        "url": "https://patents.google.com/patent/CN107368059B/zh"
+      },
+      {
+        "title": "深圳大学智能服务计算研究中心 · 郑潜及研究领域",
+        "url": "https://aisc.szu.edu.cn/info/1043/1378.htm"
+      },
+      {
+        "url": "https://doi.org/10.1145/3698587.3701382",
+        "title": "ACM · 2024 PMSA-Net 作者与机构"
+      },
+      {
+        "url": "https://doi.org/10.1007/s00422-024-00984-1",
+        "title": "Biological Cybernetics · Jiao、Zheng、Qiao、Lang、Xie、Pan 合著"
+      }
+    ]
+  },
+  {
+    "id": "2019-郑潜",
+    "date": "2024-03-12",
+    "online": "2024-03-12",
+    "print": "",
+    "doi": "10.1007/s00422-024-00984-1",
+    "url": "https://doi.org/10.1007/s00422-024-00984-1",
+    "orcid": "",
+    "title": "EEG rhythm separation and time–frequency analysis of fast multivariate empirical mode decomposition for motor imagery BCI",
+    "author": "Qian Zheng",
+    "position": 2,
+    "total": 6,
+    "journal": "Biological Cybernetics",
+    "type": "期刊论文",
+    "why": "按谢磊、郎恂或潘毅的连续共同署名和研究方向交叉匹配。不同论文的作者标识号有差异，分别按原文保留。",
+    "sources": [
+      {
+        "title": "ADCHEM 2018 · 浙大工业控制技术国家重点实验室作者及单位",
+        "url": "https://skoge.folk.ntnu.no/prost/proceedings/ADCHEM-2018/media/files/0093.pdf#page=1"
+      },
+      {
+        "title": "浙大 CN107368059B · 谢磊、张志铭、郎恂、郑潜、苏宏业",
+        "url": "https://patents.google.com/patent/CN107368059B/zh"
+      },
+      {
+        "title": "深圳大学智能服务计算研究中心 · 郑潜及研究领域",
+        "url": "https://aisc.szu.edu.cn/info/1043/1378.htm"
+      },
+      {
+        "url": "https://doi.org/10.1145/3698587.3701382",
+        "title": "ACM · 2024 PMSA-Net 作者与机构"
+      },
+      {
+        "url": "https://doi.org/10.1007/s00422-024-00984-1",
+        "title": "Biological Cybernetics · Jiao、Zheng、Qiao、Lang、Xie、Pan 合著"
+      }
+    ]
+  },
+  {
+    "id": "2019-郑潜",
+    "date": "2024-01",
+    "online": "",
+    "print": "2024-01",
+    "doi": "10.1016/j.sigpro.2023.109247",
+    "url": "https://doi.org/10.1016/j.sigpro.2023.109247",
+    "orcid": "",
+    "title": "Adaptive multi-scale TF-net for high-resolution time–frequency representations",
+    "author": "Qian Zheng",
+    "position": 3,
+    "total": 7,
+    "journal": "Signal Processing",
+    "type": "期刊论文",
+    "why": "按谢磊、苏宏业等连续共同署名和控制信号研究方向匹配。",
+    "sources": [
+      {
+        "title": "ADCHEM 2018 · 浙大工业控制技术国家重点实验室作者及单位",
+        "url": "https://skoge.folk.ntnu.no/prost/proceedings/ADCHEM-2018/media/files/0093.pdf#page=1"
+      },
+      {
+        "title": "浙大 CN107368059B · 谢磊、张志铭、郎恂、郑潜、苏宏业",
+        "url": "https://patents.google.com/patent/CN107368059B/zh"
+      },
+      {
+        "title": "浙大 CN107436598B · 谢磊、郑潜、郎恂、张志铭、苏宏业",
+        "url": "https://patents.google.com/patent/CN107436598B/zh"
+      }
+    ]
+  },
+  {
+    "id": "2019-郑潜",
+    "date": "2018",
+    "online": "",
+    "print": "2018",
+    "doi": "10.1109/access.2018.2877150",
+    "url": "https://doi.org/10.1109/access.2018.2877150",
+    "orcid": "",
+    "title": "Fast Multivariate Empirical Mode Decomposition",
+    "author": "Qian Zheng",
+    "position": 2,
+    "total": 7,
+    "journal": "IEEE Access",
+    "type": "期刊论文",
+    "why": "按谢磊、苏宏业等连续共同署名和控制信号研究方向匹配。",
+    "sources": [
+      {
+        "title": "ADCHEM 2018 · 浙大工业控制技术国家重点实验室作者及单位",
+        "url": "https://skoge.folk.ntnu.no/prost/proceedings/ADCHEM-2018/media/files/0093.pdf#page=1"
+      },
+      {
+        "title": "浙大 CN107368059B · 谢磊、张志铭、郎恂、郑潜、苏宏业",
+        "url": "https://patents.google.com/patent/CN107368059B/zh"
+      },
+      {
+        "title": "浙大 CN107436598B · 谢磊、郑潜、郎恂、张志铭、苏宏业",
+        "url": "https://patents.google.com/patent/CN107436598B/zh"
+      }
+    ]
+  },
+  {
+    "id": "2019-韩博文",
+    "date": "2024-11-21",
+    "online": "2024-11-21",
+    "print": "2024-12-04",
+    "doi": "10.1021/acsami.4c14292",
+    "url": "https://doi.org/10.1021/acsami.4c14292",
+    "orcid": "",
+    "title": "One-Pot Synthesis of (CrMnFeCoNi)Ox High-Entropy Oxides for Efficient Catalytic Oxidation of Propane: A Promising Substitute for Noble Metal Catalysts",
+    "author": "Bowen Han",
+    "position": 2,
+    "total": 5,
+    "journal": "ACS Applied Materials & Interfaces",
+    "type": "期刊论文",
+    "why": "环境工程方向、翁小乐和吴忠标的连续署名与中文专利一致。",
+    "sources": [
+      {
+        "title": "国家知识产权局 CN118771313A · 原始申请、发明人及申请日",
+        "url": "https://patentimages.storage.googleapis.com/e0/e6/a9/b6a1e049873456/CN118771313A.pdf#page=1"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN118771313B/zh",
+        "title": "浙大高熵氧化物连续合成方法 · CN118771313B 授权文本"
+      },
+      {
+        "title": "ACS ES&T Engineering · 2026 年 Bowen Han 第一作者及作者信息",
+        "url": "https://pubs.acs.org/doi/10.1021/acsestengg.6c00461"
+      },
+      {
+        "url": "https://doi.org/10.1002/adfm.202518974",
+        "title": "Advanced Functional Materials · 快速筛选高熵氧化物催化剂"
+      },
+      {
+        "url": "https://doi.org/10.1021/acsami.4c14292",
+        "title": "ACS Applied Materials & Interfaces · 丙烷催化氧化研究"
+      }
+    ]
+  },
+  {
+    "id": "2019-韩博文",
+    "date": "2024-04-26",
+    "online": "2024-04-26",
+    "print": "2024-05-07",
+    "doi": "10.1021/acs.est.4c00297",
+    "url": "https://doi.org/10.1021/acs.est.4c00297",
+    "orcid": "",
+    "title": "Unveiling the Function of Oxygen Vacancy on Facet-Dependent CeO 2 for the Catalytic Destruction of Monochloromethane: Guidance for Industrial Catalyst Design",
+    "author": "Bowen Han",
+    "position": 2,
+    "total": 6,
+    "journal": "Environmental Science & Technology",
+    "type": "期刊论文",
+    "why": "环境工程方向、翁小乐和吴忠标的连续署名与中文专利一致。",
+    "sources": [
+      {
+        "title": "国家知识产权局 CN118771313A · 原始申请、发明人及申请日",
+        "url": "https://patentimages.storage.googleapis.com/e0/e6/a9/b6a1e049873456/CN118771313A.pdf#page=1"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN118771313B/zh",
+        "title": "浙大高熵氧化物连续合成方法 · CN118771313B 授权文本"
+      },
+      {
+        "title": "ACS ES&T Engineering · 2026 年 Bowen Han 第一作者及作者信息",
+        "url": "https://pubs.acs.org/doi/10.1021/acsestengg.6c00461"
+      },
+      {
+        "url": "https://doi.org/10.1002/adfm.202518974",
+        "title": "Advanced Functional Materials · 快速筛选高熵氧化物催化剂"
+      },
+      {
+        "url": "https://doi.org/10.1021/acsami.4c14292",
+        "title": "ACS Applied Materials & Interfaces · 丙烷催化氧化研究"
+      }
+    ]
+  },
+  {
+    "id": "2019-韩博文",
+    "date": "2024-11",
+    "online": "",
+    "print": "2024-11",
+    "doi": "10.1016/j.jes.2023.08.025",
+    "url": "https://doi.org/10.1016/j.jes.2023.08.025",
+    "orcid": "",
+    "title": "Lean methane combustion over zeolite-supported Pd catalysts: Structure-performance relationship and deactivation mechanism",
+    "author": "Bowen Han",
+    "position": 3,
+    "total": 7,
+    "journal": "Journal of Environmental Sciences",
+    "type": "期刊论文",
+    "why": "环境工程方向、翁小乐和吴忠标的连续署名与中文专利一致。",
+    "sources": [
+      {
+        "title": "国家知识产权局 CN118771313A · 原始申请、发明人及申请日",
+        "url": "https://patentimages.storage.googleapis.com/e0/e6/a9/b6a1e049873456/CN118771313A.pdf#page=1"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN118771313B/zh",
+        "title": "浙大高熵氧化物连续合成方法 · CN118771313B 授权文本"
+      },
+      {
+        "title": "ACS ES&T Engineering · 2026 年 Bowen Han 第一作者及作者信息",
+        "url": "https://pubs.acs.org/doi/10.1021/acsestengg.6c00461"
+      },
+      {
+        "url": "https://doi.org/10.1002/adfm.202518974",
+        "title": "Advanced Functional Materials · 快速筛选高熵氧化物催化剂"
+      },
+      {
+        "url": "https://doi.org/10.1021/acsami.4c14292",
+        "title": "ACS Applied Materials & Interfaces · 丙烷催化氧化研究"
+      }
+    ]
+  },
+  {
+    "id": "2019-韩博文",
+    "date": "2026-07-07",
+    "online": "2026-07-07",
+    "print": "2026-09-11",
+    "doi": "10.1021/acsestengg.6c00461",
+    "url": "https://doi.org/10.1021/acsestengg.6c00461",
+    "orcid": "",
+    "title": "Divergent Acid-Treatment Effects on (CrMnFeCoNi)Ox for the Catalytic Oxidation of Propane",
+    "author": "Bowen Han",
+    "position": 1,
+    "total": 8,
+    "journal": "ACS ES&T Engineering",
+    "type": "期刊论文",
+    "why": "环境工程方向、翁小乐和吴忠标的连续署名与中文专利一致。",
+    "sources": [
+      {
+        "title": "国家知识产权局 CN118771313A · 原始申请、发明人及申请日",
+        "url": "https://patentimages.storage.googleapis.com/e0/e6/a9/b6a1e049873456/CN118771313A.pdf#page=1"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN118771313B/zh",
+        "title": "浙大高熵氧化物连续合成方法 · CN118771313B 授权文本"
+      },
+      {
+        "title": "ACS ES&T Engineering · 2026 年 Bowen Han 第一作者及作者信息",
+        "url": "https://pubs.acs.org/doi/10.1021/acsestengg.6c00461"
+      },
+      {
+        "url": "https://doi.org/10.1002/adfm.202518974",
+        "title": "Advanced Functional Materials · 快速筛选高熵氧化物催化剂"
+      },
+      {
+        "url": "https://doi.org/10.1021/acsami.4c14292",
+        "title": "ACS Applied Materials & Interfaces · 丙烷催化氧化研究"
+      }
+    ]
+  },
+  {
+    "id": "2019-韩博文",
+    "date": "2025-10-05",
+    "online": "2025-10-05",
+    "print": "2026-02",
+    "doi": "10.1002/adfm.202518974",
+    "url": "https://doi.org/10.1002/adfm.202518974",
+    "orcid": "",
+    "title": "Accelerating the Discovery of High‐Entropy Oxide Catalysts through High‐Throughput Synthesis and Rapid Screening",
+    "author": "Bowen Han",
+    "position": 1,
+    "total": 10,
+    "journal": "Advanced Functional Materials",
+    "type": "期刊论文",
+    "why": "环境工程方向、翁小乐和吴忠标的连续署名与中文专利一致。",
+    "sources": [
+      {
+        "title": "国家知识产权局 CN118771313A · 原始申请、发明人及申请日",
+        "url": "https://patentimages.storage.googleapis.com/e0/e6/a9/b6a1e049873456/CN118771313A.pdf#page=1"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN118771313B/zh",
+        "title": "浙大高熵氧化物连续合成方法 · CN118771313B 授权文本"
+      },
+      {
+        "title": "ACS ES&T Engineering · 2026 年 Bowen Han 第一作者及作者信息",
+        "url": "https://pubs.acs.org/doi/10.1021/acsestengg.6c00461"
+      },
+      {
+        "url": "https://doi.org/10.1002/adfm.202518974",
+        "title": "Advanced Functional Materials · 快速筛选高熵氧化物催化剂"
+      },
+      {
+        "url": "https://doi.org/10.1021/acsami.4c14292",
+        "title": "ACS Applied Materials & Interfaces · 丙烷催化氧化研究"
+      }
+    ]
+  },
+  {
+    "id": "2019-韩博文",
+    "date": "2026-06",
+    "online": "",
+    "print": "2026-06",
+    "doi": "10.1016/j.apcatb.2025.126362",
+    "url": "https://doi.org/10.1016/j.apcatb.2025.126362",
+    "orcid": "",
+    "title": "Electrothermal-driven nickel-based bifunctional catalyst for robust dry reforming of methane",
+    "author": "Bowen Han",
+    "position": 8,
+    "total": 11,
+    "journal": "Applied Catalysis B: Environment and Energy",
+    "type": "期刊论文",
+    "why": "环境工程方向、翁小乐和吴忠标的连续署名与中文专利一致。",
+    "sources": [
+      {
+        "title": "国家知识产权局 CN118771313A · 原始申请、发明人及申请日",
+        "url": "https://patentimages.storage.googleapis.com/e0/e6/a9/b6a1e049873456/CN118771313A.pdf#page=1"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN118771313B/zh",
+        "title": "浙大高熵氧化物连续合成方法 · CN118771313B 授权文本"
+      },
+      {
+        "title": "ACS ES&T Engineering · 2026 年 Bowen Han 第一作者及作者信息",
+        "url": "https://pubs.acs.org/doi/10.1021/acsestengg.6c00461"
+      },
+      {
+        "url": "https://doi.org/10.1002/adfm.202518974",
+        "title": "Advanced Functional Materials · 快速筛选高熵氧化物催化剂"
+      },
+      {
+        "url": "https://doi.org/10.1021/acsami.4c14292",
+        "title": "ACS Applied Materials & Interfaces · 丙烷催化氧化研究"
+      }
+    ]
+  },
+  {
+    "id": "2019-韩博文",
+    "date": "2026-09-21",
+    "online": "",
+    "print": "",
+    "doi": "10.21203/rs.3.rs-9157059/v1",
+    "url": "https://doi.org/10.21203/rs.3.rs-9157059/v1",
+    "orcid": "",
+    "title": "Electron–buffered Substoichiometric Overlayers Enable Tunable Active Sites and Exceptional Stability in Oxidative and Humid Catalytic Conditions",
+    "author": "Bowen Han",
+    "position": 8,
+    "total": 12,
+    "journal": "Research Square",
+    "type": "预印本",
+    "why": "环境工程方向、翁小乐和吴忠标的连续署名与中文专利一致。",
+    "sources": [
+      {
+        "title": "国家知识产权局 CN118771313A · 原始申请、发明人及申请日",
+        "url": "https://patentimages.storage.googleapis.com/e0/e6/a9/b6a1e049873456/CN118771313A.pdf#page=1"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN118771313B/zh",
+        "title": "浙大高熵氧化物连续合成方法 · CN118771313B 授权文本"
+      },
+      {
+        "title": "ACS ES&T Engineering · 2026 年 Bowen Han 第一作者及作者信息",
+        "url": "https://pubs.acs.org/doi/10.1021/acsestengg.6c00461"
+      },
+      {
+        "url": "https://doi.org/10.1002/adfm.202518974",
+        "title": "Advanced Functional Materials · 快速筛选高熵氧化物催化剂"
+      },
+      {
+        "url": "https://doi.org/10.1021/acsami.4c14292",
+        "title": "ACS Applied Materials & Interfaces · 丙烷催化氧化研究"
+      }
+    ]
+  },
+  {
+    "id": "2019-钱璐瑶",
+    "date": "2022-10",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://m.fx361.com/news/2022/1026/13087889.html",
+    "orcid": "",
+    "title": "网络课程疲劳的量表编制及初步应用",
+    "author": "钱璐瑶",
+    "position": 6,
+    "total": 6,
+    "journal": "心理技术与应用 2022 年第 10 期",
+    "type": "期刊论文",
+    "why": "中文署名、浙大心理与行为科学系及研究生在读时间相符。",
+    "sources": [
+      {
+        "title": "华东师范大学 · 2021 年首届长三角应用心理专业学位实践技能大赛回顾",
+        "url": "https://psy.ecnu.edu.cn/08/f3/c17483a395507/page.htm"
+      },
+      {
+        "title": "心理技术与应用 2022 年第 10 期 · 网络课程疲劳的量表编制及初步应用",
+        "url": "https://m.fx361.com/news/2022/1026/13087889.html"
+      },
+      {
+        "title": "2023 年 2 月杭州教育系统拟聘公示转载 · 第 89 项杭州第七中学",
+        "url": "https://ha.huatu.com/2023/0203/5137114.html"
+      }
+    ]
+  },
+  {
+    "id": "2019-魏立勍",
+    "date": "2022-07-17",
+    "online": "2022-11-04",
+    "print": "2022-07-17",
+    "doi": "10.1115/pvp2022-84525",
+    "url": "https://doi.org/10.1115/pvp2022-84525",
+    "orcid": "",
+    "title": "Study on Burst Pressure of Type Ⅳ Hydrogen Storage Cylinder Based on Progressive Failure Analysis",
+    "author": "Liqing Wei",
+    "position": 6,
+    "total": 6,
+    "journal": "Volume 3: Fluid-Structure Interaction; High Pressure Technology",
+    "type": "会议论文",
+    "why": "学校、专业、时间和合作者可对应。中英文对应仍待本人补证。按出版元数据列作者。",
+    "sources": [
+      {
+        "title": "2020 年浙大研究生拟录取公示转载 · 能源工程学院化工机械研究所，第 44 页",
+        "url": "https://m.kyzyk.com/upload/201911/01/201911010955201359.pdf#page=44"
+      },
+      {
+        "title": "美国机械工程师学会 PVP 2022 · 储氢容器会议论文和单位",
+        "url": "https://pvp.secure-platform.com/a/solicitations/172/sessiongallery/11401/application/84525"
+      },
+      {
+        "title": "ASME PVP 2023 会议手册 · 失效概率评估专题参与者和论文",
+        "url": "https://event.asme.org/Events/media/library/resources/pvp/PVP-2023-Final-Program.pdf#page=37"
+      },
+      {
+        "title": "ASME PVP 2025 蒙特利尔会议手册 · 结构完整性专题署名",
+        "url": "https://event.asme.org/Events/media/library/resources/pvp/PVP-2025-Final-Program.pdf#page=66"
+      }
+    ]
+  },
+  {
+    "id": "2019-魏立勍",
+    "date": "2023-07-16",
+    "online": "2023-11-29",
+    "print": "2023-07-16",
+    "doi": "10.1115/pvp2023-106995",
+    "url": "https://doi.org/10.1115/pvp2023-106995",
+    "orcid": "",
+    "title": "Blister Damage Evolution in Plastic Liner of Type IV Hydrogen Storage Vessel Studied by Fracture Mechanics",
+    "author": "Liqing Wei",
+    "position": 3,
+    "total": 6,
+    "journal": "Volume 4: High Pressure Technology",
+    "type": "会议论文",
+    "why": "学校、专业、时间和合作者可对应。中英文对应仍待本人补证。按出版元数据列作者。",
+    "sources": [
+      {
+        "title": "2020 年浙大研究生拟录取公示转载 · 能源工程学院化工机械研究所，第 44 页",
+        "url": "https://m.kyzyk.com/upload/201911/01/201911010955201359.pdf#page=44"
+      },
+      {
+        "title": "美国机械工程师学会 PVP 2022 · 储氢容器会议论文和单位",
+        "url": "https://pvp.secure-platform.com/a/solicitations/172/sessiongallery/11401/application/84525"
+      },
+      {
+        "title": "ASME PVP 2023 会议手册 · 失效概率评估专题参与者和论文",
+        "url": "https://event.asme.org/Events/media/library/resources/pvp/PVP-2023-Final-Program.pdf#page=37"
+      },
+      {
+        "title": "ASME PVP 2025 蒙特利尔会议手册 · 结构完整性专题署名",
+        "url": "https://event.asme.org/Events/media/library/resources/pvp/PVP-2025-Final-Program.pdf#page=66"
+      }
+    ]
+  },
+  {
+    "id": "2019-魏立勍",
+    "date": "2023-07-16",
+    "online": "2023-11-29",
+    "print": "2023-07-16",
+    "doi": "10.1115/pvp2023-107027",
+    "url": "https://doi.org/10.1115/pvp2023-107027",
+    "orcid": "",
+    "title": "Research on the Influence of the Liner Crack Size and Location on Fatigue Life of 70MPa Type III Cylinder",
+    "author": "Liqing Wei",
+    "position": 6,
+    "total": 7,
+    "journal": "Volume 4: High Pressure Technology",
+    "type": "会议论文",
+    "why": "学校、专业、时间和合作者可对应。中英文对应仍待本人补证。按出版元数据列作者。",
+    "sources": [
+      {
+        "title": "2020 年浙大研究生拟录取公示转载 · 能源工程学院化工机械研究所，第 44 页",
+        "url": "https://m.kyzyk.com/upload/201911/01/201911010955201359.pdf#page=44"
+      },
+      {
+        "title": "美国机械工程师学会 PVP 2022 · 储氢容器会议论文和单位",
+        "url": "https://pvp.secure-platform.com/a/solicitations/172/sessiongallery/11401/application/84525"
+      },
+      {
+        "title": "ASME PVP 2023 会议手册 · 失效概率评估专题参与者和论文",
+        "url": "https://event.asme.org/Events/media/library/resources/pvp/PVP-2023-Final-Program.pdf#page=37"
+      },
+      {
+        "title": "ASME PVP 2025 蒙特利尔会议手册 · 结构完整性专题署名",
+        "url": "https://event.asme.org/Events/media/library/resources/pvp/PVP-2025-Final-Program.pdf#page=66"
+      }
+    ]
+  },
+  {
+    "id": "2019-安韬",
+    "date": "2021-12-22",
+    "online": "2022-04-11",
+    "print": "2021-12-22",
+    "doi": "10.1145/3512576.3512610",
+    "url": "https://doi.org/10.1145/3512576.3512610",
+    "orcid": "",
+    "title": "A blockchain-based method and system for trading technological achievements (take the Chinese market as an example)",
+    "author": "Tao An",
+    "position": 5,
+    "total": 8,
+    "journal": "Proceedings of the 2021 9th International Conference on Information Technology: IoT and Smart City",
+    "type": "会议论文",
+    "why": "2021 年省赛名单同时列安韬和吴天昊，独立出版的 ACM 论文又有两人全名拼音，分别署浙大自动控制和工业工程。另有同届浙大控制学院姜帆对应署名。 ACM 学科栏与相应院系吻合。仍缺三人的双语作者对照。",
+    "sources": [
+      {
+        "url": "https://doi.org/10.1145/3512576.3512610",
+        "title": "ACM · 科技成果交易系统，八位作者的单位和顺序"
+      },
+      {
+        "url": "https://api.crossref.org/works/10.1145/3512576.3512610",
+        "title": "Crossref · ACM 登记的完整作者及研究方向"
+      },
+      {
+        "title": "浙江省教育厅 · 2021 年第七届省赛 · PDF 第 9 页，序号 12 鹰诺科技创新教育",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/ed6b039b780f4bb28a891ce5880e8fd2.pdf#page=9"
+      }
+    ]
+  },
+  {
+    "id": "2019-郭文博",
+    "date": "2026",
+    "online": "",
+    "print": "2026",
+    "doi": "10.48130/targetome-0026-0038",
+    "url": "https://doi.org/10.48130/targetome-0026-0038",
+    "orcid": "",
+    "title": "Comparing the spatial transcriptomic difference of the protective effect between Panax notoginseng and Panax ginseng against acute stroke with Spatial-seq 2.0",
+    "author": "Wenbo Guo",
+    "position": 8,
+    "total": 10,
+    "journal": "Targetome",
+    "type": "会议论文",
+    "why": "与智慧绿洲创新中心列出的第 1 篇代表论文逐项对照题名、刊物、署名和合作者。位置为作者顺序，共同贡献标记另见校方履历。",
+    "sources": [
+      {
+        "url": "https://doi.org/10.48130/targetome-0026-0038",
+        "title": "出版方题录｜郭文博校方履历代表论文第 1 条"
+      },
+      {
+        "title": "智慧绿洲创新中心｜郭文博个人履历、科研项目及论文目录",
+        "url": "https://yrd.zju.edu.cn/2026/0909/c90460a3200722/page.htm"
+      }
+    ]
+  },
+  {
+    "id": "2019-郭文博",
+    "date": "2025-11-14",
+    "online": "2025-11-14",
+    "print": "2026-01",
+    "doi": "10.1016/j.apsb.2025.11.020",
+    "url": "https://doi.org/10.1016/j.apsb.2025.11.020",
+    "orcid": "",
+    "title": "An integrated resource for ischemic heart disease defines hallmarks and heterogeneity across time and space",
+    "author": "Wenbo Guo",
+    "position": 3,
+    "total": 14,
+    "journal": "Acta Pharmaceutica Sinica B",
+    "type": "会议论文",
+    "why": "与智慧绿洲创新中心列出的第 2 篇代表论文逐项对照题名、刊物、署名和合作者。位置为作者顺序，共同贡献标记另见校方履历。 在线日期采用 PubMed 的 Article Date，卷期另列。",
+    "sources": [
+      {
+        "url": "https://doi.org/10.1016/j.apsb.2025.11.020",
+        "title": "出版方题录｜郭文博校方履历代表论文第 2 条"
+      },
+      {
+        "title": "智慧绿洲创新中心｜郭文博个人履历、科研项目及论文目录",
+        "url": "https://yrd.zju.edu.cn/2026/0909/c90460a3200722/page.htm"
+      },
+      {
+        "title": "PubMed｜Article Date，2025-11-14",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41584326/"
+      }
+    ]
+  },
+  {
+    "id": "2019-郭文博",
+    "date": "2025-11-11",
+    "online": "2025-11-11",
+    "print": "2025",
+    "doi": "10.1016/j.csbj.2025.11.016",
+    "url": "https://doi.org/10.1016/j.csbj.2025.11.016",
+    "orcid": "",
+    "title": "AI driven network pharmacology: Multi-scale mechanisms of traditional Chinese medicine from molecular to patient analysis",
+    "author": "Wenbo Guo",
+    "position": 3,
+    "total": 6,
+    "journal": "Computational and Structural Biotechnology Journal",
+    "type": "会议论文",
+    "why": "与智慧绿洲创新中心列出的第 3 篇代表论文逐项对照题名、刊物、署名和合作者。位置为作者顺序，共同贡献标记另见校方履历。 在线日期采用 PubMed 的 Article Date，卷期另列。",
+    "sources": [
+      {
+        "url": "https://doi.org/10.1016/j.csbj.2025.11.016",
+        "title": "出版方题录｜郭文博校方履历代表论文第 3 条"
+      },
+      {
+        "title": "智慧绿洲创新中心｜郭文博个人履历、科研项目及论文目录",
+        "url": "https://yrd.zju.edu.cn/2026/0909/c90460a3200722/page.htm"
+      },
+      {
+        "title": "PubMed｜Article Date，2025-11-11",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41322006/"
+      }
+    ]
+  },
+  {
+    "id": "2019-郭文博",
+    "date": "2025-07-18",
+    "online": "2025-07-18",
+    "print": "2026-06",
+    "doi": "10.2174/011570159x388985250711064325",
+    "url": "https://doi.org/10.2174/011570159x388985250711064325",
+    "orcid": "0000-0002-5367-619X",
+    "title": "Intercellular Communication Pathways in Cerebral Ischemia: Mechanisms, Molecular Insights, and Therapeutic Implications",
+    "author": "Wenbo Guo",
+    "position": 2,
+    "total": 7,
+    "journal": "Current Neuropharmacology",
+    "type": "会议论文",
+    "why": "与智慧绿洲创新中心列出的第 4 篇代表论文逐项对照题名、刊物、署名和合作者。位置为作者顺序，共同贡献标记另见校方履历。 校方列 2025 年 7 月 18 日，期刊题录将第 24 卷第 8 期列入 2026 年。",
+    "sources": [
+      {
+        "url": "https://doi.org/10.2174/011570159x388985250711064325",
+        "title": "出版方题录｜郭文博校方履历代表论文第 4 条"
+      },
+      {
+        "title": "智慧绿洲创新中心｜郭文博个人履历、科研项目及论文目录",
+        "url": "https://yrd.zju.edu.cn/2026/0909/c90460a3200722/page.htm"
+      }
+    ]
+  },
+  {
+    "id": "2019-郭文博",
+    "date": "2024-03-11",
+    "online": "2024-03-11",
+    "print": "",
+    "doi": "10.1186/s13020-024-00914-0",
+    "url": "https://doi.org/10.1186/s13020-024-00914-0",
+    "orcid": "",
+    "title": "Salvianolic acid C attenuates cerebral ischemic injury through inhibiting neuroinflammation via the TLR4-TREM1-NF-κB pathway",
+    "author": "Wenbo Guo",
+    "position": 1,
+    "total": 7,
+    "journal": "Chinese Medicine",
+    "type": "会议论文",
+    "why": "与智慧绿洲创新中心列出的第 5 篇代表论文逐项对照题名、刊物、署名和合作者。位置为作者顺序，共同贡献标记另见校方履历。",
+    "sources": [
+      {
+        "url": "https://doi.org/10.1186/s13020-024-00914-0",
+        "title": "出版方题录｜郭文博校方履历代表论文第 5 条"
+      },
+      {
+        "title": "智慧绿洲创新中心｜郭文博个人履历、科研项目及论文目录",
+        "url": "https://yrd.zju.edu.cn/2026/0909/c90460a3200722/page.htm"
+      }
+    ]
+  },
+  {
+    "id": "2019-郭文博",
+    "date": "2023-09",
+    "online": "",
+    "print": "2023-09",
+    "doi": "10.1016/j.jgg.2023.07.011",
+    "url": "https://doi.org/10.1016/j.jgg.2023.07.011",
+    "orcid": "0000-0002-5367-619X",
+    "title": "Laser capture microdissection for biomedical research: towards high-throughput, multi-omics, and single-cell resolution",
+    "author": "Wenbo Guo",
+    "position": 1,
+    "total": 7,
+    "journal": "Journal of Genetics and Genomics",
+    "type": "会议论文",
+    "why": "与智慧绿洲创新中心列出的第 6 篇代表论文逐项对照题名、刊物、署名和合作者。位置为作者顺序，共同贡献标记另见校方履历。",
+    "sources": [
+      {
+        "url": "https://doi.org/10.1016/j.jgg.2023.07.011",
+        "title": "出版方题录｜郭文博校方履历代表论文第 6 条"
+      },
+      {
+        "title": "智慧绿洲创新中心｜郭文博个人履历、科研项目及论文目录",
+        "url": "https://yrd.zju.edu.cn/2026/0909/c90460a3200722/page.htm"
+      }
+    ]
+  },
+  {
+    "id": "2019-郭文博",
+    "date": "2021-07-11",
+    "online": "2021-07-11",
+    "print": "2021-07-21",
+    "doi": "10.1021/acsami.1c06968",
+    "url": "https://doi.org/10.1021/acsami.1c06968",
+    "orcid": "",
+    "title": "Berberine-Based Heterogeneous Linear Supramolecules Neutralized the Acute Nephrotoxicity of Aristolochic Acid by the Self-Assembly Strategy",
+    "author": "Wenbo Guo",
+    "position": 2,
+    "total": 13,
+    "journal": "ACS Applied Materials & Interfaces",
+    "type": "会议论文",
+    "why": "与智慧绿洲创新中心列出的第 7 篇代表论文逐项对照题名、刊物、署名和合作者。位置为作者顺序，共同贡献标记另见校方履历。",
+    "sources": [
+      {
+        "url": "https://doi.org/10.1021/acsami.1c06968",
+        "title": "出版方题录｜郭文博校方履历代表论文第 7 条"
+      },
+      {
+        "title": "智慧绿洲创新中心｜郭文博个人履历、科研项目及论文目录",
+        "url": "https://yrd.zju.edu.cn/2026/0909/c90460a3200722/page.htm"
+      }
+    ]
+  },
+  {
+    "id": "2019-郭文博",
+    "date": "2019-11-02",
+    "online": "2019-11-02",
+    "print": "2020-01",
+    "doi": "10.1016/j.ejmech.2019.111839",
+    "url": "https://doi.org/10.1016/j.ejmech.2019.111839",
+    "orcid": "",
+    "title": "Design, synthesis, and biological evaluation of ligustrazine - betulin amino-acid/dipeptide derivatives as anti-tumor agents",
+    "author": "Wen-Bo Guo",
+    "position": 1,
+    "total": 14,
+    "journal": "European Journal of Medicinal Chemistry",
+    "type": "会议论文",
+    "why": "与智慧绿洲创新中心列出的第 8 篇代表论文逐项对照题名、刊物、署名和合作者。位置为作者顺序，共同贡献标记另见校方履历。 在线日期采用 PubMed 的 Article Date，卷期另列。",
+    "sources": [
+      {
+        "url": "https://doi.org/10.1016/j.ejmech.2019.111839",
+        "title": "出版方题录｜郭文博校方履历代表论文第 8 条"
+      },
+      {
+        "title": "智慧绿洲创新中心｜郭文博个人履历、科研项目及论文目录",
+        "url": "https://yrd.zju.edu.cn/2026/0909/c90460a3200722/page.htm"
+      },
+      {
+        "title": "PubMed｜Article Date，2019-11-02",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31708185/"
+      }
+    ]
+  },
+  {
+    "id": "2019-孟楚天",
+    "date": "2025",
+    "online": "",
+    "print": "",
+    "doi": "10.1609/aaai.v39i6.32651",
+    "url": "https://ojs.aaai.org/index.php/AAAI/article/download/32651/34806#page=1",
+    "orcid": "",
+    "title": "Image Regeneration: Evaluating Text-to-Image Model via Generating Identical Image with Multimodal Large Language Models",
+    "author": "Chutian Meng",
+    "position": 1,
+    "total": 6,
+    "journal": "AAAI 2025",
+    "type": "会议论文",
+    "why": "两篇文章的六人署名组合相同，浙江大学、Fan Ma 等合作者及研究方向相符。中间两位作者顺序按各篇首页分别核对。",
+    "sources": [
+      {
+        "title": "AAAI 2025 论文首页｜Image Regeneration，孟楚天等六位作者",
+        "url": "https://ojs.aaai.org/index.php/AAAI/article/download/32651/34806#page=1"
+      },
+      {
+        "title": "ICLR 2026 论文首页｜LogiStory，孟楚天等六位作者",
+        "url": "https://openreview.net/pdf?id=OG1JMhoBKU#page=1"
+      }
+    ]
+  },
+  {
+    "id": "2019-孟楚天",
+    "date": "2026",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://openreview.net/pdf?id=OG1JMhoBKU#page=1",
+    "orcid": "",
+    "title": "LogiStory: A Logic-Aware Framework for Multi-Image Story Visualization",
+    "author": "Chutian Meng",
+    "position": 1,
+    "total": 6,
+    "journal": "ICLR 2026",
+    "type": "会议论文",
+    "why": "两篇文章的六人署名组合相同，浙江大学、Fan Ma 等合作者及研究方向相符。中间两位作者顺序按各篇首页分别核对。",
+    "sources": [
+      {
+        "title": "ICLR 2026 论文首页｜LogiStory，孟楚天等六位作者",
+        "url": "https://openreview.net/pdf?id=OG1JMhoBKU#page=1"
+      },
+      {
+        "title": "ML Anthology｜ICLR 2026 题录 LogiStory",
+        "url": "https://mlanthology.org/iclr/2026/meng2026iclr-logistory/"
+      },
+      {
+        "title": "AAAI 2025 论文首页｜Image Regeneration，孟楚天等六位作者",
+        "url": "https://ojs.aaai.org/index.php/AAAI/article/download/32651/34806#page=1"
+      }
+    ]
+  },
+  {
+    "id": "2019-沈心远",
+    "date": "2021-02",
+    "online": "",
+    "print": "",
+    "doi": "10.16438/j.0513-4870.2020-1272",
+    "url": "https://html.rhhz.net/YXXB/html/20210211.htm",
+    "orcid": "",
+    "title": "蛋白水解靶向嵌合体(PROTAC)连接链优化的研究进展",
+    "author": "沈心远",
+    "position": 1,
+    "total": 6,
+    "journal": "药学学报 · 56(2), 445–455",
+    "type": "期刊综述",
+    "why": "期刊列中英文署名沈心远、Xin-yuan SHEN，单位为浙江大学药学院。姓名、专业、在校时段及次年药学基地介绍相合。",
+    "sources": [
+      {
+        "title": "药学学报｜2021 年第 56 卷第 2 期，第 445—455 页，作者与机构",
+        "url": "https://html.rhhz.net/YXXB/html/20210211.htm"
+      },
+      {
+        "title": "浙江大学竺可桢学院｜2022 年药学基地活动主讲人及 ITP 职务，转载",
+        "url": "https://www.sohu.com/a/536510872_121124334"
+      }
+    ]
+  },
+  {
+    "id": "2019-金子皓",
+    "date": "2026-02-25",
+    "online": "",
+    "print": "",
+    "doi": "10.20117/j.jsti.202601011",
+    "url": "https://skxxxb.geores.com.cn/CN/10.20117/j.jsti.202601011",
+    "orcid": "",
+    "title": "融合空间感知与多尺度特征的城市点云语义分割方法",
+    "author": "金子皓",
+    "position": 3,
+    "total": 5,
+    "journal": "时空信息学报 33(1)，78–89 页",
+    "type": "期刊论文",
+    "why": "与同年第一作者论文有王恩杰、张丰两位共同署名人，学院及城市三维场景研究方向相符。",
+    "sources": [
+      {
+        "url": "https://skxxxb.geores.com.cn/CN/10.20117/j.jsti.202601011",
+        "title": "《时空信息学报》2026 年第 1 期｜城市点云语义分割，第三署名，78–89 页"
+      },
+      {
+        "url": "https://skxxxb.geores.com.cn/CN/Y2026/V33/I1",
+        "title": "《时空信息学报》2026 年第 1 期目录｜时空智能遥感专题，作者与摘要"
+      },
+      {
+        "title": "《时空信息学报》正式题录｜四位作者中英文姓名与机构、卷期、全文",
+        "url": "https://skxxxb.geores.com.cn/CN/abstract/article/2097-3012/81767"
+      }
+    ]
+  },
+  {
+    "id": "2019-金子皓",
+    "date": "2026-10-25",
+    "online": "",
+    "print": "",
+    "doi": "10.20117/j.jsti.202605009",
+    "url": "https://skxxxb.geores.com.cn/CN/10.20117/j.jsti.202605009",
+    "orcid": "",
+    "title": "一种融合2DGS与语义特征的城市场景重建方法",
+    "author": "金子皓",
+    "position": 1,
+    "total": 4,
+    "journal": "时空信息学报 33(5)，692–702 页",
+    "type": "期刊论文",
+    "why": "浙江大学地球科学学院署名与强化班记录相合。先行版作者介绍列城市三维重建与场景理解。",
+    "sources": [
+      {
+        "url": "https://skxxxb.geores.com.cn/CN/10.20117/j.jsti.202605009",
+        "title": "《时空信息学报》2026 年第 5 期｜城市三维重建，第一署名，692–702 页"
+      },
+      {
+        "title": "《时空信息学报》网络先行版｜金子皓、浙大地球科学学院、研究方向和学籍说明",
+        "url": "https://skxxxb.geores.com.cn/CN/abstract/article/2097-3012/79886"
+      },
+      {
+        "title": "《时空信息学报》正式题录｜四位作者中英文姓名与机构、卷期、全文",
+        "url": "https://skxxxb.geores.com.cn/CN/abstract/article/2097-3012/81767"
       }
     ]
   }

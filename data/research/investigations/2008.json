@@ -73,11 +73,11 @@
   },
   {
     "id": "2008-杨立中",
-    "title": "楼里的水往下流，能否顺便发电？",
-    "key": "一项获奖作业的专利轨迹",
-    "story": "2011 年 5 月，浙大本科生院在成绩表上把杨立中、唐凡森、薛耀等人列在同一行。能源、电气和机械的学生研究同一个问题，能不能利用高层排水产生的能量。三个月后，一份学校提交的专利申请把项目题目、几名队员和指导老师又联系了起来。",
-    "now": "2012 年申请公开并进入实审。2014 年的法律事件显示视为撤回。因此可以确认共同研发和申请经历，不能说团队曾取得这项发明的授权。",
-    "question": "尚无充分资料确认杨立中毕业后的单位，也未发现该装置直接产业化的可靠记录。",
+    "title": "从高楼排水发电，到液化天然气储冷",
+    "key": "本科发明申请终止后，他沿着能源利用方向继续研究。",
+    "story": "2011 年 5 月，浙大本科生院在成绩表上把杨立中、唐凡森、薛耀等人列在同一行。能源、电气和机械的学生研究同一个问题，能不能利用高层排水产生的能量。三个月后，一份学校提交的专利申请把项目题目、几名队员和指导老师又联系了起来。 这项申请后来视为撤回。毕业后他曾到浙江中控太阳能和山西三合盛工作。后者的供热专利由他和林建雄共同署名。",
+    "now": "2022 年在莱里达大学完成博士答辩后，研究对象从液化天然气的冷能利用拓展到碳捕集和航空热管理。2025 年到南航任教，同年与三名合作者获 SDEWES 论文奖。",
+    "question": "三合盛研发总监的精确任期、南洋理工技术转移是否实际成交、早年楼宇发电装置是否产业化，均缺少独立披露。",
     "sources": [
       {
         "title": "浙江大学本科生院 · 2011 年节能减排竞赛成绩，第 4、6 项",
@@ -90,6 +90,30 @@
       {
         "url": "https://patents.google.com/patent/CN102392777A/en#legalEvents",
         "title": "CN102392777A · 法律事件 WD01，2014 年 4 月 2 日"
+      },
+      {
+        "title": "南航教师主页｜杨立中，浙江中控、三合盛及新加坡工作经历",
+        "url": "https://faculty.nuaa.edu.cn/lizhongyang/zh_CN/index.htm"
+      },
+      {
+        "title": "南京航空航天大学民航学院｜杨立中，教育与工作年月、主持课题",
+        "url": "https://cca.nuaa.edu.cn/_t862/2025/0427/c15648a373996/page.htm"
+      },
+      {
+        "title": "Google Patents｜CN110248437B｜储热式采暖发明，2025 年 4 月授权",
+        "url": "https://patents.google.com/patent/CN110248437B/en"
+      },
+      {
+        "title": "莱里达大学研究门户｜杨立中博士论文、三名导师与 2022 年答辩日期",
+        "url": "https://portalrecerca.udl.cat/documentos/67c9f5f5c5b377209b3566cc"
+      },
+      {
+        "title": "新加坡南洋理工大学技术转移平台｜低成本碳捕集技术及两名发明人",
+        "url": "https://www.ntu.edu.sg/innovates/tech-portal/tech-offers/detail/combined-cold-carbon-capture-thermal-energy-storage"
+      },
+      {
+        "title": "SDEWES 官方｜20th Conference 2025 Dubrovnik，Second Best Paper",
+        "url": "https://www.sdewes.sdewes.info/aw-bestpap.php"
       }
     ]
   },
@@ -226,6 +250,110 @@
       {
         "title": "深圳市政府 · 龙岗区工商联七届四次执委会议，2026 年 3 月",
         "url": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/gqdt/content/post_12711762.html"
+      }
+    ]
+  },
+  {
+    "id": "2008-佟亦天",
+    "title": "从雷达到超声，光频梳怎样连接两种测量",
+    "key": "2014 年的一篇上海交大论文给出了佟亦天的中英文署名。他当时参与的工作，是让一组不同频率的光保持稳定的相位关系。",
+    "story": "在上海交大，双光频梳用来产生相位稳定的微波信号。到了港大，他与新的合作者把两组光频梳用到另一类问题上，测量超声引起的微小变化。一端是发射信号，一端是接收信号。",
+    "now": "2026 年与向超团队合作时，他与 Di Yu 在集成激光器精密传感预印本中注明同等贡献。降噪与快速调谐往往相互牵制，这份稿件讨论怎样兼顾两者。",
+    "question": "这批成果里包含会议、期刊及预印本。同主题论文可能是研究的不同阶段。实际器件的交付、授权许可或创业情况仍无直接依据。",
+    "sources": [
+      {
+        "title": "港大 PIXlab · 博士后研究人员，佟亦天中英文名和学历",
+        "url": "https://chao-xiang.github.io/members.html"
+      },
+      {
+        "url": "https://orcid.org/0000-0002-7361-5861",
+        "title": "Yitian Tong · ORCID 任职与研究者记录"
+      },
+      {
+        "title": "Chinese Optics Letters · 2014 年中英文署名及上海交通大学单位",
+        "url": "https://www.researching.cn/ArticlePdf/m00005/2014/12/2/COL201412020602.pdf#page=1"
+      },
+      {
+        "url": "https://chao-xiang.github.io/publications.html",
+        "title": "PIXlab · 实验室论文与预印本列表"
+      },
+      {
+        "title": "Optics Letters · 佟亦天与 Qian Zhou 等，2016 年",
+        "url": "https://opg.optica.org/ol/abstract.cfm?uri=ol-41-16-3787"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2605.17491",
+        "title": "论文首页 · 作者顺序、单位及贡献标识"
+      },
+      {
+        "url": "https://doi.org/10.1038/s41377-026-02249-x",
+        "title": "Resonator-enhanced distributed Bragg reflector lasers"
+      },
+      {
+        "url": "https://doi.org/10.1117/1.apn.2.1.016002",
+        "title": "Ultrafast optical phase-sensitive ultrasonic detection via dual-comb multiheterodyne interferometry"
+      },
+      {
+        "url": "https://doi.org/10.1109/jlt.2021.3066588",
+        "title": "Advanced Photonics-Based Radar Signal Generation Technology for Practical Radar Application"
+      }
+    ]
+  },
+  {
+    "id": "2008-俞立颖",
+    "title": "名片可以更新，设计服务能否标准化",
+    "key": "俞立颖的几次尝试里，服务从接单做设计，走向模板和内容订阅。",
+    "story": "大学时她试过自己进货和开网店，也负责过一个研究企业家精神的省级课题。毕业后的第一站却在云南的一所农村中学。2013 年回到杭州，团队接网站、应用和企业形象设计。每个客户的要求都不同。做云造名片时，他们把一部分定制工作变成可选模板，用户下单后还可以改二维码指向的网页，纸名片的内容由此可以更新。",
+    "now": "后来，她以学霸猫为公开创作名，做阅读、冥想内容和付费社群。两次播客分别记录创始人与合译者身份。2023 年的报道把关注点放在订阅和课程，以及成员对消费建议的不同反馈。",
+    "question": "早期公众号认证公司的注销并不说明品牌停止运营。未拿到后续主体登记或经审计的收入数据，不用年费乘以社群人数估算营收，也未将同名品牌后来的硬件业务算作她的成绩。",
+    "sources": [
+      {
+        "title": "浙江省 2010 年度新苗计划验收通过名单 · 第 4 页 2010R401030 与 2010R401054",
+        "url": "https://hjxy.zjgsu.edu.cn/uploadfiles/Files/2012-9-19/20129199484993212.pdf#page=4"
+      },
+      {
+        "title": "投资界 · 俞立颖口述，从浙大 ITP 到名片产品",
+        "url": "https://m.pedaily.cn/news/361536"
+      },
+      {
+        "title": "人民日报海外版 · 2014 年 7 月 3 日第 5 版，创业者俞立颖谈设计服务",
+        "url": "https://paper.people.com.cn/rmrbhwb/page/2014-07/03/05/rmrbhwb2014070305.pdf#page=1"
+      },
+      {
+        "title": "人物报道 · 社会学专业、云造科技与创业教育",
+        "url": "https://m.cj.sina.cn/page/aHR0cDovL2ZpbmFuY2Uuc2luYS5jb20uY24vbGVhZGVyc2hpcC8yMDE0MDUyMC8xODA0MTkxNjkwMzYuc2h0bWw_ZnJvbT13YXA?from=redirect"
+      },
+      {
+        "title": "史蒂夫说第 75 期 · 轻松冥想创始人俞立颖，节目署名学霸猫",
+        "url": "https://www.xiaoyuzhoufm.com/episode/6497fde47e8297c7577eb5b3"
+      },
+      {
+        "title": "史蒂夫说第 268 期 · 两位译者谈《Waking Up》的中文版",
+        "url": "https://www.xiaoyuzhoufm.com/episode/6497f9fbeca31e7155cdc9c8"
+      },
+      {
+        "title": "豆瓣阅读 · 中国纺织出版社版本，译者与 ISBN 9787518091843",
+        "url": "https://read.douban.com/ebook/336925912/"
+      },
+      {
+        "title": "深圳少年儿童图书馆馆藏检索 · 俞立颖、朱静姝合译本",
+        "url": "https://ilas.szclib.org.cn/ILASOPAC/NTRdrBookRetr.do?PageNum=10&SearchKey=&SearchType=author&leftClassifyKey=B&leftClassifyType=classify&leftLibnameKey=BJLC&leftLibnameType=libname&nCurrentpage=10&searchWay=searchWayPrv"
+      },
+      {
+        "title": "澎湃新闻 · 付费社群业务、成员访谈与公开动态，2023 年 12 月",
+        "url": "https://m.thepaper.cn/newsDetail_forward_25569341"
+      },
+      {
+        "title": "豹变 · 引述早期运营主体历史登记，2023 年 10 月",
+        "url": "https://www.sohu.com/a/732499231_120816185"
+      },
+      {
+        "title": "俞立颖公开职业主页 · 轻松冥想与本人署名文章目录",
+        "url": "https://cn.linkedin.com/in/liying-yu-47796859/zh-cn"
+      },
+      {
+        "title": "Podcast Republic · 史蒂夫说往期目录及平台收录时间",
+        "url": "https://www.podcastrepublic.net/podcast/1073852728"
       }
     ]
   }

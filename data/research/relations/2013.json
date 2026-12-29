@@ -738,5 +738,425 @@
         "url": "https://static.cninfo.com.cn/finalpage/2015-10-24/1201717588.PDF#page=3"
       }
     ]
+  },
+  {
+    "id": "2013-侯方迪",
+    "other": "",
+    "date": "2016–2021",
+    "a": "侯方迪",
+    "relation": "论文共同署名",
+    "b": "Ruipeng Guo",
+    "text": "ISGT 会议和 Energies 期刊的两篇电网参数及量测误差研究。",
+    "level": "直载",
+    "sources": [
+      {
+        "url": "https://doi.org/10.1109/ISGT.2016.7781155",
+        "title": "IEEE ISGT 2016 · 电网参数与量测误差辨识"
+      },
+      {
+        "title": "Energies · 2021 年共同署名及贡献分工",
+        "url": "https://www.mdpi.com/1996-1073/14/12/3390"
+      }
+    ]
+  },
+  {
+    "id": "2013-侯方迪",
+    "other": "",
+    "date": "2023–2026",
+    "a": "侯方迪",
+    "relation": "共同发明与论文署名",
+    "b": "陈宏山",
+    "text": "两项机房管理申请、一项调度知识抽取申请与调度文书研究。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "南方电网与广东省工业设备安装 · 机房温度预测申请",
+        "url": "https://patents.google.com/patent/CN117574613A/en"
+      },
+      {
+        "title": "国家知识产权局 · 机房环境调节发明申请扉页",
+        "url": "https://patentimages.storage.googleapis.com/91/bf/9a/1f34f031847199/CN117768494A.pdf#page=1"
+      },
+      {
+        "title": "中国南方电网 · 电力调度知识抽取与管理发明申请",
+        "url": "https://patents.google.com/patent/CN121920855A/en"
+      },
+      {
+        "title": "Sage · 电力调度文书生成研究的作者与单位",
+        "url": "https://journals.sagepub.com/doi/10.3233/ATDE260431"
+      }
+    ]
+  },
+  {
+    "id": "2013-侯方迪",
+    "other": "",
+    "date": "2023–2026",
+    "a": "侯方迪",
+    "relation": "共同发明与论文署名",
+    "b": "杨林",
+    "text": "两项机房管理申请、一项调度知识抽取申请与调度文书研究。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "南方电网与广东省工业设备安装 · 机房温度预测申请",
+        "url": "https://patents.google.com/patent/CN117574613A/en"
+      },
+      {
+        "title": "国家知识产权局 · 机房环境调节发明申请扉页",
+        "url": "https://patentimages.storage.googleapis.com/91/bf/9a/1f34f031847199/CN117768494A.pdf#page=1"
+      },
+      {
+        "title": "中国南方电网 · 电力调度知识抽取与管理发明申请",
+        "url": "https://patents.google.com/patent/CN121920855A/en"
+      },
+      {
+        "title": "Sage · 电力调度文书生成研究的作者与单位",
+        "url": "https://journals.sagepub.com/doi/10.3233/ATDE260431"
+      }
+    ]
+  },
+  {
+    "id": "2013-侯方迪",
+    "other": "",
+    "date": "2026",
+    "a": "侯方迪",
+    "relation": "共同发明与论文署名",
+    "b": "谢惠藩",
+    "text": "风险场景提取申请与同年 12 月刊出的储能选址定容研究。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "南方电网 · 电力系统风险场景提取发明申请题录",
+        "url": "https://cnipa.ai/patent/CN122988716A"
+      },
+      {
+        "url": "https://www.mdpi.com/2071-1050/18/23/12402",
+        "title": "Sustainability · 2026 年储能论文及贡献说明"
+      }
+    ]
+  },
+  {
+    "id": "2013-梁李江",
+    "other": "",
+    "date": "2016",
+    "a": "梁李江",
+    "relation": "项目指导教师",
+    "b": "金一平",
+    "text": "浙大创新创业教育氛围课题。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙大本科生院 · 2016 年浙江省新苗人才计划立项文件第 8 页",
+        "url": "https://bksy.zju.edu.cn/_upload/article/files/b9/55/66dadae84460ac695829a1ec576f/e6a22fe3-f8e6-417d-93fa-8ccea9666607.pdf#page=8"
+      }
+    ]
+  },
+  {
+    "id": "2013-潘风山",
+    "other": "",
+    "date": "2016",
+    "a": "杨肖娥",
+    "relation": "博士导师",
+    "b": "潘风山",
+    "text": "植物营养学专业。两人另有共同发明和合著。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙江大学污染环境修复与生态健康教育部重点实验室 · 2016 年博士生毕业名单第 19 项",
+        "url": "https://ereh.zju.edu.cn/2017/0109/c58352a2379114/page.htm"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN105665441B/zh",
+        "title": "浙江大学 · 设施农业土壤污染修复，CN105665441B"
+      }
+    ]
+  },
+  {
+    "id": "2013-潘风山",
+    "other": "",
+    "date": "2019",
+    "a": "李廷强",
+    "relation": "企业联合博士后合作导师",
+    "b": "潘风山",
+    "text": "浙大农业资源与环境流动站。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙江大学 · 实验室博士后名录第 62 项，农业资源与环境流动站",
+        "url": "https://ereh.zju.edu.cn/2020/0627/c58344a2379058/page.htm"
+      }
+    ]
+  },
+  {
+    "id": "2013-潘风山",
+    "other": "",
+    "date": "2022-06-14",
+    "a": "明康汇生态农业集团有限公司",
+    "relation": "签署合作协议",
+    "b": "新疆粮油集团",
+    "text": "两方分别由潘风山、胡佳荣代表签约。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "海亮发布 · 潘风山代表明康汇签约新疆粮油集团并介绍业务",
+        "url": "https://www.sohu.com/a/557240633_121076088"
+      }
+    ]
+  },
+  {
+    "id": "2013-潘风山",
+    "other": "",
+    "date": "2024-06-30",
+    "a": "冯海良",
+    "relation": "直接持股 14.74%",
+    "b": "明康汇生态农业集团有限公司",
+    "text": "海亮集团中报列为实际控制人名下其他主要资产。仅为该期直接比例。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "上交所 · 海亮集团 2024 年公司债券中报，第 7 至 8 页冯海良持有的其他主要资产",
+        "url": "https://www.sse.com.cn/disclosure/bond/announcement/company/c/new/2024-08-30/188893_20240830_W9NU.pdf#page=7"
+      }
+    ]
+  },
+  {
+    "id": "2013-潘风山",
+    "other": "",
+    "date": "2025-04",
+    "a": "冯海良",
+    "relation": "实际控制人",
+    "b": "明康汇生态农业集团有限公司",
+    "text": "海博小贷就关联采购明列控制关系。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "海博小贷 2025-009 · 冯海良控制明康汇，时嵩任法定代表人",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN202504181658414226_1.pdf#page=2"
+      }
+    ]
+  },
+  {
+    "id": "2013-潘风山",
+    "other": "",
+    "date": "2026-04",
+    "a": "浙江海亮股份有限公司",
+    "relation": "受同一实际控制人控制",
+    "b": "明康汇生态农业集团有限公司",
+    "text": "采购交易按明康汇及其子公司汇总。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "海亮股份 2026-032 · 第 8 至 9 页明康汇注册资本与关联关系",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225249283.PDF#page=8"
+      },
+      {
+        "title": "海亮股份 2026-032 · 第 2 页预计采购额与一季度实际数",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225249283.PDF#page=2"
+      }
+    ]
+  },
+  {
+    "id": "2013-李启玄",
+    "other": "",
+    "date": "2015–2017",
+    "a": "李启玄",
+    "relation": "自列分会主席",
+    "b": "ASES-Zhejiang",
+    "text": "英文主页列分会主席和 2017 年峰会筹备。",
+    "level": "自述",
+    "sources": [
+      {
+        "title": "Qixuan Li 公开履历 · ASES-Zhejiang 主席、斯坦福商学院、2015 年商赛与 Dylign",
+        "url": "https://www.linkedin.com/in/qxli"
+      },
+      {
+        "title": "浙大竺院人 · ASES 浙江分会与 ITP 的渊源、2017 年峰会志愿者招募",
+        "url": "https://www.sohu.com/a/130169041_281584"
+      },
+      {
+        "title": "香港大学经管学院 · 2017 年 6 月浙大 ASES 峰会邀请",
+        "url": "https://ug.hkubs.hku.hk/page/detail/74066"
+      }
+    ]
+  },
+  {
+    "id": "2013-李启玄",
+    "other": "",
+    "date": "2020",
+    "a": "李启玄",
+    "relation": "项目组其他成员",
+    "b": "神州细胞科创板上市项目",
+    "text": "中金上市保荐书第 43 页，按姓名和职业背景交叉匹配。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "上交所 · 中金公司为神州细胞出具的上市保荐书，第 43 页项目组成员",
+        "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202003/000260_20200320_G569.pdf#page=43"
+      },
+      {
+        "title": "医路领航第二十一期活动预告转载 · 李启玄、斯坦福与哈佛、LaNova、PAG、中金",
+        "url": "https://www.sohu.com/a/831765268_121124333"
+      }
+    ]
+  },
+  {
+    "id": "2013-李启玄",
+    "other": "",
+    "date": "2020",
+    "a": "李启玄",
+    "relation": "项目组其他成员",
+    "b": "东软医疗科创板申报项目",
+    "text": "仅记录材料所列项目组分工。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "上交所 · 东软医疗发行保荐书，第 3 页项目组成员",
+        "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202006/000654_20200630_QVKH.pdf#page=3"
+      },
+      {
+        "title": "医路领航第二十一期活动预告转载 · 李启玄、斯坦福与哈佛、LaNova、PAG、中金",
+        "url": "https://www.sohu.com/a/831765268_121124333"
+      }
+    ]
+  },
+  {
+    "id": "2013-李启玄",
+    "other": "",
+    "date": "2025 年秋",
+    "a": "Qixuan Li",
+    "relation": "创办",
+    "b": "Dylign",
+    "text": "创始人自述和哈佛创新实验室采访可对照。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "哈佛创新实验室 · Alex Parks 采访 Qixuan Li，2026 年 2 月 23 日",
+        "url": "https://innovationlabs.harvard.edu/articles/packaging-the-impossible"
+      },
+      {
+        "url": "https://dylign.com/our-story",
+        "title": "Dylign · 创始人 Qixuan Li 讲述从鸡汤转做包装的经过"
+      }
+    ]
+  },
+  {
+    "id": "2013-李景元",
+    "other": "",
+    "date": "2017-03-10",
+    "a": "李景元",
+    "relation": "参赛后又共同署名发明",
+    "b": "贺永",
+    "text": "教育部参赛表列其为指导教师，长兴时印专利扉页列为发明人。",
+    "level": "直载",
+    "sources": [
+      {
+        "url": "https://www.moe.gov.cn/srcsite/A08/s5672/201512/W020151218572014078672.xls",
+        "title": "教育部｜首届全国互联网+大赛，表内第 194 行食品 3D 打印团队"
+      },
+      {
+        "title": "CN106983171B｜长兴时印科技，李景元等五名发明人",
+        "url": "https://patentimages.storage.googleapis.com/48/60/63/1e0bb655d7f6a6/CN106983171B.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "2013-李景元",
+    "other": "",
+    "date": "2017-03-10",
+    "a": "李景元",
+    "relation": "参赛后又共同署名发明",
+    "b": "高帅",
+    "text": "教育部参赛表列其为队员，长兴时印专利扉页列为发明人。",
+    "level": "直载",
+    "sources": [
+      {
+        "url": "https://www.moe.gov.cn/srcsite/A08/s5672/201512/W020151218572014078672.xls",
+        "title": "教育部｜首届全国互联网+大赛，表内第 194 行食品 3D 打印团队"
+      },
+      {
+        "title": "CN106983171B｜长兴时印科技，李景元等五名发明人",
+        "url": "https://patentimages.storage.googleapis.com/48/60/63/1e0bb655d7f6a6/CN106983171B.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "2013-赵人娴",
+    "other": "2013-彭畅",
+    "date": "2016",
+    "a": "赵人娴",
+    "relation": "同队，负责人和参赛队员",
+    "b": "彭畅",
+    "text": "两人在同一份空气洗手装置国赛名录中。2017 年另一项比赛的颁奖报道只点名赵人娴。",
+    "level": "直载",
+    "sources": [
+      {
+        "url": "https://www.moe.gov.cn/srcsite/A08/s5672/201612/W020240925304347707805.xls",
+        "title": "教育部 · 第二届全国互联网+大赛 · Sheet1 第 24 行，序号 1 空气洗手装置"
+      },
+      {
+        "title": "同济大学环境学院｜第十二届全国环境友好科技竞赛颁奖报道，2017 年 10 月 27 日，检索摘要",
+        "url": "https://sese.tongji.edu.cn/info/1239/2465.htm"
+      }
+    ]
+  },
+  {
+    "id": "2013-郑家齐",
+    "other": "",
+    "date": "2019",
+    "a": "Jiaqi Zheng",
+    "relation": "硕士项目指导",
+    "b": "Christopher Peters",
+    "text": "KTH 项目册列明人行横道模拟项目的学生与指导教师。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "瑞典皇家理工学院｜媒体技术硕士项目集，第 20 页",
+        "url": "https://www.kth.se/social/files/5ce3c70e56be5b18b6f25164/MediaTechnologyMasterProjects.pdf#page=20"
+      }
+    ]
+  },
+  {
+    "id": "2013-刘俊飙",
+    "other": "",
+    "date": "2025",
+    "a": "刘俊飙",
+    "relation": "共同起草团体标准",
+    "b": "董芳、蒋路茸",
+    "text": "三人列在征求意见稿主要起草人前三位，亦同时出现在浙江理工大学公开申请中。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "杭州市标准化学会｜团体标准征求意见稿，起草单位与主要起草人",
+        "url": "https://www.ttbz.org.cn/upload/file/20250813/6389069116859820924099509.pdf#page=3"
+      },
+      {
+        "title": "全国团体标准信息平台｜标准编制说明，第 4 页的分工",
+        "url": "https://www.ttbz.org.cn/upload/file/20250813/6389069117430922657623610.pdf#page=4"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN119499546A/zh",
+        "title": "CN119499546A · 发明人、申请单位和日期"
+      }
+    ]
+  },
+  {
+    "id": "2013-郭宣宏",
+    "other": "",
+    "date": "2017—2020",
+    "a": "郭宣宏",
+    "relation": "共同发明人",
+    "b": "陈剑、欧阳权、郑剑",
+    "text": "以 CN107276171B 公告及共同发明人欧阳权简历交叉核对。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "国家知识产权局｜CN107276171B 授权公告首页，2020 年 5 月 29 日",
+        "url": "https://patentimages.storage.googleapis.com/74/7e/bf/bf06f0a6b4c075/CN107276171B.pdf#page=1"
+      },
+      {
+        "title": "南京航空航天大学自动化学院｜欧阳权简历及授权专利第 4 项",
+        "url": "https://cae.nuaa.edu.cn/2020/0908/c13665a214978/page.htm"
+      }
+    ]
   }
 ]

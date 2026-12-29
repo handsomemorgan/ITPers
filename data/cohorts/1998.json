@@ -48,6 +48,32 @@
           ]
         },
         {
+          "date": "2019",
+          "kind": "学术荣誉",
+          "title": "同一年进入跨学科学者交流项目",
+          "text": "校方名录列有美国国家科学院 Arab-American Frontiers Fellowship，并将 NIH Maximizing Investigators’ Research Award 列在同一年。",
+          "match": "交流项目与资助奖各自列名。没有将交流项目表述为当选美国国家科学院院士。",
+          "sources": [
+            {
+              "title": "伊利诺伊大学生物物理项目｜Ting Lu 历年学术荣誉",
+              "url": "https://biophysics.illinois.edu/directory/profile/luting"
+            }
+          ]
+        },
+        {
+          "date": "2016",
+          "kind": "学术荣誉",
+          "title": "任教五年后获得两项支持",
+          "text": "伊利诺伊大学生物物理项目的履历把美国国家超级计算应用中心的 NCSA Faculty Fellowship 和美国海军研究办公室的 Young Investigator Award 都列在 2016 年。",
+          "match": "两个项目分别按所载年度记录，不从获奖记录推算个人经费。",
+          "sources": [
+            {
+              "title": "伊利诺伊大学生物物理项目｜Ting Lu 历年学术荣誉",
+              "url": "https://biophysics.illinois.edu/directory/profile/luting"
+            }
+          ]
+        },
+        {
           "date": "2015—2021",
           "kind": "岗位晋升",
           "title": "学者称号和职称晋升有各自的时间线",
@@ -107,7 +133,7 @@
       "category": "科研",
       "org": "浙江大学",
       "role": "高分子系教授、科学技术研究院常务副院长",
-      "asof": "2026-05 校方活动／2026-12 论文",
+      "asof": "2026-11-29 职务，12 月论文",
       "education": "2002 年本科毕业于浙江大学高分子系，2005 年获浙大硕士，2009 年获康奈尔大学材料系博士学位。",
       "career": "2011 年 12 月到浙大任教，曾任高分子科学与工程学系主任，2023 年获任国际联合学院院长。2025 年校方以科研院常务副院长身份介绍，2026 年 5 月仍以该职务参会。教师主页还列高分子合成与功能构造教育部重点实验室主任等。",
       "tag": "国内代表",
@@ -138,6 +164,19 @@
             {
               "url": "https://doi.org/10.1002/cjoc.70900",
               "title": "Chinese Journal of Chemistry · Weifei Fu、Hanying Li，2026-12-14 在线"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-29",
+          "kind": "学校任职",
+          "title": "湖州的全国重点实验室年会再度列明校级职务",
+          "text": "工业控制技术全国重点实验室在湖州西塞科学谷举行学术年会和学术委员会会议，出席名单列李寒莹为浙江大学科学技术研究院常务副院长。",
+          "match": "只确认校级任职及出席。没有把实验室的科研成果归到他的高分子课题组。",
+          "sources": [
+            {
+              "title": "浙江大学工业控制技术全国重点实验室｜2026 年学术年会与出席名单",
+              "url": "https://sklict.zju.edu.cn/2026/1201/c85586a3232705/page.htm"
             }
           ]
         },
@@ -324,6 +363,27 @@
               "url": "https://person.zju.edu.cn/hanying_li/770481.html"
             }
           ]
+        },
+        {
+          "date": "2003-06-07",
+          "kind": "同学回忆",
+          "title": "教授生涯以前，一次关于风险投资的电视节目录制",
+          "text": "魏仕杰写道，他读大二时和李寒莹一起到了浙江电视台，现场讨论怎样吸引风险投资。他还介绍李寒莹是首届“天堂硅谷”创业计划竞赛一等奖团队的一员。",
+          "match": "日期为回忆刊出日。2004 年校报提到妙思队获一等奖，但未给出李寒莹的姓名。这一获奖经历按同学回忆保留，未把个人归入具体项目。",
+          "sources": [
+            {
+              "title": "浙大强化班《教务评论》试行第五期 · 第 5 页，Shijie Wei 写到李寒莹和浙江电视台",
+              "url": "https://web.archive.org/web/20050530080656id_/http://ckc.zju.edu.cn:80/qhb/ases/doc/review/JuneI2003/content.pdf#page=5"
+            },
+            {
+              "title": "浙大强化班《教务评论》试行第五期 · 编者按，宣讲人、企业调研与作者",
+              "url": "https://web.archive.org/web/20050530075722id_/http://ckc.zju.edu.cn:80/qhb/ases/doc/review/JuneI2003/preface.pdf#page=1"
+            },
+            {
+              "title": "浙江大学校报 · 2004 年回顾历届参赛队伍和赛果",
+              "url": "https://zdjy.zju.edu.cn/review/toReview?dbID=23&dbName=ZHEJIANGDAXUEBAO&sysID=35728"
+            }
+          ]
         }
       ],
       "sources": [
@@ -390,6 +450,27 @@
             {
               "title": "厦门大学2025年“刘晓数理电子科学奖”颁奖典礼顺利举行-厦大物理科学与技术学院",
               "url": "https://cpst.xmu.edu.cn/info/1044/35961.htm"
+            }
+          ]
+        },
+        {
+          "date": "2025-03—2026-11",
+          "kind": "交叉研究",
+          "title": "从声学搅拌到手机光学读出",
+          "text": "陈鹭剑和 Xuejia Hu 共同署名的两项工作面向不同的测量环节。2025 年 3 月的《科学进展》论文研究声学搅拌。2026 年 11 月卷的 Sensors and Actuators B 论文讨论用手机读出液晶液滴的光学信号，陈鹭剑在七人名单中列末位。",
+          "match": "同一人连续署名，可确认参加两项工作。未据作者顺序推断项目主持人、通讯作者或商业化成果。",
+          "sources": [
+            {
+              "url": "https://doi.org/10.1126/sciadv.adt6955",
+              "title": "出版记录｜Scalable acoustic virtual stirrer for enhanced interfacial enzyma"
+            },
+            {
+              "url": "https://doi.org/10.1016/j.snb.2026.140576",
+              "title": "出版记录｜Smartphone-based compact optofluidic biosensing platform with res"
+            },
+            {
+              "url": "https://orcid.org/0000-0002-4156-019X",
+              "title": "ORCID｜Lujian Chen，液晶光学与声学器件"
             }
           ]
         },
@@ -640,6 +721,19 @@
           ]
         },
         {
+          "date": "2026-08-31",
+          "kind": "院系任职",
+          "title": "学院同一篇报道分列系主任与执行系主任",
+          "text": "澳门科技大学材料科学与工程系迎新会记录列李述汤为系主任、唐建新为执行系主任，还有课程主任、教师和学生参加。",
+          "match": "采用院系原称，未把执行系主任简化成系主任。",
+          "sources": [
+            {
+              "title": "澳门科技大学创新工程学院｜材料科学与工程系 2026–27 学年迎新会",
+              "url": "https://fie.must.edu.mo/news/article/view/id-42399.html?locale=zh_CN"
+            }
+          ]
+        },
+        {
           "date": "2026-01-23",
           "kind": "专利状态",
           "title": "另一项较早的太阳能电池专利曾获授权",
@@ -688,6 +782,40 @@
             {
               "title": "CN115050914A · 发光器件申请与驳回记录",
               "url": "https://patents.google.com/patent/CN115050914A/zh"
+            }
+          ]
+        },
+        {
+          "date": "2023-06-16",
+          "kind": "苏州大学",
+          "title": "唐建新与李艳青在另一件发明中的署名顺序变了",
+          "text": "在苏州大学一项 2022 年 3 月 1 日申请、2023 年 6 月 16 日授权的发光材料发明中，李艳青排第一，唐建新排第四。与前一年的蓝光器件申请对照，两人的合作延续到不同的材料和器件项目。",
+          "match": "依据扉页核对作者次序，未据此推断各自贡献比例或成果转让。",
+          "sources": [
+            {
+              "url": "https://patents.google.com/patent/CN114644632B/zh",
+              "title": "CN114644632B · 基于双吡啶并吩嗪受体的热激活延迟荧光材料及其制备方法与应用"
+            },
+            {
+              "url": "https://patents.google.com/patent/CN113594383A/zh",
+              "title": "CN113594383A · 基于修饰空穴传输层的蓝光钙钛矿发光二极管及其制备方法"
+            }
+          ]
+        },
+        {
+          "date": "2023-01-26",
+          "kind": "共同发明",
+          "title": "一件蓝光器件设计有中外两份公开文件",
+          "text": "苏州大学在 2021 年 7 月 21 日递交中国申请，次日递交国际申请。中国公开文本 CN113594383A 和国际公开文本 WO2023000280A1 的题目及发明人顺序相同，依次为唐建新、王经坤、李艳青。",
+          "match": "作为同一研究方向下的境内外对应申请叙述。PCT 公布不能按多个国家的授权计数。",
+          "sources": [
+            {
+              "url": "https://patents.google.com/patent/CN113594383A/zh",
+              "title": "CN113594383A · 基于修饰空穴传输层的蓝光钙钛矿发光二极管及其制备方法"
+            },
+            {
+              "title": "WIPO 国际公开 WO2023000280A1｜苏州大学，唐建新、王经坤、李艳青",
+              "url": "https://patents.google.com/patent/WO2023000280A1/zh"
             }
           ]
         },
@@ -841,6 +969,27 @@
           ]
         },
         {
+          "date": "2024-04-17",
+          "kind": "董事提名",
+          "title": "控股股东在换届时提名了哪两位董事",
+          "text": "换届议案同时列出三个提名来源。浙江省交通投资集团提名李勇、黄建樟，长城人寿提名刘文鹏，浙江海港资产提名舒鹏。年报另记黄建樟在浙江交投任战略发展部副总经理。",
+          "match": "2024 年报把黄建樟的董事起点追至 2022 年 7 月 22 日。表中 2027 年 5 月 19 日是所列届满日，个人是否在届满前离任需另查公告。",
+          "sources": [
+            {
+              "title": "浙江交科 2024-015 号公告｜董事会换届提名议案，2024 年 4 月 17 日",
+              "url": "https://finance.sina.com.cn/jjxw/2024-04-17/doc-inasaeuk1107226.shtml"
+            },
+            {
+              "title": "浙江交科 2024 年年报｜第 42 页，董事任期起止日期",
+              "url": "https://static.cninfo.com.cn/finalpage/2025-04-28/1223323059.PDF#page=42"
+            },
+            {
+              "title": "浙江交科 2024 年年报｜第 45 页，在股东单位任职情况",
+              "url": "https://static.cninfo.com.cn/finalpage/2025-04-28/1223323059.PDF#page=45"
+            }
+          ]
+        },
+        {
           "date": "2021–2024",
           "kind": "任职",
           "title": "为什么履历中有两个董事任职起点",
@@ -956,6 +1105,23 @@
           ]
         },
         {
+          "date": "2026-03—05",
+          "kind": "学术服务",
+          "title": "从绿色发展交流活动到岩石力学国际研讨会主席",
+          "text": "3 月，周万欢以澳门大学土木及环境工程系主任身份出席学校与“一带一路”绿色发展国际联盟的签约活动。5 月，澳大又在首届中国岩石力学国际研讨会报道中列她为大会主席。会议主题是智能岩土工程与韧性滨海城市。",
+          "match": "第一项为出席，第二项为大会主席。两则活动均早于 2026 年 8 月学院改组。",
+          "sources": [
+            {
+              "title": "澳门特区政府｜澳大与一带一路绿色发展国际联盟合作意向，2026 年 3 月 27 日",
+              "url": "https://www.gov.mo/zh-hans/news/896236/"
+            },
+            {
+              "title": "澳门特区政府｜首届中国岩石力学国际研讨会，2026 年 5 月 14 日",
+              "url": "https://www.gov.mo/zh-hans/news/906968/"
+            }
+          ]
+        },
+        {
           "date": "2026-02-02",
           "kind": "联合发表",
           "title": "大桥管理局、澳大和武汉科技大学共同发表监测研究",
@@ -994,6 +1160,19 @@
             {
               "title": "方正科技募集说明书 · 华发集团与珠科集团控制关系",
               "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225497509.PDF#page=16"
+            }
+          ]
+        },
+        {
+          "date": "2025-10-03 报道",
+          "kind": "成果展示",
+          "title": "澳门工展会上亮相的是光纤光栅监控系统",
+          "text": "第十一届澳门工展会展出周万欢研发的光纤光栅传感基础设施安全监控系统。同期另一件桥梁感知系统列颜王吉为研发者。",
+          "match": "政府稿件分别列出两位研究者的项目，展出记录不推断为公司营收、商业合同或持股。",
+          "sources": [
+            {
+              "title": "澳门特区政府｜第十一届澳门工展会，2025 年 10 月 3 日",
+              "url": "https://www.gov.mo/zh-hant/news/1180379/?noredirect=zh_hant"
             }
           ]
         },
@@ -1056,6 +1235,19 @@
           ]
         },
         {
+          "date": "2024-04-11 报道",
+          "kind": "大学服务",
+          "title": "以澳门大学科技学院副院长身份参加城市风险科普活动",
+          "text": "第五届城市灾害与风险管理小学生科普活动在澳门大学举行。周万欢与同济大学张冬梅在开幕式致辞，澳门特区政府稿件称周万欢为澳大科技学院副院长。",
+          "match": "这一职务限于 2024 年活动报道，未据此判断学院改组后的行政安排。",
+          "sources": [
+            {
+              "title": "澳门特区政府｜澳大城市灾害与风险管理科普活动，2024 年 4 月 11 日",
+              "url": "https://www.gov.mo/zh-hant/news/1057228/"
+            }
+          ]
+        },
+        {
           "date": "2024—2025",
           "kind": "科研",
           "title": "Intelligent construction and maintenance in geotechnical engineering",
@@ -1090,6 +1282,31 @@
           ]
         },
         {
+          "date": "2024 年度成果集",
+          "kind": "科研项目",
+          "title": "四个项目分别研究施工、服役和日常监测",
+          "text": "澳门科技基金在 2025 年 10 月出版的 2024 年度成果集中列出四个澳门大学项目，负责人均为周万欢。除海底沉管和运营地铁隧道外，0035/2019/A1 关注泥水盾构开挖面的稳定，0025/2020/ASC 面向建筑物研制智能光纤传感器。",
+          "match": "按四处项目首页逐项核对。成果报告的年度与批准年度、出版日期分开，未重复计算前述同号项目。",
+          "sources": [
+            {
+              "title": "澳门科技基金｜科研资助项目成果集 2024，泥水盾构，第 199 页",
+              "url": "https://fdct.dsedt.gov.mo/download/information/scientific/2024_achievement.pdf#page=199"
+            },
+            {
+              "title": "澳门科技基金｜科研资助项目成果集 2024，沉管隧道，第 873 页",
+              "url": "https://fdct.dsedt.gov.mo/download/information/scientific/2024_achievement.pdf#page=873"
+            },
+            {
+              "title": "澳门科技基金｜科研资助项目成果集 2024，运营城市轨道交通隧道，第 940 页",
+              "url": "https://fdct.dsedt.gov.mo/download/information/scientific/2024_achievement.pdf#page=940"
+            },
+            {
+              "title": "澳门科技基金｜科研资助项目成果集 2024，建筑安全监测传感器，第 1107 页",
+              "url": "https://fdct.dsedt.gov.mo/download/information/scientific/2024_achievement.pdf#page=1107"
+            }
+          ]
+        },
+        {
           "date": "2024 年度",
           "kind": "基金项目",
           "title": "从跨海交通设施延伸至滨海输水隧洞",
@@ -1099,6 +1316,27 @@
             {
               "title": "澳门科学技术发展基金 · 2024 年 AFJ 获批项目，第 2 项",
               "url": "https://fdct.dsedt.gov.mo/download/information/Approved/2024_AFJ.pdf#page=1"
+            }
+          ]
+        },
+        {
+          "date": "2022-02-15",
+          "kind": "工程论文",
+          "title": "管廊开挖离已运营的地铁很近时，怎样评估影响",
+          "text": "周万欢和区穗辉、乔升访、方恩权研究综合管廊基坑和顶管开挖对地铁隧道的影响。四位作者来自广州的轨道交通监理、建筑科研、地铁运营单位和澳门大学。这篇论文也被收进周万欢负责的 0057/2020/AGJ 项目成果表。",
+          "match": "论文署名、单位与基金项目分开核对。基金成果表位于 PDF 第 942 页，项目首页在第 940 页。",
+          "sources": [
+            {
+              "title": "广东土木与建筑｜2022 年第 2 期，卷次、作者及机构",
+              "url": "https://gdtm.cbpt.cnki.net/portal/journal/portal/client/paper/b367c5b00abae1452e0ae898481bfa49"
+            },
+            {
+              "title": "澳门科技基金｜科研资助项目成果集 2024，运营城市轨道交通隧道，第 940 页",
+              "url": "https://fdct.dsedt.gov.mo/download/information/scientific/2024_achievement.pdf#page=940"
+            },
+            {
+              "title": "澳门科技基金｜科研资助项目成果集 2024，轨道交通项目成果论文表，第 942 页",
+              "url": "https://fdct.dsedt.gov.mo/download/information/scientific/2024_achievement.pdf#page=942"
             }
           ]
         },
@@ -1120,6 +1358,19 @@
             {
               "title": "澳门青年学者计划 · 周萬歡，合作发明和论文",
               "url": "https://www.macaoyouthscholars.org/reg_info/327"
+            }
+          ]
+        },
+        {
+          "date": "2022 年度成果集",
+          "kind": "基础研究",
+          "title": "工程结构表面的形态如何影响与土体的接触",
+          "text": "澳门科技基金成果集将 193/2017/A3 列在周万欢名下。团队研究粉砂与不同粗糙表面之间的剪切特性，举出的实际场景包括挡土墙与土体、地铁结构与周围土体的接触。",
+          "match": "用成果集年度标示资料时间。编号中的 2017 不用于推断具体结题年份。",
+          "sources": [
+            {
+              "url": "https://fdct.dsedt.gov.mo/download/information/scientific/2022_Achievement.pdf#page=553",
+              "title": "澳门科技基金｜科研资助项目成果集 2022，粉砂与结构界面项目，第 553 页"
             }
           ]
         },
@@ -1166,6 +1417,23 @@
             {
               "title": "澳大科研刊物 · 广东省重点项目第 14 项",
               "url": "https://www.um.edu.mo/wp-content/uploads/2026/03/UM-Research-Magazine-Issue-1.pdf#page=29"
+            }
+          ]
+        },
+        {
+          "date": "2020 年联合资助名单",
+          "kind": "跨校科研",
+          "title": "与河北工业大学合作研究海底沉管隧道的耐久性",
+          "text": "在澳门科技基金与国家自然科学基金委的联合资助表中，0026/2020/AFJ 的澳门方负责人是周万欢，内地方是河北工业大学的马国伟。基金成果集后来记录，团队把地质勘察、现场采样与回淤监测等资料放在一起研究港珠澳大桥沉管隧道所处环境。",
+          "match": "以相同的项目编号衔接立项表和成果集。与 2024 年获批的滨海输水隧洞研究分别记录。",
+          "sources": [
+            {
+              "url": "https://fdct.dsedt.gov.mo/download/information/Approved/2020AFJ.pdf#page=1",
+              "title": "澳门科技基金与国家自然科学基金委｜2020 年联合项目表第 5 项"
+            },
+            {
+              "title": "澳门科技基金｜科研资助项目成果集 2024，沉管隧道，第 873 页",
+              "url": "https://fdct.dsedt.gov.mo/download/information/scientific/2024_achievement.pdf#page=873"
             }
           ]
         },
@@ -1218,7 +1486,7 @@
       "role": "高校教师、东方生物独立董事及提名委员会主任委员",
       "asof": "2026-08-29 半年报，委员会分工见 5 月公告",
       "education": "早期公开论文列浙江大学生命科学院，作者简介记载为硕士生。东方生物 2026 年候选人履历列为博士研究生学历。",
-      "career": "2005 年 7 月至 2017 年 12 月在浙江万里学院任讲师、副教授，参加课程教学改革。2018 年 1 月起在浙江中医药大学工作。上市公司候选人材料还列副主任、主任工作经历，未细分部门和年限。",
+      "career": "2005 年 7 月至 2017 年 12 月在浙江万里学院任讲师、副教授，参加课程教学改革。2018 年 1 月起在浙江中医药大学工作。上市公司候选人材料还列副主任、主任工作经历，未细分部门和年限。 2019 年主持省级教改项目，2022 年任省级一流课程负责人，2023 年列入重点教材建设名单。",
       "caution": "提名资料披露当时未持有东方生物股份。按任职月发放的津贴不是全年实收，任职也不等于参与日常经营。",
       "revision": "补充核对",
       "rank": 39,
@@ -1297,6 +1565,48 @@
           ]
         },
         {
+          "date": "2023-01-03",
+          "kind": "教材建设",
+          "title": "教改项目成员后来一起主编教材",
+          "text": "浙江省普通本科高校首批“四新”重点教材建设名单中，斯越秀与赵筱萍共同列在《医学生物化学与分子生物学实验教程》主编栏。人民卫生出版社商城同名书目还列庞秋霞。",
+          "match": "建设项目列两位主编，出版物目录展示三人。保留各自口径，不用立项日代替出版日。",
+          "sources": [
+            {
+              "title": "浙江省高等教育学会｜首批重点教材建设项目，2023 年 1 月 3 日，第 25 页主编栏",
+              "url": "https://jww.zjgsu.edu.cn/_upload/article/files/e6/66/3f465e3b41e58ec03c807eea10b8/993f1a43-3659-421a-97ab-71c471b77c96.pdf#page=25"
+            },
+            {
+              "title": "人民卫生出版社人卫商城｜《医学生物化学与分子生物学实验教程》商品目录与署名",
+              "url": "https://www.pmphmall.com/search?category=2018077"
+            },
+            {
+              "title": "浙江省教育厅｜浙教办函〔2019〕365 号附件 4，第 27 页第 213 项",
+              "url": "https://jwc.lsu.edu.cn/_upload/article/files/2e/a2/769981e04b0aa26764a04131852e/c83b8ba6-816b-40a3-800c-657f2f6f4759.pdf#page=27"
+            }
+          ]
+        },
+        {
+          "date": "2019—2022",
+          "kind": "教学项目",
+          "title": "一门实验课从教学改革项目进入省一流课程名单",
+          "text": "2019 年斯越秀在浙江中医药大学主持《生物化学实验》线上线下混合式教改项目，池林峰、陈娟、龚婉、赵筱萍参与。2022 年省级一流课程认定中，她负责的同名课程归在浙江中医药大学滨江学院，另列池林峰、龚婉、刘明英。",
+          "match": "两份表的负责人、课程和两名成员重合，学校名称按各自所属单位栏保存。上市公司履历另可核对 2018 年起的高校经历。",
+          "sources": [
+            {
+              "title": "浙江省教育厅｜浙教办函〔2019〕365 号附件 4，第 27 页第 213 项",
+              "url": "https://jwc.lsu.edu.cn/_upload/article/files/2e/a2/769981e04b0aa26764a04131852e/c83b8ba6-816b-40a3-800c-657f2f6f4759.pdf#page=27"
+            },
+            {
+              "title": "浙江省教育厅｜2022 年省级线上线下混合式一流课程认定名单，第 166 页第 1116 项",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/7016f03219b24dc78a34f854d1a253fa.pdf#page=166"
+            },
+            {
+              "title": "东方生物公告 2026-015｜2026 年 4 月 27 日董事会审议换届，第 7 页斯越秀履历",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225245278.PDF#page=7"
+            }
+          ]
+        },
+        {
           "date": "2013",
           "kind": "教学",
           "title": "出现在课堂教学改革项目表",
@@ -1332,15 +1642,148 @@
     {
       "name": "何勇",
       "kind": "校友名册",
-      "status": "历史去向",
+      "status": "人物资料",
       "history": "浙江大学建工学院",
       "note": "2005年存档，名册所列单位记载“浙江大学建工学院”。仅代表当时记录。",
-      "summary": "2005 年校友会存档记载的去向为浙江大学建工学院。后续经历待核。",
-      "rank": 85,
+      "summary": "何勇研究怎样发现混凝土结构内部的变化。他和金伟良、毛江鸿把光纤传感用于隧道衬砌监测，随后又研究钢筋锈蚀引起的开裂。",
+      "category": "工程/结构健康监测",
+      "org": "浙江大学建筑工程学院（历史）",
+      "role": "结构监测研究者，曾任硕士生导师",
+      "asof": "科研项目至 2012 年，专利终止记录至 2021 年",
+      "education": "1998 至 2002 年浙江大学土木工程学系本科，2002 至 2007 年在同系硕博连读并获工学博士。",
+      "career": "2007 至 2009 年在浙江大学建筑工程学院做师资博士后。2011 年转载的导师介绍记载，他自 2009 年 9 月起在该院任教。",
+      "caution": "名册列 1998 级、去向浙江大学建工学院。存档导师介绍从 1998 年土木本科连续列至 2009 年任教，专利与论文还重复出现金伟良、毛江鸿两位合作者。 导师介绍为早期转载，近期职位待更新。未与浙大建筑学、农业工程等方向的同名教师合并。",
+      "revision": "补充核对",
+      "rank": 38,
       "enroll": [
         {
           "url": "https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm",
           "title": "浙江大学强化班校友会｜1998级校友名册（2005年存档，链接至去向统计页）"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2021-12-03",
+          "kind": "专利事件",
+          "title": "隧道监测专利的终止记录",
+          "text": "专利事件显示因未缴年费终止，生效日期为 2020 年 12 月 22 日。",
+          "match": "公告日期与终止生效日期分列，权利主体是浙江大学。",
+          "sources": [
+            {
+              "url": "https://patents.google.com/patent/CN101713691B/zh",
+              "title": "CN101713691B · 分布式传感光纤隧道健康监测系统，发明人与法律事件"
+            }
+          ]
+        },
+        {
+          "date": "2011-03",
+          "kind": "论文",
+          "title": "将施工初期和后期的隧道监测结果衔接起来",
+          "text": "毛江鸿、何勇、金伟良在《中国公路学报》介绍了怎样将早期局部测量与后续分布式光纤测量结合起来，跟踪隧道二次衬砌的应力。何勇署名第二。",
+          "match": "名册列 1998 级、去向浙江大学建工学院。存档导师介绍从 1998 年土木本科连续列至 2009 年任教，专利与论文还重复出现金伟良、毛江鸿两位合作者。",
+          "sources": [
+            {
+              "title": "中国公路学报 · 2011 年 24 卷第 2 期，原文第 77 至 82 页",
+              "url": "https://zgglxb.chd.edu.cn/CN/article/downloadArticleFile.do?attachType=PDF&id=362#page=1"
+            },
+            {
+              "title": "中国公路学报 · 毛江鸿、何勇、金伟良署名与摘要",
+              "url": "https://zgglxb.chd.edu.cn/CN/Y2011/V24/I2/77"
+            }
+          ]
+        },
+        {
+          "date": "2011–2012",
+          "kind": "研究项目",
+          "title": "跟踪钢筋锈蚀引起的混凝土开裂",
+          "text": "浙江省项目目录在 2011 年列出 Y1110323，研究钢筋锈蚀期间的开裂监测。2012 年青年基金项目 51208459 的目标又包括对锈胀过程进行动态预测。",
+          "match": "省级目录只能核到公开索引及项目号。2012 年项目负责人及编号来自科研项目数据库。另一项同方向的专利列有三人姓名，无法单独确认经费来源。",
+          "sources": [
+            {
+              "title": "CN102095677B · 浙江大学，3 名发明人、申请日、授权及终止登记",
+              "url": "https://patents.google.com/patent/CN102095677B/zh"
+            },
+            {
+              "title": "省级项目目录 · 第 33 页，浙江大学建筑工程学院，Y1110323（旧页暂未直达）",
+              "url": "https://kyc.hznu.edu.cn/upload/Attach/mrbj/3098746760.pdf#page=33"
+            },
+            {
+              "title": "科研项目数据库 · 国家自然科学基金青年项目 51208459，负责人及摘要",
+              "url": "https://www.izaiwen.cn/detail.MzAwMjk4.html"
+            },
+            {
+              "title": "科研项目数据库 · 浙江大学结构工程青年项目，2012 年和经费记录",
+              "url": "https://www.izaiwen.cn/pro/sonE-stwE08-ft630-sthE0804?orgname=%E6%B5%99%E6%B1%9F%E5%A4%A7%E5%AD%A6"
+            }
+          ]
+        },
+        {
+          "date": "2010-12-01",
+          "kind": "专利申请",
+          "title": "三位隧道监测研究者把光纤传感用于钢筋锈裂监测",
+          "text": "何勇、金伟良、毛江鸿合作的第二项记录将对象转向混凝土内部的钢筋。传感器记录钢筋锈蚀开始的时间，再根据光纤应变追踪膨胀和开裂。浙江大学申请，何勇列第一。2012 年 7 月 4 日授权，文献还载有因未缴年费终止的登记。",
+          "match": "按 CN102095677B 发明人栏及法律事件核对。三人和隧道监测论文、早一项专利的署名重合。技术方向与次年省级项目相近，未认定是该项目产出。",
+          "sources": [
+            {
+              "title": "CN102095677B · 浙江大学，3 名发明人、申请日、授权及终止登记",
+              "url": "https://patents.google.com/patent/CN102095677B/zh"
+            },
+            {
+              "title": "中国公路学报 · 毛江鸿、何勇、金伟良署名与摘要",
+              "url": "https://zgglxb.chd.edu.cn/CN/Y2011/V24/I2/77"
+            },
+            {
+              "url": "https://patents.google.com/patent/CN101713691B/zh",
+              "title": "CN101713691B · 分布式传感光纤隧道健康监测系统，发明人与法律事件"
+            }
+          ]
+        },
+        {
+          "date": "2009-12-22",
+          "kind": "专利申请",
+          "title": "参与发明隧道健康监测系统",
+          "text": "CN101713691B 记载浙江大学为申请人，依次列金伟良、何勇、毛江鸿为发明人。2012 年 1 月 4 日授权。",
+          "match": "名册列 1998 级、去向浙江大学建工学院。存档导师介绍从 1998 年土木本科连续列至 2009 年任教，专利与论文还重复出现金伟良、毛江鸿两位合作者。",
+          "sources": [
+            {
+              "url": "https://patents.google.com/patent/CN101713691B/zh",
+              "title": "CN101713691B · 分布式传感光纤隧道健康监测系统，发明人与法律事件"
+            },
+            {
+              "title": "中国公路学报 · 2011 年 24 卷第 2 期，原文第 77 至 82 页",
+              "url": "https://zgglxb.chd.edu.cn/CN/article/downloadArticleFile.do?attachType=PDF&id=362#page=1"
+            }
+          ]
+        },
+        {
+          "date": "2007–2011",
+          "kind": "高校工作",
+          "title": "在建工学院完成师资博士后研究并任教",
+          "text": "2009 年 8 月结束师资博士后研究，9 月起在建工学院任教。研究方向包括结构可靠性和结构监测。",
+          "match": "依据 2011 年 6 月发布的教师履历，不推断目前是否仍在该院。",
+          "sources": [
+            {
+              "title": "考研帮 · 2011 年 6 月浙大建工学院导师履历，土木工程专业何勇",
+              "url": "https://m.kaoyan.com/yanzhao/zju/daoshi/28/404060/"
+            }
+          ]
+        },
+        {
+          "date": "1998–2007",
+          "kind": "教育",
+          "title": "从浙大土木系本科读到工学博士",
+          "text": "导师介绍记载其 2002 年本科毕业，同年免试进入硕博阶段，2007 年 6 月获得博士学位。",
+          "match": "名册列 1998 级、去向浙江大学建工学院。存档导师介绍从 1998 年土木本科连续列至 2009 年任教，专利与论文还重复出现金伟良、毛江鸿两位合作者。",
+          "sources": [
+            {
+              "title": "考研帮 · 2011 年 6 月浙大建工学院导师履历，土木工程专业何勇",
+              "url": "https://m.kaoyan.com/yanzhao/zju/daoshi/28/404060/"
+            },
+            {
+              "title": "浙江大学建筑工程学院教师何勇 · 教育经历及科研方向（资料汇编）",
+              "url": "https://upimg.baike.so.com/doc/6080633-7593500.html"
+            }
+          ]
         }
       ]
     },
@@ -1362,12 +1805,18 @@
     {
       "name": "何颖彦",
       "kind": "校友名册",
-      "status": "历史去向",
+      "status": "项目报道",
       "history": "浙江大学电气学院",
       "note": "2005年存档，名册所列单位记载“浙江大学电气学院”。仅代表当时记录。",
-      "summary": "2005 年校友会存档记载的去向为浙江大学电气学院。后续经历待核。",
+      "summary": "何颖彦在浙大电气学院期间研究多路输出电源。2004 年以 Yingyan He 署名的论文讨论怎样分别调节各路输出，次年浙大团队继续研究这种方法在反激变换器中的应用。",
+      "category": "科研/电力电子",
+      "org": "浙江大学",
+      "role": "电力电子方向会议论文作者",
+      "asof": "2004–2005 年论文及议程",
+      "education": "2005 年电力电子与电气传动专业目录收录浙江大学何颖彦的硕士论文。",
+      "caution": "去向表列浙江大学电气学院。硕士论文目录的中文姓名、学校、专业与时间相符。英文会议材料还给出浙大单位，连续两年两位合作者和多输出电源课题相同。英文署名由这些信息交叉匹配。 公司同名线索单列，未计入任职或持股。",
       "revision": "补充核对",
-      "rank": 85,
+      "rank": 56,
       "enroll": [
         {
           "url": "https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm",
@@ -1375,6 +1824,23 @@
         }
       ],
       "updates": [
+        {
+          "date": "2005",
+          "kind": "会议议程",
+          "title": "浙大团队把副边调节用于多路反激电源",
+          "text": "PEDS 预排议程 4D.9 的题目为 Secondary Side Post Regulation Application in Multiple Outputs Flyback Converter。Huiming Chen、Wenhui Dong、Yingyan He、Zhaoming Qian 四人同列浙江大学。",
+          "match": "议程能确认列名与单位，尚不能证明谁到场作报告。",
+          "sources": [
+            {
+              "title": "PEDS 2005 预排议程 · 第 9 页 4D.9，P0172，浙江大学四人署名",
+              "url": "https://ibn.idsi.md/sites/default/files/imag_file/ADV_TECH_PROG.pdf#page=9"
+            },
+            {
+              "title": "电力电子与电气传动专业学位目录 · 2005 年浙江大学硕士论文作者何颖彦",
+              "url": "https://www.xueweilunwen.com/course/%E7%94%B5%E5%8A%9B%E7%94%B5%E5%AD%90%E4%B8%8E%E7%94%B5%E6%B0%94%E4%BC%A0%E5%8A%A8"
+            }
+          ]
+        },
         {
           "date": "2004-11-30",
           "kind": "班级服务",
@@ -1387,21 +1853,136 @@
               "url": "https://web.archive.org/web/20050418202849id_/http://ckc.zju.edu.cn:80/qhb/alumni/organization.htm"
             }
           ]
+        },
+        {
+          "date": "2004",
+          "kind": "会议论文",
+          "title": "让一台电源的多路输出分别稳压",
+          "text": "IEEE PESC 论文依次署名 Yingyan He、Yilei Gu、Huiming Chen 和 Zhaoming Qian，提出在变压器副边增加调节环节的正反激方案。",
+          "match": "去向表列浙江大学电气学院。硕士论文目录的中文姓名、学校、专业与时间相符。英文会议材料还给出浙大单位，连续两年两位合作者和多输出电源课题相同。英文署名由这些信息交叉匹配。",
+          "sources": [
+            {
+              "title": "电力电子与电气传动专业学位目录 · 2005 年浙江大学硕士论文作者何颖彦",
+              "url": "https://www.xueweilunwen.com/course/%E7%94%B5%E5%8A%9B%E7%94%B5%E5%AD%90%E4%B8%8E%E7%94%B5%E6%B0%94%E4%BC%A0%E5%8A%A8"
+            },
+            {
+              "url": "https://doi.org/10.1109/PESC.2004.1355819",
+              "title": "IEEE PESC 2004 · 多输出正反激变换器，618–621 页，DOI 元数据"
+            },
+            {
+              "title": "PEDS 2005 预排议程 · 第 9 页 4D.9，P0172，浙江大学四人署名",
+              "url": "https://ibn.idsi.md/sites/default/files/imag_file/ADV_TECH_PROG.pdf#page=9"
+            },
+            {
+              "title": "PESC 2004 · 会议论文、共同作者及内容摘要",
+              "url": "https://www.researchgate.net/publication/4103289_A_novel_multioutput_forward-flyback_converter_with_secondary_side_post_regulation"
+            }
+          ]
         }
       ]
     },
     {
       "name": "包锐",
       "kind": "校友名册",
-      "status": "历史去向",
+      "status": "项目报道",
       "history": "浙江大学机能学院",
       "note": "2005年存档，名册所列单位记载“浙江大学机能学院”。仅代表当时记录。",
-      "summary": "2005 年校友会存档记载的去向为浙江大学机能学院。后续经历待核。",
-      "rank": 85,
+      "summary": "包锐在本科期间获夏安世奖学金。2006 年与陈国邦、黄永华合编《低温流体热物理性质》。同年，浙江大学申请的多缸式高频脉管制冷机专利列他为五位发明人之一。",
+      "category": "机械/低温工程",
+      "org": "浙江大学（专利申请单位）",
+      "role": "低温工程编著者、制冷机共同发明人",
+      "asof": "2009 年授权，后续事件至 2011 年",
+      "career": "2006 年以浙大制冷与低温研究所署名的英文作者 Rui Bao 还与 Guobang Chen 等合作研究热声发动机。",
+      "caution": "2002 年奖学金名单明确列浙江大学本科生包锐，恰与 1998 级机能学院去向吻合。陈国邦既是低温工程图书合编者，也是浙大制冷机专利的第一发明人。 资料覆盖在校与科研经历，专利已终止。",
+      "revision": "补充核对",
+      "rank": 49,
       "enroll": [
         {
           "url": "https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm",
           "title": "浙江大学强化班校友会｜1998级校友名册（2005年存档，链接至去向统计页）"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2011-03-09",
+          "kind": "专利事件",
+          "title": "制冷机专利登记终止",
+          "text": "专利法律事件显示因未缴年费终止，登记所列生效日为 2010 年 1 月 21 日，事件公布于 2011 年 3 月 9 日。",
+          "match": "按 CN100494816C 的 CF01 记录列两个日期，权利主体为浙江大学。",
+          "sources": [
+            {
+              "title": "CN100494816C · 浙江大学多缸式高频脉管制冷机及法律事件",
+              "url": "https://patents.google.com/patent/CN100494816C/zh"
+            }
+          ]
+        },
+        {
+          "date": "2006-12-21",
+          "kind": "专利申请",
+          "title": "与陈国邦等发明多缸式高频脉管制冷机",
+          "text": "浙江大学提交申请，发明人按顺序为陈国邦、颜鹏达、李金寿、汤珂、包锐。2007 年 6 月 6 日公布，2009 年 6 月 3 日授权。",
+          "match": "2002 年奖学金名单明确列浙江大学本科生包锐，恰与 1998 级机能学院去向吻合。陈国邦既是低温工程图书合编者，也是浙大制冷机专利的第一发明人。",
+          "sources": [
+            {
+              "title": "CN100494816C · 浙江大学多缸式高频脉管制冷机及法律事件",
+              "url": "https://patents.google.com/patent/CN100494816C/zh"
+            },
+            {
+              "title": "北京航空航天大学学报 · 参考文献第 24 项，低温流体热物理性质",
+              "url": "https://bhxb.buaa.edu.cn/bhzk/article/pdf/preview/14412#page=110"
+            }
+          ]
+        },
+        {
+          "date": "2006-08-28",
+          "kind": "第一作者论文",
+          "title": "同一年还研究了热声发动机的共振管",
+          "text": "一本低温工程图书之外，Rui Bao 署名第一的《Ultrasonics》论文研究共振管的几何形状会怎样改变热声发动机的表现。另四名作者是 Guobang Chen、Ke Tang、Zhengzhong Jia 与 Weihua Cao。",
+          "match": "首位作者单位是浙大制冷与低温研究所，陈国邦同时参与了图书和制冷机专利。保留中英文作者匹配说明。",
+          "sources": [
+            {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/17056084/",
+              "title": "PubMed 17056084｜Ultrasonics · 2006 年作者与题名"
+            }
+          ]
+        },
+        {
+          "date": "2006",
+          "kind": "图书",
+          "title": "编著《低温流体热物理性质》",
+          "text": "参考文献与图书条目均按陈国邦、黄永华、包锐的顺序列出。",
+          "match": "校友记录为浙大机能学院，合作者陈国邦在浙大从事低温制冷研究。学术引文和图书资料的三位编著者、年份一致，保留专业匹配限制。",
+          "sources": [
+            {
+              "title": "北京航空航天大学学报 · 参考文献第 24 项，低温流体热物理性质",
+              "url": "https://bhxb.buaa.edu.cn/bhzk/article/pdf/preview/14412#page=110"
+            },
+            {
+              "title": "国防工业出版社 2006 年图书 · 三位编著者资料",
+              "url": "https://bkso.baidu.com/item/%E4%BD%8E%E6%B8%A9%E6%B5%81%E4%BD%93%E7%83%AD%E7%89%A9%E7%90%86%E6%80%A7%E8%B4%A8/12215075?fromModule=lemma_inlink"
+            },
+            {
+              "title": "陈国邦的低温技术研究与著作目录 · 合作者及时间",
+              "url": "https://bkso.baidu.com/item/%E9%99%88%E5%9B%BD%E9%82%A6/1499936"
+            }
+          ]
+        },
+        {
+          "date": "2002",
+          "kind": "学业荣誉",
+          "title": "获夏安世教育基金会与 Lennox 设立的奖学金",
+          "text": "上海交大制冷与低温工程研究所保存的 2002 年名单将包锐列在浙江大学本科生栏。",
+          "match": "2002 年奖学金名单明确列浙江大学本科生包锐，恰与 1998 级机能学院去向吻合。陈国邦既是低温工程图书合编者，也是浙大制冷机专利的第一发明人。",
+          "sources": [
+            {
+              "title": "上海交通大学制冷与低温工程研究所 · 2002 年夏安世奖学金本科生名单",
+              "url": "https://www.sjtuirc.sjtu.edu.cn/CN/Content.aspx?flag=100&infolb=106"
+            },
+            {
+              "title": "上海交大 · 夏安世历届奖学金和奖教金名单，第六届",
+              "url": "https://www.sjtuirc.sjtu.edu.cn/CN/Content.aspx?flag=7&infolb=157"
+            }
+          ]
         }
       ]
     },
@@ -1479,6 +2060,19 @@
           ]
         },
         {
+          "date": "2026-10-29",
+          "kind": "专利申请",
+          "title": "从头显光学到空间视频采集",
+          "text": "Meta Platforms Technologies 的美国公开申请 US20260342951A1 把 Shizhe Shen 列为第二位发明人。文件讨论怎样组合多台相机和深度传感器捕捉真实场景，让观看者在回放时改变观察位置。",
+          "match": "2026 年 3 月 27 日提交，10 月 29 日公开。这里记录申请文本，不推断已授权、已搭载的设备型号或上市计划。",
+          "sources": [
+            {
+              "url": "https://patents.google.com/patent/US20260342951A1/en",
+              "title": "US20260342951A1 · Spatial video generation via image data captured by extended reality systems"
+            }
+          ]
+        },
+        {
           "date": "2026-04-30",
           "kind": "公益机构申报",
           "title": "从讲座页面核到联邦税务申报",
@@ -1538,6 +2132,27 @@
           ]
         },
         {
+          "date": "2018-09-11",
+          "kind": "显示光学",
+          "title": "虚拟现实中的稀疏投影，以及切角显示面板",
+          "text": "Oculus VR 的 US10073263B2 介绍如何用衍射光学元件形成不同的投影点簇。另一项切角液晶显示器的申请涉及怎样照亮宽度变化的相邻面板区域，2019 年 1 月 1 日以 US10168466B2 授权。",
+          "match": "两件文献列 Shizhe Shen。前一件在 2026 年 10 月 19 日出现未缴维持费失效记录，不能用历史授权数推断有效专利数量。",
+          "sources": [
+            {
+              "url": "https://patents.google.com/patent/US10073263B2/en",
+              "title": "US10073263B2 · Sparse projection for a virtual reality system"
+            },
+            {
+              "url": "https://patents.google.com/patent/US10168466B2/en",
+              "title": "US10168466B2 · Corner cut liquid crystal display"
+            },
+            {
+              "url": "https://patents.google.com/patent/US20180210139A1/en",
+              "title": "US20180210139A1 · Corner cut liquid crystal display"
+            }
+          ]
+        },
+        {
           "date": "2015—2017",
           "kind": "头戴显示",
           "title": "从检查相机图像到校准眼前的图像",
@@ -1567,6 +2182,23 @@
           ]
         },
         {
+          "date": "2014-08-05",
+          "kind": "苹果时期专利",
+          "title": "相机瑕疵检测申请的授权文本与后续记录",
+          "text": "美国申请 US13/629,441 对应的公开文本 US20130229531A1 后来获授权，授权号 US8797429B2。两篇文献共用同一个申请号。2018 年 9 月 10 日出现未缴维持费失效记录。更早的苹果国际申请还列有 Shizhe Shen、Hongqin Zhang 等人。",
+          "match": "按英文署名和团队交叉核查。国际申请 WO2012039851A1 涉及小型电子设备的遮光保护结构，另算一个申请。",
+          "sources": [
+            {
+              "url": "https://patents.google.com/patent/US8797429B2/en",
+              "title": "US8797429B2 · Camera blemish defects detection"
+            },
+            {
+              "url": "https://patents.google.com/patent/WO2012039851A1/en",
+              "title": "Apple 国际申请 WO2012039851A1｜光学遮光结构及共同署名"
+            }
+          ]
+        },
+        {
           "date": "2011—2012",
           "kind": "苹果专利",
           "title": "两次相机质量测试申请出现同一搭档",
@@ -1584,6 +2216,19 @@
             {
               "title": "Camera blemish defects detection",
               "url": "https://patents.google.com/patent/US20130229531A1/en"
+            }
+          ]
+        },
+        {
+          "date": "2008-09-17",
+          "kind": "权利变化",
+          "title": "浙大时期一项激光器件发明的后续记录",
+          "text": "在沈诗哲和张全同日提交的两项相关申请中，发明授权 CN1318883C 于 2008 年 9 月 17 日记载因未缴年费终止。",
+          "match": "只描述该发明的记录，不外推到同题材实用新型。中文姓名异字见班籍说明。",
+          "sources": [
+            {
+              "title": "CN1318883C · 半导体激光均匀光束线产生器，沈诗哲、张全",
+              "url": "https://patents.google.com/patent/CN1318883C/zh"
             }
           ]
         },
@@ -1766,30 +2411,124 @@
     {
       "name": "张旭琳",
       "kind": "校友名册",
-      "status": "历史去向",
+      "status": "人物资料",
       "history": "浙江大学信息学院信电",
       "note": "2005年存档，名册所列单位记载“浙江大学信息学院信电”。仅代表当时记录。",
-      "summary": "2005 年校友会存档记载的去向为浙江大学信息学院信电。后续经历待核。",
-      "rank": 85,
+      "summary": "张旭琳在浙大研究用光纤陀螺测量旋转。到深圳大学后，她研究谐振腔内的反射如何影响信号，并与徐平等人合作设计能把两种长红外波长聚焦到同一位置的超透镜。",
+      "category": "科研/集成光学与光子器件",
+      "org": "深圳大学集成光子学与功能材料团队",
+      "role": "微纳光学研究者",
+      "asof": "2023 年期刊及截至 2026 年 12 月查阅的团队页",
+      "education": "1998 级校友去向表记载浙江大学信息学院信电。2006 年论文单位为浙江大学信息与电子工程系。",
+      "career": "2009 年《光学学报》作者简介列博士、讲师，单位为深圳大学。深圳大学重点实验室的研究团队页将张旭琳列在副教授及副研究员一栏。",
+      "caution": "去向表列浙大信电。原刊给出张旭琳及浙大信息与电子工程系，2009 年深圳大学的同名研究沿用谐振式光学陀螺方向，后续研究与徐平反复共同署名。 学校合并列出两个职称类别，未据此指定其中一个。",
+      "aliases": [
+        "Xulin Zhang",
+        "Xu-Lin Zhang"
+      ],
+      "revision": "补充核对",
+      "rank": 39,
       "enroll": [
         {
           "url": "https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm",
           "title": "浙江大学强化班校友会｜1998级校友名册（2005年存档，链接至去向统计页）"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2023",
+          "kind": "论文",
+          "title": "长红外双波长共聚焦超透镜",
+          "text": "深圳大学与深圳技术大学的九位作者讨论如何让 10.6 和 9.3 微米两种波长共用一个焦点。张旭琳为第五作者。",
+          "match": "按原刊核对顺序、微纳光电子技术研究所和徐平等合作者。只录设计研究。",
+          "sources": [
+            {
+              "title": "《物理学报》2023 年第 1 期 · 长红外双波长共聚焦超透镜，原刊 014208",
+              "url": "https://wulixb.iphy.ac.cn/fileWLXB/journal/article/wlxb/2023/1/PDF/1-20221752.pdf#page=1"
+            },
+            {
+              "title": "深圳大学光电子器件与系统教育部广东省重点实验室 · 集成光子学与功能材料团队",
+              "url": "https://ods.szu.edu.cn/kxyj/yjfx/jcgzxygncl.htm"
+            }
+          ]
+        },
+        {
+          "date": "2009-08",
+          "kind": "论文",
+          "title": "在深圳大学研究陀螺系统中的噪声",
+          "text": "张旭琳与徐平分析环形谐振腔内的背向反射怎样影响光学陀螺的信号。",
+          "match": "同名、延续的课题，以及后续持续合作的作者共同匹配。",
+          "sources": [
+            {
+              "title": "《光学学报》2009 年第 8 期 · 张旭琳与徐平，深圳大学微纳光子信息技术重点实验室",
+              "url": "https://www.researching.cn/ArticlePdf/m00006/2009/29/8/m00006-2009-08-2302.pdf#page=1"
+            },
+            {
+              "title": "《半导体学报》2006 年第 4 期 · 中文摘要、署名及浙大信电单位",
+              "url": "https://www.jos.ac.cn/fileBDTXB/oldPDF/20060420.pdf#page=1"
+            }
+          ]
+        },
+        {
+          "date": "2005–2006",
+          "kind": "论文",
+          "title": "在浙江大学测试谐振式光纤陀螺的开环响应",
+          "text": "2005 年关于调相检测的研究出现在后续引文。2006 年的《半导体学报》论文由张旭琳、马慧莲、金仲和与丁纯合作完成，比较不同转动方向的输出。",
+          "match": "去向表列浙大信电。原刊给出张旭琳及浙大信息与电子工程系，2009 年深圳大学的同名研究沿用谐振式光学陀螺方向，后续研究与徐平反复共同署名。",
+          "sources": [
+            {
+              "title": "《半导体学报》2006 年第 4 期 · 中文摘要、署名及浙大信电单位",
+              "url": "https://www.jos.ac.cn/fileBDTXB/oldPDF/20060420.pdf#page=1"
+            },
+            {
+              "title": "Journal of Semiconductors · 同文英文署名和单位",
+              "url": "https://jos.ac.cn/en/article/id/6a059a09-d5be-4c45-af5e-d3d3dc2dce2a"
+            },
+            {
+              "title": "《中国激光》2005 年 32 卷第 11 期，第 1529 至 1533 页的后续引文",
+              "url": "https://yhjcjs.spacejournal.cn/cn/article/pdf/preview/dhdwyss_20240204.pdf#page=11"
+            }
+          ]
         }
       ]
     },
     {
       "name": "郭宪杰",
       "kind": "校友名册",
-      "status": "历史去向",
+      "status": "项目报道",
       "history": "浙江大学空间信息研究所",
       "note": "2005年存档，名册所列单位记载“浙江大学空间信息研究所”。仅代表当时记录。",
-      "summary": "2005 年校友会存档记载的去向为浙江大学空间信息研究所。后续经历待核。",
-      "rank": 85,
+      "summary": "郭宪杰署名的研究介绍江苏水土保持动态监管分析系统，涉及空间数据分析和实际业务流程。论文将他列为杭州领见数据科技的通讯作者。",
+      "category": "技术/空间信息",
+      "org": "杭州领见数据科技有限公司（论文署名）",
+      "role": "水土保持动态监测研究",
+      "asof": "2021 年 6 月",
+      "caution": "名册去向为浙大空间信息研究所。期刊列郭宪杰为水土保持动态监测方向硕士、工程师，单位与杭州人社材料一致。按姓名和专业交集列项目，缺本人本科履历。",
+      "revision": "补充核对",
+      "rank": 49,
       "enroll": [
         {
           "url": "https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm",
           "title": "浙江大学强化班校友会｜1998级校友名册（2005年存档，链接至去向统计页）"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2021-06",
+          "kind": "论文",
+          "title": "水土保持动态监管分析系统的功能与实践",
+          "text": "《中国水土保持科学》第 19 卷第 3 期列七位作者，郭宪杰排第三，标注通讯作者。",
+          "match": "名册去向为浙大空间信息研究所。期刊列郭宪杰为水土保持动态监测方向硕士、工程师，单位与杭州人社材料一致。按姓名和专业交集列项目，缺本人本科履历。",
+          "sources": [
+            {
+              "title": "中国水土保持科学 · 2021 年 6 月，机构、作者次序和通讯作者简介",
+              "url": "https://zgstbckx.xml-journal.net/cn/article/pdf/preview/10.16843/j.sswc.2021.03.014.pdf#page=1"
+            },
+            {
+              "title": "杭州市人力资源和社会保障局 · 杭州领见数据科技与郭宪杰条目",
+              "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3163/site/attach/-1/1911141615397614101.pdf#page=12"
+            }
+          ]
         }
       ]
     },
@@ -1816,6 +2555,7 @@
       "history": "浙江大学医学院",
       "note": "2005年存档，名册所列单位记载“浙江大学医学院”。仅代表当时记录。",
       "summary": "2005 年校友会存档记载的去向为浙江大学医学院。后续经历待核。",
+      "revision": "补充核对",
       "rank": 85,
       "enroll": [
         {
@@ -1842,15 +2582,318 @@
     {
       "name": "黄梓牮",
       "kind": "校友名册",
-      "status": "历史去向",
+      "status": "人物资料",
       "history": "飞利浦 安必昂",
       "note": "2005年存档，名册所列单位记载“飞利浦 安必昂”。仅代表当时记录。",
-      "summary": "2005 年校友会存档记载的去向为飞利浦 安必昂。后续经历待核。",
-      "rank": 85,
+      "summary": "黄梓牮参与土豆网早期建设，转到腾讯做战略，后来和乔梁做儿童教育产品。土豆网创始人王微投了墨齐第一笔天使资金。他近期以 Hans 的名字写 AI 产品文章，职业页列出视频创作平台 Alici AI。",
+      "category": "创业/互联网产品",
+      "org": "Alici AI／即刻 AI 探索站，曾任墨齐科技联合创始人兼 CEO",
+      "role": "AI 视频与产品写作，前腾讯资深战略总监、土豆网首席产品经理",
+      "asof": "2026-12 公开职业页及产品条款",
+      "education": "强化班 1998 级。Hans Huang 的职业页列浙江大学 1998–2002 年，和早期名册的年级相合。",
+      "career": "校友会名册的去向栏写作“飞利浦 安必昂”。2015、2016 年两次访谈回顾了他在土豆网、腾讯的经历和领导墨齐产品的选择。后来他在即刻长期讨论 AI 创作与产品设计。",
+      "caution": "中文访谈和项目库把黄梓牮、Hans 与土豆网、腾讯、墨齐三段经历相连。职业页另核对浙大及年份，所列近期项目没有明确职衔。墨齐各产品的服务主体和投资轮次见下文，个人股比尚未证实。",
+      "tag": "国内代表",
+      "aliases": [
+        "Hans Huang",
+        "Szhans",
+        "汉字王国",
+        "墨齊文教科技有限公司",
+        "MoreChinese"
+      ],
+      "revision": "补充核对",
+      "rank": 14,
       "enroll": [
         {
           "url": "https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm",
           "title": "浙江大学强化班校友会｜1998级校友名册（2005年存档，链接至去向统计页）"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-10",
+          "kind": "运营主体",
+          "title": "Alici AI 在使用条款中写明了美国运营方",
+          "text": "Alici 当日更新的使用条款列 Alici Gravity LLC 为平台运营方，公司在美国怀俄明州设立。同日隐私政策也将该公司列为数据控制者。",
+          "match": "两个页面均来自同一平台。只记录平台对用户披露的主体，未取得公司股东或成员名册，也未推定其与墨齐有股权关系。",
+          "sources": [
+            {
+              "title": "Alici 使用条款 · 2026-12-10 更新的运营主体",
+              "url": "https://alici.ai/terms-of-use"
+            },
+            {
+              "title": "Alici 隐私政策 · 2026-12-10 更新的数据控制者",
+              "url": "https://alici.ai/privacy"
+            },
+            {
+              "title": "Alici AI 官网 · 视频制作产品与镜头规划",
+              "url": "https://alici.ai/"
+            }
+          ]
+        },
+        {
+          "date": "2026",
+          "kind": "产品动向",
+          "title": "职业页新出现的 Alici AI 在做什么",
+          "text": "Hans Huang 的个人页把 Alici AI 和即刻 AI 探索站并列。Alici 官网提供从照片、商品、角色或脚本开始制作视频的工具，用户可以先让助手规划镜头、检查欠缺的素材。另一款工具 Hakuna 可以让用户在自己的 AI 助手里制作视频。",
+          "match": "个人页确认项目关联，功能说明依据官网。没有把平台的模型、代码或每项产品设计归为个人作品。",
+          "sources": [
+            {
+              "title": "Hans Huang 本人公开职业页 · 浙大起止年、产品经历、Alici AI 和即刻 AI 探索站",
+              "url": "https://cn.linkedin.com/in/hamlet"
+            },
+            {
+              "title": "Alici AI 官网 · 视频制作产品与镜头规划",
+              "url": "https://alici.ai/"
+            },
+            {
+              "title": "Alici 2026-12-10 服务条款｜Hakuna、TaDa 及第三方助手",
+              "url": "https://alici.ai/terms-of-use"
+            },
+            {
+              "title": "Alici · Hakuna 工具、TaDa 和共用账户说明（旧页暂未直达）",
+              "url": "https://alici.ai/hakuna"
+            }
+          ]
+        },
+        {
+          "date": "2025",
+          "kind": "年度回顾",
+          "title": "十个 AI 产品背后的选择标准",
+          "text": "他在年度回顾里把研究型搜索、图像生成、智能体和视频工具放在一起讨论。文中给出与自己早先测试记录的链接，特别关注创作者如何判断工具的适用范围。",
+          "match": "个人写作，提及其他公司的产品不代表供职或投资。",
+          "sources": [
+            {
+              "url": "https://m.okjike.com/originalPosts/6953185e70d3b967bfe2e200",
+              "title": "即刻 · Szhans 的 2025 年度 AI 产品回顾"
+            },
+            {
+              "title": "即刻 · Szhans 公开创作主页，原腾讯、Hans 署名与 AI 专题",
+              "url": "https://m.okjike.com/users/B81A1705-9A6F-48C6-BF15-678405047F87"
+            },
+            {
+              "title": "Hans Huang 本人公开职业页 · 浙大起止年、产品经历、Alici AI 和即刻 AI 探索站",
+              "url": "https://cn.linkedin.com/in/hamlet"
+            }
+          ]
+        },
+        {
+          "date": "2024",
+          "kind": "公开写作",
+          "title": "从产品经理转向公开写作，他怎样用 AI 读论文",
+          "text": "在《Hans 的 GPTs 随机漫步》第一篇中，他介绍把论文检索工具和浏览器分屏放在一起，边读边追问并查找关联资料。当年又在 ChatGPT 推出两周年时整理了一组围绕提问、学习和创作的文章。",
+          "match": "即刻主页列原腾讯，以 Hans 自称。《时之寓言》在该账号和 Hans Huang 的领英页均有署名内容。即刻显示相对日期，此处按文章主题所指年份整理。",
+          "sources": [
+            {
+              "title": "即刻 · Szhans 公开创作主页，原腾讯、Hans 署名与 AI 专题",
+              "url": "https://m.okjike.com/users/B81A1705-9A6F-48C6-BF15-678405047F87"
+            },
+            {
+              "title": "即刻 · Szhans《Hans 的 GPTs 随机漫步》第一篇",
+              "url": "https://m.okjike.com/originalPosts/659f946bde5f287348e5e68c"
+            },
+            {
+              "title": "即刻 · Szhans 的 ChatGPT 两周年写作合辑",
+              "url": "https://m.okjike.com/originalPosts/674cf0568dc13469675b3a3e"
+            },
+            {
+              "title": "Hans Huang 本人公开职业页 · 浙大起止年、产品经历、Alici AI 和即刻 AI 探索站",
+              "url": "https://cn.linkedin.com/in/hamlet"
+            },
+            {
+              "title": "即刻 · Szhans《时之寓言》，与 Hans Huang 公开职业页同文",
+              "url": "https://m.okjike.com/originalPosts/6a29520b4eabc800c143d81e"
+            }
+          ]
+        },
+        {
+          "date": "2018-12-05",
+          "kind": "产品运营",
+          "title": "《汉字王国》的协议又出现了一个深圳公司名",
+          "text": "商店页链接到 MoreChinese 官网。《汉字王国用户使用协议》把与用户订约的公司写作深圳心智探奇网络科技有限公司。站点另有一份以心智探奇为名的隐私政策，标注于 2018 年 12 月 5 日生效。",
+          "match": "日期取自隐私政策。没有把它当作公司成立日期或更名日期。未取得两家深圳公司的登记变更或控股材料。",
+          "sources": [
+            {
+              "title": "苹果 App Store · 汉字王国，开发者、提供者和用户协议",
+              "url": "https://apps.apple.com/cn/app/%E6%B1%89%E5%AD%97%E7%8E%8B%E5%9B%BD-%E5%84%BF%E7%AB%A5%E5%90%AF%E8%92%99%E9%98%85%E8%AF%BB%E4%B9%90%E5%9B%AD/id777540764?platform=ipad"
+            },
+            {
+              "url": "https://morechinese.cc/hanziwangguo-terms-of-use-cn",
+              "title": "MoreChinese · 汉字王国用户使用协议，首段的签约主体"
+            },
+            {
+              "url": "https://morechinese.cc/policy",
+              "title": "MoreChinese · 心智探奇隐私权政策，页面标注 2018-12-05 生效"
+            },
+            {
+              "title": "36 氪项目库 · 墨齐科技的中英文团队名、工商全称与融资标签",
+              "url": "https://pitchhub.36kr.com/project/2144544333825283"
+            }
+          ]
+        },
+        {
+          "date": "2017-02-21",
+          "kind": "融资核对",
+          "title": "同一轮融资有两种时间，哪份说法更早",
+          "text": "2016 年 10 月的采访已提到有一家美元基金投了 A 轮。动点科技随后写明 2015 年完成数百万美元 A 轮，2017 年初启动下一轮。36 氪项目库则标为 2017 年 3 月、数百万美元。",
+          "match": "同期采访支持 2016 年 10 月前已有 A 轮的说法。保留两个日期来源，只记一条 A 轮线索。下一轮启动不代表交割，未推算融资总额或持股。",
+          "sources": [
+            {
+              "title": "好奇心日报存档 · 2016-10-12 晏文静采访黄梓牮，产品分歧和天使投资",
+              "url": "https://www.qdaily.org/articles/32602/"
+            },
+            {
+              "title": "动点科技 · 2017-02-21 采访墨齐创始人乔梁，编程产品与融资",
+              "url": "https://cn.technode.com/post/2017-02-21/more-chinese/"
+            },
+            {
+              "title": "36 氪项目库 · 墨齐科技的中英文团队名、工商全称与融资标签",
+              "url": "https://pitchhub.36kr.com/project/2144544333825283"
+            }
+          ]
+        },
+        {
+          "date": "2017-02",
+          "kind": "产品扩展",
+          "title": "新产品让孩子用编程指令走过关卡",
+          "text": "动点科技采访乔梁时，墨齐已从汉字、英语和数学转向新的儿童编程产品。苹果《编程王国：米亚夺宝》说明，用户通过排列指令、尝试并修正路径来过关，商店也列有所有冒险关卡的购买项。",
+          "match": "采访对象为共同创业者乔梁，具体工作归团队。未将产品列表作为黄梓牮亲自编程的证据。",
+          "sources": [
+            {
+              "title": "动点科技 · 2017-02-21 采访墨齐创始人乔梁，编程产品与融资",
+              "url": "https://cn.technode.com/post/2017-02-21/more-chinese/"
+            },
+            {
+              "title": "苹果 App Store · 编程王国之米亚夺宝，提供者和版本历史",
+              "url": "https://apps.apple.com/cn/app/%E7%BC%96%E7%A8%8B%E7%8E%8B%E5%9B%BD-%E7%B1%B3%E4%BA%9A%E5%A4%BA%E5%AE%9D/id1178961848"
+            },
+            {
+              "title": "36 氪项目库 · 墨齐科技的中英文团队名、工商全称与融资标签",
+              "url": "https://pitchhub.36kr.com/project/2144544333825283"
+            }
+          ]
+        },
+        {
+          "date": "2016-10-12",
+          "kind": "商业模式",
+          "title": "儿童喜欢的创作工具，家长为什么不一定买单",
+          "text": "三款产品增加了画画、写信、做小电影的功能。家长却可能担心孩子是在玩游戏。报道还记下了融资时的质疑，包括低龄市场是否太小、产品寿命能否超过游戏。黄梓牮当时也认为商业模式还在形成，团队控制了推广投入。",
+          "match": "结合两次采访区分儿童的使用、家长的付费以及投资人的判断，未把受访者预期当成实际经营成果。",
+          "sources": [
+            {
+              "title": "好奇心日报存档 · 2016-10-12 晏文静采访黄梓牮，产品分歧和天使投资",
+              "url": "https://www.qdaily.org/articles/32602/"
+            },
+            {
+              "title": "品玩 · 2015-12-19 蒋鸿昌对话《数学王国》缔造者黄梓牮",
+              "url": "https://www.pingwest.com/a/64015"
+            }
+          ]
+        },
+        {
+          "date": "2016-08",
+          "kind": "产品迭代",
+          "title": "要不要让孩子看到一幅画是怎么画成的",
+          "text": "准备 3.0 版时，团队争论儿童到底愿不愿意自己创作。《汉字王国》后来在 3.3 版记录画笔轨迹，让另一个孩子能顺着过程学画。采访提到，从 2014 年初到 2016 年 8 月，三款应用共收到超过 1400 万件绘画和小电影作品。",
+          "match": "数量是报道中的累计作品量，可能包含同一用户的多次创作，不能换算成用户数。",
+          "sources": [
+            {
+              "title": "好奇心日报存档 · 2016-10-12 晏文静采访黄梓牮，产品分歧和天使投资",
+              "url": "https://www.qdaily.org/articles/32602/"
+            },
+            {
+              "title": "苹果 App Store · 汉字王国，开发者、提供者和用户协议",
+              "url": "https://apps.apple.com/cn/app/%E6%B1%89%E5%AD%97%E7%8E%8B%E5%9B%BD-%E5%84%BF%E7%AB%A5%E5%90%AF%E8%92%99%E9%98%85%E8%AF%BB%E4%B9%90%E5%9B%AD/id777540764?platform=ipad"
+            }
+          ]
+        },
+        {
+          "date": "2015-12-19",
+          "kind": "团队履历",
+          "title": "与土豆网早期同事的联系延续到创业",
+          "text": "品玩介绍他曾做土豆网首席产品经理和腾讯资深战略总监。次年回顾创业时，报道提到土豆网创始人王微在产品尚未成形时听完构想，给了墨齐第一笔天使资金。",
+          "match": "团队职务有两家媒体和项目库交叉印证。投资人的名字依据采访，未见投资协议、交割主体或具体金额。",
+          "sources": [
+            {
+              "title": "品玩 · 2015-12-19 蒋鸿昌对话《数学王国》缔造者黄梓牮",
+              "url": "https://www.pingwest.com/a/64015"
+            },
+            {
+              "title": "36 氪项目库 · 墨齐科技的中英文团队名、工商全称与融资标签",
+              "url": "https://pitchhub.36kr.com/project/2144544333825283"
+            },
+            {
+              "title": "好奇心日报存档 · 2016-10-12 晏文静采访黄梓牮，产品分歧和天使投资",
+              "url": "https://www.qdaily.org/articles/32602/"
+            }
+          ]
+        },
+        {
+          "date": "2015-12-19",
+          "kind": "产品设计",
+          "title": "孩子为什么要把三个苹果和两个梨加在一起",
+          "text": "黄梓牮用这个问题向品玩解释《数学王国》的起点。成年人很容易忽略，把两种水果当成同一类可以计数的物体，本身就需要抽象能力。团队把点数和分类放进儿童能参与的场景里。他还提到用户主要靠苹果推荐与口碑获得。",
+          "match": "产品设计和获客方式来自本人当时的回答。访谈里提到的百万级用户缺少统计口径，未记为付费用户或月活。",
+          "sources": [
+            {
+              "title": "品玩 · 2015-12-19 蒋鸿昌对话《数学王国》缔造者黄梓牮",
+              "url": "https://www.pingwest.com/a/64015"
+            },
+            {
+              "title": "苹果 App Store · 数学王国，提供者和应用内购买",
+              "url": "https://apps.apple.com/cn/app/%E6%95%B0%E5%AD%A6%E7%8E%8B%E5%9B%BD-%E5%84%BF%E7%AB%A5%E6%95%B0%E5%AD%A6%E6%80%9D%E7%BB%B4%E5%85%B4%E8%B6%A3%E5%90%AF%E8%92%99/id840652442?platform=mac"
+            }
+          ]
+        },
+        {
+          "date": "2014-02-28",
+          "kind": "内地公司",
+          "title": "墨齐项目、内地登记和香港注册的日期不同",
+          "text": "36 氪把墨齐项目时间列为 2012 年 3 月，工商栏另列深圳墨齐致知网络科技有限公司成立于 2014 年 2 月 28 日，法定代表人为乔梁。品玩在 2015 年采访中把黄梓牮列为联合创始人兼 CEO。",
+          "match": "内地登记信息按项目库记录，暂未取得当前工商档案。香港公司的注册日期单列，未把 CEO 与法定代表人混为一人。",
+          "sources": [
+            {
+              "title": "36 氪项目库 · 墨齐科技的中英文团队名、工商全称与融资标签",
+              "url": "https://pitchhub.36kr.com/project/2144544333825283"
+            },
+            {
+              "title": "品玩 · 2015-12-19 蒋鸿昌对话《数学王国》缔造者黄梓牮",
+              "url": "https://www.pingwest.com/a/64015"
+            },
+            {
+              "title": "香港公司注册处 · 2012-07-23 当周新设及更名公司，第 199 页第 2150 项",
+              "url": "https://www.cr.gov.hk/docs/wrpt/wk_new%26changednamecoys_20120723.pdf#page=199"
+            }
+          ]
+        },
+        {
+          "date": "2012-07-24",
+          "kind": "境外公司",
+          "title": "一行香港公司记录，后来出现在多款应用的商店资料里",
+          "text": "香港公司注册处当周名单第 2150 项记载，墨齊文教科技有限公司于 7 月 24 日注册，公司编号 1777733。英文名 More Chinese Education & Technology Co., Limited 与苹果多款教育应用列出的提供者相合。",
+          "match": "公司注册处核实名称、编号和设立时间。产品关联来自商店提供者一栏，未推断黄梓牮在设立日的个人权益。",
+          "sources": [
+            {
+              "title": "香港公司注册处 · 2012-07-23 当周新设及更名公司，第 199 页第 2150 项",
+              "url": "https://www.cr.gov.hk/docs/wrpt/wk_new%26changednamecoys_20120723.pdf#page=199"
+            },
+            {
+              "title": "苹果 App Store · 汉字王国，开发者、提供者和用户协议",
+              "url": "https://apps.apple.com/cn/app/%E6%B1%89%E5%AD%97%E7%8E%8B%E5%9B%BD-%E5%84%BF%E7%AB%A5%E5%90%AF%E8%92%99%E9%98%85%E8%AF%BB%E4%B9%90%E5%9B%AD/id777540764?platform=ipad"
+            },
+            {
+              "title": "苹果 App Store · 数学王国，提供者和应用内购买",
+              "url": "https://apps.apple.com/cn/app/%E6%95%B0%E5%AD%A6%E7%8E%8B%E5%9B%BD-%E5%84%BF%E7%AB%A5%E6%95%B0%E5%AD%A6%E6%80%9D%E7%BB%B4%E5%85%B4%E8%B6%A3%E5%90%AF%E8%92%99/id840652442?platform=mac"
+            },
+            {
+              "title": "苹果 App Store · 编程王国之米亚夺宝，提供者和版本历史",
+              "url": "https://apps.apple.com/cn/app/%E7%BC%96%E7%A8%8B%E7%8E%8B%E5%9B%BD-%E7%B1%B3%E4%BA%9A%E5%A4%BA%E5%AE%9D/id1178961848"
+            },
+            {
+              "title": "苹果 App Store · 米亚识字，提供者与同一开发者的其他应用",
+              "url": "https://apps.apple.com/cn/app/%E7%B1%B3%E4%BA%9A%E8%AF%86%E5%AD%97/id1279246292"
+            }
+          ]
         }
       ]
     },
@@ -1861,6 +2904,7 @@
       "history": "浙江大学材化学院",
       "note": "2005年存档，名册所列单位记载“浙江大学材化学院”。仅代表当时记录。",
       "summary": "2005 年校友会存档记载的去向为浙江大学材化学院。后续经历待核。",
+      "revision": "补充核对",
       "rank": 85,
       "enroll": [
         {
@@ -1996,6 +3040,7 @@
       "history": "浙江大学生科院",
       "note": "2005年存档，名册所列单位记载“浙江大学生科院”。仅代表当时记录。",
       "summary": "2005 年校友会存档记载的去向为浙江大学生科院。后续经历待核。",
+      "revision": "补充核对",
       "rank": 85,
       "enroll": [
         {
@@ -2041,6 +3086,7 @@
       "history": "青岛港务局",
       "note": "2005年存档，名册所列单位记载“青岛港务局”。仅代表当时记录。",
       "summary": "2005 年校友会存档记载的去向为青岛港务局。后续经历待核。",
+      "revision": "补充核对",
       "rank": 85,
       "enroll": [
         {
@@ -2240,6 +3286,23 @@
           ]
         },
         {
+          "date": "2021—2023",
+          "kind": "机器人设计",
+          "title": "两件仿生机器人申请里重复出现的四位发明人",
+          "text": "宁波大学 2021 年 4 月申请的仿翼龙载物机器人于次年 5 月公开，梁冬泰列第四。同年 9 月递交的多足协同仿生机器人于 2023 年 8 月获授权，梁冬泰列第五。两份扉页还都列梁丹、胡凯、刘涛。",
+          "match": "按两份原始著录页记录不同阶段。前一件只核到申请公开，不与后一件并称两件授权。",
+          "sources": [
+            {
+              "title": "CN114455071A｜宁波大学，仿翼龙载物机器人，2022 年 5 月 10 日公开",
+              "url": "https://patentimages.storage.googleapis.com/31/c1/a6/a22a7609014f20/CN114455071A.pdf#page=1"
+            },
+            {
+              "title": "CN114193465B｜宁波大学，多足协同仿生机器人，2023 年 8 月 29 日授权",
+              "url": "https://patentimages.storage.googleapis.com/8d/c3/5b/97334900285c22/CN114193465B.pdf#page=1"
+            }
+          ]
+        },
+        {
           "date": "2018",
           "kind": "论文",
           "title": "旋涡流非接触气爪结构优化设计",
@@ -2296,14 +3359,113 @@
     {
       "name": "曹智清",
       "kind": "校友名册",
-      "status": "历史去向",
+      "status": "项目报道",
       "history": "浙江大学信息学院计算机",
       "note": "2005年存档，名册所列单位记载“浙江大学信息学院计算机”。仅代表当时记录。",
-      "summary": "仅有校友名册或活动记录，未确认后续职业经历。",
+      "summary": "读研期间，曹智清研究如何把平面照片变成可以改变视角、走进场景的三维模型。他和石教英共同署名的“画中游”发明由浙江大学申请，2007 年获授权。",
+      "category": "科研/计算机图形学",
+      "org": "浙江大学 CAD&CG 国家重点实验室（在校研究）",
+      "role": "图像建模研究者、共同发明人",
+      "asof": "2004–2007 年论文、校报与授权公告",
+      "education": "校友名册记为浙江大学信息学院计算机。校报列其为计算机学院学生，论文作者简介列为硕士研究生。2008 年的会议论文引用了他在浙大的 2005 年硕士论文。",
+      "career": "与孙鑫、石教英合作发表 VRCAI 2004 论文。中文期刊还收录了他参与的两项工作，一项讨论从平面图像走进场景，一项讨论合并不同视角的局部建筑模型。毕业后的任职仍待核。",
+      "caution": "校友录、学院、作者单位、共同作者及专利相符。本人毕业后的雇主仍缺独立来源。",
+      "aliases": [
+        "Zhiqing Cao"
+      ],
+      "revision": "补充核对",
+      "rank": 45,
       "enroll": [
         {
           "url": "https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm",
           "title": "浙江大学强化班校友会｜1998级校友名册（2005年存档，链接至去向统计页）"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2010-09-22",
+          "kind": "专利进展",
+          "title": "“画中游”专利出现年费终止记录",
+          "text": "公开法律事件列出 CF01，原因是未缴年费。授权文本仍能用于确认发明人和研究经历。",
+          "match": "日期据事件栏，未另行推算权利终止生效日。",
+          "sources": [
+            {
+              "url": "https://patents.google.com/patent/CN1296873C/zh",
+              "title": "“画中游”专利授权文本 · 2010 年 9 月 22 日公开的 CF01 记录"
+            },
+            {
+              "title": "授权文献 CN1296873C · 发明人、申请日期与专利权人原件",
+              "url": "https://patentimages.storage.googleapis.com/fb/cc/cc/d5c345337c91c8/CN1296873C.pdf#page=1"
+            }
+          ]
+        },
+        {
+          "date": "2004-07-15 至 2007-01-24",
+          "kind": "发明",
+          "title": "“画中游”专利从申请到授权",
+          "text": "浙大在 2004 年 7 月 15 日递交申请，2005 年 3 月 2 日公布，2007 年 1 月 24 日授权。授权扉页列曹智清、石教英两位发明人，专利权人栏列浙江大学。",
+          "match": "核对两份文本和申请号。授权年份与当时的工作单位不能相互推断。",
+          "sources": [
+            {
+              "title": "申请公开 CN1588453A · 基于相对深度计算的画中游方法",
+              "url": "https://patents.google.com/patent/CN1588453A/zh-CN"
+            },
+            {
+              "title": "授权文献 CN1296873C · 发明人、申请日期与专利权人原件",
+              "url": "https://patentimages.storage.googleapis.com/fb/cc/cc/d5c345337c91c8/CN1296873C.pdf#page=1"
+            }
+          ]
+        },
+        {
+          "date": "2004 年度",
+          "kind": "学业荣誉",
+          "title": "获 IBM 中国优秀学生奖学金",
+          "text": "浙大校报同一篇消息报道了惠普和 IBM 两种奖学金。对照文中两组名字，曹智清属于后面一组的 IBM 奖学金获得者。",
+          "match": "按校报中姓名分组与学院核对。奖项不表示曾受雇于出资公司。",
+          "sources": [
+            {
+              "title": "浙江大学报 · 第 155 期第 2 版，计算机学院学生获奖名单",
+              "url": "https://zdjy.zju.edu.cn/review/toReview?dbID=23&dbName=ZHEJIANGDAXUEBAO&sysID=32196"
+            }
+          ]
+        },
+        {
+          "date": "2004",
+          "kind": "研究",
+          "title": "一张照片能否变成可漫游的场景",
+          "text": "与孙鑫、石教英的会议论文研究如何利用相对深度改变观察位置。与赵侃、石教英合作的中文论文进一步讨论场景里有斜坡时怎么处理，以及怎样从一个场景切入下一个。",
+          "match": "2004 年对应 VRCAI 论文。中文期刊的署名同时列出拼音，卷期暂未核定。",
+          "sources": [
+            {
+              "title": "DBLP · VRCAI 2004 论文集第 38–44 页",
+              "url": "https://dblp.dagstuhl.de/pid/23/2553.html"
+            },
+            {
+              "title": "《计算机辅助设计与图形学学报》· 赵侃、曹智清、石教英合著的图像漫游研究",
+              "url": "https://www.jcad.cn/article/id/34873555-475d-4d4f-a91f-82174e72fd2d"
+            }
+          ]
+        },
+        {
+          "date": "硕士研究期间",
+          "kind": "研究",
+          "title": "把一栋建筑从不同角度拍出的局部模型拼合起来",
+          "text": "在《基于序列图像建模的多视图模型合并策略》一文中，第一作者曹智清与石教英、张世明、孙鑫、刘培共同讨论如何找到不同视图间共享的几何结构，统一坐标并合并重合的顶点。",
+          "match": "论文首尾页分别载有作者单位及硕士生简介。另有后续文献以英文著录其 2005 年浙大硕士论文。",
+          "sources": [
+            {
+              "title": "《计算机研究与发展》· 以一组建筑影像合并多视图模型",
+              "url": "https://crad.ict.ac.cn/cn/article/pdf/preview/286.pdf#page=1"
+            },
+            {
+              "title": "同篇论文末页 · 曹智清的硕士研究生身份及研究方向",
+              "url": "https://crad.ict.ac.cn/cn/article/pdf/preview/286.pdf#page=7"
+            },
+            {
+              "title": "ICAT 2008 论文参考文献第 17 项 · 2005 年浙江大学硕士论文引文",
+              "url": "https://icat.vrsj.org/ICAT2008_Proceedings/Papers/PS6_3.pdf#page=6"
+            }
+          ]
         }
       ]
     },
@@ -2314,6 +3476,7 @@
       "history": "浙江大学信息学院光电",
       "note": "2005年存档，名册所列单位记载“浙江大学信息学院光电”。仅代表当时记录。",
       "summary": "仅有校友名册或活动记录，未确认后续职业经历。",
+      "revision": "补充核对",
       "enroll": [
         {
           "url": "https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm",
@@ -2353,6 +3516,7 @@
       "status": "名单记录",
       "note": "据2005年存档的强化班校友名册。",
       "summary": "见强化班校友会历史名册，毕业去向待核。",
+      "revision": "补充核对",
       "enroll": [
         {
           "url": "https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm",

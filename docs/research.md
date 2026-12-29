@@ -13,7 +13,7 @@
 | [circles.json](../data/research/circles.json) | 两人以上有出处的共同经历。`members` 中每人写 `id`、`role` 及本人的 `sources`。在 `note` 写明能否推定合作 |
 | [projects.json](../data/research/projects.json) | 项目、赛事、奖项和成员。`members` 只列能核实的成员，写明 `role` 和 `match`。各轮结果写入 `stages`，逐项保留负责人、导师、表格原序号和原始出处 |
 | [works](../data/research/works) | 按作者年级存放。题名、期刊、署名、作者顺序、作者总数、发表日期与 `why` 必填。可查到在线和刊期日期时分填 `online`、`print`。无 DOI 或 ORCID 时留空字符串 |
-| [patents.json](../data/research/patents.json) | 按公开号或公告号 `number` 索引。关联档案 `ids` 仅说明哪些人物资料引用了这份文件。事件 `events` 按日期、代码和事件概述记录 |
+| [patents.json](../data/research/patents.json) | 按公开号或公告号 `number` 索引。关联档案 `ids` 仅说明哪些人物资料引用了这份文件。相同申请号下，日期、代码和概述均相同的事件只保留一次。公开文本和授权公告相互列入 `otherDocs` |
 
 同一人同一作品网址只保留一条。预印本与正式版本应相互注明版本关系。仅参加同一活动、同属一个校友会或由同一导师指导，均不足以证明两人存在投资、雇佣或商业合作。
 

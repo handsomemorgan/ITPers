@@ -694,7 +694,7 @@
     "level": "直载",
     "sources": [
       {
-        "title": "浙江省第八届省赛获奖名单 · 明茂科技，序号 6",
+        "title": "浙江省第八届省赛获奖名单 · 明茂科技，序号 6（公开索引，旧页暂未直达）",
         "url": "https://jyt.zj.gov.cn/module/download/downfile.jsp?classid=0&filename=a846ed847f7f4fcd8aeed6077ecc3fb5.pdf#page=7"
       },
       {
@@ -1684,6 +1684,438 @@
       {
         "title": "浙大团队赛报转载 · 纤觉智能源自童利民、张磊课题组",
         "url": "https://m.thepaper.cn/baijiahao_14932370"
+      }
+    ]
+  },
+  {
+    "id": "2018-马嘉悦",
+    "other": "",
+    "date": "2024-05",
+    "a": "马嘉悦",
+    "relation": "共同处理、分析与展示数据",
+    "b": "陈欣",
+    "text": "《热带地理》作者贡献说明为两人列出相同的数据与写作分工。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "论文 PDF 末页 · 作者贡献与中英文姓名",
+        "url": "https://files.sciengine.com/pdfs/1001-5221/BAEFBE47F4E14768B6FD19B61E146BA9.pdf#page=13"
+      },
+      {
+        "title": "《热带地理》 · 2024 年 5 月，长三角网约车论文与个人贡献声明",
+        "url": "https://www.rddl.com.cn/CN/abstract/article/1001-5221/56781"
+      }
+    ]
+  },
+  {
+    "id": "2018-郑杰平",
+    "other": "",
+    "date": "2023–2026",
+    "a": "郑杰平",
+    "relation": "课题组成员与合著者",
+    "b": "陆启阳",
+    "text": "固态离子学实验室成员表和多篇论文均可交叉验证。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "西湖大学固态离子学实验室 · 郑杰平的中英文介绍和本科学校",
+        "url": "https://ssi-westlake.com/team/"
+      },
+      {
+        "title": "西湖大学 · 陆启阳个人简历第 4 页，博士生及方向",
+        "url": "https://www.westlake.edu.cn/faculty/P020231213396506207061.pdf#page=4"
+      },
+      {
+        "title": "西湖大学陆启阳课题组 · 已发表论文清单",
+        "url": "https://ssi-westlake.com/publications/"
+      },
+      {
+        "title": "Small · 郑杰平等关于电化学存储器的论文",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/smll.75805"
+      }
+    ]
+  },
+  {
+    "id": "2018-吴天昊",
+    "other": "2019-安韬",
+    "date": "2021",
+    "a": "吴天昊",
+    "relation": "同队参赛",
+    "b": "安韬",
+    "text": "鹰诺科技创新教育项目。",
+    "level": "交叉核对",
+    "sources": [
+      {
+        "url": "https://doi.org/10.1145/3512576.3512610",
+        "title": "ACM · 科技成果交易系统，八位作者的单位和顺序"
+      },
+      {
+        "url": "https://api.crossref.org/works/10.1145/3512576.3512610",
+        "title": "Crossref · ACM 登记的完整作者及研究方向"
+      },
+      {
+        "title": "浙江省教育厅 · 2021 年第七届省赛 · PDF 第 9 页，序号 12 鹰诺科技创新教育",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/ed6b039b780f4bb28a891ce5880e8fd2.pdf#page=9"
+      }
+    ]
+  },
+  {
+    "id": "2018-吴天昊",
+    "other": "2018-姜帆",
+    "date": "2021–2022",
+    "a": "吴天昊",
+    "relation": "论文共同署名",
+    "b": "姜帆",
+    "text": "ACM 科技成果交易系统论文，同校、专业方向和团队交叉匹配。",
+    "level": "交叉核对",
+    "sources": [
+      {
+        "url": "https://doi.org/10.1145/3512576.3512610",
+        "title": "ACM · 科技成果交易系统，八位作者的单位和顺序"
+      },
+      {
+        "url": "https://api.crossref.org/works/10.1145/3512576.3512610",
+        "title": "Crossref · ACM 登记的完整作者及研究方向"
+      },
+      {
+        "title": "浙江省教育厅 · 2021 年第七届省赛 · PDF 第 9 页，序号 12 鹰诺科技创新教育",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/ed6b039b780f4bb28a891ce5880e8fd2.pdf#page=9"
+      }
+    ]
+  },
+  {
+    "id": "2018-姜帆",
+    "other": "2019-安韬",
+    "date": "2021–2022",
+    "a": "姜帆",
+    "relation": "论文共同署名",
+    "b": "安韬",
+    "text": "ACM 科技成果交易系统论文，同校、专业方向和团队交叉匹配。",
+    "level": "交叉核对",
+    "sources": [
+      {
+        "url": "https://doi.org/10.1145/3512576.3512610",
+        "title": "ACM · 科技成果交易系统，八位作者的单位和顺序"
+      },
+      {
+        "url": "https://api.crossref.org/works/10.1145/3512576.3512610",
+        "title": "Crossref · ACM 登记的完整作者及研究方向"
+      },
+      {
+        "title": "浙江省教育厅 · 2021 年第七届省赛 · PDF 第 9 页，序号 12 鹰诺科技创新教育",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/ed6b039b780f4bb28a891ce5880e8fd2.pdf#page=9"
+      }
+    ]
+  },
+  {
+    "id": "2018-吴天昊",
+    "other": "2019-安韬",
+    "date": "2021–2022",
+    "a": "吴天昊",
+    "relation": "论文共同署名",
+    "b": "安韬",
+    "text": "ACM 科技成果交易系统论文，同校、专业方向和团队交叉匹配。",
+    "level": "交叉核对",
+    "sources": [
+      {
+        "url": "https://doi.org/10.1145/3512576.3512610",
+        "title": "ACM · 科技成果交易系统，八位作者的单位和顺序"
+      },
+      {
+        "url": "https://api.crossref.org/works/10.1145/3512576.3512610",
+        "title": "Crossref · ACM 登记的完整作者及研究方向"
+      },
+      {
+        "title": "浙江省教育厅 · 2021 年第七届省赛 · PDF 第 9 页，序号 12 鹰诺科技创新教育",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/ed6b039b780f4bb28a891ce5880e8fd2.pdf#page=9"
+      }
+    ]
+  },
+  {
+    "id": "2018-徐文彬",
+    "other": "",
+    "date": "2015",
+    "a": "徐文彬",
+    "relation": "获奖作品指导教师",
+    "b": "徐雯洁",
+    "text": "Linking green 团队获奖项目。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙江大学本科生院 · 2015 年红点设计概念奖，第四项 Linking green",
+        "url": "https://ugrs.zju.edu.cn/2015/0916/c1325a157376/page.htm"
+      }
+    ]
+  },
+  {
+    "id": "2018-徐文彬",
+    "other": "",
+    "date": "2015",
+    "a": "徐文彬",
+    "relation": "获奖作品指导教师",
+    "b": "陈实",
+    "text": "Linking green 团队获奖项目。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙江大学本科生院 · 2015 年红点设计概念奖，第四项 Linking green",
+        "url": "https://ugrs.zju.edu.cn/2015/0916/c1325a157376/page.htm"
+      }
+    ]
+  },
+  {
+    "id": "2018-徐文彬",
+    "other": "",
+    "date": "2016–2018",
+    "a": "徐文彬",
+    "relation": "共同发明人",
+    "b": "李铁风",
+    "text": "打印机专利另有戴霖、戴京、陈晖三位署名人。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "国家知识产权局 · CN106493941B 授权公告第 1 页",
+        "url": "https://patentimages.storage.googleapis.com/86/08/c1/97dd0f54362404/CN106493941B.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "2018-徐文彬",
+    "other": "",
+    "date": "2025–2026",
+    "a": "徐文彬",
+    "relation": "创始人兼 CEO",
+    "b": "LobeHub",
+    "text": "两届不同主办方大会的讲者身份。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "AICon 上海 2025 · 徐文彬，LobeHub 创始人、CEO 和 LobeChat 核心作者",
+        "url": "https://aicon.infoq.cn/2025/shanghai/speaker/9533"
+      },
+      {
+        "title": "蚂蚁 SEE Conf 2026 大会 · 徐文彬（闻冰），LobeHub 创始人兼 CEO",
+        "url": "https://seeconf.antgroup.com/"
+      }
+    ]
+  },
+  {
+    "id": "2018-徐文彬",
+    "other": "",
+    "date": "2026 年查阅",
+    "a": "LobeHub Coding Plans",
+    "relation": "合同主体",
+    "b": "LobeHub LLC",
+    "text": "限该购买条款，未推定创始人权益。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "LobeHub Coding Plans Purchase Agreement · 服务合同相对方",
+        "url": "https://lobehub.com/coding-plan-terms"
+      }
+    ]
+  },
+  {
+    "id": "2018-金圣涵",
+    "other": "2005-胡昊",
+    "date": "2025-11-27",
+    "a": "金圣涵",
+    "relation": "同任浙大 MBA 路演评委",
+    "b": "胡昊",
+    "text": "两家机构代表参加同一场评审。活动报道没有披露两人联合出资。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "创业邦｜浙大 MBA 创业俱乐部首届科创嘉年华，评委与路演",
+        "url": "https://www.cyzone.cn/article/817428.html"
+      }
+    ]
+  },
+  {
+    "id": "2018-刘王锐",
+    "other": "",
+    "date": "2023",
+    "a": "锐意升学团队",
+    "relation": "双方官网披露业务合作",
+    "b": "保研岛",
+    "text": "联合品牌为锐哥保研岛，未列交易对价或投资比例。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "锐意升学官网｜2023 年与保研岛合作的品牌历史",
+        "url": "https://www.ruiyishengxue.com/index.html"
+      },
+      {
+        "title": "保研岛官网｜品牌运营主体及 2023 年与锐意团队的战略合作",
+        "url": "https://www.baoyandao.com/about-us/"
+      }
+    ]
+  },
+  {
+    "id": "2018-刘王锐",
+    "other": "",
+    "date": "2026-06-10",
+    "a": "刘王锐",
+    "relation": "校方介绍为合伙人",
+    "b": "保研岛",
+    "text": "品牌称谓，不推定为运营公司的登记股东或法律意义的合伙企业合伙人。",
+    "level": "直载",
+    "sources": [
+      {
+        "url": "https://mp.weixin.qq.com/s/enj1dOpuyX390Xd-AL3dHw",
+        "title": "浙大历史学院｜锐意升学创始人刘王锐校友分享会，学院原文"
+      },
+      {
+        "title": "保研岛官网｜品牌运营主体及 2023 年与锐意团队的战略合作",
+        "url": "https://www.baoyandao.com/about-us/"
+      }
+    ]
+  },
+  {
+    "id": "2018-刘王锐",
+    "other": "",
+    "date": "官网资料",
+    "a": "保研岛",
+    "relation": "品牌运营主体、服务协议相对方",
+    "b": "深圳保研岛信息科技有限公司",
+    "text": "官网另将业务归于深圳芝思教育科技，未披露控制比例。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "保研岛官网｜品牌运营主体及 2023 年与锐意团队的战略合作",
+        "url": "https://www.baoyandao.com/about-us/"
+      },
+      {
+        "title": "深圳保研岛信息科技有限公司｜官网服务协议，签约主体",
+        "url": "https://www.baoyandao.com/agreement"
+      },
+      {
+        "title": "保研岛官网｜深圳芝思教育科技、深圳保研岛信息科技及业务说明",
+        "url": "https://www.baoyandao.com/"
+      }
+    ]
+  },
+  {
+    "id": "2018-毛周涵",
+    "other": "2018-陈力嫣",
+    "date": "2019-04-14",
+    "a": "毛周涵",
+    "relation": "同场活动的表演者与集锦摄制者",
+    "b": "陈力嫣",
+    "text": "第十一届浙江大学主持人大赛决赛，毛周涵参与开场朗诵，陈力嫣负责 ZJUTV 现场集锦摄制及报道动图设计。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "声像浙大｜第十一届浙江大学主持人大赛决赛现场，2019 年 4 月 15 日，转载",
+        "url": "https://www.sohu.com/a/308126293_656903"
+      }
+    ]
+  },
+  {
+    "id": "2018-黄强豪",
+    "other": "",
+    "date": "2024",
+    "a": "黄强豪",
+    "relation": "共同署名",
+    "b": "莫卓锐",
+    "text": "浙大发明申请和《电子科技》论文都列两人。2023 年英文预印本中黄强豪在前，2024 年中文期刊中莫卓锐在前。",
+    "level": "直载",
+    "sources": [
+      {
+        "url": "https://patents.google.com/patent/CN118429297A/zh",
+        "title": "CN118429297A · 发明人及著录信息"
+      },
+      {
+        "title": "《电子科技》中文原文｜作者顺序与署名单位",
+        "url": "https://journal.xidian.edu.cn/dzkj/CN/10.16180/j.cnki.issn1007-7820.2024.12.004"
+      },
+      {
+        "title": "《电子科技》英文题录｜对照黄强豪及合作者拼写",
+        "url": "https://journal.xidian.edu.cn/dzkj/EN/Y2024/V37/I12/24"
+      },
+      {
+        "title": "TechRxiv｜论文正文首页，第 2 页作者表",
+        "url": "https://d197for5662m48.cloudfront.net/documents/publicationstatus/180174/preprint_pdf/faeacee677994bfe7b554c96f30e35ae.pdf#page=2"
+      }
+    ]
+  },
+  {
+    "id": "2018-孙昊天",
+    "other": "",
+    "date": "2024—2026",
+    "a": "孙昊天",
+    "relation": "指导教师、专利与论文合作者",
+    "b": "吴仍茂",
+    "text": "2024 年浮光掠影的指导教师，后来与孙昊天同列三份专利和多份论文。",
+    "level": "直载",
+    "sources": [
+      {
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/39a780eaf6d14b24ae23a57c3a1569c6.pdf#page=72",
+        "title": "浙江省教育厅｜2024 年省赛第 72 页，浮光掠影项目队员与指导教师"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN118550019B/zh",
+        "title": "Google Patents｜浙江大学 CN118550019B 扩散片专利，2024 年 9 月 24 日授权公告"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN118689002B/zh",
+        "title": "Google Patents｜浙江大学 CN118689002B 投影显示专利，2025 年 12 月 2 日授权公告"
+      },
+      {
+        "title": "Google Patents｜浙江大学 CN119987023B 自由曲面透镜设计，2025 年 7 月 4 日授权公告",
+        "url": "https://patents.google.com/patent/CN119987023B/en"
+      },
+      {
+        "title": "中国光学学会｜Photonics Asia 2025 会议手册第 34 页，13716-24",
+        "url": "https://meeting.cncos.org.cn/PA2025/doc/2025PA.pdf#page=34"
+      },
+      {
+        "title": "Optics Communications｜2026 年第 132902 号文章，作者贡献栏",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0030401826000416"
+      }
+    ]
+  },
+  {
+    "id": "2018-陈金婉逸",
+    "other": "2018-陈力嫣",
+    "date": "2019、2021",
+    "a": "陈金婉逸",
+    "relation": "校媒合作及省赛同队",
+    "b": "陈力嫣",
+    "text": "主持人大赛报道分别署名摄影记者和摄制、动图设计。2021 年再同列灵眸科技参赛名单，省赛表未列各自项目分工。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "声像浙大｜第十一届浙大主持人大赛决赛，集锦与图文署名，2019 年 4 月 15 日",
+        "url": "https://www.sohu.com/a/308126293_656903"
+      },
+      {
+        "title": "浙江省教育厅｜第七届省赛红旅赛道创意组金奖，名单第 3 页第 18 项",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/ed6b039b780f4bb28a891ce5880e8fd2.pdf#page=3"
+      }
+    ]
+  },
+  {
+    "id": "2018-蔡洲翔",
+    "other": "",
+    "date": "2023—2025",
+    "a": "蔡洲翔",
+    "relation": "连续共同署名",
+    "b": "Liting Hu、Di Chen、Xuekun Fang",
+    "text": "两篇第一作者论文都列出三位合作者。中文会议报道则由方恺介绍省级项目的整体进展，蔡洲翔汇报子课题。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "PubMed · 长三角城市及区县的二氧化碳排放估算，作者及单位",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40447030/"
+      },
+      {
+        "title": "PubMed · 安吉县温室气体排放的变化及驱动因素，作者及单位",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38331511/"
+      },
+      {
+        "title": "浙江生态文明研究院｜项目预验收交流会",
+        "url": "https://www.zeca.ac.cn/h-nd-384.html"
       }
     ]
   }

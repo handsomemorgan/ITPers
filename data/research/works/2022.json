@@ -114,5 +114,501 @@
         "url": "https://www.zju.edu.cn/2023/0310/c74980a2726776/page.htm"
       }
     ]
+  },
+  {
+    "id": "2022-林颂扬",
+    "date": "2025-10-26",
+    "online": "",
+    "print": "2025-10-26",
+    "doi": "10.1109/bhi67747.2025.11269468",
+    "url": "https://doi.org/10.1109/bhi67747.2025.11269468",
+    "orcid": "",
+    "title": "Label Uncertainty Suppression Based on Heterogeneous Siamese Network for Neonatal Pain Assessment in Uncontrolled Conditions",
+    "author": "Songyang Lin",
+    "position": 1,
+    "total": 6,
+    "journal": "2025 IEEE EMBS International Conference on Biomedical and Health Informatics (BHI)",
+    "type": "会议论文",
+    "why": "第一署名单位为浙大电气工程学院，姓名、就读时段吻合。",
+    "sources": [
+      {
+        "title": "论文公开稿 · Songyang Lin 署名浙江大学电气工程学院",
+        "url": "https://openreview.net/pdf?id=pnHyRiCNhi#page=1"
+      },
+      {
+        "url": "https://doi.org/10.1109/BHI67747.2025.11269468",
+        "title": "IEEE BHI 2025 · 林颂扬等六位作者的会议论文"
+      }
+    ]
+  },
+  {
+    "id": "2022-留陈静",
+    "date": "2024-05-24",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://www.xiaoyuzhoufm.com/episode/664ff52ce0a5fdaf95f67fd8",
+    "orcid": "",
+    "title": "对谈｜管院博士学姐的人生选择之路：水到渠成，静待花开",
+    "author": "留陈静",
+    "position": 1,
+    "total": 1,
+    "journal": "浙江大学图书馆 · 求是音波",
+    "type": "播客 · 主播",
+    "why": "只计节目表内“主播”一栏的排序，嘉宾与其他制作人员另计。",
+    "sources": [
+      {
+        "url": "https://www.xiaoyuzhoufm.com/episode/664ff52ce0a5fdaf95f67fd8",
+        "title": "求是音波 · 留陈静对谈管院博士校友伍蓓"
+      }
+    ]
+  },
+  {
+    "id": "2022-留陈静",
+    "date": "2024-07-03",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://www.xiaoyuzhoufm.com/episode/6684cf345cf5ea2cc84d7b82",
+    "orcid": "",
+    "title": "阅读｜拉美文学爆炸：大师们书写的极致现实",
+    "author": "留陈静",
+    "position": 2,
+    "total": 2,
+    "journal": "浙江大学图书馆 · 求是音波",
+    "type": "播客 · 剪辑与制作",
+    "why": "只计节目表内“剪辑与制作”一栏的排序，嘉宾与其他制作人员另计。",
+    "sources": [
+      {
+        "title": "求是音波 · 拉美文学节目分工",
+        "url": "https://www.xiaoyuzhoufm.com/episode/6684cf345cf5ea2cc84d7b82"
+      }
+    ]
+  },
+  {
+    "id": "2022-余卓耘",
+    "date": "2026",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/743514dfa1ef705f378424bd1effb57b-Paper-Conference.pdf",
+    "orcid": "",
+    "title": "InnoGym: Benchmarking the Innovation Potential of AI Agents",
+    "author": "Zhuoyun Yu",
+    "position": 4,
+    "total": 13,
+    "journal": "International Conference on Learning Representations (ICLR 2026)",
+    "type": "会议论文",
+    "why": "多篇英文署名与浙大本科时间、院校和软件工程背景相符。以 ICLR 正式论文作者页为准。",
+    "sources": [
+      {
+        "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/743514dfa1ef705f378424bd1effb57b-Paper-Conference.pdf",
+        "title": "ICLR 2026 · InnoGym 会议论文首页"
+      },
+      {
+        "title": "Shumin Deng 论文目录 · 作者组合与会议归属",
+        "url": "https://231sm.github.io/publications/"
+      },
+      {
+        "title": "Lacuna 研究索引 · 2022–2026 本科学习时间线，辅助核对",
+        "url": "https://lacuna.tiptreesystems.com/author/zhuoyun-yu"
+      }
+    ]
+  },
+  {
+    "id": "2022-余卓耘",
+    "date": "2026-04-06",
+    "online": "",
+    "print": "",
+    "doi": "10.48550/arXiv.2604.04804",
+    "url": "https://arxiv.org/abs/2604.04804",
+    "orcid": "",
+    "title": "SkillX: Automatically Constructing Skill Knowledge Bases for Agents",
+    "author": "Zhuoyun Yu",
+    "position": 2,
+    "total": 11,
+    "journal": "arXiv:2604.04804",
+    "type": "预印本",
+    "why": "多篇英文署名与浙大本科时间、院校和软件工程背景相符。按初次提交时间，另核正文单位和共同作者。",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2604.04804",
+        "title": "arXiv · SkillX 的初次提交与修改记录"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2604.04804",
+        "title": "SkillX 全文 · 作者排序、机构、方法与评测"
+      },
+      {
+        "title": "Lacuna 研究索引 · 2022–2026 本科学习时间线，辅助核对",
+        "url": "https://lacuna.tiptreesystems.com/author/zhuoyun-yu"
+      }
+    ]
+  },
+  {
+    "id": "2022-余卓耘",
+    "date": "2026-05-31",
+    "online": "",
+    "print": "",
+    "doi": "10.48550/arXiv.2606.01311",
+    "url": "https://arxiv.org/abs/2606.01311",
+    "orcid": "",
+    "title": "SkillAdaptor: Self-Adapting Skills for LLM Agents from Trajectories",
+    "author": "Zhuoyun Yu",
+    "position": 1,
+    "total": 7,
+    "journal": "arXiv:2606.01311",
+    "type": "预印本",
+    "why": "多篇英文署名与浙大本科时间、院校和软件工程背景相符。全文明确前两位作者同等贡献。",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2606.01311",
+        "title": "arXiv · SkillAdaptor 提交记录"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2606.01311",
+        "title": "SkillAdaptor 全文 · 作者贡献脚注及联合实验室署名"
+      },
+      {
+        "title": "Lacuna 研究索引 · 2022–2026 本科学习时间线，辅助核对",
+        "url": "https://lacuna.tiptreesystems.com/author/zhuoyun-yu"
+      }
+    ]
+  },
+  {
+    "id": "2022-汤坤逸",
+    "date": "2026-12-23",
+    "online": "",
+    "print": "",
+    "doi": "10.48550/arXiv.2612.39328",
+    "url": "https://arxiv.org/abs/2612.39328",
+    "orcid": "",
+    "title": "Beyond Representation Collapse: How Action Learning Reshapes JEPA Features for Robot Manipulation",
+    "author": "Kunyi Tang",
+    "position": 1,
+    "total": 7,
+    "journal": "arXiv:2612.39328",
+    "type": "预印本",
+    "why": "姓名、浙大自动化方向与论文控制学科单位相符，另核实机演示页。",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.39328",
+        "title": "arXiv · 2026 年 12 月 23 日提交记录"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2612.39328",
+        "title": "论文全文 · 浙江大学控制学科团队和实验设计"
+      },
+      {
+        "url": "https://oionus.github.io/brc/",
+        "title": "Beyond Representation Collapse · 课题组公布的实机任务、视频和对照结果"
+      }
+    ]
+  },
+  {
+    "id": "2022-陈伊朵",
+    "date": "2023-03-17",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://www.zju.edu.cn/2023/0317/c75047a2729797/pagem.htm",
+    "orcid": "",
+    "title": "他是“蓝田第一机械师”，邴兴友！",
+    "author": "陈伊朵",
+    "position": 2,
+    "total": 3,
+    "journal": "浙江大学",
+    "type": "校园报道",
+    "why": "按学校页面署名顺序登记。",
+    "sources": [
+      {
+        "title": "浙江大学 · 学生记者韩鸣筝、陈伊朵、巩博弘的校园人物专访",
+        "url": "https://www.zju.edu.cn/2023/0317/c75047a2729797/pagem.htm"
+      }
+    ]
+  },
+  {
+    "id": "2022-丁佳盈",
+    "date": "2023-01-23",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://www.thepaper.cn/newsDetail_forward_21671454",
+    "orcid": "",
+    "title": "浙大喊你领奖了！兔年限量福袋，送你一整年的好运",
+    "author": "丁佳盈",
+    "position": 1,
+    "total": 2,
+    "journal": "浙江大学融媒体中心",
+    "type": "校园文案",
+    "why": "按文案署名顺序登记。",
+    "sources": [
+      {
+        "title": "浙江大学融媒体中心 · 2023 年春节文案署名，澎湃新闻发布",
+        "url": "https://www.thepaper.cn/newsDetail_forward_21671454"
+      }
+    ]
+  },
+  {
+    "id": "2022-丁佳盈",
+    "date": "2024",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://www.sun-ada.net/home/search/awards?class=F+%E7%AD%96%E5%88%92%E6%A1%88%E7%B1%BB&code=1601&matchsename=16TH+Competition&name=%E7%AC%AC16%E5%B1%8A%E5%A4%A7%E5%B9%BF%E8%B5%9B+%E5%85%A8%E5%9B%BD%E6%80%BB%E8%AF%84%E5%AE%A1&page=40&prize=",
+    "orcid": "",
+    "title": "当自由有了方向",
+    "author": "丁佳盈",
+    "position": 1,
+    "total": 5,
+    "journal": "第十六届全国大学生广告艺术大赛",
+    "type": "广告策划案",
+    "why": "按赛事公示署名顺序。省赛与全国总评审为同一作品，只计一次。",
+    "sources": [
+      {
+        "title": "浙江省第十二届大学生广告创意设计竞赛 · 策划案第 14、15、25 项",
+        "url": "https://oss.moocollege.com/unknow/edit/5GcB1LWE_1722327265331.pdf#page=80"
+      },
+      {
+        "title": "第 16 届大广赛全国总评审 · 策划案 F17-11-001-0004",
+        "url": "https://www.sun-ada.net/home/search/awards?class=F+%E7%AD%96%E5%88%92%E6%A1%88%E7%B1%BB&code=1601&matchsename=16TH+Competition&name=%E7%AC%AC16%E5%B1%8A%E5%A4%A7%E5%B9%BF%E8%B5%9B+%E5%85%A8%E5%9B%BD%E6%80%BB%E8%AF%84%E5%AE%A1&page=40&prize="
+      },
+      {
+        "title": "第 16 届大广赛电子证书查询 · 《当自由有了方向》",
+        "url": "https://cert.sun-ada.net/d.html?id=90540"
+      }
+    ]
+  },
+  {
+    "id": "2022-丁佳盈",
+    "date": "2024",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://www.sun-ada.net/home/search/awards?class=Ba+%E8%A7%86%E9%A2%91%E7%B1%BB%E5%BD%B1%E8%A7%86%E5%B9%BF%E5%91%8A&matchsename=11TH+Competition&name=%E7%AC%AC16%E5%B1%8A%E5%A4%A7%E5%B9%BF%E8%B5%9B+%E5%85%A8%E5%9B%BD%E6%80%BB%E8%AF%84%E5%AE%A1&page=8&prize=",
+    "orcid": "",
+    "title": "野生的小孩，天生的主角。",
+    "author": "丁佳盈",
+    "position": 1,
+    "total": 5,
+    "journal": "第十六届全国大学生广告艺术大赛",
+    "type": "影视广告",
+    "why": "按赛事公示署名顺序。省赛与全国总评审为同一作品，只计一次。",
+    "sources": [
+      {
+        "title": "浙江省第十二届大学生广告创意设计竞赛 · 影视广告第 17 项",
+        "url": "https://oss.moocollege.com/unknow/edit/5GcB1LWE_1722327265331.pdf#page=35"
+      },
+      {
+        "title": "第 16 届大广赛全国总评审 · 影视广告 Ba17-11-001-0001",
+        "url": "https://www.sun-ada.net/home/search/awards?class=Ba+%E8%A7%86%E9%A2%91%E7%B1%BB%E5%BD%B1%E8%A7%86%E5%B9%BF%E5%91%8A&matchsename=11TH+Competition&name=%E7%AC%AC16%E5%B1%8A%E5%A4%A7%E5%B9%BF%E8%B5%9B+%E5%85%A8%E5%9B%BD%E6%80%BB%E8%AF%84%E5%AE%A1&page=8&prize="
+      }
+    ]
+  },
+  {
+    "id": "2022-丁佳盈",
+    "date": "2024-07-06",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://oss.moocollege.com/unknow/edit/5GcB1LWE_1722327265331.pdf#page=84",
+    "orcid": "",
+    "title": "百变星火，很有 AI",
+    "author": "丁佳盈",
+    "position": 1,
+    "total": 5,
+    "journal": "第十二届浙江省大学生广告创意设计竞赛",
+    "type": "广告策划案",
+    "why": "按赛事公示署名顺序。省赛与全国总评审为同一作品，只计一次。",
+    "sources": [
+      {
+        "title": "浙江省第十二届大学生广告创意设计竞赛 · 策划案第 86 项",
+        "url": "https://oss.moocollege.com/unknow/edit/5GcB1LWE_1722327265331.pdf#page=84"
+      }
+    ]
+  },
+  {
+    "id": "2022-陈伊朵",
+    "date": "2024",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://www.sun-ada.net/home/search/awards?class=F+%E7%AD%96%E5%88%92%E6%A1%88%E7%B1%BB&code=1601&name=%E7%AC%AC16%E5%B1%8A%E5%A4%A7%E5%B9%BF%E8%B5%9B+%E5%85%A8%E5%9B%BD%E6%80%BB%E8%AF%84%E5%AE%A1&prize=%E4%BA%8C%E7%AD%89%E5%A5%96",
+    "orcid": "",
+    "title": "“轻”觅无间",
+    "author": "陈伊朵",
+    "position": 5,
+    "total": 5,
+    "journal": "第十六届全国大学生广告艺术大赛",
+    "type": "广告策划案",
+    "why": "按赛事公示署名顺序。省赛与全国总评审为同一作品，只计一次。",
+    "sources": [
+      {
+        "title": "浙江省第十二届大学生广告创意设计竞赛 · 策划案第 14、15、25 项",
+        "url": "https://oss.moocollege.com/unknow/edit/5GcB1LWE_1722327265331.pdf#page=80"
+      },
+      {
+        "title": "第 16 届大广赛全国总评审 · 策划案 F11-11-001-0001",
+        "url": "https://www.sun-ada.net/home/search/awards?class=F+%E7%AD%96%E5%88%92%E6%A1%88%E7%B1%BB&code=1601&name=%E7%AC%AC16%E5%B1%8A%E5%A4%A7%E5%B9%BF%E8%B5%9B+%E5%85%A8%E5%9B%BD%E6%80%BB%E8%AF%84%E5%AE%A1&prize=%E4%BA%8C%E7%AD%89%E5%A5%96"
+      },
+      {
+        "title": "第 16 届大广赛电子证书查询 · 《“轻”觅无间》",
+        "url": "https://cert.sun-ada.net/d.html?id=84582"
+      }
+    ]
+  },
+  {
+    "id": "2022-黄恩浩",
+    "date": "2026-10",
+    "online": "",
+    "print": "",
+    "doi": "10.18653/2026.emnlp-industry.228",
+    "url": "https://aclanthology.org/2026.emnlp-industry.228/",
+    "orcid": "",
+    "title": "ExhibitionBench: A Multi-Source, Multi-Task Benchmark for Evaluating LLMs as Exhibition Curation Assistants",
+    "author": "Enhao Huang",
+    "position": 11,
+    "total": 15,
+    "journal": "EMNLP 2026 · Industry Track",
+    "type": "会议论文",
+    "why": "按 ACL 正式会议录列出英文姓名、署名位置和页码。此后与同一批合作者再次署名。",
+    "sources": [
+      {
+        "title": "ACL Anthology｜2026 年 EMNLP Industry Track 正式论文，第 3814–3825 页",
+        "url": "https://aclanthology.org/2026.emnlp-industry.228/"
+      },
+      {
+        "title": "DBLP｜Enhao Huang 会议书目及共同署名",
+        "url": "https://dblp.org/pid/397/3475.html"
+      },
+      {
+        "title": "黄恩浩个人主页检索摘要｜创办烛龙智元、DMind 项目职责和报告奖项",
+        "url": "https://enhaohuang.com/"
+      }
+    ]
+  },
+  {
+    "id": "2022-黄恩浩",
+    "date": "2026-12-15",
+    "online": "2026-12-15",
+    "print": "",
+    "doi": "10.48550/arxiv.2612.24625",
+    "url": "https://arxiv.org/abs/2612.24625",
+    "orcid": "",
+    "title": "CertMem: Towards Reliable Long-Term Memory for LLM Agents via Certain Answers",
+    "author": "Enhao Huang",
+    "position": 1,
+    "total": 8,
+    "journal": "arXiv 2612.24625",
+    "type": "预印本",
+    "why": "与 10 月会议论文对读，两项工作都有 Mengze Hong、Di Jiang、Wangze Ni 和 Enhao Huang 署名。署名及时间取自首次提交页。",
+    "sources": [
+      {
+        "title": "arXiv｜CertMem 首次提交与八人署名，2026-12-15",
+        "url": "https://arxiv.org/abs/2612.24625"
+      },
+      {
+        "title": "ACL Anthology｜2026 年 EMNLP Industry Track 正式论文，第 3814–3825 页",
+        "url": "https://aclanthology.org/2026.emnlp-industry.228/"
+      },
+      {
+        "title": "黄恩浩个人主页检索摘要｜创办烛龙智元、DMind 项目职责和报告奖项",
+        "url": "https://enhaohuang.com/"
+      }
+    ]
+  },
+  {
+    "id": "2022-黄恩浩",
+    "date": "2026-10-11",
+    "online": "2026-10-11",
+    "print": "",
+    "doi": "10.48550/arxiv.2610.15481",
+    "url": "https://arxiv.org/abs/2610.15481",
+    "orcid": "",
+    "title": "SkillFusion: Towards Reliable Multi-Skill Composition for LLM Agents",
+    "author": "Enhao Huang",
+    "position": 1,
+    "total": 8,
+    "journal": "arXiv 2610.15481",
+    "type": "预印本",
+    "why": "作者单位、个人研究方向和多次合作的 Yiming Li、Zhan Qin 等人一致。",
+    "sources": [
+      {
+        "title": "arXiv｜SkillFusion 首次提交与八人署名，2026-10-11",
+        "url": "https://arxiv.org/abs/2610.15481"
+      },
+      {
+        "title": "黄恩浩个人主页检索摘要｜创办烛龙智元、DMind 项目职责和报告奖项",
+        "url": "https://enhaohuang.com/"
+      },
+      {
+        "title": "DBLP｜Enhao Huang 会议书目及共同署名",
+        "url": "https://dblp.org/pid/397/3475.html"
+      }
+    ]
+  },
+  {
+    "id": "2022-黄恩浩",
+    "date": "2026",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://openreview.net/pdf?id=WEEodalWQg#page=1",
+    "orcid": "",
+    "title": "Explainable Token-level Noise Filtering for LLM Fine-tuning Datasets",
+    "author": "Enhao Huang",
+    "position": 3,
+    "total": 9,
+    "journal": "ICLR 2026",
+    "type": "会议论文",
+    "why": "会议论文首页列为第三位作者，另与 DBLP 会议书目逐一核对。",
+    "sources": [
+      {
+        "title": "OpenReview｜ICLR 2026 论文首页的作者及单位",
+        "url": "https://openreview.net/pdf?id=WEEodalWQg#page=1"
+      },
+      {
+        "title": "DBLP｜Enhao Huang 会议书目及共同署名",
+        "url": "https://dblp.org/pid/397/3475.html"
+      }
+    ]
+  },
+  {
+    "id": "2022-陈哲纶",
+    "date": "2026-11-05",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://wai-emc.com/static/front/doc/WAI-2026-Final-Program.pdf?v=1793622774#page=46",
+    "orcid": "",
+    "title": "Three-Dimensional SAR Reconstruction from Two-Plane Electric-Field Measurements Using Numerical Green's Functions",
+    "author": "Zhelun Chen",
+    "position": 1,
+    "total": 2,
+    "journal": "2026 International Workshop on Advanced Interconnects (WAI 2026)",
+    "type": "会议摘要",
+    "why": "英文拼写对应陈哲纶。会议手册列两位作者均属浙大，另一位作者的中英文教师页均指向陈哲纶所在的信电学院，研究领域也相合。",
+    "sources": [
+      {
+        "title": "WAI 2026 正式会议手册 · 第 42 页日程",
+        "url": "https://wai-emc.com/static/front/doc/WAI-2026-Final-Program.pdf?v=1793622774#page=42"
+      },
+      {
+        "title": "WAI 2026 正式会议手册 · 第 46 页，Zhelun Chen 与 Xing-Chang Wei 署名摘要",
+        "url": "https://wai-emc.com/static/front/doc/WAI-2026-Final-Program.pdf?v=1793622774#page=46"
+      },
+      {
+        "title": "浙大教师主页 · 信息与电子工程学院魏兴昌",
+        "url": "https://person.zju.edu.cn/weixc"
+      },
+      {
+        "title": "浙大英文教师主页 · WEI Xing-Chang 的院系",
+        "url": "https://mypage.zju.edu.cn/en/weixc"
+      },
+      {
+        "title": "浙大 2026 年推免公示转载附件 · 信息工程，第 41 页",
+        "url": "https://cdn.zizzs.com/zixunzhan/1758166212024%E6%B5%99%E6%B1%9F%E5%A4%A7%E5%AD%A6%E6%8E%A8%E8%8D%902026%E5%B9%B4%E5%85%8D%E8%AF%95%E7%A0%94%E7%A9%B6%E7%94%9F%E5%85%AC%E7%A4%BA%E5%90%8D%E5%8D%95.pdf#page=41"
+      }
+    ]
   }
 ]

@@ -234,5 +234,83 @@
         "url": "https://patents.google.com/patent/CN115790850A/zh"
       }
     ]
+  },
+  {
+    "id": "2021-詹含蓓",
+    "title": "一段文字里的地名，能不能直接对应到地图上",
+    "key": "读一篇旅行或地理文章时，读者需要不断在段落和地图间来回寻找位置。詹含蓓参与的一项工作把这个麻烦交给写作工具来处理。",
+    "story": "GeoAuthor 把文字和地理图形联系起来。作者简介进一步交代了她从浙大计算机专业到图形学实验室的学习经历，列出了地理可视化和大模型可视分析两个研究方向。",
+    "now": "另两项工作把界面用在模型分析上。一项呈现知识编辑过程，另一项帮助检查对话产生的分析材料。三篇作品中她都是第二作者，翁荻和 Yingcai Wu 也都参与了署名。",
+    "question": "这组论文可以串起研究方向。各人负责的原型、用户研究和实际部署仍需贡献说明或项目页。",
+    "sources": [
+      {
+        "title": "GeoAuthor 论文作者公开稿第 15 页 · Hanbei Zhan 的教育背景和研究方向",
+        "url": "https://dwe.ng/pdf/geoauthor.pdf#page=15"
+      },
+      {
+        "title": "浙大翁荻老师课题组 · 硕士研究生名单",
+        "url": "https://dwe.ng/zh/students"
+      },
+      {
+        "title": "IEEE PacificVis 2026 · 4 月 23 日日程与署名",
+        "url": "https://pacificvis2026.github.io/full-program.html"
+      },
+      {
+        "title": "ACM UIST 2026 · 浙江大学作者名单",
+        "url": "https://programs.sigchi.org/uist/2026/people/affiliations/zhejiang-university"
+      },
+      {
+        "title": "UIST 2026 论文页 · Veriscope 题目及作者",
+        "url": "https://hcirxiv.org/2026.uist.124/"
+      },
+      {
+        "title": "GeoAuthor · 期刊作者及 DOI",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42189689/"
+      }
+    ]
+  },
+  {
+    "id": "2021-沈跃然",
+    "title": "三项单项奖和两项提名",
+    "key": "一份英文队员介绍补齐了中文校报没有写明的分工。",
+    "story": "浙大报道把镜头放在整支队伍上。2023 年的比赛有四百多支队伍，浙大本科生队进入全球前十。点开当年的成员介绍，Yueran Shen 说自己是生物学大三学生和副队长，最有收获的是让不同领域的人给项目提意见。",
+    "now": "从赛果能读出这支队伍的几种能力。项目面向作物健康，建模、植物合成生物学项目和网页三个单项获奖，另有两项提名。2025 届省级优秀毕业生名单在生物科学专业下列出沈跃然。",
+    "question": "队内职责以自述为限，现有材料没有把每个获奖模块分别归给个人。尚需核实本科毕业后的学习或职业方向。",
+    "sources": [
+      {
+        "title": "ZJU-China · 2023 年成员页，Yueran Shen 自述与头像",
+        "url": "https://2023.igem.wiki/zju-china/team"
+      },
+      {
+        "title": "浙江大学生物学国家级实验教学示范中心 · iGEM 团队成绩及项目背景",
+        "url": "https://zjubiolab.zju.edu.cn/page/article/show/77496cbed8a84e698cbbd2b1460d745d"
+      },
+      {
+        "title": "2023 年 ZJU-China 项目主页 · Flora Sentinel 和团队获奖项目",
+        "url": "https://2023.igem.wiki/zju-china/"
+      },
+      {
+        "title": "2025 届省级优秀毕业生名单 · 杭州产学研创新服务平台转载，浙江大学 798 人",
+        "url": "https://m.sme-gov.cn/hangzhou/news/63815.html"
+      }
+    ]
+  },
+  {
+    "id": "2021-戴俊明",
+    "title": "从互动展览到古籍的颜色",
+    "key": "一位设计系学生怎样参与多模态模型开发。",
+    "story": "本科阶段，戴俊明做的是面向观众的体验。他用生成式人工智能和虚拟互动做了一场讨论个体和生命的展览。到了研一，工作对象换成书画和古籍，项目希望将来能帮助鉴定和修复色彩。",
+    "now": "他在浙江日报采访里说起一个具体的变化，实验室让找人合作变得容易。计算机、心理学和文博背景的同学一起参与，设计专业学生也可以边做项目边学习缺少的技术。",
+    "question": "尚未在公开作品或论文中核对模型名称、版本、测试数据与个人负责模块。报道只支持在研状态。",
+    "sources": [
+      {
+        "title": "浙江日报 · 浙江大学艺术与考古图像数据实验室采访，2025 年 12 月 10 日",
+        "url": "https://zjrb.zjol.com.cn/html/2025-12/10/content_3872344.htm?div=-1"
+      },
+      {
+        "title": "2025 届省级优秀毕业生名单 · 杭州产学研创新服务平台转载，浙江大学 798 人",
+        "url": "https://m.sme-gov.cn/hangzhou/news/63815.html"
+      }
+    ]
   }
 ]

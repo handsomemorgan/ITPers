@@ -648,5 +648,83 @@
         "url": "https://www.jou.ufl.edu/staff/rita-men-2/"
       }
     ]
+  },
+  {
+    "id": "2003-门林娟",
+    "date": "2026-11-13",
+    "online": "2026-11-13",
+    "print": "",
+    "doi": "10.1108/ccij-01-2026-0012",
+    "url": "https://doi.org/10.1108/ccij-01-2026-0012",
+    "orcid": "",
+    "title": "Strategic internal communication and employee issue alignment: impacts on employee relational and behavioral outcomes",
+    "author": "Linjuan Rita Men",
+    "position": 2,
+    "total": 5,
+    "journal": "Corporate Communications: An International Journal",
+    "type": "期刊论文",
+    "why": "按佛罗里达大学课题新闻与期刊五位合作者顺序核定。",
+    "sources": [
+      {
+        "title": "佛罗里达大学新闻与传播学院 · 11 月 13 日正式沟通渠道与员工认同研究",
+        "url": "https://www.jou.ufl.edu/2026/11/13/new-study-highlights-the-benefits-of-formal-communication-channels/"
+      },
+      {
+        "url": "https://doi.org/10.1108/CCIJ-01-2026-0012",
+        "title": "Corporate Communications · 2026 年 11 月论文的出版记录"
+      }
+    ]
+  },
+  {
+    "id": "2003-陈杰勋",
+    "date": "2009-09-05",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://hgxb.cip.com.cn/CN/Y2009/V60/I9/2365",
+    "orcid": "",
+    "title": "基于拉曼光谱的高密度聚乙烯质量检测",
+    "author": "陈杰勋",
+    "position": 1,
+    "total": 3,
+    "journal": "化工学报 60(9), 2365–2371",
+    "type": "期刊论文",
+    "why": "期刊原文列浙江大学化工系和三位作者，按原刊补齐。",
+    "sources": [
+      {
+        "title": "化工学报 2009 年 60 卷 9 期 · 2365 至 2371 页，原刊三位作者",
+        "url": "https://hgxb.cip.com.cn/CN/Y2009/V60/I9/2365"
+      },
+      {
+        "title": "浙江大学化学工程联合国家重点实验室｜2009 年发表论文，第 101 项",
+        "url": "https://sklpre.zju.edu.cn/english/redir.php?catalog_id=12382&object_id=12612"
+      }
+    ]
+  },
+  {
+    "id": "2003-陈杰勋",
+    "date": "2011-03",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21595223/",
+    "orcid": "",
+    "title": "聚氯乙烯溶液浓度的拉曼光谱检测",
+    "author": "陈杰勋",
+    "position": 5,
+    "total": 6,
+    "journal": "光谱学与光谱分析 31(3)",
+    "type": "期刊论文",
+    "why": "校方目录第 80 项与 PubMed 记录核对，中英文姓名、单位及王靖岱等合著者一致。",
+    "sources": [
+      {
+        "title": "化学工程联合国家重点实验室 · 2011 年论文目录第 80 项",
+        "url": "https://sklpre.zju.edu.cn/redir.php?catalog_id=5531&object_id=11911"
+      },
+      {
+        "title": "PubMed 21595223 · 2011 年 3 月，Jie-xun Chen",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21595223/"
+      }
+    ]
   }
 ]

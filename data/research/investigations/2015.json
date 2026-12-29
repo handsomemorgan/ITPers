@@ -88,6 +88,10 @@
         "url": "https://www.zju.edu.cn/2017/0922/c33210a1515140/pagem.htm"
       },
       {
+        "title": "吴兰亭 · 教育、社团、2017 全国金奖等荣誉与远景工作自述",
+        "url": "https://cn.linkedin.com/in/lantingwu"
+      },
+      {
         "title": "第三届“互联网+”大赛金奖 | 杭州利珀科技有限公司",
         "url": "https://www.sohu.com/a/207177431_654808"
       },
@@ -298,8 +302,8 @@
         "url": "https://www.36kr.com/p/1725360259073"
       },
       {
-        "title": "杭州政商“亲清在线”数字平台正式上线_杭州网",
-        "url": "https://it.hangzhou.com.cn/jrjd/yjnews/content/2020-03/03/content_7687412.htm"
+        "title": "浙江在线、钱江晚报｜方彦彬介绍平台开发和上线时间，2020 年 3 月 3 日",
+        "url": "https://zjnews.zjol.com.cn/zjnews/hznews/202003/t20200303_11734866.shtml"
       },
       {
         "title": "浙江税务转载浙江新闻 · 参与搭建城市大脑、开发亲清在线的云仰科技",
@@ -534,6 +538,300 @@
       {
         "url": "https://doi.org/10.1016/j.rcradv.2026.200312",
         "title": "董白羽 · 教师页列出的论文 7"
+      }
+    ]
+  },
+  {
+    "id": "2015-沈磊",
+    "title": "两个学数学的男生怎样一起写歌",
+    "key": "两个人相识的地方是丹青学园的歌手比赛。沈磊读统计，方翔学数学与应用数学。后来，方翔习惯先交出旋律，沈磊接着写词和演唱。",
+    "story": "为杭州的 G20 活动写歌时，两人花了 500 元进录音棚。根据他们对记者的回忆，当时有八十多件作品参赛。他们拿到了一等奖，报纸还刊出了两人的颁奖合照。",
+    "now": "到了浙大 120 周年校庆，两人又写下《回忆渐暖》。此后他们以 Laymen 的名字一起参加播客，谈到把音乐继续做下去要投入多少时间和钱。",
+    "question": "两位的公开创作分工已经清楚。是否成立独立工作室、音乐发行或签约情况仍待正式材料。",
+    "sources": [
+      {
+        "title": "都市快报 · 方翔、沈磊访谈与照片，2016 年 8 月 10 日",
+        "url": "https://zjnews.zjol.com.cn/zjnews/hznews/201608/t20160810_1837034.shtml"
+      },
+      {
+        "title": "浙江大学报第 661 期第三版 · 为浙大校庆献歌的男孩们",
+        "url": "https://www.zju.edu.cn/dsb_17101/listm.htm"
+      },
+      {
+        "title": "播客《无日程》· Wanli 02，Laymen 两位成员自述与分工",
+        "url": "https://www.xiaoyuzhoufm.com/podcast/62e218e892f0689a31f50950"
+      }
+    ]
+  },
+  {
+    "id": "2015-范兆泽",
+    "title": "两位 ITP 学员与同一位储氢材料老师",
+    "key": "2015 级范兆泽与 2017 级叶智超在不同的材料学院文件中留下了同一个老师的名字。",
+    "story": "范兆泽负责的本科科研训练研究金属配位氢化物能否更好地储存和释放氢。学院的答辩安排把成员、负责人和导师分成三栏，指导教师写的是陈立新。",
+    "now": "叶智超后来写文章回忆本科毕业设计，说起自己随陈立新老师研究锆钴基储氢合金。两位学员研究的具体材料不同。范兆泽后续文章又把研究对象扩展到全固态电池的电极。",
+    "question": "目前的直接联系是同一位教师和相关研究方向，缺少双方同组、共同发表或创业合作的证据。",
+    "sources": [
+      {
+        "title": "浙江大学材料学院 · 2017 年度结题答辩安排第四组第 10 项",
+        "url": "https://mse.zju.edu.cn/2018/0425/c51056a2051079/page.htm"
+      },
+      {
+        "title": "浙江大学材料学院 · 第十一届浙江省高校暨浙大材料微结构探索大赛公示",
+        "url": "https://mse.zju.edu.cn/2020/1224/c50932a2238269/page.htm"
+      },
+      {
+        "title": "ACS Applied Materials & Interfaces · Zhaoze Fan 的署名和浙大材料学单位",
+        "url": "https://pubs.acs.org/doi/abs/10.1021/acsami.1c18264"
+      },
+      {
+        "url": "https://doi.org/10.1007/s11664-023-10286-0",
+        "title": "Journal of Electronic Materials · Yu Zhong 和 Zhaoze Fan 等，2023 年"
+      },
+      {
+        "title": "2006 届本科生省级优秀毕业生公示 · 校园论坛历史转载第 216 项",
+        "url": "https://groups.google.com/g/cn.bbs.campus.zju/c/CIPv2-M05zQ"
+      }
+    ]
+  },
+  {
+    "id": "2015-吴兰亭",
+    "title": "吴兰亭做过哪些项目，华盛的股份又属于谁",
+    "key": "同一个人在校园里是参赛成员，在投资机构负责找项目，在能源公司研究客户如何采用新燃料。三段经历各有材料可查。",
+    "story": "浙大校赛上，吴兰亭讲了一个非常具体的设想。实验人员走进房间前，能否让设备先准备好？这比光珀的相机项目晚一年。后来在璞跃中国，从筛选项目到主持展示日，她的工作开始转向促成创业者与企业对接。",
+    "now": "到远景能源后，问题变成绿色燃料有了产能，买家还需要什么才能真正采用。2025 年，她随团队去鄂州看航空供应链。次年 4 月的文章讨论环境价值的核算和交付，7 月在深圳参与讨论大湾区供应体系。",
+    "question": "回查华盛时发现一个数字差异。璞心资管持有 1,700 万股，除以年初 5,890 万股是 28.86%，正好与年报附注相同。7 月增发 142 万股后，按年末 6,032 万股复算是 28.18%，与股东表一致。两种分母能解释数值差别，年报没有说明差异成因。股权表列钱文鑫及相关股东，没有把吴兰亭列作公司股东。",
+    "sources": [
+      {
+        "title": "教育部 · 第三届全国互联网+大赛 · Sheet1 第 7 行，序号 1 杭州光珀智能科技有限公司",
+        "url": "https://www.moe.gov.cn/srcsite/A08/s5672/201711/W020250115517336944632.xls"
+      },
+      {
+        "title": "浙江在线 · 浙大第十一届蒲公英创业大赛决赛，翻译专业吴兰亭讲解实验室盒子",
+        "url": "https://edu.zjol.com.cn/jyjsb/gx/201804/t20180401_6928670.shtml"
+      },
+      {
+        "title": "吴兰亭 · 教育、社团、2017 全国金奖等荣誉与远景工作自述",
+        "url": "https://cn.linkedin.com/in/lantingwu"
+      },
+      {
+        "title": "中国国际石油化工大会 · 2022 年讲者吴兰亭，投资工作与学历",
+        "url": "https://cpcic.org/Data/View/4691"
+      },
+      {
+        "title": "Plug and Play 中国 · 终结塑料废弃物联盟上海创新平台第二期展示日",
+        "url": "https://www.pnpchina.com/resources/PNP20221121"
+      },
+      {
+        "title": "鄂州市机关事务服务中心 · 远景可持续航空燃料团队考察临空经济区",
+        "url": "https://jgswzx.ezhou.gov.cn/xwzx/gzdt/202504/t20250411_698065.html"
+      },
+      {
+        "title": "吴兰亭署名文章 · 在变局中重估可持续燃料，2026 年 4 月 2 日",
+        "url": "https://cn.linkedin.com/pulse/%E5%9C%A8%E5%8F%98%E5%B1%80%E4%B8%AD%E9%87%8D%E4%BC%B0%E5%8F%AF%E6%8C%81%E7%BB%AD%E7%87%83%E6%96%99%E8%BF%9C%E6%99%AF%E6%8E%A8%E5%8A%A8%E7%BB%BF%E8%89%B2%E4%BB%B7%E5%80%BC%E4%BB%8E%E4%BA%A7%E8%83%BD%E6%89%A9%E5%BC%A0%E8%B5%B0%E5%90%91%E8%90%BD%E5%9C%B0-%E5%85%B0%E4%BA%AD-%E5%90%B4-r5ksc"
+      },
+      {
+        "title": "全球可持续航空燃料峰会讲者介绍 · 远景能源、布朗和浙大竺可桢学院",
+        "url": "https://www.linkedin.com/posts/activity-7459431739996811264-0ypJ"
+      },
+      {
+        "title": "能源与交通创新中心 · 深圳第四期国际绿色航空对话，2026 年 7 月 22 日",
+        "url": "https://icet.org.cn/news-and-events/detail/499"
+      },
+      {
+        "title": "BEYOND Awards · 2022 年消费科技创新奖复选评审",
+        "url": "https://2024.beyondexpo.com/zh-hant/2022/09/13/beyond-awards-5/"
+      },
+      {
+        "title": "吴兰亭英文主页 · 南京圆桌主持自述、布朗大学及第三届全国金奖",
+        "url": "https://cn.linkedin.com/in/lantingwu/en"
+      },
+      {
+        "title": "2026 天工论坛 · 南京石化化工分论坛第二场圆桌",
+        "url": "https://www.jinguxun.com/article/7760933"
+      },
+      {
+        "title": "浙江大学 · 钱文鑫关于华盛科技、三驱科技与后续全国赛的专访",
+        "url": "https://www.zju.edu.cn/2021/1206/c64127a2448968/pagem.htm"
+      },
+      {
+        "title": "中国高等教育博览会项目库 · 智慧实验室项目登记的公司全名和负责人",
+        "url": "https://www.heecshop.cn/school/startup-project/2297.html"
+      },
+      {
+        "title": "华盛控股 2025 年报第 4 页 · 股东全称",
+        "url": "https://notice.10jqka.com.cn/api/pdf/6cb6cc93196bd9a3.pdf#page=4"
+      },
+      {
+        "title": "华盛控股 2025 年报第 5 页 · 股本及控股关系",
+        "url": "https://notice.10jqka.com.cn/api/pdf/6cb6cc93196bd9a3.pdf#page=5"
+      },
+      {
+        "title": "华盛控股 2025 年报第 16 页 · 定向增发前后股本",
+        "url": "https://notice.10jqka.com.cn/api/pdf/6cb6cc93196bd9a3.pdf#page=16"
+      },
+      {
+        "title": "华盛控股 2025 年报第 17 页 · 股东表及执行事务合伙人",
+        "url": "https://notice.10jqka.com.cn/api/pdf/6cb6cc93196bd9a3.pdf#page=17"
+      },
+      {
+        "title": "华盛控股 2025 年报第 18 页 · 三名实际控制人",
+        "url": "https://notice.10jqka.com.cn/api/pdf/6cb6cc93196bd9a3.pdf#page=18"
+      },
+      {
+        "title": "华盛控股 2025 年报第 95 页 · 附注中的控股股东比例",
+        "url": "https://notice.10jqka.com.cn/api/pdf/6cb6cc93196bd9a3.pdf#page=95"
+      },
+      {
+        "title": "同花顺 · 华盛控股股东研究，分期数据参考",
+        "url": "https://basic.10jqka.com.cn/430686/holder.html"
+      }
+    ]
+  },
+  {
+    "id": "2015-刘纯一",
+    "title": "游戏里的模型和制作模型的人，都需要协作",
+    "key": "技术美术负责人在工具和内容之间解决两类问题。",
+    "story": "做动画时，同一个物体可以有多种细节程度。模型离镜头远时，用得上更简单的版本。刘纯一共同署名的两项技术文件，分别关注模型本身的处理和不同精细程度的模型怎样共享材质信息。",
+    "now": "工具还要能被不同项目组用起来。Autodesk 的公开讲座中，刘纯一与慕艳茹介绍了项目接入、自动化和协作流程。讲者记录与腾讯名下的图形技术文件补足了角色和工作内容。",
+    "question": "讲座没有逐项披露具体游戏、参与规模与节省成本，专利材料也没有把权利登记给个人。",
+    "sources": [
+      {
+        "title": "竺可桢学院第十八次学代会代表名单 · 第一代表团刘纯一、查玥",
+        "url": "https://www.sohu.com/a/145289965_281584"
+      },
+      {
+        "title": "刘纯一个人职业主页 · 浙大 2015 至 2019 年、腾讯与分享经历",
+        "url": "https://cn.linkedin.com/in/insectyliu"
+      },
+      {
+        "title": "Autodesk · 刘纯一、慕艳茹介绍光子工作室如何使用 FPT 管理项目",
+        "url": "https://boards.autodesk.com/sta-games/items/%E6%B8%B8%E6%88%8F%E8%A1%8C%E4%B8%9A%E4%B8%AD%E7%9A%84fpt-shotgrid-%E9%AD%94%E6%B3%95%E2%80%94%E2%80%94%E9%A1%B9%E7%9B%AE%E6%8E%A5%E5%85%A5%E4%B8%8E%E5%AE%9A%E5%88%B6%E5%8C%96%E5%BC%80%E5%8F%91"
+      },
+      {
+        "title": "腾讯科技 · 香港动画模型处理文件 HK40043868B，刘纯一与杨韧",
+        "url": "https://patents.google.com/patent/HK40043868B/zh"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN114359458B/zh",
+        "title": "腾讯科技 · 图像渲染专利 CN114359458B，2026 年 3 月授权"
+      }
+    ]
+  },
+  {
+    "id": "2015-程凡玲",
+    "title": "一位德语专业学生怎样走进艺术市场研究",
+    "key": "从跨国人口流动到艺术品交易，程凡玲一直关注新来者怎样获得身份和位置。",
+    "story": "浙大本科生院保存的早期记录是德语班和赴德交流推荐。到奥尔巴尼攻读社会学博士时，程凡玲开始研究移民和城市社区，后来又把注意力放到主流艺术市场之外的作品上。",
+    "now": "2024 年的合著关注全球化社区怎样在中国形成。2026 年的独著把问题换到艺术市场，考察中介人如何讲述艺术家的经历。两个月后，程凡玲在四川美术学院用中文讨论了这项工作。",
+    "question": "温州肯恩大学将温州的跨国联系与城市转型列为在研方向。后续论文和田野研究进度需要继续核对。",
+    "sources": [
+      {
+        "title": "浙大本科生院 · 程凡玲，2015 级德语，德国洪堡大学交换推荐",
+        "url": "https://ugrs.zju.edu.cn/dwjlfwpt/2017/1019/c42842a1859542/page.htm"
+      },
+      {
+        "title": "温州肯恩大学人文学院 · 学位、作品、课程和温州研究方向",
+        "url": "https://cla.wku.edu.cn/en/node/2014"
+      },
+      {
+        "title": "耶鲁大学文化社会学中心 · 博士研究阶段的学术访问档案",
+        "url": "https://ccs.yale.edu/profile/fanling-cheng"
+      },
+      {
+        "title": "艺术社会学圆桌回顾 · 四川美术学院，中文名、职务和同题演讲",
+        "url": "https://msysj.zsyyb.cn/newsdetail.htm?id=11240"
+      },
+      {
+        "url": "https://doi.org/10.1177/00420980241245324",
+        "title": "Urban Studies · 全球化社区研究，Fanling Cheng、Zai Liang、Tao Xu 署名"
+      },
+      {
+        "url": "https://doi.org/10.1177/17499755261469785",
+        "title": "Cultural Sociology · 原生艺术世界里的真实性与边界，2026-08-27"
+      },
+      {
+        "title": "纽约州立大学奥尔巴尼分校 · Zai Liang 与当时的研究生 Fanling Cheng",
+        "url": "https://www.albany.edu/news-center/news/2023-ualbany-professors-join-sunys-distinguished-academy"
+      }
+    ]
+  },
+  {
+    "id": "2015-庄心昊",
+    "title": "两场相隔七年的典礼，和一条从竞赛到文本研究的路径",
+    "key": "2018 年浙大报道普罗米修斯时，三名学生负责人中，庄心昊是唯一的本科生。他在个人简介里提到，大三时已把主要兴趣转向人工智能。",
+    "story": "2019 年，庄心昊在上海营养与健康研究所新生典礼上发言。此后研究所软件著作权和专利名录里，他多次与张国庆、凌鋆超一起署名，研究从知识表示延伸到数据质量。",
+    "now": "2026 年 6 月，他回到毕业典礼上，以博士毕业生代表身份分享大模型交叉研究经历。7 月的 ACL Findings 收录 BNLP 平台论文，首页列他为两名同等贡献作者之一。",
+    "question": "毕业后的任职、创业主体和团队成果是否对外转化，仍需本人或机构资料支持。",
+    "sources": [
+      {
+        "title": "庄心昊本人｜浙大生科、ITP 及推免计算生物学经历",
+        "url": "https://john-theo.github.io/about/"
+      },
+      {
+        "title": "上海营养与健康研究所｜2019 级新生开学典礼，9 月 3 日，检索摘要，原链接暂不可用",
+        "url": "https://sinh.cas.cn/xwgg/xwdt/201909/t20190903_5375489.html"
+      },
+      {
+        "title": "上海营养与健康研究所｜软件著作权目录，2021SR0125779",
+        "url": "https://sinh.cas.cn/cyhz/rjzzq/index_1.html"
+      },
+      {
+        "url": "http://www.sinh.ac.cn/cyhz/zlxx/202604/t20260416_8186119.html",
+        "title": "CN118607505A · 一种分布式环境下基于本体双关系的文本相似度计算方法"
+      },
+      {
+        "url": "http://www.sinh.cas.cn/cyhz/zlxx/202604/t20260416_8186144.html",
+        "title": "CN120338821A · 一种基于大语言模型的大型队列研究的数据质量评估方法"
+      },
+      {
+        "url": "http://www.sinh.ac.cn/xwgg/xwdt/202606/t20260629_8234746.html",
+        "title": "上海营养与健康研究所｜2026 年研究生毕业典礼，6 月 29 日"
+      },
+      {
+        "title": "ACL Findings 2026｜BNLP 论文第 23675 页，星号说明贡献相同",
+        "url": "https://aclanthology.org/2026.findings-acl.1185.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "2015-吴楚仪",
+    "title": "灾后看见了哪些变化，又怎样判定一栋楼受损多重",
+    "key": "2020 年，吴楚仪参与研究台风过后沿海植被的损伤。在 2021 年第一署名的论文里，研究对象换成一栋栋建筑，问题也变成能否把灾前和灾后的卫星影像放到一起，准确找出损伤。",
+    "story": "随后她在 2022 年和王泽宇、张丰发表建筑灾损样本库会议论文。两年后三人又与沈妙一起列入地理大数据科技创新大赛参赛表，项目条目正好引用了早期的建筑识别工作。",
+    "now": "2025 年 6 月，她和王泽宇同等贡献的论文讨论洪水中建筑受损的等级。8 月，四位合作者再发一篇论文，把观察范围扩大到 12 次自然灾害。",
+    "question": "多篇论文延续同一研究方向。尚无材料证明相关数据或工具已经转化为企业产品。",
+    "sources": [
+      {
+        "title": "Remote Sensing｜2020 年台风植被损伤论文首页，存档本",
+        "url": "https://pdfs.semanticscholar.org/2ffa/746ab62e80f7b0ef8a1adda026a8cb6cce5e.pdf#page=1"
+      },
+      {
+        "title": "Remote Sensing｜2021 年建筑灾损识别论文首页",
+        "url": "https://mdpi-res.com/d_attachment/remotesensing/remotesensing-13-00905/article_deploy/remotesensing-13-00905.pdf#page=1"
+      },
+      {
+        "title": "ISPRS Archives｜Gi4DM 2022 建筑灾损样本库论文首页",
+        "url": "https://isprs-archives.copernicus.org/articles/XLVIII-3-W1-2022/65/2022/isprs-archives-XLVIII-3-W1-2022-65-2022.pdf#page=1"
+      },
+      {
+        "title": "2024 年地理大数据科技创新大赛｜表 2 第 14 项与参考文献 16、17",
+        "url": "https://geodoi.ac.cn/DOIPaper/HTML/2024139404/202404139410.html"
+      },
+      {
+        "title": "International Journal of Digital Earth｜洪灾建筑受损分级，首页题录",
+        "url": "https://www.tandfonline.com/doi/pdf/10.1080/17538947.2025.2523490#page=1"
+      },
+      {
+        "title": "International Journal of Digital Earth｜第 2 页作者单位及同等贡献脚注",
+        "url": "https://www.tandfonline.com/doi/pdf/10.1080/17538947.2025.2523490#page=2"
+      },
+      {
+        "title": "Journal of Remote Sensing｜2025 年 8 月 7 日，EBD 数据集",
+        "url": "https://spj.science.org/doi/10.34133/remotesensing.0733"
+      },
+      {
+        "title": "联合国粮农组织 AGRIS｜EBD 论文作者顺序与题录",
+        "url": "https://agris.fao.org/search/en/providers/122436/records/6970f788bd789e57df2f68c2"
       }
     ]
   }

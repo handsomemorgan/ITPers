@@ -258,5 +258,193 @@
         "url": "https://www.xiaoyuzhoufm.com/episode/69a26f06de29766da9d84fce"
       }
     ]
+  },
+  {
+    "id": "2011-张力寰",
+    "other": "",
+    "date": "2016",
+    "a": "张力寰",
+    "relation": "项目指导教师",
+    "b": "程鹏",
+    "text": "省级新苗人才计划城市公共自行车项目。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙大本科生院 · 2016 年浙江省新苗人才计划立项文件第 15 页",
+        "url": "https://bksy.zju.edu.cn/_upload/article/files/b9/55/66dadae84460ac695829a1ec576f/e6a22fe3-f8e6-417d-93fa-8ccea9666607.pdf#page=15"
+      }
+    ]
+  },
+  {
+    "id": "2011-刘亮",
+    "other": "",
+    "date": "2015",
+    "a": "耿卫东",
+    "relation": "本科毕业设计指导教师",
+    "b": "刘亮",
+    "text": "作品题目为《基于 Leap Motion 的互动游戏设计》。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙大本发〔2015〕23 号 · 第 8 页第 83 项刘亮，数字媒体毕业设计",
+        "url": "https://bksy.zju.edu.cn/_upload/article/files/a2/bb/d810c532442ebed79a3308ea510a/be57f474-d301-4b58-88e0-d0d43fabca70.pdf#page=8"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "other": "",
+    "date": "2017–2022",
+    "a": "Justin Solomon",
+    "relation": "博士导师",
+    "b": "Yue Wang",
+    "text": "MIT 学位库列明导师姓名。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "MIT 学位库 · Learning 3D Representations from Data，2022 年博士论文",
+        "url": "https://dspace.mit.edu/entities/publication/07491b6a-ed1d-4eaf-bf24-b63aaa3720fc"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "other": "",
+    "date": "2022",
+    "a": "Marco Pavone",
+    "relation": "NVIDIA Research 团队负责人",
+    "b": "Yue Wang",
+    "text": "据履历 Manager 一栏和 NVIDIA 本人介绍。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "Yue Wang 学术履历 · 浙大计算机 2011 至 2015、港大交流、UCSD、MIT 和 NVIDIA",
+        "url": "https://yuewang.xyz/assets/files/CV_YueWang.pdf#page=1"
+      },
+      {
+        "title": "NVIDIA ASPIRE · 自动驾驶研究组、Marco Pavone 和研究者的教育经历",
+        "url": "https://research.nvidia.com/labs/aspire/author/yue-wang/"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "other": "",
+    "date": "2025",
+    "a": "Yue Wang",
+    "relation": "指导博士生",
+    "b": "Jiawei Yang",
+    "text": "数字孪生和动态场景重建，获奖人为学生。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "USC · 2025 年 NVIDIA 研究生奖学金、Jiawei Yang 的工作及导师",
+        "url": "https://viterbischool.usc.edu/news/2025/02/building-virtual-worlds-with-digital-twins/"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "other": "",
+    "date": "2026",
+    "a": "Toyota Research Institute",
+    "relation": "资助 USC 四个项目",
+    "b": "南加州大学",
+    "text": "王越任其中两个项目负责人。未查到单项经费。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "USC · 丰田研究院资助四项研究，王越牵头其中两项，2026 年 6 月 25 日",
+        "url": "https://www.isi.edu/news/85440/usc-studies-aim-to-advance-self-driving-cars-transform-robot-brains-and-understand-workplace-ai-use/"
+      }
+    ]
+  },
+  {
+    "id": "2011-夏顺杰",
+    "other": "",
+    "date": "2022",
+    "a": "夏顺杰",
+    "relation": "与徐俊杰、蔡秀军、潘宇、梁霄共同署名",
+    "b": "浙江大学 PCT/CN2022/072196",
+    "text": "中文国际申请和作者单位交叉对应。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙江大学 PCT 国际申请 · 五位发明人及 2024 年未进入欧洲阶段的事件",
+        "url": "https://patents.google.com/patent/WO2022156610A1/en"
+      },
+      {
+        "title": "浙江大学国际申请 · 中文题名、发明人和公开号 WO2022156610A1",
+        "url": "https://patents.google.com/patent/WO2022156610A1/zh"
+      }
+    ]
+  },
+  {
+    "id": "2011-沈燚明",
+    "other": "",
+    "date": "2015-12-03",
+    "a": "沈燚明",
+    "relation": "两件浙大申请共同署名",
+    "b": "卢琴芬",
+    "text": "两件风电变流器申请，沈燚明首位、卢琴芬第二位。",
+    "level": "直载",
+    "sources": [
+      {
+        "url": "https://patents.google.com/patent/CN105337312B/zh",
+        "title": "CN105337312B · 一种小功率风电变流器组网时的实时监控方法"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN105305499B/zh",
+        "title": "CN105305499B · 一种适用于小功率风电变流器的参数可调的实时监控方法"
+      }
+    ]
+  },
+  {
+    "id": "2011-沈燚明",
+    "other": "",
+    "date": "2021-09-13",
+    "a": "沈燚明",
+    "relation": "两件浙大申请共同署名",
+    "b": "曹彦飞",
+    "text": "两件柔性输送系统申请，沈燚明首位、曹彦飞第二位。",
+    "level": "直载",
+    "sources": [
+      {
+        "url": "https://patents.google.com/patent/CN113783396B/zh",
+        "title": "CN113783396B · 直驱式环形柔性输送系统及其协同控制方法"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN113734720B/zh",
+        "title": "CN113734720B · 直驱式多轨柔性输送系统及其控制方法"
+      }
+    ]
+  },
+  {
+    "id": "2011-谷裴祯",
+    "other": "",
+    "date": "2014-09-24",
+    "a": "谷裴祯",
+    "relation": "共同署名",
+    "b": "陈铭",
+    "text": "课题组名单直接列二人的中英文姓名，论文中二人列第四、第五。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙大陈铭课题组 · 来访人员名录，谷裴祯中英文姓名及年份",
+        "url": "https://bis.zju.edu.cn/binfo/members.htm"
+      },
+      {
+        "title": "PubMed · 2014 年 9 月 24 日上线论文的署名和院系，PMID 25256573",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25256573/"
+      },
+      {
+        "title": "浙大本科生院 · 佐治亚理工学院联合博士生项目面试通知，2014-12-30",
+        "url": "https://ugrs.zju.edu.cn/dwjlfwpt/2014/1230/c42992a1865036/page.htm"
+      },
+      {
+        "title": "浙大本科生院 · 瑞典皇家理工学院硕士项目申请名单与面试预通知，2014-11-26",
+        "url": "https://ugrs.zju.edu.cn/dwjlfwpt/2014/1126/c42992a1865007/page.htm"
+      }
+    ]
   }
 ]

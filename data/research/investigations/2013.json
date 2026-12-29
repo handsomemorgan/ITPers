@@ -3,7 +3,7 @@
     "id": "2013-李景元",
     "title": "从打印巧克力，到给宠物佩戴传感器",
     "key": "前一个项目卖出甜点即完成一次交易，新的硬件要靠持续佩戴才会积累可用数据。",
-    "story": "李景元早期做 3D 打印与自动售货。新项目初期以“宠物翻译器”吸引用户。到了 2026 年底的演示里，更具体的产品是按时间还原宠物何时吃饭、喝水和休息。前者依赖用户对一句翻译的直觉，后者能回到可观察行为逐个验证。",
+    "story": "李景元早期做 3D 打印与自动售货。新项目初期以“宠物翻译器”吸引用户。到了 2026 年底的演示里，更具体的产品是按时间还原宠物何时吃饭、喝水和休息。前者依赖用户对一句翻译的直觉，后者能回到可观察行为逐个验证。 比赛结束后，参赛团队中至少三人的姓名一同出现在长兴时印的专利上。2017 年提出申请时，原来的指导教师贺永和队员高帅与负责人李景元一起署名。",
     "now": "4 月有藕舫、华旦共同投资，12 月出现科大讯飞等新投资人。两次披露把硬件渠道、声纹识别和评价体系拉到一起。",
     "question": "还缺活跃设备数、连续佩戴率、退货率和按品种划分的验证结果。没有把销售台数乘海外标价当作收入，也没有把投资机构的校友合伙人写成经办人。",
     "sources": [
@@ -22,6 +22,14 @@
       {
         "title": "36氪｜PettiChat 新一轮投资、销售和研发方向，2026-12-25",
         "url": "https://eu.36kr.com/zh/p/4126212773829120"
+      },
+      {
+        "url": "https://www.moe.gov.cn/srcsite/A08/s5672/201512/W020151218572014078672.xls",
+        "title": "教育部｜首届全国互联网+大赛，表内第 194 行食品 3D 打印团队"
+      },
+      {
+        "title": "CN106983171B｜长兴时印科技，李景元等五名发明人",
+        "url": "https://patentimages.storage.googleapis.com/48/60/63/1e0bb655d7f6a6/CN106983171B.pdf#page=1"
       }
     ]
   },
@@ -328,7 +336,7 @@
         "url": "https://patentimages.storage.googleapis.com/d3/d6/75/1305e60533c724/CN111329475A.pdf#page=1"
       },
       {
-        "title": "浙江省经信厅公开名单 · 第 197 项，刘俊飙与工作单位",
+        "title": "浙江省经信厅公开名单 · 第 197 项，刘俊飙与工作单位（旧页暂未直达）",
         "url": "https://jxt.zj.gov.cn/module/download/downfile.jsp?classid=0&filename=2e22bfe8b02e45bba17b997038e2decd.pdf#page=9"
       },
       {
@@ -396,6 +404,260 @@
       {
         "title": "Nature Communications · 论文末页 Author contributions，Q.Q.",
         "url": "https://www.nature.com/articles/s41467-020-16913-2.pdf#page=9"
+      }
+    ]
+  },
+  {
+    "id": "2013-侯方迪",
+    "title": "调度台上，数据出错和判断出错怎样区分",
+    "key": "读侯方迪的论文，能看到电力调度的两个难题。先要判断屏幕上的数据可不可信，然后才轮到调度员怎样利用这些信息。",
+    "story": "在《浙江电力》的第一篇论文里，他和同事关心的是哪些异常值得预警。2016 年的会议论文往前追了一步。如果电网模型里的参数和仪表量测同时出现偏差，只修正一项就可能误导判断。五年后，他和 Ruipeng Guo 等又写了一篇处理多处错误的论文。",
+    "now": "到南网后，他与陈宏山、杨林先后在机房管理、调度知识提取和文书辅助生成的成果上署名。另一条线与谢惠藩有关，涉及电网风险和储能布局。后者的论文明确把验证、数据整理等工作分到侯方迪名下。",
+    "question": "文书辅助系统有无进入实际值班流程，能否在不增加误报的前提下节约时间，仍需运行单位的测试或验收结果。",
+    "sources": [
+      {
+        "title": "浙大本科生院 · 2014 届卓越工程师教育培养计划荣誉证书名单",
+        "url": "https://ugrs.zju.edu.cn/_upload/article/files/8c/d7/44a1019b48698f615a3c6aa2d3b3/f0518286-39c9-41ce-b2f4-17d14e443229.pdf#page=2"
+      },
+      {
+        "title": "浙大新闻 · 爱迪生班校友回访，2018 年 11 月",
+        "url": "https://www.zju.edu.cn/2018/1123/c32985a1511248/pagem.htm"
+      },
+      {
+        "title": "Sage · 电力调度文书生成研究的作者与单位",
+        "url": "https://journals.sagepub.com/doi/10.3233/ATDE260431"
+      },
+      {
+        "url": "https://www.mdpi.com/2071-1050/18/23/12402",
+        "title": "Sustainability · 2026 年储能论文及贡献说明"
+      },
+      {
+        "title": "《浙江电力》2013 年第 12 期 · 侯方迪等",
+        "url": "https://zjdl.cbpt.cnki.net/portal/journal/portal/client/paper/ZJDL_4688181a-66ee-44af-80c4-3a8089fcd3f2"
+      },
+      {
+        "url": "https://doi.org/10.1109/ISGT.2016.7781155",
+        "title": "IEEE ISGT 2016 · 电网参数与量测误差辨识"
+      },
+      {
+        "title": "Energies · 2021 年共同署名及贡献分工",
+        "url": "https://www.mdpi.com/1996-1073/14/12/3390"
+      },
+      {
+        "title": "国家知识产权局 · 机房环境调节发明申请扉页",
+        "url": "https://patentimages.storage.googleapis.com/91/bf/9a/1f34f031847199/CN117768494A.pdf#page=1"
+      },
+      {
+        "title": "中国南方电网 · 电力调度知识抽取与管理发明申请",
+        "url": "https://patents.google.com/patent/CN121920855A/en"
+      },
+      {
+        "title": "南方电网 · 电力系统风险场景提取发明申请题录",
+        "url": "https://cnipa.ai/patent/CN122988716A"
+      }
+    ]
+  },
+  {
+    "id": "2013-潘风山",
+    "title": "从研究农田土壤到负责数字食配",
+    "key": "从地里收上来的生鲜，怎样经过检测、配送再进入门店？潘风山在与新疆粮油集团签约时，把明康汇的做法拆成了四个环节。",
+    "story": "读博时，潘风山的名字和杨肖娥、冯英一起出现在农田土壤修复、植物营养及育苗基质的研究中。2019 年，浙大把他列入企业联合博士后名录。同年，海亮已经用明康汇副总裁的头衔介绍他。2022 年与新疆粮油集团签约时，他解释了明康汇自己建基地、做检测、配物流和经营终端的做法。另一个能看到这几个环节如何配合的案例是柑橘保鲜。浙大、明康汇等单位共同参与，从产地贮藏到减少运输中的包装损伤，报道将潘风山列为项目参与者。",
+    "now": "2024 年 12 月的校企合作报道给出了更具体的岗位名称，数字食配事业部总裁。另据海亮股份公告，2025 年从明康汇及其子公司采购商品等的实际发生额为 609.95 万元。2026 年同一公告列詹天浩为明康汇法定代表人。",
+    "question": "海亮集团 2024 年中报列冯海良直接持股 14.74%。海博小贷 2025 年公告明确他是明康汇实际控制人，完整控制路径仍待补证。没有查到潘风山个人持股比例、最新劳动关系或该项目的个人收益。",
+    "sources": [
+      {
+        "title": "浙江大学污染环境修复与生态健康教育部重点实验室 · 2016 年博士生毕业名单第 19 项",
+        "url": "https://ereh.zju.edu.cn/2017/0109/c58352a2379114/page.htm"
+      },
+      {
+        "title": "浙江大学 · 实验室博士后名录第 62 项，农业资源与环境流动站",
+        "url": "https://ereh.zju.edu.cn/2020/0627/c58344a2379058/page.htm"
+      },
+      {
+        "title": "浙江大学 · 博士后联谊会 2020 年 9 月 11 日走访海亮集团",
+        "url": "https://hr.zju.edu.cn/postdoctor/2020/1014/c29136a2207291/page.htm"
+      },
+      {
+        "title": "海亮集团 · 2019 年浙大强鹰交流现场与明康汇副总裁",
+        "url": "https://www.hailiang.com/index.php/news/info/879"
+      },
+      {
+        "title": "海亮集团 · 明康汇副总裁获 2021 年度绍兴市青年岗位能手",
+        "url": "https://www.hailiang.com/tc/index.php/news/info/1454"
+      },
+      {
+        "title": "海亮发布 · 潘风山代表明康汇签约新疆粮油集团并介绍业务",
+        "url": "https://www.sohu.com/a/557240633_121076088"
+      },
+      {
+        "title": "海亮集团 · 2022 年质量保障工作交流，列董事长、总裁和副总裁",
+        "url": "https://www.hailiang.com/big/index.php/news/info/1719"
+      },
+      {
+        "title": "海亮集团 · 2022 年中国食品健康七星奖颁奖活动",
+        "url": "https://www.hailiang.com/index.php/news/info/1826"
+      },
+      {
+        "title": "潮新闻平台 · 柑橘贮藏物流保鲜合作单位、参加人员与教育部奖项",
+        "url": "https://tidenews.com.cn/tmh_news.html?id=64a3df00c0664c0001514579"
+      },
+      {
+        "title": "浙江经济职业技术学院 · 首期明康汇物流现场工程师订单班，2024 年 12 月 3 日",
+        "url": "https://www.zjtie.edu.cn/2024/1203/c766a22326/page.psp"
+      },
+      {
+        "title": "环境科学学报 · 潘风山等，2014 年第 34 卷第 2 期，449 至 456 页",
+        "url": "https://html.rhhz.net/hjkxxb/html/20130621001.htm"
+      },
+      {
+        "title": "浙江大学 · 冯英教师主页中的共同论文和专利申请号",
+        "url": "https://ereh.zju.edu.cn/2021/0527/c58348a2379038/page.htm"
+      },
+      {
+        "title": "浙江大学 · 实验室授权专利名录，与申请号和日期对照",
+        "url": "https://ereh.zju.edu.cn/58361/list.htm"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN103275891B/zh",
+        "title": "浙江大学 · 植物内生菌，CN103275891B，冯英等六人"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN103266073B/zh",
+        "title": "浙江大学 · 东南景天，CN103266073B，杨肖娥等四人"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN104926427B/zh",
+        "title": "浙江大学 · 杏鲍菇废料的再利用，CN104926427B"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN105665441B/zh",
+        "title": "浙江大学 · 设施农业土壤污染修复，CN105665441B"
+      },
+      {
+        "title": "上交所 · 海亮集团 2024 年公司债券中报，第 7 至 8 页冯海良持有的其他主要资产",
+        "url": "https://www.sse.com.cn/disclosure/bond/announcement/company/c/new/2024-08-30/188893_20240830_W9NU.pdf#page=7"
+      },
+      {
+        "title": "海博小贷 2025-009 · 冯海良控制明康汇，时嵩任法定代表人",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN202504181658414226_1.pdf#page=2"
+      },
+      {
+        "title": "海亮股份 2026-032 · 第 8 至 9 页明康汇注册资本与关联关系",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225249283.PDF#page=8"
+      },
+      {
+        "title": "海亮股份 2026-032 · 第 2 页预计采购额与一季度实际数",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225249283.PDF#page=2"
+      },
+      {
+        "title": "海亮股份 2026-032 · 第 5 页上年相关商品采购实际数与预计数",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225249283.PDF#page=5"
+      }
+    ]
+  },
+  {
+    "id": "2013-顾凌竹",
+    "title": "一篇论文如何把土木工程和统计学连起来",
+    "key": "同一份公开职业介绍里，同时出现沥青胶结料、自动还款和新闻情绪分析。能把这些记录相互对上的线索，是一篇发表于 2019 年的论文。",
+    "story": "2016 年的浙大校内推荐表将顾凌竹列入与伊利诺伊大学厄巴纳-香槟分校联合培养的候选学生。随后两篇论文列出两校院系，合作者都有 Ke Wu、Kai Zhu 和 Daquan Tang。2018 年的文章关注沥青燃烧时的烟，2019 年由她排在第一位，考察阻燃材料带来的路用性能变化。她的职业主页也列出这篇第一作者论文。",
+    "now": "2019 年 12 月，伊利诺伊大学在统计学授位名册列出 Lingzhu Gu。职业页列有 Amazon 经历，并介绍用模拟、分组统计与时间序列模型解决业务问题的案例。",
+    "question": "尚未见任职起止时间、所在部门及每一项分析项目的雇主。学位按照毕业册统计学栏目登记，论文双重署名不能单独证明获得两校学位。",
+    "sources": [
+      {
+        "title": "浙江大学 · 2016 年留学基金委本科交流资助候选公示第 34 项",
+        "url": "https://ugrs.zju.edu.cn/dwjlfwpt/2016/0414/c42918a1856296/page.htm"
+      },
+      {
+        "title": "Journal of Chemistry · 沥青燃烧，两个学校的署名单位",
+        "url": "https://pdfs.semanticscholar.org/bfba/608555c90ac550692a06c0dd7713f535b1bb.pdf#page=1"
+      },
+      {
+        "title": "Materials Science · 第 25 卷第 3 期，首位作者的浙大与 UIUC 双署名",
+        "url": "https://www.matsc.ktu.lt/index.php/MatSc/article/download/21572/9962#page=1"
+      },
+      {
+        "title": "伊利诺伊大学厄巴纳-香槟分校 · 研究生毕业册统计学 2019 年 12 月授位",
+        "url": "https://commencement.illinois.edu/wp-content/uploads/2021/03/2020-Commencement-Program-Graduate-listing-updated.pdf#page=33"
+      },
+      {
+        "title": "Lingzhu Gu 公开职业页 · Amazon、统计学硕士及第一作者论文题目",
+        "url": "https://www.linkedin.com/in/lingzhu-gu-320128180"
+      }
+    ]
+  },
+  {
+    "id": "2013-李启玄",
+    "title": "为了卖一碗鸡汤，他改做了包装",
+    "key": "新品牌只想小批量试卖，工厂要靠大订单摊薄开机成本。李启玄决定先解决这两个数字对不上的问题。",
+    "story": "在波士顿读书的冬天，他常为朋友煲鸡汤。朋友们鼓励他把汤做成商品。找厨房、准备食品安全课程都能一步步推进，包装供应商却常常要求上万件起订。他在哈佛创新实验室采访中回忆，自己联系了 400 多家工厂，发现同样的问题也困扰其他小品牌。包装选材、图稿修改和交付进度都得反复确认。Dylign 从设计预览和小单试产切入，让客户能在验证需求前少压一笔库存。",
+    "now": "2026 年 2 月的采访记录了第一笔 650 美元订单。官网随后可见三维预览、打样、报价和 100 件起订的产品说明。",
+    "question": "从中文班籍到英文创始人履历依赖姓名、浙大 ASES 与两所学校交叉匹配。Dylign 的经营主体、投资者、股权和复购数据仍待核验。",
+    "sources": [
+      {
+        "title": "Qixuan Li 公开履历 · ASES-Zhejiang 主席、斯坦福商学院、2015 年商赛与 Dylign",
+        "url": "https://www.linkedin.com/in/qxli"
+      },
+      {
+        "title": "浙大竺院人 · ASES 浙江分会与 ITP 的渊源、2017 年峰会志愿者招募",
+        "url": "https://www.sohu.com/a/130169041_281584"
+      },
+      {
+        "title": "香港大学经管学院 · 2017 年 6 月浙大 ASES 峰会邀请",
+        "url": "https://ug.hkubs.hku.hk/page/detail/74066"
+      },
+      {
+        "title": "医路领航第二十一期活动预告转载 · 李启玄、斯坦福与哈佛、LaNova、PAG、中金",
+        "url": "https://www.sohu.com/a/831765268_121124333"
+      },
+      {
+        "title": "上交所 · 中金公司为神州细胞出具的上市保荐书，第 43 页项目组成员",
+        "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202003/000260_20200320_G569.pdf#page=43"
+      },
+      {
+        "title": "上交所 · 东软医疗发行保荐书，第 3 页项目组成员",
+        "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202006/000654_20200630_QVKH.pdf#page=3"
+      },
+      {
+        "title": "哈佛创新实验室 · Alex Parks 采访 Qixuan Li，2026 年 2 月 23 日",
+        "url": "https://innovationlabs.harvard.edu/articles/packaging-the-impossible"
+      },
+      {
+        "url": "https://dylign.com/our-story",
+        "title": "Dylign · 创始人 Qixuan Li 讲述从鸡汤转做包装的经过"
+      },
+      {
+        "title": "Dylign · 定制包装服务、最小订量和下单流程",
+        "url": "https://dylign.com/faq"
+      },
+      {
+        "title": "Dylign · 创始人的品牌起源视频",
+        "url": "https://www.youtube.com/watch?v=EcZL8uTAzuY"
+      }
+    ]
+  },
+  {
+    "id": "2013-彭畅",
+    "title": "彭畅参加的是哪一个阶段",
+    "key": "2016 年的国赛名单将彭畅列为队员。更早的研制小组、当年参赛队和后续申请专利的人各有名单。",
+    "story": "杭州日报提到李启章、陈璞阳、程伟、史煜昆、金京和朱智勇等早期参与者。教育部的获奖表从参赛角度列出赵人娴、彭畅等人。两份材料回答的问题不同。",
+    "now": "2019 年的雾化洗手机申请又提供一组可以逐字核对的人名，申请人为北京沐羽，发明人为李启章和黄亚玄。",
+    "question": "现有材料还没有写清彭畅在设备研发、实验验证或比赛展示中具体负责哪一项。",
+    "sources": [
+      {
+        "url": "https://www.moe.gov.cn/srcsite/A08/s5672/201612/W020240925304347707805.xls",
+        "title": "教育部 · 第二届全国互联网+大赛 · Sheet1 第 24 行，序号 1 空气洗手装置"
+      },
+      {
+        "title": "杭州日报｜六名早期成员及浙大 e-WORKS 创业实验室，2016 年 8 月 17 日",
+        "url": "https://zjnews.zjol.com.cn/zjnews/hznews/201608/t20160817_1852872.shtml"
+      },
+      {
+        "title": "项目背景专利（未列本人）｜雾化洗手机 CN110552399A，北京沐羽，申请日 2019 年 8 月 9 日",
+        "url": "https://patentimages.storage.googleapis.com/ea/53/ed/efb0a00f72a3b4/CN110552399A.pdf#page=1"
+      },
+      {
+        "title": "广西民族报｜李启章在清华读博时创办北京沐羽与首代产品应用，2019 年 9 月 6 日第 8 版",
+        "url": "https://www.guangximinzubao.cn/szb/page/1/2019-09/06/08/2019090608_pdf.pdf#page=1"
       }
     ]
   }

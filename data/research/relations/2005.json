@@ -458,5 +458,133 @@
         "url": "https://portal.fis.tum.de/en/publications/deterministic-and-stochastic-model-order-reduction-for-vibration-/"
       }
     ]
+  },
+  {
+    "id": "2005-胡昊",
+    "other": "2001-陈艺超",
+    "date": "2023-07-02",
+    "a": "胡昊",
+    "relation": "同场校友活动",
+    "b": "陈艺超",
+    "text": "两人分别负责主持和合唱环节。没有根据同场活动推断商业合作。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "竺院转载强化班上海院友聚会 · 主持、领唱与编辑栏",
+        "url": "https://www.sohu.com/a/695188343_121124334"
+      }
+    ]
+  },
+  {
+    "id": "2005-胡昊",
+    "other": "",
+    "date": "2026-06-26",
+    "a": "胡昊",
+    "relation": "路演点评导师",
+    "b": "2026“浙里”科学家创业营·具身智能产业班",
+    "text": "与浙江省创投集团胡永祥、嘉果技术转移金春燕共同点评。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "杭州市科协｜2026“浙里”科学家创业营具身智能产业班，7 月 7 日报道",
+        "url": "https://www.hkx.org.cn/mindex/gzdt/13823.html"
+      }
+    ]
+  },
+  {
+    "id": "2005-胡昊",
+    "other": "2018-金圣涵",
+    "date": "2025-11-27",
+    "a": "胡昊",
+    "relation": "同任浙大 MBA 路演评委",
+    "b": "金圣涵",
+    "text": "两家机构代表参加同一场评审。活动报道没有披露两人联合出资。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "创业邦｜浙大 MBA 创业俱乐部首届科创嘉年华，评委与路演",
+        "url": "https://www.cyzone.cn/article/817428.html"
+      }
+    ]
+  },
+  {
+    "id": "2005-董明",
+    "other": "",
+    "date": "2026-03-18",
+    "a": "董明",
+    "relation": "以 Officer 身份申报，表列 Key Personnel",
+    "b": "UP Fintech Holding Limited",
+    "text": "申报人使用 Dong Ming 和签名 Ming Dong，证券代码 TIGR。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "UP Fintech 投资者关系官网｜Dong Ming 的 SEC Form 3，2026 年 3 月 18 日",
+        "url": "https://ir.itigerup.com/static-files/d877fe20-87d9-454a-b851-9b554886f2d8#page=1"
+      },
+      {
+        "title": "美国 SEC｜Dong Ming，UP Fintech，Form 3，申报编号 0001193125-26-112147",
+        "url": "https://www.sec.gov/Archives/edgar/data/1756699/000119312526112147/xslF345X06/ownership.xml"
+      }
+    ]
+  },
+  {
+    "id": "2005-董明",
+    "other": "",
+    "date": "2026-03-18",
+    "a": "董明",
+    "relation": "间接申报上市证券所经主体",
+    "b": "Juvenamster Capital Holding Limited",
+    "text": "证券权益表写明该载体。持有证券与持有载体本身的份额是两项不同信息。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "UP Fintech 投资者关系官网｜Dong Ming 的 SEC Form 3，2026 年 3 月 18 日",
+        "url": "https://ir.itigerup.com/static-files/d877fe20-87d9-454a-b851-9b554886f2d8#page=1"
+      },
+      {
+        "title": "美国 SEC｜董明 Form 4，2026 年 6 月 29 日签署，表一及脚注",
+        "url": "https://www.sec.gov/Archives/edgar/data/1756699/000119312526286727/xslF345X06/ownership.xml"
+      }
+    ]
+  },
+  {
+    "id": "2005-董明",
+    "other": "",
+    "date": "2026-06-29",
+    "a": "Juvenamster Capital Holding Limited",
+    "relation": "申报表中列为间接持有途径",
+    "b": "UP Fintech Holding Limited",
+    "text": "对照两份表格，存托股与 A 类普通股两栏合计的等值数量相同。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "UP Fintech 投资者关系官网｜Dong Ming 的 SEC Form 3，2026 年 3 月 18 日",
+        "url": "https://ir.itigerup.com/static-files/d877fe20-87d9-454a-b851-9b554886f2d8#page=1"
+      },
+      {
+        "title": "美国 SEC｜董明 Form 4，2026 年 6 月 29 日签署，表一及脚注",
+        "url": "https://www.sec.gov/Archives/edgar/data/1756699/000119312526286727/xslF345X06/ownership.xml"
+      },
+      {
+        "title": "美国 SEC｜申报编号 0001193125-26-286727 原始表，授予日与四期归属安排",
+        "url": "https://www.sec.gov/Archives/edgar/data/1979623/000119312526286727/ownership.xml"
+      }
+    ]
+  },
+  {
+    "id": "2005-顾莹樱",
+    "other": "",
+    "date": "2018、2020",
+    "a": "复星锐正",
+    "relation": "A 轮领投，B 轮跟投",
+    "b": "ICY 全球设计师平台",
+    "text": "据投资方刊物，按品牌记录。未披露具体持股载体或表决权。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "复星官网《复星人》2020 年 4 月 30 日刊｜ICY 两轮融资与新零售计划",
+        "url": "https://www.fosun.com/de/Upload/File/202102/20210209215706_4520.pdf#page=15"
+      }
+    ]
   }
 ]

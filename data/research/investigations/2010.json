@@ -198,5 +198,67 @@
         "url": "https://www.shuididp.cn/yp-3726557807f5542714cd2dbfa2f92701.html"
       }
     ]
+  },
+  {
+    "id": "2010-王轶伦",
+    "title": "从估算一条路要开多久，到让车自己读懂路",
+    "key": "大四研究城市路网，七年后王轶伦负责的是车端的感知和地图。",
+    "story": "王轶伦在微软研究院研究的一个问题，是只有少量车辆回传位置时，能否估出一整条路线要花多长时间。那年他还参与了两篇纽约噪声地图论文。浙大毕业设计题目给出一个共同背景，怎样从并不完整的数据中理解城市。随后，他去了斯坦福，在高精地图和汽车业务领域工作。",
+    "now": "2020 年底加入理想后，任务变成了让车理解眼前的道路。郎咸朋受访时把第一代自研团队的三项分工说得很具体，王轶伦做算法，关书伟做软件，贾鹏做数据闭环。关于研究合作的另一个细节来自赵行。2020 年回国后，他和王轶伦先从共同感兴趣的研究问题聊起，后续才发展出与理想的合作。",
+    "question": "后续报道和访谈都确认他已离开理想。他是否参加过后来某一篇论文的写作、去了哪家公司，仍需要单独的署名或任职材料。",
+    "sources": [
+      {
+        "title": "浙江大学本科生院 · 2013 年加州大学戴维斯分校暑期科研推荐表第 38 项",
+        "url": "https://ugrs.zju.edu.cn/dwjlfwpt/2013/0315/c42992a1864627/page.htm"
+      },
+      {
+        "title": "中国计算机学会 · 浙大学生分会 2013 年活动计划",
+        "url": "https://yocsef.ccf.org.cn/c/2013-05-09/648500.shtml"
+      },
+      {
+        "title": "浙江大学本科生院 · 浙大本发〔2014〕23 号，PDF 第 9 页第 88 项",
+        "url": "https://bksy.zju.edu.cn/_upload/article/files/d1/64/0aa5b91242b699ea4856d0272fdb/3a450d9f-5c2b-4680-ae66-250843c4e452.pdf#page=9"
+      },
+      {
+        "title": "微软研究院 · 郑宇简历第 19 页第 56 位本科生和斯坦福去向",
+        "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2016/07/YuZheng-CV_2016.pdf#page=19"
+      },
+      {
+        "title": "微软研究院 · 郑宇简历第 11 页 KDD 与 UbiComp 工作",
+        "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2016/07/YuZheng-CV_2016.pdf#page=11"
+      },
+      {
+        "title": "微软研究院 · 稀疏轨迹路径耗时研究，首页列微软和浙大双署名",
+        "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/frp0557-zheng1.pdf#page=1"
+      },
+      {
+        "title": "机器之心 · 浙大、斯坦福计算机硕士和宽凳等早年经历，腾讯云转载",
+        "url": "https://cloud.tencent.com.cn/developer/article/2193583"
+      },
+      {
+        "title": "界面新闻 · 理想回应岗位变动，智能驾驶感知和地图分工",
+        "url": "https://www.jiemian.com/article/8268715.html"
+      },
+      {
+        "title": "36氪 · 加入理想的时间、此前任职与公司当时的回应，新浪转载",
+        "url": "https://finance.sina.com.cn/tech/it/2022-10-25/doc-imqmmthc2028257.shtml"
+      },
+      {
+        "title": "钛媒体 · 2023 年 8 月智能驾驶团队变动回顾",
+        "url": "https://www.tmtpost.com/6645644.html?rss=souhu"
+      },
+      {
+        "title": "智能驾驶自研团队回顾 · 赵行和王轶伦早期讨论，新浪转载",
+        "url": "https://finance.sina.com.cn/stock/t/2025-08-29/doc-infnqzvq6170530.shtml"
+      },
+      {
+        "title": "晚点 Auto · 2025 年 11 月 4 日对话郎咸朋，初代研发团队具体分工",
+        "url": "https://chejiahao.autohome.com.cn/info/23737040"
+      },
+      {
+        "title": "2026 年 4 月对高速 NOA 卫城项目的回顾，新浪转载",
+        "url": "https://finance.sina.com.cn/stock/relnews/hk/2026-04-01/doc-inhsxeis1899715.shtml"
+      }
+    ]
   }
 ]

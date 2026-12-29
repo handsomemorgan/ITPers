@@ -142,6 +142,10 @@
         "url": "https://www.zju.edu.cn/2017/0922/c33210a1515140/pagem.htm"
       },
       {
+        "title": "吴兰亭 · 教育、社团、2017 全国金奖等荣誉与远景工作自述",
+        "url": "https://cn.linkedin.com/in/lantingwu"
+      },
+      {
         "title": "第三届“互联网+”大赛金奖 | 杭州利珀科技有限公司",
         "url": "https://www.sohu.com/a/207177431_654808"
       }
@@ -902,8 +906,8 @@
         "url": "https://www.dbappsecurity.com.cn/content/details2172_10037.html"
       },
       {
-        "title": "杭州政商“亲清在线”数字平台正式上线_杭州网",
-        "url": "https://it.hangzhou.com.cn/jrjd/yjnews/content/2020-03/03/content_7687412.htm"
+        "title": "浙江在线、钱江晚报｜方彦彬介绍平台开发和上线时间，2020 年 3 月 3 日",
+        "url": "https://zjnews.zjol.com.cn/zjnews/hznews/202003/t20200303_11734866.shtml"
       }
     ]
   },
@@ -1696,6 +1700,798 @@
       {
         "title": "浙大就业指导中心 · 第五届校赛三组获奖学生名单，2017-06-12",
         "url": "https://www.career.zju.edu.cn/jyxt/jygz/new/newsDetail.zf?lmtype=2&xwid=78D172513E5C13CCE055000000000001"
+      }
+    ]
+  },
+  {
+    "id": "2015-沈磊",
+    "other": "",
+    "date": "2016 年起",
+    "a": "沈磊",
+    "relation": "音乐创作伙伴",
+    "b": "方翔",
+    "text": "Laymen 组合，分工见组合访谈和校报。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "都市快报 · 方翔、沈磊访谈与照片，2016 年 8 月 10 日",
+        "url": "https://zjnews.zjol.com.cn/zjnews/hznews/201608/t20160810_1837034.shtml"
+      },
+      {
+        "title": "浙江大学报第 661 期第三版 · 为浙大校庆献歌的男孩们",
+        "url": "https://www.zju.edu.cn/dsb_17101/listm.htm"
+      },
+      {
+        "title": "播客《无日程》· Wanli 02，Laymen 两位成员自述与分工",
+        "url": "https://www.xiaoyuzhoufm.com/podcast/62e218e892f0689a31f50950"
+      }
+    ]
+  },
+  {
+    "id": "2015-张一帆",
+    "other": "",
+    "date": "2017 年度",
+    "a": "张一帆",
+    "relation": "项目负责人",
+    "b": "邓楠钟",
+    "text": "浙大校级 SRTP 材料表面改性项目。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙大材料学院 · 2017 年度本科科研结题答辩表第二组第 7 项",
+        "url": "https://mse.zju.edu.cn/2018/0425/c51056a2051079/page.htm"
+      }
+    ]
+  },
+  {
+    "id": "2015-张一帆",
+    "other": "",
+    "date": "2017 年度",
+    "a": "张一帆",
+    "relation": "同组成员",
+    "b": "陈徐嘉鸣",
+    "text": "浙大校级 SRTP 材料表面改性项目。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙大材料学院 · 2017 年度本科科研结题答辩表第二组第 7 项",
+        "url": "https://mse.zju.edu.cn/2018/0425/c51056a2051079/page.htm"
+      }
+    ]
+  },
+  {
+    "id": "2015-张一帆",
+    "other": "",
+    "date": "2017 年度",
+    "a": "张一帆",
+    "relation": "项目导师",
+    "b": "程逵",
+    "text": "浙大校级 SRTP 材料表面改性项目。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙大材料学院 · 2017 年度本科科研结题答辩表第二组第 7 项",
+        "url": "https://mse.zju.edu.cn/2018/0425/c51056a2051079/page.htm"
+      }
+    ]
+  },
+  {
+    "id": "2015-范兆泽",
+    "other": "",
+    "date": "2017 年度",
+    "a": "范兆泽",
+    "relation": "科研训练同组成员",
+    "b": "王星达",
+    "text": "储氢材料项目，范兆泽负责。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙江大学材料学院 · 2017 年度结题答辩安排第四组第 10 项",
+        "url": "https://mse.zju.edu.cn/2018/0425/c51056a2051079/page.htm"
+      }
+    ]
+  },
+  {
+    "id": "2015-范兆泽",
+    "other": "",
+    "date": "2017 年度",
+    "a": "范兆泽",
+    "relation": "科研训练同组成员",
+    "b": "武恩宇",
+    "text": "储氢材料项目，范兆泽负责。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙江大学材料学院 · 2017 年度结题答辩安排第四组第 10 项",
+        "url": "https://mse.zju.edu.cn/2018/0425/c51056a2051079/page.htm"
+      }
+    ]
+  },
+  {
+    "id": "2015-范兆泽",
+    "other": "",
+    "date": "2017 年度",
+    "a": "范兆泽",
+    "relation": "指导教师",
+    "b": "陈立新",
+    "text": "材料学院本科生科研训练项目。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙江大学材料学院 · 2017 年度结题答辩安排第四组第 10 项",
+        "url": "https://mse.zju.edu.cn/2018/0425/c51056a2051079/page.htm"
+      }
+    ]
+  },
+  {
+    "id": "2015-范兆泽",
+    "other": "2017-叶智超",
+    "date": "2017 年度",
+    "a": "范兆泽",
+    "relation": "不同项目的同一指导教师",
+    "b": "叶智超",
+    "text": "范兆泽的本科科研训练由陈立新指导。叶智超也在署名文章中回忆了在陈立新老师指导下的毕业设计，均涉及储氢材料。未见两人共同参加该课题。",
+    "level": "交叉核对",
+    "sources": [
+      {
+        "title": "浙江大学材料学院 · 2017 年度结题答辩安排第四组第 10 项",
+        "url": "https://mse.zju.edu.cn/2018/0425/c51056a2051079/page.htm"
+      },
+      {
+        "title": "2006 届本科生省级优秀毕业生公示 · 校园论坛历史转载第 216 项",
+        "url": "https://groups.google.com/g/cn.bbs.campus.zju/c/CIPv2-M05zQ"
+      }
+    ]
+  },
+  {
+    "id": "2015-岑诺",
+    "other": "2018-吴天昊",
+    "date": "2021",
+    "a": "岑诺",
+    "relation": "负责项目，队员为",
+    "b": "吴天昊",
+    "text": "鹰诺科技创新教育省赛参赛队员。",
+    "level": "交叉核对",
+    "sources": [
+      {
+        "url": "https://doi.org/10.1145/3512576.3512610",
+        "title": "ACM · 科技成果交易系统，八位作者的单位和顺序"
+      },
+      {
+        "url": "https://api.crossref.org/works/10.1145/3512576.3512610",
+        "title": "Crossref · ACM 登记的完整作者及研究方向"
+      },
+      {
+        "title": "浙江省教育厅 · 2021 年第七届省赛 · PDF 第 9 页，序号 12 鹰诺科技创新教育",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/ed6b039b780f4bb28a891ce5880e8fd2.pdf#page=9"
+      }
+    ]
+  },
+  {
+    "id": "2015-吴兰亭",
+    "other": "2015-岑诺",
+    "date": "2017",
+    "a": "吴兰亭",
+    "relation": "光珀同队参赛",
+    "b": "岑诺",
+    "text": "教育部第三届全国总决赛冠军名单。个人履历另列同届全国金奖。",
+    "level": "交叉核对",
+    "sources": [
+      {
+        "title": "教育部 · 第三届全国互联网+大赛 · Sheet1 第 7 行，序号 1 杭州光珀智能科技有限公司",
+        "url": "https://www.moe.gov.cn/srcsite/A08/s5672/201711/W020250115517336944632.xls"
+      },
+      {
+        "title": "吴兰亭 · 教育、社团、2017 全国金奖等荣誉与远景工作自述",
+        "url": "https://cn.linkedin.com/in/lantingwu"
+      }
+    ]
+  },
+  {
+    "id": "2015-吴兰亭",
+    "other": "2016-陆晶莹",
+    "date": "2017",
+    "a": "吴兰亭",
+    "relation": "光珀同队参赛",
+    "b": "陆晶莹",
+    "text": "教育部第三届全国总决赛冠军名单。个人履历另列同届全国金奖。",
+    "level": "交叉核对",
+    "sources": [
+      {
+        "title": "教育部 · 第三届全国互联网+大赛 · Sheet1 第 7 行，序号 1 杭州光珀智能科技有限公司",
+        "url": "https://www.moe.gov.cn/srcsite/A08/s5672/201711/W020250115517336944632.xls"
+      },
+      {
+        "title": "吴兰亭 · 教育、社团、2017 全国金奖等荣誉与远景工作自述",
+        "url": "https://cn.linkedin.com/in/lantingwu"
+      }
+    ]
+  },
+  {
+    "id": "2015-吴兰亭",
+    "other": "2016-李晨啸",
+    "date": "2018-03-30",
+    "a": "吴兰亭",
+    "relation": "同场不同队",
+    "b": "李晨啸",
+    "text": "蒲公英大赛决赛各自展示华盛实验室、Step Beats，两队没有合并。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙江在线 · 浙大第十一届蒲公英创业大赛决赛，翻译专业吴兰亭讲解实验室盒子",
+        "url": "https://edu.zjol.com.cn/jyjsb/gx/201804/t20180401_6928670.shtml"
+      }
+    ]
+  },
+  {
+    "id": "2015-吴兰亭",
+    "other": "",
+    "date": "2018-03-30",
+    "a": "吴兰亭",
+    "relation": "同队展示",
+    "b": "钱文鑫",
+    "text": "华盛实验室团队。2021 年浙江大学另有钱文鑫创业回顾。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙江在线 · 浙大第十一届蒲公英创业大赛决赛，翻译专业吴兰亭讲解实验室盒子",
+        "url": "https://edu.zjol.com.cn/jyjsb/gx/201804/t20180401_6928670.shtml"
+      },
+      {
+        "title": "浙江大学 · 钱文鑫关于华盛科技、三驱科技与后续全国赛的专访",
+        "url": "https://www.zju.edu.cn/2021/1206/c64127a2448968/pagem.htm"
+      }
+    ]
+  },
+  {
+    "id": "2015-吴兰亭",
+    "other": "",
+    "date": "2022",
+    "a": "吴兰亭",
+    "relation": "任投资经理",
+    "b": "璞跃中国",
+    "text": "寻找能源及可持续领域的创业项目、大企业创新服务。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "中国国际石油化工大会 · 2022 年讲者吴兰亭，投资工作与学历",
+        "url": "https://cpcic.org/Data/View/4691"
+      },
+      {
+        "title": "Plug and Play 中国 · 终结塑料废弃物联盟上海创新平台第二期展示日",
+        "url": "https://www.pnpchina.com/resources/PNP20221121"
+      }
+    ]
+  },
+  {
+    "id": "2015-吴兰亭",
+    "other": "",
+    "date": "2026-07",
+    "a": "吴兰亭",
+    "relation": "战略与商业化主任分析师",
+    "b": "远景能源",
+    "text": "绿色航空燃料应用与商业化。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "全球可持续航空燃料峰会讲者介绍 · 远景能源、布朗和浙大竺可桢学院",
+        "url": "https://www.linkedin.com/posts/activity-7459431739996811264-0ypJ"
+      },
+      {
+        "title": "能源与交通创新中心 · 深圳第四期国际绿色航空对话，2026 年 7 月 22 日",
+        "url": "https://icet.org.cn/news-and-events/detail/499"
+      }
+    ]
+  },
+  {
+    "id": "2015-吴兰亭",
+    "other": "",
+    "date": "2025-12-31",
+    "a": "钱文鑫",
+    "relation": "参赛同伴的持股",
+    "b": "华盛科技控股股份有限公司",
+    "text": "2018 年共同展示项目。七年后的年报记载钱文鑫直接持有 2,717,184 股，也是控股合伙企业的执行事务合伙人。没有把这两条关系计入吴兰亭名下。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙江在线 · 浙大第十一届蒲公英创业大赛决赛，翻译专业吴兰亭讲解实验室盒子",
+        "url": "https://edu.zjol.com.cn/jyjsb/gx/201804/t20180401_6928670.shtml"
+      },
+      {
+        "title": "浙江大学 · 钱文鑫关于华盛科技、三驱科技与后续全国赛的专访",
+        "url": "https://www.zju.edu.cn/2021/1206/c64127a2448968/pagem.htm"
+      },
+      {
+        "title": "中国高等教育博览会项目库 · 智慧实验室项目登记的公司全名和负责人",
+        "url": "https://www.heecshop.cn/school/startup-project/2297.html"
+      },
+      {
+        "title": "华盛控股 2025 年报第 4 页 · 股东全称",
+        "url": "https://notice.10jqka.com.cn/api/pdf/6cb6cc93196bd9a3.pdf#page=4"
+      },
+      {
+        "title": "华盛控股 2025 年报第 5 页 · 股本及控股关系",
+        "url": "https://notice.10jqka.com.cn/api/pdf/6cb6cc93196bd9a3.pdf#page=5"
+      },
+      {
+        "title": "华盛控股 2025 年报第 16 页 · 定向增发前后股本",
+        "url": "https://notice.10jqka.com.cn/api/pdf/6cb6cc93196bd9a3.pdf#page=16"
+      },
+      {
+        "title": "华盛控股 2025 年报第 17 页 · 股东表及执行事务合伙人",
+        "url": "https://notice.10jqka.com.cn/api/pdf/6cb6cc93196bd9a3.pdf#page=17"
+      },
+      {
+        "title": "华盛控股 2025 年报第 18 页 · 三名实际控制人",
+        "url": "https://notice.10jqka.com.cn/api/pdf/6cb6cc93196bd9a3.pdf#page=18"
+      },
+      {
+        "title": "华盛控股 2025 年报第 95 页 · 附注中的控股股东比例",
+        "url": "https://notice.10jqka.com.cn/api/pdf/6cb6cc93196bd9a3.pdf#page=95"
+      },
+      {
+        "title": "同花顺 · 华盛控股股东研究，分期数据参考",
+        "url": "https://basic.10jqka.com.cn/430686/holder.html"
+      }
+    ]
+  },
+  {
+    "id": "2015-吴兰亭",
+    "other": "",
+    "date": "2025-12-31",
+    "a": "钱文鑫",
+    "relation": "担任执行事务合伙人",
+    "b": "上海璞心资产管理中心（有限合伙）",
+    "text": "表决和经营管理安排与个人所持经济份额分列。未核实个人在合伙企业的实缴比例。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "华盛控股 2025 年报第 17 页 · 股东表及执行事务合伙人",
+        "url": "https://notice.10jqka.com.cn/api/pdf/6cb6cc93196bd9a3.pdf#page=17"
+      },
+      {
+        "title": "华盛控股 2025 年报第 95 页 · 附注中的控股股东比例",
+        "url": "https://notice.10jqka.com.cn/api/pdf/6cb6cc93196bd9a3.pdf#page=95"
+      }
+    ]
+  },
+  {
+    "id": "2015-吴兰亭",
+    "other": "",
+    "date": "2025-12-31",
+    "a": "钱文鑫、黄景锟、李江",
+    "relation": "实际控制人及一致行动人",
+    "b": "华盛科技控股股份有限公司",
+    "text": "第 5、18、95 页交叉核对。参赛人身份没有用作控制权判断。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "华盛控股 2025 年报第 5 页 · 股本及控股关系",
+        "url": "https://notice.10jqka.com.cn/api/pdf/6cb6cc93196bd9a3.pdf#page=5"
+      },
+      {
+        "title": "华盛控股 2025 年报第 18 页 · 三名实际控制人",
+        "url": "https://notice.10jqka.com.cn/api/pdf/6cb6cc93196bd9a3.pdf#page=18"
+      },
+      {
+        "title": "华盛控股 2025 年报第 95 页 · 附注中的控股股东比例",
+        "url": "https://notice.10jqka.com.cn/api/pdf/6cb6cc93196bd9a3.pdf#page=95"
+      }
+    ]
+  },
+  {
+    "id": "2015-刘纯一",
+    "other": "",
+    "date": "2021",
+    "a": "刘纯一",
+    "relation": "共同发明",
+    "b": "杨韧",
+    "text": "动画模型处理，腾讯科技香港申请。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "腾讯科技 · 香港动画模型处理文件 HK40043868B，刘纯一与杨韧",
+        "url": "https://patents.google.com/patent/HK40043868B/zh"
+      }
+    ]
+  },
+  {
+    "id": "2015-刘纯一",
+    "other": "",
+    "date": "讲座页面",
+    "a": "刘纯一",
+    "relation": "共同讲者",
+    "b": "慕艳茹",
+    "text": "两位光子技术美术讲者介绍 FPT 的项目接入与定制开发。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "Autodesk · 刘纯一、慕艳茹介绍光子工作室如何使用 FPT 管理项目",
+        "url": "https://boards.autodesk.com/sta-games/items/%E6%B8%B8%E6%88%8F%E8%A1%8C%E4%B8%9A%E4%B8%AD%E7%9A%84fpt-shotgrid-%E9%AD%94%E6%B3%95%E2%80%94%E2%80%94%E9%A1%B9%E7%9B%AE%E6%8E%A5%E5%85%A5%E4%B8%8E%E5%AE%9A%E5%88%B6%E5%8C%96%E5%BC%80%E5%8F%91"
+      }
+    ]
+  },
+  {
+    "id": "2015-刘纯一",
+    "other": "2015-查玥",
+    "date": "2017",
+    "a": "刘纯一",
+    "relation": "同一代表团",
+    "b": "查玥",
+    "text": "竺可桢学院学代会公示的第一代表团，仅说明共同列名。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "竺可桢学院第十八次学代会代表名单 · 第一代表团刘纯一、查玥",
+        "url": "https://www.sohu.com/a/145289965_281584"
+      }
+    ]
+  },
+  {
+    "id": "2015-吴雪妍",
+    "other": "",
+    "date": "2020–2023",
+    "a": "吴雪妍",
+    "relation": "共同发明及合著",
+    "b": "林振智",
+    "text": "多篇电热综合能源论文及安徽电力共同申请的发明。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "IET Energy Systems Integration · 2020 年论文，工程师学院及电气学院作者单位",
+        "url": "https://pdfs.semanticscholar.org/a118/7868baa215ef08e8aedc5a4a9ebc371411c8.pdf#page=1"
+      },
+      {
+        "url": "https://doi.org/10.3390/en14175525",
+        "title": "Energies · 多功能区域电热调度第一作者论文"
+      },
+      {
+        "title": "Energies · 论文第 23 页 Author Contributions，X.W. 指 Xueyan Wu",
+        "url": "https://psecommunity.org/wp-content/plugins/wpor/includes/file/2303/LAPSE-2023.19941-1v1.pdf#page=23"
+      },
+      {
+        "title": "国家知识产权局 · 申请主体与十名发明人原文",
+        "url": "https://patentimages.storage.googleapis.com/24/ef/31/fdc116fad5a338/CN112950007A.pdf#page=1"
+      },
+      {
+        "title": "国网安徽电力与浙江大学 · 2021 年申请和 2024 年视为撤回事件",
+        "url": "https://patents.google.com/patent/CN112950007A/zh"
+      },
+      {
+        "url": "https://doi.org/10.1016/j.egyr.2021.05.074",
+        "title": "Energy Reports · 消纳权重研究，董晨景和吴雪妍等署名"
+      },
+      {
+        "url": "https://doi.org/10.1109/cieec58067.2023.10167027",
+        "title": "IEEE CIEEC · 2023 年会议论文及电气学院署名"
+      }
+    ]
+  },
+  {
+    "id": "2015-马丁",
+    "other": "",
+    "date": "2019",
+    "a": "马丁",
+    "relation": "毕业设计指导及共同发明",
+    "b": "黄琦",
+    "text": "毕业作品目录和专利扉页双重对应。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙大 2019 届工业设计毕业作品展 · 马丁的元书纸体验产品",
+        "url": "https://www.shejijingsai.com/2019/06/245874.html"
+      },
+      {
+        "title": "浙江大学 · 一种古法元书纸造纸体验捞纸装置，五位发明人及法律事件",
+        "url": "https://patents.google.com/patent/CN210826921U/zh"
+      }
+    ]
+  },
+  {
+    "id": "2015-马丁",
+    "other": "",
+    "date": "2019",
+    "a": "马丁",
+    "relation": "共同发明",
+    "b": "高孝国",
+    "text": "古法元书纸捞纸装置。浙大 2017 年另有高孝国转入工业设计的公示。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙江大学 · 一种古法元书纸造纸体验捞纸装置，五位发明人及法律事件",
+        "url": "https://patents.google.com/patent/CN210826921U/zh"
+      },
+      {
+        "title": "浙江大学转专业名单 · 2016 级高孝国转入工业设计",
+        "url": "https://ugrs.zju.edu.cn/2017/0904/c10409a629748/page.htm"
+      }
+    ]
+  },
+  {
+    "id": "2015-程凡玲",
+    "other": "",
+    "date": "2024",
+    "a": "Fanling Cheng",
+    "relation": "共同作者",
+    "b": "Zai Liang",
+    "text": "Urban Studies 全球化社区论文。学校报道另有两人共同参与学术活动的记录。",
+    "level": "直载",
+    "sources": [
+      {
+        "url": "https://doi.org/10.1177/00420980241245324",
+        "title": "Urban Studies · 全球化社区研究，Fanling Cheng、Zai Liang、Tao Xu 署名"
+      },
+      {
+        "title": "纽约州立大学奥尔巴尼分校 · Zai Liang 与当时的研究生 Fanling Cheng",
+        "url": "https://www.albany.edu/news-center/news/2023-ualbany-professors-join-sunys-distinguished-academy"
+      }
+    ]
+  },
+  {
+    "id": "2015-安雨晨",
+    "other": "",
+    "date": "2021",
+    "a": "安雨晨",
+    "relation": "共同作者",
+    "b": "张慧玉",
+    "text": "国际组织研究述评及语言政策研究。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙大公管学院 2019 年推免复试通知转载 · 国际事务与全球治理",
+        "url": "https://m.kaoyan.com/yanzhao/zju/tuimian/5ba23a4a4833b.html"
+      },
+      {
+        "title": "浙大 2019 年推免硕士公示转载 · 第 5 页国际组织与国际交流",
+        "url": "https://download.chinakaoyan.com/wwwfile/20181109173717.pdf#page=5"
+      },
+      {
+        "title": "浙大学报人文社科版 · 语言价值、权力结构与国际组织的语言选择",
+        "url": "https://www.academax.com/ZDXBSKB/doi/10.3785/j.issn.1008-942X.CN33-6000/C.2020.08.291"
+      },
+      {
+        "title": "张慧玉、安雨晨 · 中国学者视角下的国际组织研究述评，公开题录",
+        "url": "https://www.kelichen.com/detail/18161e56fcc0722ed5a3dc94e212c1ad134ec6de890b91029f41334aa6b8d457.html"
+      },
+      {
+        "title": "参考文献表 · 浙大学报卷期、页码与两名作者",
+        "url": "https://nbmsri.zwu.edu.cn/_upload/article/files/91/36/b3c6dcf7492eb1f2bda099cabae3/10e55660-8b08-4cba-a3db-addaa81fe11f.pdf#page=70"
+      },
+      {
+        "title": "浙大 2015 年三位一体复试名单 · 国际政治方向",
+        "url": "https://zdzsc.zju.edu.cn/2015/0616/c87247a905465/page.htm"
+      }
+    ]
+  },
+  {
+    "id": "2015-黄杨思博",
+    "other": "",
+    "date": "2025",
+    "a": "Yangsibo Huang",
+    "relation": "博士共同指导教师",
+    "b": "Kai Li、Sanjeev Arora",
+    "text": "以博士生名录和本人主页交叉确认。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "普林斯顿大学 Kai Li 履历｜PDF 第 7 页，博士生及联合指导信息",
+        "url": "https://www.cs.princeton.edu/~li/cv.pdf#page=7"
+      },
+      {
+        "title": "黄杨思博｜本人主页，Google DeepMind 与普林斯顿研究经历",
+        "url": "https://hazelsuko07.github.io/yangsibo/"
+      }
+    ]
+  },
+  {
+    "id": "2015-佟世天",
+    "other": "",
+    "date": "2025-12-13",
+    "a": "佟世天",
+    "relation": "发布稿所列董事长",
+    "b": "唯艺（杭州）数字技术有限责任公司",
+    "text": "当月另一次公开活动以产品品牌“唯一艺术”及 CEO 头衔介绍他。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "星火链网发布稿｜文化数据方案在中国信通院专题报告会上发布，2025-12-18",
+        "url": "https://www.weibo.com/ttarticle/p/show?id=2309405245258769760414"
+      },
+      {
+        "title": "新浪财经｜全球文化 IP 产业发展大会圆桌对话，2025-12-30",
+        "url": "https://finance.sina.com.cn/roll/2025-12-30/doc-inheqixr5817464.shtml"
+      }
+    ]
+  },
+  {
+    "id": "2015-岑诺",
+    "other": "",
+    "date": "2018–2019",
+    "a": "岑诺",
+    "relation": "四件浙大申请均共同署名",
+    "b": "杜以朴、宋吉舟、蔡民、钟雯祎",
+    "text": "两次递交，涉及压力传感器阵列与床垫。第二次参与的五人均在第一批九人名单中。",
+    "level": "直载",
+    "sources": [
+      {
+        "url": "https://patents.google.com/patent/CN108871629A/zh",
+        "title": "CN108871629A · 一种柔性电阻式压力传感器阵列及其制备方法"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN208721291U/zh",
+        "title": "CN208721291U · 一种柔性电阻式压力传感器阵列"
+      },
+      {
+        "title": "国家知识产权局｜CN210354022U，浙大实用新型授权扉页",
+        "url": "https://patentimages.storage.googleapis.com/ce/56/6a/81722c0d4bb90d/CN210354022U.pdf#page=1"
+      },
+      {
+        "title": "国家知识产权局｜CN109744785B，同日申报的浙大发明授权扉页",
+        "url": "https://patentimages.storage.googleapis.com/1b/bf/e5/976da07a536428/CN109744785B.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "2015-陈泽希",
+    "other": "",
+    "date": "2025-10—11",
+    "a": "陈泽希",
+    "relation": "在十件船舶相关申请中与其共同署名",
+    "b": "韩冰",
+    "text": "含两件同日递交的引水申请，以及与上海海事大学和武汉理工大学的合作申请，各自的申请号均不同。",
+    "level": "直载",
+    "sources": [
+      {
+        "url": "https://patents.google.com/patent/CN121459300B/zh",
+        "title": "上海船研所｜CN121459300B 授权文本与共同发明人"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN121325188B/zh",
+        "title": "CN121325188B · 基于多源激光雷达感知融合的船舶智能引水方法及系统"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN121640768A/zh",
+        "title": "CN121640768A · 一种基于语音意图识别的智能船舶驾驶方法及装置"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN121882333A/zh",
+        "title": "CN121882333A · 仿真驱动的港口水域交通流量预测调度优化方法及系统"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN121186800A/zh",
+        "title": "CN121186800A · 融合电子海图、激光雷达与无人机地图的智能引水系统"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN121186801A/zh",
+        "title": "CN121186801A · 一种融合差分定位、激光雷达以及相机的组合船舶智能引水系统"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN121325134A/zh",
+        "title": "CN121325134A · 一种智能船舶中基于点云神经网络的岸线识别与优化方法"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN121505714B/zh",
+        "title": "CN121505714B · 一种船用设备运行能效偏差修正与验证方法及系统"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN121498665B/zh",
+        "title": "CN121498665B · 一种基于rtk与惯导融合的智能船舶引水方法及系统"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN121504716A/zh",
+        "title": "CN121504716A · 一种基于船体实时姿态的全景图像拼接方法及系统"
+      }
+    ]
+  },
+  {
+    "id": "2015-洪冰鑫",
+    "other": "",
+    "date": "大一结束时",
+    "a": "洪冰鑫",
+    "relation": "分析师助理实习",
+    "b": "杭州天使湾创投",
+    "text": "校报把该段列为第一份实习，未列具体交易项目。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "《浙江大学报》｜洪冰鑫的第一份创投实习和咨询项目，2018 年 5 月 3 日",
+        "url": "https://www.zju.edu.cn/2018/0503/c33085a1513087/pagem.htm"
+      }
+    ]
+  },
+  {
+    "id": "2015-洪冰鑫",
+    "other": "",
+    "date": "2017-06 至 12",
+    "a": "洪冰鑫",
+    "relation": "投资助理实习",
+    "b": "达晨创投",
+    "text": "校报列企业筛选与分析工作量，未说明投资决策权限。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "《浙江大学报》｜洪冰鑫的第一份创投实习和咨询项目，2018 年 5 月 3 日",
+        "url": "https://www.zju.edu.cn/2018/0503/c33085a1513087/pagem.htm"
+      }
+    ]
+  },
+  {
+    "id": "2015-庄心昊",
+    "other": "",
+    "date": "2021—2026",
+    "a": "庄心昊",
+    "relation": "多份软件、专利和会议论文的共同署名者",
+    "b": "张国庆、凌鋆超",
+    "text": "三人同见于所级软件著作权名录、四份申请和 ACL 2026 Findings 论文。只记录共同署名的作品。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "上海营养与健康研究所｜软件著作权目录，2021SR0125779",
+        "url": "https://sinh.cas.cn/cyhz/rjzzq/index_1.html"
+      },
+      {
+        "url": "http://www.sinh.ac.cn/cyhz/zlxx/202604/t20260416_8186119.html",
+        "title": "CN118607505A · 一种分布式环境下基于本体双关系的文本相似度计算方法"
+      },
+      {
+        "url": "http://www.sinh.ac.cn/cyhz/zlxx/202604/t20260416_8186118.html",
+        "title": "CN118261157A · 一种基于早退机制的嵌套命名实体识别方法"
+      },
+      {
+        "url": "http://www.sinh.ac.cn/cyhz/zlxx/202604/t20260416_8186108.html",
+        "title": "CN118211651A · 一种包含关联信息的非单调知识表示结构的应用"
+      },
+      {
+        "url": "http://www.sinh.cas.cn/cyhz/zlxx/202604/t20260416_8186144.html",
+        "title": "CN120338821A · 一种基于大语言模型的大型队列研究的数据质量评估方法"
+      },
+      {
+        "title": "ACL Findings 2026｜BNLP 论文第 23675 页，星号说明贡献相同",
+        "url": "https://aclanthology.org/2026.findings-acl.1185.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "2015-吴楚仪",
+    "other": "2015-董白羽",
+    "date": "2024-02-21",
+    "a": "吴楚仪",
+    "relation": "同篇论文的数据分析与可视化贡献者",
+    "b": "董白羽",
+    "text": "两人分别列在第九和第十位，署名浙大的不同院所。作者贡献声明把 C.W. 和 B.D. 同列在数据分析与可视化一项。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "Nature Ecology & Evolution｜2024 年 2 月 21 日在线发表",
+        "url": "https://www.nature.com/articles/s41559-024-02347-2"
+      },
+      {
+        "title": "加州大学开放论文库｜正文第 1 页作者序号及单位",
+        "url": "https://escholarship.org/content/qt86g5f9wh/qt86g5f9wh_noSplash_1f1eaf75355f95b6c9cfb926087a986f.pdf#page=1"
+      },
+      {
+        "title": "加州大学开放论文库｜正文第 12 页作者贡献声明",
+        "url": "https://escholarship.org/content/qt86g5f9wh/qt86g5f9wh_noSplash_1f1eaf75355f95b6c9cfb926087a986f.pdf#page=12"
+      }
+    ]
+  },
+  {
+    "id": "2015-柯成龙",
+    "other": "2015-吴楚仪",
+    "date": "2018-10",
+    "a": "柯成龙",
+    "relation": "同一支全国金奖团队",
+    "b": "吴楚仪",
+    "text": "浙江大学中、英文报道都在佟世天负责的喝彩网项目中依次列出吴楚仪和柯成龙。两人按参赛成员记录，未推断公司职务。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙大英文网｜2018 年 10 月 22 日，喝彩网国赛成员英文署名",
+        "url": "https://www.zju.edu.cn/english/_t874/2018/1022/c19573a884427/page.htm"
+      },
+      {
+        "title": "浙江大学｜2018 年 10 月 19 日，国赛金奖项目及中文名单",
+        "url": "https://www.zju.edu.cn/2018/1019/c32861a883968/pagem.htm"
       }
     ]
   }

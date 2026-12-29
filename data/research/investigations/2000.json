@@ -218,8 +218,8 @@
     "title": "从股东推荐的董事，到自己署名的格栅灯",
     "key": "校报里张新觉是灯具公司的创始人。向前查八年，海利得的公告还保留了另一段可逐月复核的经历。",
     "story": "2011 年通联创投推荐张新觉出任海利得董事，候选人履历披露了通联高级投资经理的身份。任内海利得完成定增。通联的股数没有变化，持股比例却下降约 3.53 个百分点。同年 8 月，张新觉辞去两个公司治理职务。",
-    "now": "后来出现在校报和专利里的公司是火丁。广东省科技厅材料把公司新旧名称接起来。2021 年格栅灯专利又将张新觉和其他三位发明人、公司权利人列在一张扉页上。",
-    "question": "从投资岗位到灯具创业的具体转折和火丁股东表仍待核。没有证据显示海利得或通联投资了火丁。",
+    "now": "广东省科技厅材料把火丁的新旧名称接起来。格栅灯专利首页列了五名发明人。2026 年公开的车用补光灯实用新型中，张新觉、陈三强、谢文锋和金名亮再次同列，应用场景已经从格栅灯转到车辆后视镜。",
+    "question": "从投资经理转做照明产品的时间点，以及他在火丁、杭州灿若星辰的出资情况仍需股东文件支持。未发现海利得或通联出资火丁的证据。",
     "sources": [
       {
         "title": "海利得 · 通联推荐董事及候选人履历，2011 年 2 月 11 日",
@@ -252,6 +252,14 @@
       {
         "title": "国家知识产权局 · 格栅灯，CN214500987U",
         "url": "https://patentimages.storage.googleapis.com/19/15/d5/97a41baaec1380/CN214500987U.pdf#page=1"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN224215203U/zh",
+        "title": "CN224215203U · 补光灯、后视镜及车辆"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN309038683S/zh",
+        "title": "CN309038683S · 植物生长调控灯"
       }
     ]
   },
@@ -480,6 +488,498 @@
       {
         "title": "Justia Patents · 美国同族授权 10,737,820，2020-08-11",
         "url": "https://patents.justia.com/patent/10737820"
+      }
+    ]
+  },
+  {
+    "id": "2000-魏仕杰",
+    "title": "一场讨论风险投资的电视节目，怎样影响了下一届",
+    "key": "魏仕杰起初是被同乡李寒莹在浙江电视台的表现吸引。录完节目，身边还有一群高他两届的学长，他向他们打听能否加入强化班。",
+    "story": "2003 年春天，他已经开始给更低年级的同学写入班建议。同年 4 月他分析苏州工业园区，把讨论落在如何选创业项目上，并特意感谢给他提意见的张新觉。",
+    "now": "2006 年的管理学院论文目录里，魏仕杰和吴晓波、高忠仕共同署名。接续的硕士论文和期刊文章讨论企业里个人掌握的经验如何被组织共享。早年的经历与后来的研究主题都可以查到原始出处。",
+    "question": "需要赛事获奖名单或电视台原始节目进一步核定李寒莹所在项目。也尚未找到可以可靠延续魏仕杰职业轨迹的机构简历。",
+    "sources": [
+      {
+        "title": "浙大强化班《教务评论》试行第五期 · 第 5 页，Shijie Wei 写到李寒莹和浙江电视台",
+        "url": "https://web.archive.org/web/20050530080656id_/http://ckc.zju.edu.cn:80/qhb/ases/doc/review/JuneI2003/content.pdf#page=5"
+      },
+      {
+        "title": "浙大强化班《教务评论》试行第五期 · 编者按，宣讲人、企业调研与作者",
+        "url": "https://web.archive.org/web/20050530075722id_/http://ckc.zju.edu.cn:80/qhb/ases/doc/review/JuneI2003/preface.pdf#page=1"
+      },
+      {
+        "title": "浙大强化班《教务评论》试行第二期 · 第 10 页，Shijie Wei 文章及对张新觉的致谢",
+        "url": "https://web.archive.org/web/20050530070004id_/http://ckc.zju.edu.cn:80/qhb/ases/doc/review/AprII2003/review2.pdf#page=10"
+      },
+      {
+        "title": "浙江大学校报 · 2004 年回顾历届参赛队伍和赛果",
+        "url": "https://zdjy.zju.edu.cn/review/toReview?dbID=23&dbName=ZHEJIANGDAXUEBAO&sysID=35728"
+      },
+      {
+        "title": "魏仕杰学位目录 · 管理科学与工程，导师吴晓波",
+        "url": "https://www.xueweilunwen.com/doc/994761"
+      },
+      {
+        "title": "科学学研究 · 文末相关文献第 6 条，2007 年原文卷页",
+        "url": "https://kxxyj.magtechjournal.com/kxxyj/CN/abstract/abstract1313.shtml"
+      },
+      {
+        "title": "商业经济与管理 · 文献第 7 条，吴晓波、高忠仕、魏仕杰",
+        "url": "https://syjg.cbpt.cnki.net/portal/journal/portal/client/paper/163e22fad472288edee5daf415c59467"
+      },
+      {
+        "title": "浙大人文社科研究奖励目录｜第 66 项",
+        "url": "https://rwsk.zju.edu.cn/_upload/article/files/bd/cd/17b4747d49debacbb05e78f3c358/38da0f93-020d-4ad2-a3cb-d87bafb40643.pdf#page=11"
+      }
+    ]
+  },
+  {
+    "id": "2000-赵建平",
+    "title": "收回了一份填满的问卷，他为什么还不放心",
+    "key": "做调研之前，赵建平几乎背下东信冠群官网上的业务介绍。到了现场，第一件难事却是找到一位既愿意帮忙又了解公司的人。",
+    "story": "上午等了约一小时，约见仍未落实。他回去重新考虑怎么介绍自己，下午又跑了一趟，终于见到一位研发人员。聊到最后，对方把表都填完了。赵建平注意到，对方长期在外出差，有些回答未必能反映整家公司的情况。",
+    "now": "一个月前，他刚刚在班刊上讨论过一堂模拟交易课。现在换成他本人面对一个难沟通的场景。文章结尾，他开玩笑说希望老师能把这段经历收进下一版课本。",
+    "question": "调研发生在学生时期。后续只能核到名册所记的信电读研去向，尚未找到足以分辨同名高管的职业材料。",
+    "sources": [
+      {
+        "title": "浙大强化班《教务评论》试行第五期 · 编者按，宣讲人、企业调研与作者",
+        "url": "https://web.archive.org/web/20050530075722id_/http://ckc.zju.edu.cn:80/qhb/ases/doc/review/JuneI2003/preface.pdf#page=1"
+      },
+      {
+        "title": "浙大强化班《教务评论》试行第五期 · 第 11 页，走访东信冠群软件前的准备",
+        "url": "https://web.archive.org/web/20050530080656id_/http://ckc.zju.edu.cn:80/qhb/ases/doc/review/JuneI2003/content.pdf#page=11"
+      },
+      {
+        "title": "浙大强化班《教务评论》试行第五期 · 第 12 页，约见经过及问卷的局限",
+        "url": "https://web.archive.org/web/20050530080656id_/http://ckc.zju.edu.cn:80/qhb/ases/doc/review/JuneI2003/content.pdf#page=12"
+      },
+      {
+        "title": "浙大强化班《教务评论》试行第五期 · 第 13 页，赵建平的走访心得",
+        "url": "https://web.archive.org/web/20050530080656id_/http://ckc.zju.edu.cn:80/qhb/ases/doc/review/JuneI2003/content.pdf#page=13"
+      },
+      {
+        "title": "浙大强化班《教务评论》试行第四期 · 第 2 页，Jianping Zhao 谈商务英语的教学",
+        "url": "https://web.archive.org/web/20050530081503id_/http://ckc.zju.edu.cn:80/qhb/ases/doc/review/MayII2003/content.pdf#page=2"
+      },
+      {
+        "title": "浙大强化班《教务评论》试行第四期 · 第 3 页，模拟交易与同学合作",
+        "url": "https://web.archive.org/web/20050530081503id_/http://ckc.zju.edu.cn:80/qhb/ases/doc/review/MayII2003/content.pdf#page=3"
+      }
+    ]
+  },
+  {
+    "id": "2000-李朵",
+    "title": "一项课堂提议，和一张没能当场收回的问卷",
+    "key": "李朵的早期名册没有填毕业去向。三期班刊却留下了她在 2003 年春做过的几件事。",
+    "story": "她和张新觉所在的小组提议，让不同专业的同学把自己的学科讲给全班听。一个月后，李朵坐上了主持席。赵建平的复盘和同学们的回复把现场遇到的困难也留下来。",
+    "now": "到企业调研时，她和物理专业的温凌雁带着备用问卷登门。首次到访没见到人力资源部门，她把过程写成《新中大归来》。方毅和求非曲随后分别回应。",
+    "question": "名册能证明国贸专业，走访文章能确认调研分工。之后的实习或工作应由新的资料确认。",
+    "sources": [
+      {
+        "title": "浙大强化班《教务评论》试行第二期 · 第 11 页，管理沟通课各组发言及提案",
+        "url": "https://web.archive.org/web/20050530070004id_/http://ckc.zju.edu.cn:80/qhb/ases/doc/review/AprII2003/review2.pdf#page=11"
+      },
+      {
+        "title": "浙大强化班《教务评论》试行第四期 · 编者按，供稿人及年级",
+        "url": "https://web.archive.org/web/20050530064726id_/http://ckc.zju.edu.cn:80/qhb/ases/doc/review/MayII2003/preface.pdf#page=1"
+      },
+      {
+        "title": "浙大强化班《教务评论》试行第四期 · 第 7 页，Jianping Zhao 关于专业介绍会的反思",
+        "url": "https://web.archive.org/web/20050530081503id_/http://ckc.zju.edu.cn:80/qhb/ases/doc/review/MayII2003/content.pdf#page=7"
+      },
+      {
+        "title": "浙大强化班《教务评论》试行第四期 · 第 8 页，Xinmin Zhao、Ze Tao、Feiqu Qiu 等人的回应",
+        "url": "https://web.archive.org/web/20050530081503id_/http://ckc.zju.edu.cn:80/qhb/ases/doc/review/MayII2003/content.pdf#page=8"
+      },
+      {
+        "title": "浙大强化班《教务评论》试行第五期 · 第 9 页，李朵、温凌雁走访新中大",
+        "url": "https://web.archive.org/web/20050530080656id_/http://ckc.zju.edu.cn:80/qhb/ases/doc/review/JuneI2003/content.pdf#page=9"
+      },
+      {
+        "title": "浙大强化班《教务评论》试行第五期 · 第 10 页，方毅和求非曲参与讨论",
+        "url": "https://web.archive.org/web/20050530080656id_/http://ckc.zju.edu.cn:80/qhb/ases/doc/review/JuneI2003/content.pdf#page=10"
+      },
+      {
+        "title": "浙大强化班《教务评论》试行第五期 · 编者按，宣讲人、企业调研与作者",
+        "url": "https://web.archive.org/web/20050530075722id_/http://ckc.zju.edu.cn:80/qhb/ases/doc/review/JuneI2003/preface.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "2000-王东兴",
+    "title": "跨越两个行业的名字，怎样从合作论文里对上",
+    "key": "早期名册给出的毕业去向只有“浙大国际电磁院”。按这个单位找到的 Dongxing Wang，开始时做的是电磁材料，几乎看不出和今天的支付业务有什么关系。",
+    "story": "最有用的是一篇同时出现两位 Wang 的文章。对着首页的角标看，Dongxing Wang 此时在哈佛，合作的几位学者仍来自浙大。哈佛导师网站的作者简历又给出本科、研究生时间。2013 年的博士论文记录了他做光学天线的最后一段求学经历。 2019 年的访谈补上了较早的业务背景。王东兴当时关注支付服务商如何进入本地门店，翌年在杭州和深圳参与介绍消费券的使用安排。",
+    "now": "个人职业页把哈佛就读年份和蚂蚁国际放在一起。中文报道留下数字消费券与亚运业务的职务。再往后看，团队实习回顾提到并购整合，一份讨论跨境汇款的工作论文则让人看到他在行业讨论中的参与。",
+    "question": "从哈佛毕业到在蚂蚁负责业务，中间还缺一段可核的任职履历。团队后辈写过的工作与论文致谢，都不足以确认他的并购权限或具体交易。",
+    "sources": [
+      {
+        "title": "哈佛大学 Crozier 课题组 · IEEE 稿件第 12 页，Dongxing Wang 作者简历",
+        "url": "https://scholar.harvard.edu/files/crozier/files/78_crozier_ieee_jstqe_2013.pdf#page=12"
+      },
+      {
+        "url": "https://doi.org/10.1109/jstqe.2013.2282257",
+        "title": "IEEE 量子电子专题期刊 · 纳米天线综述及作者信息"
+      },
+      {
+        "url": "https://doi.org/10.1063/1.2209030",
+        "title": "浙江大学电磁研究团队 · 2006 年材料参数测量，JAP 署名单位"
+      },
+      {
+        "url": "https://doi.org/10.1063/1.2964187",
+        "title": "应用物理快报 · 可调整工作频率的电磁结构"
+      },
+      {
+        "title": "arXiv · 2009 年稿件第 1 页，浙大原合作者与已转往哈佛的 Dongxing Wang",
+        "url": "https://arxiv.org/pdf/0901.1350#page=1"
+      },
+      {
+        "url": "https://doi.org/10.1063/1.3111437",
+        "title": "应用物理快报 · 主动非线性材料，署名单位含哈佛工学院"
+      },
+      {
+        "title": "哈佛大学 DASH · 2013 年 9 月工程科学博士论文，标题页",
+        "url": "https://dash.harvard.edu/bitstreams/01ebc46b-82f2-456a-b799-e3fe3edf1a48/download#page=2"
+      },
+      {
+        "title": "哈佛大学 DASH · 学位论文导师与摘要",
+        "url": "https://dash.harvard.edu/bitstreams/01ebc46b-82f2-456a-b799-e3fe3edf1a48/download#page=4"
+      },
+      {
+        "title": "Dongxing Wang · 杭州、Ant International 及哈佛大学 2008–2013（职业页公开摘要）",
+        "url": "https://cn.linkedin.com/in/dongxing-wang-90ab1866"
+      },
+      {
+        "url": "https://www.bis.org/publications/working-paper-1385-competing-rails-crossborder-payments-banks-fintechs-and-stablecoins.pdf#page=8",
+        "title": "国际清算银行 · 工作论文 PDF 第 8 页，致谢列 Dongxing Wang（Ant International）"
+      },
+      {
+        "title": "国际清算银行 · 第 1385 号工作论文机构发布页，2026-10-19",
+        "url": "https://www.bis.org/publications/working-paper-1385-competing-rails-crossborder-payments-banks-fintechs-and-stablecoins"
+      },
+      {
+        "title": "人民网 · 2020-03-27 杭州首轮数字消费券，蚂蚁金服王东兴",
+        "url": "https://finance.people.com.cn/n1/2020/0327/c1004-31650633.html"
+      },
+      {
+        "title": "南方网 · 2023-11-24 广东体育产业讨论，王东兴在蚂蚁的两项职务",
+        "url": "https://economy.southcn.com/node_b416e11004/04ba8b93f1.shtml"
+      },
+      {
+        "title": "Aaron Pan · 在蚂蚁国际并购整合团队的暑期实习回顾",
+        "url": "https://www.linkedin.com/posts/aaron-pan-mba_what-surprised-me-most-during-my-summer-at-activity-7499061156775358465-f7fY"
+      },
+      {
+        "title": "十字财经在界面新闻刊发｜聚合支付与服务商，2019-11-29",
+        "url": "https://www.jiemian.com/article/3731146.html"
+      },
+      {
+        "title": "新浪深圳｜东门外贸优品活动及区域消费券，2020-09-10",
+        "url": "https://shenzhen.sina.cn/news/2020-09-10/detail-iivhvpwy6025696.d.html"
+      }
+    ]
+  },
+  {
+    "id": "2000-赵信敏",
+    "title": "从三本译著辨认出一位跨国学术项目经理",
+    "key": "斯坦福个人页写着 Xinmin Zhao，列了一本欧洲政治史和两本家庭教育书。中文书目中的三次译者署名，给出了她的中文姓名。",
+    "story": "再把时间往前推。浙大早期名册里，赵信敏的去向是复旦政治学。复旦的院友活动、研究院简报和英文会议材料把她从学生到学术管理岗位的经历接了起来。她曾为研究院的中美关系栏目做记者，也负责过学术运营。",
+    "now": "在斯坦福，她先在全球发展中心工作，再到中国经济与制度研究中心。研学参加者把她列在组织团队中。到 2026 年 11 月，研讨会活动页仍可核对其学术联络工作。",
+    "question": "公开履历没有写明在两所中心之间转岗的月份。参加者的致谢也没有交代每位组织人员分别负责哪一段行程。",
+    "sources": [
+      {
+        "title": "斯坦福大学 · 中国经济与制度研究中心 Xinmin Zhao 任职、教育与译作",
+        "url": "https://sccei.fsi.stanford.edu/people/xinmin-zhao"
+      },
+      {
+        "title": "个人公开职业页 · 任职、教育时间及译著",
+        "url": "https://www.linkedin.com/in/xinmin-zhao-273619123"
+      },
+      {
+        "title": "复旦发展研究院 · 2015 年与光明日报座谈，赵信敏的两项职务",
+        "url": "https://fddi.fudan.edu.cn/_t2515/d9/eb/c19132a186859/page.htm"
+      },
+      {
+        "title": "深圳少年儿童图书馆 · 《陪孩子度过青春期》2013 年书目索引",
+        "url": "https://ilas.szclib.org.cn/ILASOPAC/NTRdrBookRetr.do?LeftPubyearKey=2013&LeftPubyearType=pubyear&LeftSubjectKey=%E9%9D%92%E6%98%A5%E6%9C%9F&LeftSubjectType=subject&PageNum=10&ResearchSearchType=null&SearchKey=G&SearchType=classno&leftLibnameKey=SST&leftLibnameType=libname&researchSearchKey=null&searchWay=searchWayPrv"
+      },
+      {
+        "title": "豆瓣读书 · 复旦政治学译丛《军事革命与政治变革》中译本",
+        "url": "https://book.douban.com/subject/26423473/"
+      },
+      {
+        "title": "中国出版传媒商报 · 2015 年度第四季《海豚育儿哲学》合译著录",
+        "url": "https://www.cbbr.com.cn/contents/475/17769.html"
+      },
+      {
+        "title": "斯坦福大学 SCCEI · 2022–23 年报，中心成员名单",
+        "url": "https://fsi9-prod.s3.us-west-1.amazonaws.com/s3fs-public/2023-11/2023-sccei-annual_report-web.pdf#page=17"
+      },
+      {
+        "title": "斯坦福大学 · 2024 年首期中国暑期研学，16 名本科生参加",
+        "url": "https://fsi.stanford.edu/news/sccei-launches-inaugural-summer-study-program-aimed-understanding-chinas-economy"
+      },
+      {
+        "title": "项目参加者 Rahul Ajmera · 研学记录与组织人员致谢",
+        "url": "https://www.linkedin.com/posts/r-ajmera_this-summer-i-had-the-chance-to-visit-china-activity-7232791323299229696-BhjA"
+      },
+      {
+        "title": "斯坦福大学 · Daniel Yi Xu 研讨会活动页",
+        "url": "https://fsi.stanford.edu/events/daniel-yi-xu-sccei-seminar"
+      },
+      {
+        "title": "复旦发展研究院 · 黄以天解读美国退出《巴黎协定》，本期记者署名",
+        "url": "https://fddi.fudan.edu.cn/_t2515/ca/d3/c18965a182995/page.htm"
+      },
+      {
+        "title": "上海论坛简报 · 2016 年 4 月，英文职衔及姓名",
+        "url": "https://shanghaiforum.fudan.edu.cn/_upload/article/files/c8/77/692621d9414daa2e7cbc9c30458f/057b4048-87fe-477e-a700-8b48d8c01d5b.pdf#page=3"
+      },
+      {
+        "title": "斯坦福大学 King Center · 2020–21 年报，封面照片署名",
+        "url": "https://kingcenter.stanford.edu/sites/g/files/sbiybj16611/files/media/file/stanford_kingcenter_annualreport_2021_digital_version.pdf#page=12"
+      }
+    ]
+  },
+  {
+    "id": "2000-俞青青",
+    "title": "什么样的西溪，适合在夜里看",
+    "key": "俞青青读研时在西溪做调查。记者问起杭州秋景，她说可以等到夜里再去看水上的芦花。",
+    "story": "将近二十年后，设计项目和学术论文给出了两种不同的记录。在妙山村和东风河，俞青青负责决定如何配置植物。在生态公园调查中，她把现场观察变成研究数据，参与分析图表和初稿，留下了可以复核的贡献说明。",
+    "now": "她在中国美院教《植物造景》，也参与将两个城市公园里的疏林草地归纳成三类空间，研究怎样把观察转为可用的设计方法。",
+    "question": "公开履历没有逐项标明访学年份、晋升日期，也未披露每个设计合同的范围与金额。",
+    "sources": [
+      {
+        "title": "2005 年 10 月 19 日报道 · 对正在西溪做研究的浙大园林研究生的采访",
+        "url": "https://news.sina.com.cn/c/2005-10-19/01317203614s.shtml"
+      },
+      {
+        "title": "《生态学报》2011 年第 17 期 · PDF 第 17 页，参考文献 51、52",
+        "url": "https://files.sciengine.com/pdfs/1000-0933/67466D8CCC8B409FA1784EC77D944852.pdf#page=17"
+      },
+      {
+        "title": "中国美术学院 · 俞青青简历，七项代表论文、八项教学和科研工作",
+        "url": "https://www.caa.edu.cn/sz/zzfjs/yuqingqing/zyjl.htm"
+      },
+      {
+        "title": "中国美术学院 · 俞青青、访学经历及三项获奖工程的设计分工",
+        "url": "https://www.caa.edu.cn/sz/zzfjs/yuqingqing/hjqk.htm"
+      },
+      {
+        "title": "Forests 2023 · 生态公园植物研究，作者排序与贡献说明",
+        "url": "https://www.mdpi.com/1999-4907/14/5/946"
+      },
+      {
+        "title": "Journal of Chinese Architecture and Urbanism · 杭州和上海公园的疏林草地设计，2025 年上线",
+        "url": "https://accscience.com/journal/JCAU/articles/online_first/5247"
+      }
+    ]
+  },
+  {
+    "id": "2000-胡亦遂",
+    "title": "胡亦遂和同伴先给人搭测试环境，再把它交给 AI",
+    "key": "一个修改要同时经过多个后台服务才能知道对不对。对 Faire 的工程师来说，即使代码只改了一行，凑齐这些服务并让它们一起跑起来也要费功夫。",
+    "story": "早期的做法是给合并请求打上标签，让 Crafting 临时开出一套能跑完整测试的环境。后来，能成批写代码的助手让这个问题变得更迫切。联合创始人 Sumeet Vaidya 在采访里说，他和胡亦遂都遇到过工程团队扩大后资源与协调上的麻烦，预判同样的问题会发生在同时工作的多个智能体身上。",
+    "now": "两个人把原来为工程师准备的工具交给智能体。2026 年 3 月发布产品时，他们把客户能否让智能体在接近真实系统的条件下完成验证，作为新产品的一项具体用途。同日公布的融资总额为 550 万美元。",
+    "question": "可继续核对开发者产品与智能体产品各自的续费客户、实际用量和收入。公开资料尚不足以估算两位创始人的持股。",
+    "sources": [
+      {
+        "title": "高等学校教学资源网 · 浙大课程介绍中的四人 SRTP 项目",
+        "url": "https://www.cctr.net.cn/JingPin/CoursesIndex?id=3112"
+      },
+      {
+        "title": "Yisui Hu 公开履历 · 浙大学年、MatriX OS 项目及美国专利号",
+        "url": "https://www.linkedin.com/in/yisuihu"
+      },
+      {
+        "title": "Crafting · 两位联合创始人的分工和产品方向",
+        "url": "https://www.crafting.dev/about"
+      },
+      {
+        "title": "Engineering Leadership Community 嘉宾档案 · 早年工程岗位及创业职务",
+        "url": "https://sfelc.com/speaker/yisui-hu"
+      },
+      {
+        "title": "Crafting 公告 · 2026 年 3 月 9 日产品发布和 550 万美元种子轮",
+        "url": "https://www.globenewswire.com/news-release/2026/03/09/3252022/0/en/Crafting-Announces-General-Availability-of-Crafting-for-Agents-and-5-5M-Seed-Round-to-Build-Infrastructure-for-AI-Driven-Engineering.html"
+      },
+      {
+        "title": "The New Stack · 采访 CEO Sumeet Vaidya 及 Faire 工程团队",
+        "url": "https://thenewstack.io/crafting-ai-agents-platform/?p=22816626"
+      },
+      {
+        "title": "Crafting 客户案例 · Faire 如何为指定合并请求创建端到端测试环境",
+        "url": "https://www.crafting.dev/post/faire-case-study"
+      },
+      {
+        "title": "Crafting 客户案例 · Faire 如何把开发环境延伸至智能体",
+        "url": "https://www.crafting.dev/post/faire-agentic-stack-case-study"
+      },
+      {
+        "title": "美国专利 US8255550B1 · EMC 母案、11 位发明人和继续申请",
+        "url": "https://patents.google.com/patent/US8255550B1/en"
+      },
+      {
+        "title": "美国专利 US8527586B1 · 2012 年继续申请与 2013 年授权",
+        "url": "https://patents.google.com/patent/US8527586B1/en"
+      }
+    ]
+  },
+  {
+    "id": "2000-刘亚楠",
+    "title": "从视频检索到城市地图，她怎样找出一起变化的信号",
+    "key": "视频里的声音、画面和字幕不一定同时给出有效线索。2006 年，浙大参加 TRECVID 的报告里，刘亚楠排在作者首位，团队研究如何让这些信号相互补充。",
+    "story": "读博以后，刘亚楠连续主持了几项相关课题。后来她和周志光等人面对另一类材料。一个城市的空气质量会随时间变，也会随监测点变。只看一张表，很难知道哪些位置的变化趋势相近。论文把空间、时间和不同指标放到同一组可视分析工具中，后来也研究了地区经济数据。",
+    "now": "从共同署名还能看见一段跨校合作。2006 年报告的第二位作者吴飞，在浙大 2020 年的访问学者公示里再次和她并列。2026 年底，浙财学院记录了她在学生论坛上的点评工作。",
+    "question": "个人页列的是代表作。后续可继续查阅在研课题及结题成果，图表版本以期刊更正为准。",
+    "sources": [
+      {
+        "url": "https://info.zufe.edu.cn/szdw/fjs/lyn/grjj1.htm",
+        "title": "浙江财经大学教师页 · 浙大本科与博士、任职和美国访学"
+      },
+      {
+        "url": "https://info.zufe.edu.cn/szdw/fjs/lyn/lwyzz.htm",
+        "title": "浙江财经大学教师页 · 18 篇代表作及卷页次序"
+      },
+      {
+        "url": "https://info.zufe.edu.cn/szdw/fjs/lyn/ktyshfw.htm",
+        "title": "浙江财经大学教师页 · 4 个主持项目及浙大授权专利号"
+      },
+      {
+        "title": "美国国家标准与技术研究院 · 浙江大学参加 TRECVID 2006 的原始报告",
+        "url": "https://www-nlpir.nist.gov/projects/tvpubs/tv6.papers/zhejiang.pdf#page=1"
+      },
+      {
+        "title": "浙江大学人力资源处 · 2020–2021 学年国内访问学者公示（二）第 16 项",
+        "url": "https://hr.zju.edu.cn/cn/2020/0716/c29598a2171618/page.htm"
+      },
+      {
+        "title": "浙江财经大学 · 2026 年 12 月第八期研究生论坛",
+        "url": "https://info.zufe.edu.cn/info/1074/20180.htm"
+      },
+      {
+        "title": "《计算机辅助设计与图形学学报》2018 · 地理空间数据综述及通讯作者",
+        "url": "https://www.jcad.cn/cn/article/pdf/preview/10.3724/SP.J.1089.2018.17127.pdf#page=1"
+      },
+      {
+        "title": "浙财科研处 · 纵向项目列表第 377 项",
+        "url": "https://kyc.zufe.edu.cn/info/1128/6142.htm"
+      },
+      {
+        "title": "Journal of Visualization · 2023 年 GDP 可视分析论文图示更正",
+        "url": "https://link.springer.com/content/pdf/10.1007/s12650-023-00938-y.pdf#page=1"
+      },
+      {
+        "title": "浙江省科技奖名单转载 · 获奖项目与五位完成人次序",
+        "url": "https://m.maigoo.com/news/688645.html"
+      }
+    ]
+  },
+  {
+    "id": "2000-杨波",
+    "title": "一张论文署名表、一笔 90 万元的交易和两种持股比例",
+    "key": "杨波和赵一共同署名研究光伏并网的论文时，两人都还没有入股禾迈。要理解这支团队怎样走出实验室，得把任职、技术转让和出资分别排到时间线上。",
+    "story": "2013 年杨波已是股东。2015 年他和邵建雄合伙成立信果投资，同年赵一进入研发中心。两年后杨波正式出任总经理，浙大随后挂牌转让九项专利。问询回复按产品逐项列出应用位置，有些只覆盖一段电路。买入的专利、实验室公开理论和公司自己开发的技术在产品中同时发挥作用。",
+    "now": "信果投资后来更名为海南信荷。它在 2026 年把一部分股份转给了一只由两名合伙人认购的基金。新旧持股人一致行动，总持股没变。过户后能按出资额折到杨波名下的部分却变少了，因为公告没有给出两人在基金里的份额。",
+    "question": "下一步应核对基金份额或收益分配条款，以及新增储能业务的毛利率、回款和现金占用。现有合并财报不足以逐项回答。",
+    "sources": [
+      {
+        "title": "索比光伏网 · 杨波教育经历及在校年份，早期任职表述另核",
+        "url": "https://www.solarbe.com/Celebrity/201705/25/185.html"
+      },
+      {
+        "title": "浙大校友刊物 · 2004 届电子信息工程、2006 届电力电子与电力传动，PDF 第 49 页",
+        "url": "https://qiniu.attachment.usho.cn/www/upload/9ababaa0aaa6d518fdce3facbd6688a4.pdf#page=49"
+      },
+      {
+        "title": "禾迈公告 2026-037 · 杨波履历和过户前持股，PDF 第 5 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-09-22/1225574153.PDF#page=5"
+      },
+      {
+        "title": "禾迈公告 2026-037 · 第三届董事会聘任经理，PDF 第 2 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-09-22/1225574153.PDF#page=2"
+      },
+      {
+        "title": "索比光伏网 · 禾迈总经理杨波的创业者身份及研究背景",
+        "url": "https://news.solarbe.com/201806/28/289666.html"
+      },
+      {
+        "title": "科技部 · 2016 年度国家自然科学奖二等奖名单，第 39 项",
+        "url": "https://www.most.cn/ztzl/gjkxjsjldh/jldh2016/jldh16jlgg/201701/t20170105_130201.html"
+      },
+      {
+        "title": "禾迈招股说明书 · 国家自然科学基金青年项目和研发分工，PDF 第 80 页",
+        "url": "https://www.jjckb.cn/download/2021121524.pdf#page=80"
+      },
+      {
+        "title": "禾迈官网 · 2026 年度经营部署会议，杨波阐述光伏与储能方向",
+        "url": "https://www.hoymiles.com/zh/company-event/hoymiles-annual-summary-deployment-conference-2025-2026.html"
+      },
+      {
+        "title": "禾迈上市首轮问询回复 · 杨波历次出资与取得股份，PDF 第 92 页",
+        "url": "https://qccdata.qichacha.com/ReportData/PDF/9ee5c12891c468d02a1b193dd0bbc48c.pdf#page=92"
+      },
+      {
+        "title": "禾迈上市首轮问询回复 · 杨波、赵一入股与入职的年月，PDF 第 132 页",
+        "url": "https://qccdata.qichacha.com/ReportData/PDF/9ee5c12891c468d02a1b193dd0bbc48c.pdf#page=132"
+      },
+      {
+        "title": "禾迈上市首轮问询回复 · 技术来源及产品用途对照，PDF 第 150 页",
+        "url": "https://qccdata.qichacha.com/ReportData/PDF/9ee5c12891c468d02a1b193dd0bbc48c.pdf#page=150"
+      },
+      {
+        "title": "禾迈上市首轮问询回复 · 局部电路、对应产品及收入测算限制，PDF 第 151 页",
+        "url": "https://qccdata.qichacha.com/ReportData/PDF/9ee5c12891c468d02a1b193dd0bbc48c.pdf#page=151"
+      },
+      {
+        "title": "禾迈上市首轮问询回复 · 公示期、挂牌与受让价格，PDF 第 152 页",
+        "url": "https://qccdata.qichacha.com/ReportData/PDF/9ee5c12891c468d02a1b193dd0bbc48c.pdf#page=152"
+      },
+      {
+        "title": "禾迈 2025 年报 · 海南信荷曾用名，PDF 第 5 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225266006.PDF#page=5"
+      },
+      {
+        "title": "禾迈公告 2026-004 · 基金认购人与协议安排，PDF 第 3 页",
+        "url": "https://star.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-02-14/688032_20260214_D7U6.pdf#page=3"
+      },
+      {
+        "title": "禾迈公告 2026-040 · 9 月 24 日过户登记、转让前后对比，PDF 第 2 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-09-29/1225584094.PDF#page=2"
+      },
+      {
+        "title": "禾迈 2026 年三季报 · 前三季度损益、营收和现金流，PDF 第 1 页",
+        "url": "https://dataclouds.cninfo.com.cn/shgonggao/hsomarket/2026/20261030/ec8b468f9ee145a5b4eb454f48b1a82e.PDF#page=1"
+      },
+      {
+        "title": "禾迈 2026 年三季报 · 合伙人和一致行动关系，PDF 第 6 页",
+        "url": "https://dataclouds.cninfo.com.cn/shgonggao/hsomarket/2026/20261030/ec8b468f9ee145a5b4eb454f48b1a82e.PDF#page=6"
+      },
+      {
+        "title": "禾迈公告 2026-049 · 12 月 2 日前十名股东，PDF 第 1 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-12-08/1225710647.PDF#page=1"
+      }
+    ]
+  },
+  {
+    "id": "2000-郑杭峰",
+    "title": "从动物科学到车桥，回国接班后先看哪笔账",
+    "key": "接手车桥厂时，郑杭峰面临一个具体问题。工厂有产值，账面上却很难留下利润。",
+    "story": "他在校园里经营过小店，留英时见过自动化生产线。面对车桥厂，第一步是调整经营班子。2008 年前后，他又带着市场部和生产部的人一起走访整车厂与同行。两组人要回答同一个问题，客户想买的前轴，工厂能不能稳定地造出来。",
+    "now": "访谈把技改投入写作 500 万元。另一份独立的文件记录了产品的一处改变。2011 年授权的前轴实用新型把中部做得更低，使车门有条件更靠近地面。郑杭峰是唯一列名的发明人。",
+    "question": "改造前后的毛利率、主要客户和产能利用率仍缺财务资料。访谈说到的产值和上市设想尚无兑现依据。",
+    "sources": [
+      {
+        "title": "杭州侨联 · 郑杭峰访谈，2011 年 11 月 14 日（旧页暂未直达）",
+        "url": "https://ql.hangzhou.gov.cn/art/2011/11/14/art_1229597896_6807.html"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN201931939U/zh",
+        "title": "一种汽车前轴 · 郑杭峰的实用新型说明与授权日期"
+      },
+      {
+        "title": "2011 年浙江省前两批拟认定高新技术企业名单 · 第 150 项，转载",
+        "url": "https://zjtax.net/TrainingDetail_5571.html"
       }
     ]
   }

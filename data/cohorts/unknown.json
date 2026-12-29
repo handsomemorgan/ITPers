@@ -15,7 +15,7 @@
       "role": "首席合规官（据公司报道）",
       "asof": "2026-11-12",
       "education": "浙江大学建筑工程学院土木工程专业、竺可桢学院创新与创业管理强化班本科毕业。",
-      "career": "早年在每日互动负责总经办、法务部工作。2019 年出任副总经理、董事会秘书，2022 年 5 月任期届满离任。公司后续新闻称其为首席合规官。2026 年还参与数据基础设施标准工作，讨论 AI 产品中开发、管理与应用的职责分配。",
+      "career": "2015 年 1 月加入每日互动，早年负责总经办、法务部工作。2019 年出任副总经理、董事会秘书，2022 年 5 月任期届满离任。公司后续新闻称其为首席合规官。2026 年还参与数据基础设施标准工作，讨论 AI 产品中开发、管理与应用的职责分配。",
       "caution": "浙江证监局因每日互动信息披露违法行为，于 2021 年 10 月 18 日对时任副总经理、董事会秘书李浩川给予警告并罚款 60 万元。",
       "revision": "补充核对",
       "rank": 60,
@@ -35,7 +35,24 @@
           "sources": [
             {
               "title": "每日互动｜GAI 生态合作伙伴大会，2026-11-12",
-              "url": "https://www.hangzhou2022.cn/ztzl/jxwdmds/dmdsxgxw/202105/t20210514_31202.shtml"
+              "url": "https://www.ge.cn/news/news-details/551"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-02",
+          "kind": "行业分享",
+          "title": "在生态合作伙伴大会上讲企业为什么需要独立的检查环节",
+          "text": "李浩川以每日互动首席合规官身份发言。他用公司财务、法务、内控各负其责的例子，解释企业在引入 AI 协作后为何仍要安排独立检查。",
+          "match": "11 月 2 日的活动报道和 11 月 12 日的产品报道分别注明发布日期，后者未认定为第二场演讲。",
+          "sources": [
+            {
+              "title": "每日互动｜2026 年 11 月 2 日 GAI 生态合作伙伴大会报道",
+              "url": "https://www.ge.cn/news/news-details/546"
+            },
+            {
+              "title": "每日互动｜2026 年 11 月 12 日产品与渠道合作报道",
+              "url": "https://www.ge.cn/news/news-details/551"
             }
           ]
         },
@@ -48,7 +65,7 @@
           "sources": [
             {
               "title": "全国数据标准化技术委员会｜N062026001，WG6 会议纪要第 5 页",
-              "url": "https://pitchhub.36kr.com/project/1678561556509704"
+              "url": "https://www.tc609.org.cn/tc609/WG6gzz/202606/389805742f0c47af8f5c0a63b5fd2b50/files/dbbf24feda714b05a936772dab9b8368.pdf#page=5"
             }
           ]
         },
@@ -79,6 +96,19 @@
             {
               "title": "每日互动募集说明书｜第 72 页，方毅控制的其他企业",
               "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-07-08/f241b1a0-1c15-4c61-8a80-1afcacf4021f.PDF#page=72"
+            }
+          ]
+        },
+        {
+          "date": "2015-01",
+          "kind": "任职起点",
+          "title": "从年度报告确认入职每日互动的月份",
+          "text": "每日互动 2021 年年度报告在管理人员履历中列李浩川毕业于浙江大学，2015 年 1 月加入公司。报告列示的副总经理、董事会秘书是编制年报时的职务。",
+          "match": "入职与任命董事会秘书是两个时间点，按公司披露区分。",
+          "sources": [
+            {
+              "title": "每日互动｜2021 年年度报告第 59 页，李浩川入职月份及当年职务",
+              "url": "https://disc.szse.cn/download/disc/disk03/finalpage/2022-04-16/14a63c0b-e0a2-4e6f-9dc9-89e7c534e90b.PDF#page=59"
             }
           ]
         }
@@ -133,6 +163,27 @@
         }
       ],
       "updates": [
+        {
+          "date": "2022–2024",
+          "kind": "企业研发",
+          "title": "从食物的外形转向饮料的配料和稳定性",
+          "text": "在雀巢新加坡研发团队任职期间，Wen Wang 的名字出现在三份雀巢国际申请里。第一份涉及食品或饮料配料，随后两份分别涉及燕麦原料和即饮植物饮料。Ching Theng Tan 同时出现在前两份名单中，Seinn Lae Waing 同时出现在第一和第三份。",
+          "match": "按任职时间、雇主、食品设计方向及合作团队交叉匹配。三次公开日期为 2022 年 12 月 8 日、2024 年 4 月 25 日和 10 月 17 日，均为申请公开，未据此认定授权或量产。",
+          "sources": [
+            {
+              "url": "https://patents.google.com/patent/WO2022253662A1/en",
+              "title": "WO2022253662A1 · Food or beverage ingredient composition"
+            },
+            {
+              "url": "https://patents.google.com/patent/WO2024084055A1/en",
+              "title": "WO2024084055A1 · LIQUID FOODSTUFF COMPRISING β-GLUCAN; HYDROLYSATE FROM AN OAT-BASED MATERIAL; AND RELATED METHODS"
+            },
+            {
+              "url": "https://patents.google.com/patent/WO2024213529A1/en",
+              "title": "WO2024213529A1 · Ready-to-drink plant-based beverages with improved stability"
+            }
+          ]
+        },
         {
           "date": "2019—2021",
           "kind": "共同研究",
@@ -189,6 +240,23 @@
           ]
         },
         {
+          "date": "2017–2021",
+          "kind": "美国申请",
+          "title": "两件同名申请怎样追溯到一项变形食品研究",
+          "text": "Wen Wang 与 Lining Yao 等七人署名的变形食品申请于 2017 年 10 月 18 日提交，2019 年另提交继续申请。后者首段明列母案号 15/787,639。两份申请都以 Wen Wang 为首位发明人，与 MIT 合作团队及论文方向吻合。",
+          "match": "按同一研究脉络记载。母案及继续申请分别在 2019 年 12 月和 2021 年 1 月出现因未答复审查意见而放弃的记录，未将两份公开文本计为两次授权。",
+          "sources": [
+            {
+              "url": "https://patents.google.com/patent/US20180103678A1/en",
+              "title": "US20180103678A1 · Methods and Apparatus for Shape-Changing Food"
+            },
+            {
+              "url": "https://patents.google.com/patent/US20190320705A1/en",
+              "title": "US20190320705A1 · Methods and Apparatus for Shape-Changing Food"
+            }
+          ]
+        },
+        {
           "date": "博士后阶段",
           "kind": "跨校核验",
           "title": "三所高校留下的项目与专业记录",
@@ -217,7 +285,7 @@
       "status": "人物资料",
       "major": "法学",
       "note": "律所英文履历明确写明在浙大竺可桢学院辅修 ITP，北美浙大校友会中文资料印证。能核到 2009 届，尚未找到入学或入班年，暂不倒推年级。",
-      "summary": "郑巧晶（Qiaojing Ella Zheng）在硅谷和旧金山办理劳动与民权诉讼，同时主持亚裔诉讼与金融业务、人工智能与技术诉讼业务。律所列出的代表事项包括老虎证券在美经纪商牌照。",
+      "summary": "郑巧晶在硅谷和旧金山处理劳动争议、民权与金融业务。她曾办理经纪商牌照。2026 年作为首席代理律师，代表一名前工程师就提出 AI 安全疑虑后遭解雇的争议起诉 xAI 和 SpaceX。",
       "category": "专业服务/金融",
       "org": "Sanford Heisler Sharp McKnight",
       "role": "帕洛阿尔托及旧金山办公室管理合伙人",
@@ -249,6 +317,61 @@
             {
               "title": "Attorney at Law Magazine｜郑巧晶谈人工智能相关诉讼，2026-11-25",
               "url": "https://attorneyatlawmagazine.com/stories/attorney-interview/qiaojing-ella-zheng"
+            },
+            {
+              "title": "Sanford Heisler Sharp McKnight｜郑巧晶的 ITP 经历、职务和代表事项",
+              "url": "https://sanfordheisler.com/team/qiaojing-ella-zheng/"
+            }
+          ]
+        },
+        {
+          "date": "2026-06",
+          "kind": "诉讼代理",
+          "title": "代理前工程师就提出 AI 安全疑虑后的解雇提起诉讼",
+          "text": "加州圣克拉拉县高等法院案号 26CV495445。原告称在公司内部提出 AI 安全和合规疑虑后遭到报复，起诉 xAI 与 SpaceX。律所将郑巧晶列为原告首席代理律师，6 月 9 日的诉状署名页也有她的姓名。",
+          "match": "按律所案件页、新闻稿和诉状列明代理角色。报复属于原告主张，未查得可据以认定责任的终局裁判。",
+          "sources": [
+            {
+              "title": "Sanford Heisler Sharp McKnight · 圣克拉拉县法院 26CV495445 案件及承办律师",
+              "url": "https://sanfordheisler.com/case/ai-and-technology-litigation-cases/sanford-heisler-sharp-mcknight-files-lawsuit-against-xai-and-spacex-on-behalf-of-former-xai-engineer-fired-for-raising-ai-safety-concerns/"
+            },
+            {
+              "title": "律所新闻稿 · 代理分工与原告主张，2026 年 6 月",
+              "url": "https://sanfordheisler.com/press-releases/sanford-heisler-sharp-mcknight-files-lawsuit-against-xai-and-spacex-on-behalf-of-former-xai-engineer-fired-for-raising-ai-safety-concerns/"
+            },
+            {
+              "title": "公开诉状副本 · 2026 年 6 月 9 日署名页，县级法院案件",
+              "url": "https://assets.alm.com/0e/36/f54e4dcb4b3fac8185558dec28a1/2026-06-08-complaint-devin-kim-v-xai-and-spacex-1.pdf#page=18"
+            }
+          ]
+        },
+        {
+          "date": "2026-04-17",
+          "kind": "法院文件",
+          "title": "在加州北区联邦法院案件中担任原告代理律师",
+          "text": "在涉及 Vir Biotechnology 的 3:25-cv-09682-TSH 案中，法院文件 32 将郑巧晶和 Sarah Chu 列为原告律师。文件处理诉讼中当事人如何使用及保护证据材料，法官在 4 月 17 日签署。",
+          "match": "美国政府出版局保存的法院原件可核实姓名、事务所及代理方。程序性裁定没有判定实体争议胜负。",
+          "sources": [
+            {
+              "title": "美国政府出版局 GovInfo · 加州北区联邦法院案卷 3:25-cv-09682-TSH，文件 32，代理律师名单",
+              "url": "https://www.govinfo.gov/content/pkg/USCOURTS-cand-3_25-cv-09682/pdf/USCOURTS-cand-3_25-cv-09682-3.pdf#page=1"
+            },
+            {
+              "title": "加州北区联邦法院 · 双方代理团队与法官签署的证据保密安排，2026 年 4 月 17 日",
+              "url": "https://www.govinfo.gov/content/pkg/USCOURTS-cand-3_25-cv-09682/pdf/USCOURTS-cand-3_25-cv-09682-3.pdf#page=13"
+            }
+          ]
+        },
+        {
+          "date": "2025-05-28",
+          "kind": "行业认可",
+          "title": "入选加州法律媒体《Daily Journal》年度女性律师名单",
+          "text": "律所当日通报郑巧晶获选 2025 年 Top Women Lawyers，同时介绍她在旧金山和帕洛阿尔托办公室的职务。",
+          "match": "该项依据律所的获选公告，按公告日期记录。",
+          "sources": [
+            {
+              "title": "Sanford Heisler Sharp McKnight · 《Daily Journal》2025 年度女性律师名单，5 月 28 日",
+              "url": "https://sanfordheisler.com/press-releases/sanford-heisler-sharp-mcknights-zheng-named-among-2025s-top-women-lawyers-by-the-daily-journal-for-exceptional-litigation-results-and-prodigious-community-service/"
             },
             {
               "title": "Sanford Heisler Sharp McKnight｜郑巧晶的 ITP 经历、职务和代表事项",
@@ -303,6 +426,10 @@
         {
           "title": "律所人物访谈｜郑巧晶与校友带来的职场问题",
           "url": "https://sanfordheisler.com/profile-for-qiaojing-ella-zheng/"
+        },
+        {
+          "title": "律所业务介绍 · 人工智能与技术诉讼团队和代表事项",
+          "url": "https://sanfordheisler.com/case/ai-and-technology-litigation-cases/"
         }
       ]
     },
@@ -447,6 +574,12 @@
             }
           ]
         }
+      ],
+      "sources": [
+        {
+          "title": "管理学院实习生自述转载 · 在硅谷的团队分工与调研过程",
+          "url": "https://www.sohu.com/a/27207492_114819"
+        }
       ]
     },
     {
@@ -454,13 +587,13 @@
       "kind": "年级待核",
       "status": "人物资料",
       "major": "能源工程",
-      "note": "两档访谈均提及浙大创业班，《创业播客》点名杨世远是其 ITP 同学。2010 年为高考年份，尚未找到原班名册。",
-      "summary": "做过咨询和旅行平台，后来为降低电商履约成本迁到安吉，和合伙人从卖挂耳咖啡走到经营咖啡馆。",
+      "note": "自述与节目同学记录提及浙大创业班；2010 年高考、2014 年双学位毕业及杨世远的同学关系均支持继续查 2010 级，尚缺直接标注其年级的材料。",
+      "summary": "林高健从文旅创业转到咖啡电商，回安吉安置供应链与直播团队，又把老宅改成村咖。2023 年安吉县政企恳谈会列他为趣朴食品科技（湖州）有限公司执行董事兼总经理。2026 年他带铁狗咖啡团队到上海测试新口味。",
       "category": "创业/消费品牌",
       "org": "铁狗咖啡 / 创业播客",
       "role": "铁狗咖啡创始人、播客主播",
       "asof": "2026-05-02",
-      "education": "浙江大学能源工程与创新创业管理双学位。",
+      "education": "2014 年从浙江大学双学位毕业。个人访谈列能源工程与创新创业管理。",
       "career": "曾在麦肯锡工作，后任 Treep 旅行 CEO。铁狗咖啡从线上走向安吉、杭州等地的线下门店。他还主持《创业播客》，采访共同创业的同学和跨界转型的校友。",
       "revision": "新增名录",
       "rank": 27,
@@ -480,6 +613,10 @@
         {
           "title": "咖啡馆南迁记 · 林高健、王之源访谈，2025-01-05",
           "url": "https://finance.sina.com.cn/wm/2025-01-05/doc-inecxiyt2662902.shtml"
+        },
+        {
+          "title": "中国青年报 · 回家，在戏楼中开个乡村咖啡店，2023 年 10 月 31 日",
+          "url": "https://news.youth.cn/sh/202310/t20231031_14878599.htm"
         }
       ],
       "updates": [
@@ -490,6 +627,23 @@
           "text": "在上海国际咖啡文化节，林高健讲解团队怎样把杭州的城市印象做成一杯饮料。用奶油和淀粉造型，再以黑糖和苹果醋调出酸甜口感。",
           "match": "记者在展会直接采访创始人。",
           "sources": [
+            {
+              "title": "澎湃新闻 · 上海咖啡文化节的西湖醋鱼咖啡，2026-05-02",
+              "url": "https://finance.sina.com.cn/wm/2026-05-02/doc-inhwppvz2158990.shtml"
+            }
+          ]
+        },
+        {
+          "date": "2026-04-30",
+          "kind": "经营案例",
+          "title": "为何暂停杭州门店营业，把四人团队带到上海",
+          "text": "林高健在上海受访时估计，安吉戏茶所约 85% 的顾客来自上海。团队暂时关掉杭州的一家店，四人到嘉年华直接了解消费者对豆子和白茶拿铁等特调的偏好。",
+          "match": "估算只针对戏茶所客源。报道时间早于另一篇对西湖醋鱼咖啡的报道，属同场活动。",
+          "sources": [
+            {
+              "title": "上海咖啡嘉年华现场采访 · 林高健谈客群、选品与市场调研，2026 年 4 月 30 日",
+              "url": "https://finance.sina.com.cn/jjxw/2026-04-30/doc-inhwhenh6221315.shtml"
+            },
             {
               "title": "澎湃新闻 · 上海咖啡文化节的西湖醋鱼咖啡，2026-05-02",
               "url": "https://finance.sina.com.cn/wm/2026-05-02/doc-inhwppvz2158990.shtml"
@@ -510,6 +664,36 @@
             {
               "title": "Apple 播客 · 《创业播客》节目目录及主播署名",
               "url": "https://podcasts.apple.com/cn/podcast/%E5%88%9B%E4%B8%9A%E6%92%AD%E5%AE%A2/id1524315888"
+            }
+          ]
+        },
+        {
+          "date": "2023-10-31",
+          "kind": "经营案例",
+          "title": "北京一个月房租与安吉一年的比较",
+          "text": "他回忆，团队最初想把供应链和直播基地一起迁往安吉，后来遇到一座租金约为原址十二分之一的老宅，便租下来做戏楼咖啡。受访时称团队前后开过八家咖啡店。",
+          "match": "租金对比是受访者针对两个地点的描述。八家为当时累计开设数，不能当作当前在营门店。",
+          "sources": [
+            {
+              "title": "中国青年报 · 回家，在戏楼中开个乡村咖啡店，2023 年 10 月 31 日",
+              "url": "https://news.youth.cn/sh/202310/t20231031_14878599.htm"
+            }
+          ]
+        },
+        {
+          "date": "2023-06-29",
+          "kind": "企业职务",
+          "title": "以趣朴食品科技负责人身份参加安吉县政企恳谈会",
+          "text": "县域乡村创业青年人才恳谈会报道把林高健列为趣朴食品科技（湖州）有限公司执行董事兼总经理。",
+          "match": "姓名、县域和食品创业背景吻合。按当次职务记录，未核实其后变更、个人出资或各咖啡品牌与公司的产权关系。",
+          "sources": [
+            {
+              "title": "潮新闻 · 安吉县第四十四期政企恳谈会的企业职务，2023 年 6 月 29 日",
+              "url": "https://tidenews.com.cn/news.html?id=2510305"
+            },
+            {
+              "title": "中国青年报 · 回家，在戏楼中开个乡村咖啡店，2023 年 10 月 31 日",
+              "url": "https://news.youth.cn/sh/202310/t20231031_14878599.htm"
             }
           ]
         },
@@ -536,6 +720,23 @@
             {
               "title": "咖啡馆南迁记 · 林高健、王之源访谈，2025-01-05",
               "url": "https://finance.sina.com.cn/wm/2025-01-05/doc-inecxiyt2662902.shtml"
+            },
+            {
+              "title": "《老板来了》林高健专访 · 从咨询到旅行、咖啡",
+              "url": "https://www.xiaoyuzhoufm.com/episode/6564ab09ce2ee31e8f98d97e"
+            }
+          ]
+        },
+        {
+          "date": "2014",
+          "kind": "毕业与工作",
+          "title": "毕业后从咨询转向文旅创业",
+          "text": "《中国青年报》记载，2014 年拿到浙大双学位后，他在上海一家外资咨询公司工作了四年，随后前往北京从事文旅创业。",
+          "match": "同篇报道写明戏楼咖啡、安吉创业及毕业年份，与本人访谈相互印证。",
+          "sources": [
+            {
+              "title": "中国青年报 · 回家，在戏楼中开个乡村咖啡店，2023 年 10 月 31 日",
+              "url": "https://news.youth.cn/sh/202310/t20231031_14878599.htm"
             },
             {
               "title": "《老板来了》林高健专访 · 从咨询到旅行、咖啡",
@@ -607,6 +808,23 @@
             {
               "title": "《创业播客》Vol.12 · 创业班同学王卓与联名咖啡，2023-10-22",
               "url": "https://podcasts.apple.com/hk/podcast/vol-12-%E4%BB%8E%E6%B5%99%E5%A4%A7%E5%88%9B%E4%B8%9A%E7%8F%AD%E7%8F%AD%E8%8A%B1%E5%88%B0%E7%9B%8A%E7%94%9F%E8%8F%8C%E5%A5%B3%E6%80%BB%E8%A3%81-%E8%81%8A%E8%81%8A%E8%82%A0%E9%81%93%E6%8A%97%E8%80%81%E5%92%8C%E4%BE%BF%E4%BE%BF%E5%BD%A2%E7%8A%B6/id1524315888?i=1000632153135"
+            }
+          ]
+        },
+        {
+          "date": "2024-05-17",
+          "kind": "品牌运营",
+          "title": "从面向企业的原料优势到让消费者记住品牌",
+          "text": "王卓在行业采访中说，MBB 虽有科拓生物的研究支持，面向普通消费者仍是新品牌。她谈到用检测服务和产品形态做差异化，并把提高消费者辨识度列为难题。",
+          "match": "采访和科拓生物报告均使用品牌 CEO 头衔。这里记录本人经营思路，不延伸为集团职务或产品功效结论。",
+          "sources": [
+            {
+              "title": "食安行业媒体专访 · MBB 品牌 CEO 王卓谈终端品牌经营，2024 年 5 月 17 日",
+              "url": "https://www.sohu.com/a/779551088_121034388"
+            },
+            {
+              "title": "科拓生物 2024 年度 ESG 报告 · 品牌活动（PDF 第 18 页）",
+              "url": "https://static.cninfo.com.cn/finalpage/2025-04-23/1223215834.PDF#page=18"
             }
           ]
         },
@@ -683,6 +901,19 @@
           ]
         },
         {
+          "date": "2019-02-12",
+          "kind": "企业登记",
+          "title": "铂年学堂项目页上的两种公司名称",
+          "text": "投资界项目页登记区列杭州云之清科技有限公司于 2019 年 2 月 12 日成立，注册资本 161.81 万元，法定代表人栏为王卓。项目介绍另用铂年（杭州）文化科技有限公司。",
+          "match": "成立日期与资料页所列代表人是两个字段。未核得更名登记或两家主体的股权文件，不能把两者合并计算。",
+          "sources": [
+            {
+              "title": "投资界 · 铂年学堂项目介绍与杭州云之清科技有限公司工商摘要",
+              "url": "https://vc.pedaily.cn/company/662254.html"
+            }
+          ]
+        },
+        {
           "date": "2019",
           "kind": "创业",
           "title": "从老年大学热门课要摇号找到需求",
@@ -702,148 +933,21 @@
       ]
     },
     {
-      "name": "罗佳驹",
-      "kind": "年级待核",
-      "status": "人物资料",
-      "note": "投资界明确提及本科期间接受浙大创业管理强化班培养。企业团队页也列出竺可桢学院 ITP，具体年级待核。",
-      "summary": "参与过线下培训、本地即时零售和在线英语教育。创办 Panda ABC 后，分别用一对四小班和面向更多人的主题课服务不同学习阶段。",
-      "category": "创业/教育",
-      "org": "学智教育／小美快购／Panda ABC",
-      "role": "连续创业者、潘哒董事长（历史）",
-      "asof": "2020-01 校方报道，后续职务待核",
-      "education": "本科在浙大创业管理强化班学习。企业介绍列浙江大学竺可桢学院创新与创业管理强化班。参加求是强鹰实践成长计划。",
-      "career": "企业履历列其为学智教育创始人、小美快购联合创始人。与梅杰、林清豹共同参与潘哒创业。浙大 2020 年报道以潘哒董事长身份获评强鹰之星，后任强鹰导师。国家高等教育智慧教育平台收录其互联网教育创业课程。",
-      "caution": "学校活动稿写杭州潘哒网络科技，企业招聘页与项目库写杭州潘哒教育科技。按品牌合并讲述，未据此认定两个公司名称属于同一登记主体。董事长是早期称谓。",
-      "tag": "国内代表",
-      "revision": "新增名录",
-      "rank": 35,
-      "enroll": [
-        {
-          "title": "投资界 · Panda ABC 的三位浙大强化班创业者与课程设计，2019-04-29",
-          "url": "https://m.pedaily.cn/news/442679"
-        },
-        {
-          "title": "杭州潘哒教育科技 · 企业介绍与三位高管的 ITP 履历",
-          "url": "https://m.zhipin.com/companys/00f116bafad0fe1e1nN83dm9E1Y~.html"
-        }
-      ],
-      "updates": [
-        {
-          "date": "2020-01-05",
-          "kind": "校友活动",
-          "title": "从学员到强鹰导师",
-          "text": "浙江大学报道他在强鹰迎春会获强鹰之星称号。活动纪要记录他分享了先前项目获并购和新团队融资的经历，后续招募材料将他列为由学员转为导师的四位校友之一。",
-          "match": "校方、活动纪要和招募材料相互印证。强鹰与 ITP 为不同项目。",
-          "sources": [
-            {
-              "title": "浙江大学 · 强鹰创新创业新力量迎春会，2020-01-09",
-              "url": "https://www.zju.edu.cn/2020/0109/c32862a1947443/pagem.htm"
-            },
-            {
-              "title": "浙大强鹰活动纪要 · 罗佳驹从强鹰学员到分享嘉宾",
-              "url": "https://blog.sina.com.cn/s/blog_6b84aa070102z59s.html"
-            },
-            {
-              "title": "求是强鹰招募介绍 · 从学员转为导师的四位校友",
-              "url": "https://www.sohu.com/a/347730217_689025"
-            }
-          ]
-        },
-        {
-          "date": "2019-04-29",
-          "kind": "融资",
-          "title": "一亿元 A 轮的三种日期",
-          "text": "投资界 4 月 29 日报道团队于 2018 年 12 月完成一亿元 A 轮，列险峰、顺为、钟鼎为投资方，冲盈资本为财务顾问。团队招聘页另写 2018 年 7 月，项目库列 2019 年 4 月。",
-          "match": "同一公司、轮次和相近金额。暂作同一事件，披露日与各方所列成交月份分开，不累计。",
-          "sources": [
-            {
-              "title": "投资界 · Panda ABC 的三位浙大强化班创业者与课程设计，2019-04-29",
-              "url": "https://m.pedaily.cn/news/442679"
-            },
-            {
-              "title": "冲盈资本融资介绍转载 · 罗佳驹谈小班课与转介绍",
-              "url": "https://www.jinglingshuju.com/article/88351847013"
-            },
-            {
-              "title": "杭州潘哒教育科技 · 企业介绍与三位高管的 ITP 履历",
-              "url": "https://m.zhipin.com/companys/00f116bafad0fe1e1nN83dm9E1Y~.html"
-            },
-            {
-              "title": "36氪项目库 · AirCourse 和潘哒教育的团队、融资与工商摘要",
-              "url": "https://pitchhub.36kr.com/project/2144959341937928"
-            }
-          ]
-        },
-        {
-          "date": "2017-12",
-          "kind": "产品",
-          "title": "为什么既做小班又做大班",
-          "text": "潘哒教育成立后发力两种在线课程。Panda ABC 用一对四小班提供实时互动，AirCourse 面向更多人。罗佳驹在报道中解释，后者第一门课选择了每天围绕一个主题的单词课。",
-          "match": "项目名称、平台产品和受访人三项对应。",
-          "sources": [
-            {
-              "title": "杭州潘哒教育科技 · 企业介绍与三位高管的 ITP 履历",
-              "url": "https://m.zhipin.com/companys/00f116bafad0fe1e1nN83dm9E1Y~.html"
-            },
-            {
-              "title": "投资界 · Panda ABC 的三位浙大强化班创业者与课程设计，2019-04-29",
-              "url": "https://m.pedaily.cn/news/442679"
-            },
-            {
-              "title": "36氪项目库 · AirCourse 和潘哒教育的团队、融资与工商摘要",
-              "url": "https://pitchhub.36kr.com/project/2144959341937928"
-            }
-          ]
-        },
-        {
-          "date": "课程目录",
-          "kind": "公开课程",
-          "title": "互联网教育创业方法论",
-          "text": "国家高等教育智慧教育平台一门创业课程将他列作第 3.8 节分享人，主题涉及互联网与教育创业。",
-          "match": "课程目录以 PandaABC 创始人标注罗佳驹。",
-          "sources": [
-            {
-              "title": "国家高等教育智慧教育平台 · 罗佳驹的互联网教育创业课程",
-              "url": "https://chinaooc.com.cn/course/69052cde5345b68214577096"
-            }
-          ]
-        },
-        {
-          "date": "潘哒之前",
-          "kind": "连续创业",
-          "title": "从地方培训学校到小美快购",
-          "text": "企业履历列其为学智教育创始人、小美快购联合创始人。行业报道把学智描述为在浙江多座城市运营的线下培训机构，并称其于 2017 年被新东方并购。",
-          "match": "学智经历有团队履历与行业报道。收购交易范围及价格仍需交割文件核对。",
-          "sources": [
-            {
-              "title": "杭州潘哒教育科技 · 企业介绍与三位高管的 ITP 履历",
-              "url": "https://m.zhipin.com/companys/00f116bafad0fe1e1nN83dm9E1Y~.html"
-            },
-            {
-              "title": "投资界 · Panda ABC 的三位浙大强化班创业者与课程设计，2019-04-29",
-              "url": "https://m.pedaily.cn/news/442679"
-            },
-            {
-              "title": "浙大强鹰活动纪要 · 罗佳驹从强鹰学员到分享嘉宾",
-              "url": "https://blog.sina.com.cn/s/blog_6b84aa070102z59s.html"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "name": "纪盈如",
       "kind": "年级待核",
       "status": "人物资料",
       "major": "文学学士",
       "note": "公开教师简历记载本科辅修竺可桢学院创新与创业管理强化班，入学年另待早期名册核对。",
-      "summary": "研究人们怎样判断危机责任、企业怎样沟通，以及中国品牌在海外如何影响公众对国家的印象。",
+      "summary": "纪盈如研究企业遇到争议时公众怎样归责，也研究公司怎样解释自己的行动。近年的项目从中国企业在海湾地区的沟通，扩展到跨国企业如何回应当地受众和韩国企业如何对外讲述人工智能。",
       "category": "学术/传播学",
       "org": "浙江大学传媒与国际文化学院",
       "role": "长聘副教授、研究员、博导，传播研究所副所长",
       "asof": "2026-12-22",
       "education": "浙江大学文学学士、传播学硕士，香港中文大学传播学博士。",
       "career": "曾以北京公众问卷研究危机中的主动搜索和公开表达。后来将归因与舆论研究写成著作，也承担面向阿拉伯国家的战略传播研究。",
+      "aliases": [
+        "Yingru Ji"
+      ],
       "revision": "新增名录",
       "rank": 36,
       "enroll": [
@@ -867,6 +971,57 @@
             {
               "title": "纪盈如-浙江大学个人主页",
               "url": "https://person.zju.edu.cn/jiyingru"
+            }
+          ]
+        },
+        {
+          "date": "2026-12",
+          "kind": "论文",
+          "title": "韩国企业向公众介绍 AI 时，把重点放在哪里",
+          "text": "论文比较组织方如何谈人工智能与公众反应。第一项研究发现，样本中的企业较常强调商业价值、运营效率和品牌定位。纪盈如为四名作者中的第四位。",
+          "match": "按原文摘要和 DOI 作者记录，未扩大到其他市场。",
+          "sources": [
+            {
+              "title": "Public Relations Review · 韩国企业的 AI 传播，102764 号论文",
+              "url": "https://www.sciencedirect.com/science/article/pii/S0363811126000998/pdf#page=1"
+            },
+            {
+              "url": "https://doi.org/10.1016/j.pubrev.2026.102764",
+              "title": "Corporate AI communication: Public responses, organizational practice, and governance in Korea"
+            }
+          ]
+        },
+        {
+          "date": "2026-11",
+          "kind": "论文",
+          "title": "以两轮调查研究企业 ESG 沟通",
+          "text": "作为第一作者，纪盈如和合作者以中东和北非地区两轮在线问卷，研究受访者对跨国公司沟通环境、社会责任和治理议题的期待。研究将环境可持续性和当地商业伦理都纳入观察。",
+          "match": "按阿联酋大学研究库作者表及摘要概括，研究结论限于调查样本。",
+          "sources": [
+            {
+              "title": "阿联酋大学研究库 · 2026 年中东和北非企业 ESG 传播研究",
+              "url": "https://research.uaeu.ac.ae/en/publications/engaging-muslims-through-dialogic-esg-communication-in-the-middle/"
+            },
+            {
+              "url": "https://doi.org/10.1016/j.pubrev.2026.102689",
+              "title": "Engaging Muslims through dialogic ESG communication in the Middle East and North Africa"
+            }
+          ]
+        },
+        {
+          "date": "2026-06",
+          "kind": "论文",
+          "title": "多国企业在中东和北非怎样与当地受众沟通",
+          "text": "纪盈如参与构建跨国企业领导沟通量表，通过当地受众调查研究企业领导者需要回应哪些期待。同期另一篇合作论文比较人工智能时代企业社会责任故事的声音生成方式和叙述者身份。",
+          "match": "两项研究的问题和作者不同，均以期刊发表记录为准。",
+          "sources": [
+            {
+              "url": "https://doi.org/10.1177/23294884261454319",
+              "title": "A Glocal Approach to Leadership Communication: Insights From Muslims in the MENA Region"
+            },
+            {
+              "url": "https://doi.org/10.1016/j.pubrev.2026.102684",
+              "title": "Engaging CSR through narratives in the AI era: Exploring the impacts of voice generator and narrator identity on narrative transportation in audio and video"
             }
           ]
         },
@@ -897,6 +1052,40 @@
           ]
         },
         {
+          "date": "2025-11-01",
+          "kind": "论文",
+          "title": "访谈 30 名女性创业者",
+          "text": "研究团队在 2023 年访谈 30 名中国女性创业者，研究她们如何在组织内沟通以及制度环境对沟通方式的影响。纪盈如在五人作者表中排第三。",
+          "match": "第二位作者为 Yi Grace Ji，第三位为 Yingru Ji。逐字核对两位同姓作者与公开标识。",
+          "sources": [
+            {
+              "url": "https://doi.org/10.1177/23294884251383011",
+              "title": "Female Entrepreneurs’ Leadership Communication in China: Strategies and Institutional Determinants"
+            },
+            {
+              "title": "ORCID 0000-0003-2969-2947 · Yingru Ji，浙大任职、香港中文大学教育及作品",
+              "url": "https://orcid.org/0000-0003-2969-2947"
+            }
+          ]
+        },
+        {
+          "date": "2025-02-28",
+          "kind": "论文",
+          "title": "从 133 篇传播学论文看危机归责",
+          "text": "纪盈如作为第一作者梳理 133 篇将归因理论用于危机传播的论文，研究不同层次的责任判断如何放进同一分析框架。",
+          "match": "论文在线发表日，数量按摘要，区别于实验人数。",
+          "sources": [
+            {
+              "url": "https://doi.org/10.1177/00936502251319843",
+              "title": "A Systematic Review of Attribution Theory Applied to Crisis Events in Communication Journals: Integration and Advancing Insights"
+            },
+            {
+              "title": "ORCID 0000-0003-2969-2947 · Yingru Ji，浙大任职、香港中文大学教育及作品",
+              "url": "https://orcid.org/0000-0003-2969-2947"
+            }
+          ]
+        },
+        {
           "date": "2025-01-26",
           "kind": "课题",
           "title": "面向阿拉伯国家的跨文化战略传播",
@@ -910,6 +1099,62 @@
           ]
         },
         {
+          "date": "2025 年度",
+          "kind": "荣誉",
+          "title": "浙江大学智库青年之星",
+          "text": "浙大智库青年联谊会第六届工作年会公布评选结果，纪盈如获 2025 年度智库青年之星。",
+          "match": "院系表彰消息转载。按评选年度记载，与同场公布的报告奖区分。",
+          "sources": [
+            {
+              "title": "浙大传媒学院表彰消息转载 · 2025 年度智库青年之星",
+              "url": "https://www.sohu.com/a/976428795_121124018"
+            }
+          ]
+        },
+        {
+          "date": "2024",
+          "kind": "教学",
+          "title": "浙江大学青年教师教学竞赛文科一组一等奖",
+          "text": "省级竞赛校内选拔建议名单在备注栏列出纪盈如 2024 年的校级比赛成绩。",
+          "match": "奖项属于校赛，建议名单没有说明省赛结果。",
+          "sources": [
+            {
+              "title": "浙江大学 · 省青年教师教学竞赛校内选拔建议名单，备注列 2024 年校赛奖项",
+              "url": "https://bksy.zju.edu.cn/_upload/article/files/e8/93/1b480fc44343b2e0481bd0d423ee/8f0e4c97-5b0b-4a52-bad4-bd93cac0aaae.pdf#page=1"
+            }
+          ]
+        },
+        {
+          "date": "2024",
+          "kind": "拟立项",
+          "title": "中国企业在海湾六国如何沟通社会责任",
+          "text": "浙大文科青峰计划的拟立项名单将纪盈如列为第 9 项研究人选，研究对象为中资企业在海湾六国的社会责任传播。",
+          "match": "只记录拟立项公示。后续国际论文的地区与问题相关，尚未核实经费关联。",
+          "sources": [
+            {
+              "title": "浙大文科青峰计划 2024 年度拟立项公示 · 第 9 项，海湾六国企业社会责任传播",
+              "url": "https://rwsk.zju.edu.cn/_upload/article/files/43/a3/d8ebb18942d98ade2628ab95fc85/c5f00b4a-5649-45ea-b6ab-f25583275f9c.pdf#page=1"
+            }
+          ]
+        },
+        {
+          "date": "2023-01",
+          "kind": "论文",
+          "title": "过度加班引发争议时，公司应该回应什么",
+          "text": "纪盈如与合作者设计了有 792 名参与者的在线实验，以中国科技行业过度工作争议为背景，考察企业公开表态如何影响不同观点的消费者。",
+          "match": "按期刊在线发表时间和摘要，参与者是实验样本。",
+          "sources": [
+            {
+              "url": "https://doi.org/10.1108/INTR-12-2021-0878",
+              "title": "Working too much in China's tech industry: corporate social advocacy as a crisis response strategy to issue-based opinion polarization"
+            },
+            {
+              "title": "ORCID 0000-0003-2969-2947 · Yingru Ji，浙大任职、香港中文大学教育及作品",
+              "url": "https://orcid.org/0000-0003-2969-2947"
+            }
+          ]
+        },
+        {
           "date": "2022",
           "kind": "创赛",
           "title": "朵朵校友圈 · 省赛指导教师",
@@ -917,7 +1162,7 @@
           "match": "浙大任教身份和方向与本人一致。该表只能说明指导，不代表参与经营或出资。",
           "sources": [
             {
-              "title": "浙江省教育厅 · 2022 年第八届省赛本科生成长组，朵朵校友圈第 2 项",
+              "title": "浙江省教育厅 · 2022 年第八届省赛本科生成长组，朵朵校友圈第 2 项（公开索引，旧页暂未直达）",
               "url": "https://jyt.zj.gov.cn/module/download/downfile.jsp?classid=0&filename=a846ed847f7f4fcd8aeed6077ecc3fb5.pdf#page=16"
             },
             {
@@ -938,12 +1183,37 @@
               "url": "https://research.cuhk.edu.hk/en/publications/public-expectations-of-crisis-outcomes-in-the-social-media-era-in-2/"
             }
           ]
+        },
+        {
+          "date": "2021-11",
+          "kind": "论文",
+          "title": "企业领导人的捐赠会怎样影响公众对企业的判断",
+          "text": "Sora Kim 和纪盈如将企业领导者的个人捐赠与公众对企业的评价放在同一项研究中。论文与两人次月发表的危机处置期待研究有不同的文章编号。",
+          "match": "香港中文大学保存全文。论文编号 102073，另一篇为 102119。",
+          "sources": [
+            {
+              "title": "香港中文大学 · Sora Kim、Yingru Ji 关于企业领导者捐赠的论文原文",
+              "url": "https://www.com.cuhk.edu.hk/publication/sora-journal-2021-positive.pdf#page=1"
+            },
+            {
+              "url": "https://doi.org/10.1016/j.pubrev.2021.102073",
+              "title": "Positive ripple effects of corporate leaders’ CSR donations amid COVID-19 on corporate and country reputations: Multi-level reputational benefits of CSR focusing on Bill Gates and Jack Ma"
+            },
+            {
+              "title": "香港中文大学研究库 · 公众对危机结果的期待，PRR 47(5)，102119",
+              "url": "https://research.cuhk.edu.hk/en/publications/public-expectations-of-crisis-outcomes-in-the-social-media-era-in-2/"
+            }
+          ]
         }
       ],
       "sources": [
         {
           "title": "巴黎高等管理学院 · 纪盈如教育经历，2022-09-28",
           "url": "https://www.esgcidba.cn/h-nd-356.html"
+        },
+        {
+          "title": "浙江大学英文教师主页 · Yingru Ji，传播研究所与研究方向",
+          "url": "https://person.zju.edu.cn/en/jiyingru"
         }
       ]
     },
@@ -952,18 +1222,25 @@
       "kind": "年级待核",
       "status": "人物资料",
       "major": "广告学",
-      "note": "教师简历转载明确列出浙大竺可桢学院创新与创业管理强化班（ITP）。班籍据转载补录，年级及校方原始录取文件待核。",
-      "summary": "研究广告和消费心理。公开成果涉及网络直播营销、儿童消费者、茶叶产品品牌评估和数字营销。",
+      "note": "美国广告学会 2007 年会讯确认浙大广告学学士和创新创业荣誉证书，教师简历另列竺可桢学院 ITP。待补入班年。",
+      "summary": "黄桑若曾任商业记者。她研究人们浏览网页时如何接收多条广告，也访谈家长怎样引导孩子面对广告。回到品牌实践，她与同事用企业经营数据评估了 205 个茶叶产品品牌。",
       "category": "学术/营销传播",
       "org": "浙江大学传媒与国际文化学院",
       "role": "副教授、硕导，策略传播学系副主任（主页所列）",
       "asof": "2025-08-15",
       "education": "教师简历列浙江大学广告学学士、密歇根州立大学公共关系学硕士、明尼苏达大学大众传播学博士。",
       "career": "在浙江大学从事策略传播研究。曾负责教育部人文社科青年基金项目，参与中国茶叶企业产品品牌价值评估。",
-      "caution": "浙大教师主页可复核职务和方向。班籍来自转载的教师履历，尚无原届名册。",
+      "caution": "班籍由两份履历交叉确认。学会使用项目英文名称，未标注具体年级。",
+      "aliases": [
+        "Sangruo Huang"
+      ],
       "revision": "新增名录",
       "rank": 39,
       "enroll": [
+        {
+          "title": "美国广告学会 2007 年 12 月会讯 · 第 15 页，Sangruo Huang 的浙江大学荣誉证书与研究工作",
+          "url": "https://aaasite.memberclicks.net/assets/Newsletters/2007-12.pdf#page=15"
+        },
         {
           "title": "浙大传媒学者简介转载 · 纪盈如、黄桑若的教育经历",
           "url": "https://www.cscsh.com/tag/30999.html"
@@ -984,6 +1261,23 @@
           ]
         },
         {
+          "date": "2025-01-15",
+          "kind": "作品指导",
+          "title": "以一道菜讲述浙大精神",
+          "text": "中国大学生在线展播浙江大学学生网络文化节作品，黄桑若列在指导教师栏。周倩茜、杜俐鋆等五位学生署名。",
+          "match": "日期为平台展播日期。与大广赛有两位学生重合，团队、比赛和作品分别记录。",
+          "sources": [
+            {
+              "title": "中国大学生在线 · 大学生网络文化节优秀作品《浙大精神变成了一道菜！》",
+              "url": "https://dxs.moe.gov.cn/zx/a/hd_dxszxhdbm_dqjwhjwsp_cgzs_wsp/250115/1987511.shtml"
+            },
+            {
+              "title": "浙江大学英文教师主页 · 黄桑若的英文署名和机构",
+              "url": "https://person.zju.edu.cn/en/sangruohuang"
+            }
+          ]
+        },
+        {
           "date": "2024-11",
           "kind": "结项",
           "title": "用同一项目编号找到结项表",
@@ -997,6 +1291,27 @@
             {
               "title": "高校人文社会科学信息网 · 2024 年 11 月结项情况，序号 320",
               "url": "https://www.sinoss.net/upload/resources/file/2024/12/02/38145.pdf#page=11"
+            }
+          ]
+        },
+        {
+          "date": "2024",
+          "kind": "创赛",
+          "title": "另一个小小的我 · 浙江省一等奖、全国二等奖",
+          "text": "省赛第十二届浙江省大学生广告创意设计竞赛、国赛第十六届全国大学生广告艺术大赛（策划案），黄桑若列为指导教师。谢佳怡、徐峥真、傅颢、何明凯、陈帆共同完成泡泡玛特命题策划，指导教师为章燕、黄桑若。全国总评审编号 F17-11-001-0002。",
+          "match": "省赛与国赛两表均列在指导教师栏，院系与教师主页一致。",
+          "sources": [
+            {
+              "title": "浙江省第十二届大学生广告创意设计竞赛 · 策划案第 14、15、25 项",
+              "url": "https://oss.moocollege.com/unknow/edit/5GcB1LWE_1722327265331.pdf#page=80"
+            },
+            {
+              "title": "第 16 届大广赛全国总评审 · 策划案 F17-11-001-0002",
+              "url": "https://www.sun-ada.net/home/search/awards?class=F+%E7%AD%96%E5%88%92%E6%A1%88%E7%B1%BB&code=1601&matchsename=16TH+Competition&name=%E7%AC%AC16%E5%B1%8A%E5%A4%A7%E5%B9%BF%E8%B5%9B+%E5%85%A8%E5%9B%BD%E6%80%BB%E8%AF%84%E5%AE%A1&page=8&prize="
+            },
+            {
+              "title": "第 16 届大广赛泡泡玛特命题 · 《另一个小小的我》作者与导师",
+              "url": "https://www.sun-ada.net/news_xq5s2594.html"
             }
           ]
         },
@@ -1044,6 +1359,23 @@
           ]
         },
         {
+          "date": "2018-03",
+          "kind": "会议论文",
+          "title": "访谈父母如何引导孩子看广告",
+          "text": "黄桑若与华威大学的 Jijin Lu 访谈 7 至 12 岁儿童的家长。研究区分限制孩子接触广告和主动与孩子讨论广告，观察受访家庭采用的不同方式。",
+          "match": "美国广告学会会议论文集明确第一作者及浙江大学单位，会议议程可交叉核对。",
+          "sources": [
+            {
+              "title": "美国广告学会 2018 年会议论文集 · 第 123 页，黄桑若与 Jijin Lu",
+              "url": "https://aaasite.memberclicks.net/assets/Proceedings/2018f.pdf#page=146"
+            },
+            {
+              "title": "美国广告学会纽约年会议程 · 2018 年 3 月，中国家长与儿童广告",
+              "url": "https://aaasite.memberclicks.net/assets/AnnualConf/2018/New_York_program_draft_01.06.2018.pdf#page=15"
+            }
+          ]
+        },
+        {
           "date": "2018",
           "kind": "论文",
           "title": "浏览网页时偶然遇到多条广告",
@@ -1059,6 +1391,27 @@
               "url": "https://person.zju.edu.cn/en/sangruohuang"
             }
           ]
+        },
+        {
+          "date": "2007",
+          "kind": "教育与工作",
+          "title": "从商业报道到社交网络广告研究",
+          "text": "美国广告学会会讯介绍，她赴美前曾在中国做商业记者。在密歇根州立大学读研时，协助一名商学院教授为营销教材研究资料，并在 2007 年暑期参与面向中国广告从业者的交流项目。会讯还记下她已参与社交网络广告研究。",
+          "match": "会讯列浙江大学广告学学士与创新创业荣誉证书。校方和教师履历能核对英文名与学校。",
+          "sources": [
+            {
+              "title": "美国广告学会 2007 年 12 月会讯 · 第 15 页，Sangruo Huang 的浙江大学荣誉证书与研究工作",
+              "url": "https://aaasite.memberclicks.net/assets/Newsletters/2007-12.pdf#page=15"
+            },
+            {
+              "title": "浙江大学英文教师主页 · 黄桑若的英文署名和机构",
+              "url": "https://person.zju.edu.cn/en/sangruohuang"
+            },
+            {
+              "title": "浙大传媒学者简介转载 · 纪盈如、黄桑若的教育经历",
+              "url": "https://www.cscsh.com/tag/30999.html"
+            }
+          ]
         }
       ],
       "sources": [
@@ -1067,8 +1420,12 @@
           "url": "https://person.zju.edu.cn/sangruohuang"
         },
         {
-          "title": "浙大传媒学者简介转载 · 纪盈如、黄桑若的教育经历",
-          "url": "https://www.cscsh.com/tag/30999.html"
+          "title": "《中国茶叶》2022 年第 6 期，评估报告原文及方法",
+          "url": "https://6d65-member-5gxnjq7a9336dfff-1301875770.tcb.qcloud.la/cloudbase-cms/upload/2024-11-21/40k6q98wridag1fujssazsvgbipy3jha_.pdf?sign=3df870b204264ff6ca9bf577eaa8699c&t=1732175997#page=1"
+        },
+        {
+          "title": "《中国茶叶》期刊目录 · 2022 年 44 卷 6 期，20–36 页",
+          "url": "https://caya.cbpt.cnki.net/portal/journal/portal/client/paper/9c05df3d4ea3d80c97fa73f125e583ec"
         }
       ]
     },
@@ -1082,7 +1439,7 @@
       "category": "投资/资产管理",
       "org": "倍致基金／杭州倍致私募基金管理有限公司",
       "role": "创始人、执行合伙人、基金经理",
-      "asof": "2022 年创业报道，另核机构名录",
+      "asof": "2022 年成立报道，2026 年 12 月查阅机构资料",
       "education": "浙江大学工学学士，哥伦比亚大学金融数学硕士（MAFN）。",
       "career": "2011 年加入永安期货研究中心。2015 年转入永安国富，曾任合伙人、基金经理。2021 年底离开，创办湖州瑞致科技，2022 年设立倍致。",
       "caution": "任职与策略为机构履历和媒体记载。工商出资比例、最新管理规模、产品业绩未获同一时点的管理人原始披露。没有将管理资产推为个人资产。",
@@ -1125,6 +1482,23 @@
           ]
         },
         {
+          "date": "2022 年登记，后续资料查至 2026 年 12 月",
+          "kind": "机构资料",
+          "title": "倍致的注册资本与管理人登记",
+          "text": "中国基金报在 2022 年列范帅为海南倍致法定代表人、总经理。现有机构资料将 P1073143 列为杭州倍致，登记页摘录注册资本和实缴资本均为 2,000 万元，并列他为执行合伙人、基金经理。",
+          "match": "资本数字属于管理机构，不能用作个人出资、在管资产或产品净值。职务用语来自不同时点的公开介绍。",
+          "sources": [
+            {
+              "title": "中国基金报 · 多家私募机构登记动态，含海南倍致及范帅，2022 年 3 月",
+              "url": "https://www.chnfund.com/article/AR2022032200150005002183"
+            },
+            {
+              "title": "私募排排网 · 杭州倍致机构页，登记编号 P1073143、企业资本与团队履历",
+              "url": "https://dc.simuwang.com/company/CO00003LYO.html"
+            }
+          ]
+        },
+        {
           "date": "2021-12",
           "kind": "创业",
           "title": "离开永安国富后设立湖州瑞致",
@@ -1138,6 +1512,23 @@
             {
               "title": "界面新闻｜永安国富团队中转向自主创业的基金经理",
               "url": "https://www.jiemian.com/article/7127648.html"
+            }
+          ]
+        },
+        {
+          "date": "2018-03-16",
+          "kind": "行业议程",
+          "title": "在永安国富任内受邀回顾年度投资",
+          "text": "第十二届中国私募基金高峰论坛深圳议程将范帅列在 3 月 16 日下午的主题演讲时段，身份为永安国富投资经理，题目为《2017 年投资回顾及未来投资展望》。",
+          "match": "议程与履历中的任职期相合。会前议程可证受邀，未作为实际发言实录。",
+          "sources": [
+            {
+              "title": "新浪财经 · 第十二届中国私募基金高峰论坛深圳议程，2018 年 3 月 16 日下午",
+              "url": "https://finance.sina.cn/fund/sm/2018-03-09/detail-ifxpwyhw3631317.d.html?wm=3049_0015"
+            },
+            {
+              "title": "私募排排网 · 杭州倍致机构页，登记编号 P1073143、企业资本与团队履历",
+              "url": "https://dc.simuwang.com/company/CO00003LYO.html"
             }
           ]
         },
@@ -1191,6 +1582,19 @@
         }
       ],
       "updates": [
+        {
+          "date": "2012-12",
+          "kind": "论文原文",
+          "title": "视线还没移过去，注意力先到了吗",
+          "text": "Min Zhao 与 Timothy M. Gersch、Brian S. Schnitzer、Barbara A. Dosher、Eileen Kowler 共同完成论文。文中先回顾眼跳和注意的研究，再用三项实验比较视线将要到达的位置与其他位置。在实验设置的不同刺激对比度下，受试者对目标位置的辨认或检测通常更好。",
+          "match": "原文首页标明 Min Zhao 的罗格斯大学心理系单位，作者顺序与期刊索引一致。中文姓名仍未证实。",
+          "sources": [
+            {
+              "title": "加州大学欧文分校研究组存档 · Vision Research 原文，作者、单位与三项实验",
+              "url": "https://sites.socsci.uci.edu/~maplab/webdocs/ZhaoGerschDosherKowlerVR2012.pdf#page=1"
+            }
+          ]
+        },
         {
           "date": "2011—2012",
           "kind": "研究发表",
@@ -1252,6 +1656,23 @@
               "url": "https://business.sohu.com/20081230/n261503742.shtml"
             }
           ]
+        },
+        {
+          "date": "2007–2008",
+          "kind": "求职经历",
+          "title": "从校内实习选拔到收到录用确认",
+          "text": "李璋在 2008 年的采访中回忆，宝洁于 2007 年到浙大招收实习生。报道提到约两千人参与选拔，她在 2008 年收到录用确认。她还谈到强化班会邀请企业经营者分享经验、带学生走访企业。",
+          "match": "同一篇半月谈调查的两个转载版本，只计一次。材料未载入职时间、部门及后续岗位。",
+          "sources": [
+            {
+              "title": "展望2009：百名应届大学毕业生择业生态调查-搜狐财经",
+              "url": "https://business.sohu.com/20081230/n261503742.shtml"
+            },
+            {
+              "title": "半月谈毕业生择业调查 · 2008 年 12 月 30 日另一转载版本",
+              "url": "https://news.sohu.com/20081230/n261503177.shtml"
+            }
+          ]
         }
       ]
     },
@@ -1279,8 +1700,8 @@
           "date": "2022-04",
           "kind": "校园经历",
           "title": "宝洁公司行业分享活动嘉宾",
-          "text": "校方活动通知列为 2022 年 4 月 8 日宝洁公司行业分享及线上参访嘉宾。仅能确认受邀，通知未列岗位或职级。",
-          "match": "校方就业服务平台明确写明混合班、创新与创业管理强化班校友。年级未列。",
+          "text": "浙大管理学院春季职业发展嘉年华把张卉列为 2022 年 4 月 8 日宝洁公司活动嘉宾，议程含企业云参访、快消行业前景与职业选择、求职技能培训。校方介绍同时列混合班与 ITP 经历。",
+          "match": "校方活动预告能确认受邀身份，未写任职部门、职级及个人发言分工。",
           "sources": [
             {
               "title": "浙江大学就业服务平台｜宝洁公司职业分享嘉宾张卉，2022-04-08",

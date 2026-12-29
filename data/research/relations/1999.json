@@ -1088,7 +1088,7 @@
     "other": "",
     "date": "2006—2009",
     "a": "王玉顺",
-    "relation": "同一件浙大专利与四篇论文",
+    "relation": "两件浙大专利申请与四篇论文共同署名",
     "b": "庄越挺",
     "text": "中文专利对应王玉顺和庄越挺，论文对应 Yushun Wang 和 Yueting Zhuang。",
     "level": "直载",
@@ -1112,6 +1112,10 @@
       {
         "url": "https://doi.org/10.1109/iscas.2009.5118337",
         "title": "ISCAS 2009 · 特征引导的人脸图像修复"
+      },
+      {
+        "url": "https://patentimages.storage.googleapis.com/c1/3a/20/bc990083e95ab3/CN101311966A.pdf#page=1",
+        "title": "CN101311966A · 一种基于运行传播和 Isomap 分析的三维人脸动画编辑与合成方法"
       }
     ]
   },
@@ -1204,6 +1208,826 @@
       {
         "title": "CN1973617B · 浙大专利署名及权利人",
         "url": "https://patentimages.storage.googleapis.com/a9/46/d6/99f71f50f7cf48/CN1973617B.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "1999-朱元",
+    "other": "",
+    "date": "2011-07 以前",
+    "a": "朱元",
+    "relation": "曾任职",
+    "b": "宝洁（中国）有限公司",
+    "text": "详见 2012 年作者介绍。具体入职年份未披露。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "国信证券 · 中国化妆品行业专题研究之一，第 16 页作者介绍",
+        "url": "https://qccdata.qichacha.com/ReportData/PDF/a7a2649b37e45b083a3468ee0191d4d6.pdf#page=16"
+      }
+    ]
+  },
+  {
+    "id": "1999-朱元",
+    "other": "",
+    "date": "2011-07 至 2012-09",
+    "a": "朱元",
+    "relation": "研究所工作",
+    "b": "东方证券研究所",
+    "text": "任职区间来自国信证券作者介绍。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "国信证券 · 中国化妆品行业专题研究之一，第 16 页作者介绍",
+        "url": "https://qccdata.qichacha.com/ReportData/PDF/a7a2649b37e45b083a3468ee0191d4d6.pdf#page=16"
+      }
+    ]
+  },
+  {
+    "id": "1999-朱元",
+    "other": "",
+    "date": "2012-09",
+    "a": "朱元",
+    "relation": "加入",
+    "b": "国信证券经济研究所",
+    "text": "2012 年披露入职，2017 年 7 月团队资料仍列名。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "国信证券 · 中国化妆品行业专题研究之一，第 16 页作者介绍",
+        "url": "https://qccdata.qichacha.com/ReportData/PDF/a7a2649b37e45b083a3468ee0191d4d6.pdf#page=16"
+      },
+      {
+        "title": "国信研究 · 2017-07-06 策略会各行业观点，纺织服装团队名单",
+        "url": "https://www.sohu.com/a/154875540_619346"
+      }
+    ]
+  },
+  {
+    "id": "1999-朱元",
+    "other": "",
+    "date": "2016-06",
+    "a": "朱元",
+    "relation": "共同署名",
+    "b": "江维娜",
+    "text": "分析朗姿股份布局医美业务的公司快评。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "国信证券 · 2016-06-14 朗姿股份，朱元与江维娜署名页",
+        "url": "https://pdf.dfcfw.com/pdf/H3_AP201606140015205262_1.pdf?1465917653000.pdf=#page=1"
+      }
+    ]
+  },
+  {
+    "id": "1999-朱元",
+    "other": "",
+    "date": "2016-10 至 2017-07",
+    "a": "朱元",
+    "relation": "同组研究",
+    "b": "郭陈杰",
+    "text": "贵人鸟、奥康国际、江南布衣报告及行业策略会资料交叉印证。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "国信证券 · 2016-10-12 贵人鸟，朱元与郭陈杰署名页",
+        "url": "https://img3.gelonghui.com/pdf201610/pdf20161013113814591.pdf#page=1"
+      },
+      {
+        "title": "国信证券 · 2017-01-16 奥康国际，朱元与郭陈杰署名页",
+        "url": "https://pdf.dfcfw.com/pdf/H3_AP201701160271909342_1.pdf#page=1"
+      },
+      {
+        "title": "国信证券 · 2017-03-01 江南布衣，朱元与郭陈杰署名页",
+        "url": "https://img3.gelonghui.com/pdf201703/pdf20170302104254311.pdf#page=1"
+      },
+      {
+        "title": "国信研究 · 2017-07-06 策略会各行业观点，纺织服装团队名单",
+        "url": "https://www.sohu.com/a/154875540_619346"
+      }
+    ]
+  },
+  {
+    "id": "1999-王武斌",
+    "other": "1999-方毅",
+    "date": "2003-04 至 05",
+    "a": "王武斌",
+    "relation": "同刊主编和副编",
+    "b": "方毅",
+    "text": "两人共同出现在《教务评论》首四期的编辑栏。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙大强化班《教务评论》试行第一期 · 封面编辑及目录",
+        "url": "https://web.archive.org/web/20050530075813id_/http://ckc.zju.edu.cn:80/qhb/ases/doc/review/Apr2003/Apr03cover.pdf#page=1"
+      },
+      {
+        "title": "浙大强化班《教务评论》试行第二期 · 封面编辑及目录",
+        "url": "https://web.archive.org/web/20050530083958id_/http://ckc.zju.edu.cn:80/qhb/ases/doc/review/AprII2003/reivew2cover.pdf#page=1"
+      },
+      {
+        "title": "浙大强化班《教务评论》试行第三期 · 封面编辑及目录",
+        "url": "https://web.archive.org/web/20050530083941id_/http://ckc.zju.edu.cn:80/qhb/ases/doc/review/MayI2003/3_cover.pdf#page=1"
+      },
+      {
+        "title": "浙大强化班《教务评论》试行第四期 · 封面编辑及目录",
+        "url": "https://web.archive.org/web/20050530074024id_/http://ckc.zju.edu.cn:80/qhb/ases/doc/review/MayII2003/cover.pdf#page=1"
+      },
+      {
+        "title": "浙大强化班《教务评论》试行第五期 · 封面编辑及目录",
+        "url": "https://web.archive.org/web/20050530065310id_/http://ckc.zju.edu.cn:80/qhb/ases/doc/review/JuneI2003/cover.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "1999-王武斌",
+    "other": "1999-王玉顺",
+    "date": "2003-04 至 05",
+    "a": "王武斌",
+    "relation": "同刊主编和副编",
+    "b": "王玉顺",
+    "text": "创刊号还刊出两人各自署名的文章。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙大强化班《教务评论》试行第一期 · 封面编辑及目录",
+        "url": "https://web.archive.org/web/20050530075813id_/http://ckc.zju.edu.cn:80/qhb/ases/doc/review/Apr2003/Apr03cover.pdf#page=1"
+      },
+      {
+        "title": "浙大强化班《教务评论》试行第一期 · 第 6 页，Wubin Wang 谈俱乐部文化",
+        "url": "https://web.archive.org/web/20050530083138id_/http://ckc.zju.edu.cn:80/qhb/ases/doc/review/Apr2003/Apr03Content.pdf#page=6"
+      },
+      {
+        "title": "浙大强化班《教务评论》试行第一期 · 第 7 页，Yushun Wang 谈 ASES 案例讨论",
+        "url": "https://web.archive.org/web/20050530083138id_/http://ckc.zju.edu.cn:80/qhb/ases/doc/review/Apr2003/Apr03Content.pdf#page=7"
+      },
+      {
+        "title": "浙大强化班《教务评论》试行第四期 · 封面编辑及目录",
+        "url": "https://web.archive.org/web/20050530074024id_/http://ckc.zju.edu.cn:80/qhb/ases/doc/review/MayII2003/cover.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "1999-王武斌",
+    "other": "2000-沈淼达",
+    "date": "2003-04 至 06",
+    "a": "王武斌",
+    "relation": "同刊主编和副编",
+    "b": "沈淼达",
+    "text": "沈淼达从第二期列为副编，次年 5 月任主编。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙大强化班《教务评论》试行第二期 · 封面编辑及目录",
+        "url": "https://web.archive.org/web/20050530083958id_/http://ckc.zju.edu.cn:80/qhb/ases/doc/review/AprII2003/reivew2cover.pdf#page=1"
+      },
+      {
+        "title": "浙大强化班《教务评论》试行第三期 · 封面编辑及目录",
+        "url": "https://web.archive.org/web/20050530083941id_/http://ckc.zju.edu.cn:80/qhb/ases/doc/review/MayI2003/3_cover.pdf#page=1"
+      },
+      {
+        "title": "浙大强化班《教务评论》试行第四期 · 封面编辑及目录",
+        "url": "https://web.archive.org/web/20050530074024id_/http://ckc.zju.edu.cn:80/qhb/ases/doc/review/MayII2003/cover.pdf#page=1"
+      },
+      {
+        "title": "浙大强化班《教务评论》试行第五期 · 封面编辑及目录",
+        "url": "https://web.archive.org/web/20050530065310id_/http://ckc.zju.edu.cn:80/qhb/ases/doc/review/JuneI2003/cover.pdf#page=1"
+      },
+      {
+        "title": "浙大强化班《教务评论》2004 年 5 月号（总第 9 期） · 第 1 页，主编、编委与目录",
+        "url": "https://web.archive.org/web/20051125013702id_/http://ckc.zju.edu.cn:80/qhb/downfile/Volume3.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "1999-方毅",
+    "other": "2000-陶泽",
+    "date": "2003-06-07",
+    "a": "方毅",
+    "relation": "文章后有署名回应",
+    "b": "陶泽",
+    "text": "《关于套瓷》后列 Ze Tao 的发言。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙大强化班《教务评论》试行第五期 · 第 6 页，方毅《关于套瓷》与 Ze Tao 的回帖",
+        "url": "https://web.archive.org/web/20050530080656id_/http://ckc.zju.edu.cn:80/qhb/ases/doc/review/JuneI2003/content.pdf#page=6"
+      },
+      {
+        "title": "浙大强化班《教务评论》试行第五期 · 第 7 页，Feiqu Qiu 回应选拔条件",
+        "url": "https://web.archive.org/web/20050530080656id_/http://ckc.zju.edu.cn:80/qhb/ases/doc/review/JuneI2003/content.pdf#page=7"
+      }
+    ]
+  },
+  {
+    "id": "1999-方毅",
+    "other": "2000-求非曲",
+    "date": "2003-06-07",
+    "a": "方毅",
+    "relation": "文章后有署名回应",
+    "b": "求非曲",
+    "text": "Feiqu Qiu 解释当时选拔条件。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙大强化班《教务评论》试行第五期 · 第 6 页，方毅《关于套瓷》与 Ze Tao 的回帖",
+        "url": "https://web.archive.org/web/20050530080656id_/http://ckc.zju.edu.cn:80/qhb/ases/doc/review/JuneI2003/content.pdf#page=6"
+      },
+      {
+        "title": "浙大强化班《教务评论》试行第五期 · 第 7 页，Feiqu Qiu 回应选拔条件",
+        "url": "https://web.archive.org/web/20050530080656id_/http://ckc.zju.edu.cn:80/qhb/ases/doc/review/JuneI2003/content.pdf#page=7"
+      }
+    ]
+  },
+  {
+    "id": "1999-陈加和",
+    "other": "",
+    "date": "2004-11-22",
+    "a": "陈加和",
+    "relation": "共同发明",
+    "b": "杨德仁、马向阳、阙端麟",
+    "text": "浙大掺碳硅片中国申请，四位发明人另有多篇论文。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "CN1644767A · 掺碳硅片，授权、实施许可及后续事件",
+        "url": "https://patents.google.com/patent/CN1644767A/zh"
+      }
+    ]
+  },
+  {
+    "id": "1999-陈加和",
+    "other": "",
+    "date": "2008-07 至 2013-07",
+    "a": "浙江大学",
+    "relation": "掺碳硅片专利独占实施许可",
+    "b": "万向硅峰电子股份有限公司",
+    "text": "记录所载合同期限。陈加和列在发明人栏，许可方是浙大。上市公司披露另核万向硅峰的中文名称。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "CN1644767A · 掺碳硅片，授权、实施许可及后续事件",
+        "url": "https://patents.google.com/patent/CN1644767A/zh"
+      },
+      {
+        "title": "方正电机 2010-009 · 第 2 页，万向硅峰电子股份有限公司名称和业务",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201203010004588892_1.pdf#page=2"
+      }
+    ]
+  },
+  {
+    "id": "1999-陈加和",
+    "other": "",
+    "date": "2009-07",
+    "a": "Jörg Weber",
+    "relation": "洪堡博士后接收导师",
+    "b": "陈加和",
+    "text": "洪堡基金会与 2010 年共同论文可交叉核对。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "洪堡基金会 · Jiahe Chen 的领域、资助、接收导师和机构",
+        "url": "https://www.humboldt-foundation.de/en/connect/explore-the-humboldt-network/singleview/1131222/dr-jiahe-chen"
+      },
+      {
+        "url": "https://doi.org/10.1002/pssc.201000142",
+        "title": "Wiley · 掺锗硅研究，陈加和、Jörg Weber 与杨德仁等合著"
+      }
+    ]
+  },
+  {
+    "id": "1999-陈加和",
+    "other": "",
+    "date": "2011",
+    "a": "陈加和",
+    "relation": "获奖项目主要完成人之一",
+    "b": "浙大材料科学与工程系、宁波立立电子",
+    "text": "项目为重掺磷直拉硅单晶的制备技术及应用，获省科学技术奖一等奖。此处是产学合作。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙江省科技厅 · 2011 年获奖项目重掺磷直拉硅单晶的制备技术及应用",
+        "url": "https://stbrain.kjt.zj.gov.cn/Prize/TextBox.aspx?id=B8925A2B-691F-490F-AD42-32A1C19AD44B"
+      }
+    ]
+  },
+  {
+    "id": "1999-陈加和",
+    "other": "",
+    "date": "2021 至 2025",
+    "a": "陈加和",
+    "relation": "专利审查员，后列高级专利审查员",
+    "b": "新加坡知识产权局（IPOS）",
+    "text": "洪堡资料记机构，世界知识产权组织名单另记职务，均未披露具体审查案件。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "洪堡基金会 · Jiahe Chen 的领域、资助、接收导师和机构",
+        "url": "https://www.humboldt-foundation.de/en/connect/explore-the-humboldt-network/singleview/1131222/dr-jiahe-chen"
+      },
+      {
+        "title": "WIPO · PCT 工作组第十四届会议报告草案，出席名单第 53 页",
+        "url": "https://www.wipo.int/edocs/mdocs/pct/zh/pct_wg_14/pct_wg_14_19_prov.pdf#page=53"
+      },
+      {
+        "title": "WIPO · 国际单位会议第二十九届会议主席总结，第 14 页",
+        "url": "https://www.wipo.int/edocs/mdocs/pct/en/pct_mia_29/pct_mia_29_10.pdf#page=14"
+      },
+      {
+        "title": "WIPO · PCT/WG/16/INF/1，第 18 页",
+        "url": "https://www.wipo.int/edocs/mdocs/pct/en/pct_wg_16/pct_wg_16_inf_1.pdf#page=18"
+      },
+      {
+        "title": "WIPO · PCT/WG/17/INF/2，第 18 页",
+        "url": "https://www.wipo.int/edocs/mdocs/pct/en/pct_wg_17/pct_wg_17_inf_2.pdf#page=18"
+      },
+      {
+        "title": "WIPO · PCT/WG/18/INF/2，2025-02-20 正式名单第 17 页",
+        "url": "https://www.wipo.int/edocs/mdocs/pct/en/pct_wg_18/pct_wg_18_inf_2.pdf#page=17"
+      }
+    ]
+  },
+  {
+    "id": "1999-李冬冬",
+    "other": "",
+    "date": "2003–2008",
+    "a": "吴朝晖",
+    "relation": "博士生导师",
+    "b": "李冬冬",
+    "text": "教师个人页直接列导师，在校合著论文另核英文名。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "华东理工大学 · 李冬冬任职、研究计划、课程和教育经历",
+        "url": "https://faculty.ecust.edu.cn/cise/ldd1/main.htm"
+      },
+      {
+        "title": "ISCA · Interspeech 2005 论文首页，浙大计算机系三人署名",
+        "url": "https://www.isca-archive.org/interspeech_2005/li05c_interspeech.pdf#page=1"
+      },
+      {
+        "url": "https://doi.org/10.1109/odyssey.2006.248084",
+        "title": "IEEE · MASC 普通话语料研究联合署名"
+      }
+    ]
+  },
+  {
+    "id": "1999-李冬冬",
+    "other": "",
+    "date": "2005–2014",
+    "a": "李冬冬",
+    "relation": "共同发表语音相关成果",
+    "b": "Yingchun Yang",
+    "text": "从浙大三人论文延伸至华理与浙大等单位合作。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "ISCA · Interspeech 2005 论文首页，浙大计算机系三人署名",
+        "url": "https://www.isca-archive.org/interspeech_2005/li05c_interspeech.pdf#page=1"
+      },
+      {
+        "url": "https://doi.org/10.1109/odyssey.2006.248084",
+        "title": "IEEE · MASC 普通话语料研究联合署名"
+      },
+      {
+        "url": "https://doi.org/10.1007/s00521-014-1708-8",
+        "title": "Springer · 情感变化与说话人识别，吴朝晖、杨莹春等合著"
+      },
+      {
+        "url": "https://doi.org/10.1155/2014/628516",
+        "title": "华东理工大学与浙大合作 · Cost-Sensitive Learning for Emotion Robust Speaker Recognition"
+      }
+    ]
+  },
+  {
+    "id": "1999-李冬冬",
+    "other": "",
+    "date": "2019–2023",
+    "a": "李冬冬",
+    "relation": "多项发明共同署名",
+    "b": "王喆、杜文莉",
+    "text": "两项语音情感识别和一项脑电情绪分类的授权文本均有三人署名。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "华东理工大学 · 方向自注意力与语音情感识别授权文本",
+        "url": "https://patentimages.storage.googleapis.com/ef/56/bf/2e09c31ea4ce62/CN110400579B.pdf#page=1"
+      },
+      {
+        "title": "华东理工大学 · 语音情感识别系统授权文本",
+        "url": "https://patentimages.storage.googleapis.com/bd/37/ed/438fafce31e8ff/CN110348482B.pdf#page=1"
+      },
+      {
+        "title": "华东理工大学 · 脑电情绪分类系统授权文本",
+        "url": "https://patentimages.storage.googleapis.com/b4/41/15/3e9fa1aa6af129/CN112989920B.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "1999-王立强",
+    "other": "",
+    "date": "2007–2010",
+    "a": "王立强",
+    "relation": "反复共同署名",
+    "b": "卢琴芬、叶云岳",
+    "text": "中国控制会议两份摘要和两篇城市轨道交通研究论文。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "中国控制会议 2007 · 虚拟仪器静态测试系统，程序册第 92 页",
+        "url": "https://tcct.amss.ac.cn/26thweb/CCC07_FinalProgram.pdf#page=92"
+      },
+      {
+        "title": "中国控制会议 2007 · 大气隙直线感应电机，程序册第 129 页",
+        "url": "https://tcct.amss.ac.cn/26thweb/CCC07_FinalProgram.pdf#page=129"
+      },
+      {
+        "title": "《控制理论与应用》2009 年第 7 期 · 城轨电机的矢量控制题录",
+        "url": "https://zhikuyun.lwinst.com/Liems/web/result/detail.htm?id=b1cdeeff130f4b30b78b0c909aa6c231&index=cgk_journal&type=achievement"
+      },
+      {
+        "title": "《中国机械工程》2010 年第 15 期 · 王立强、卢琴芬、叶云岳",
+        "url": "https://www.cmemo.org.cn/CN/Y2010/V21/I15/1825"
+      }
+    ]
+  },
+  {
+    "id": "1999-王立强",
+    "other": "",
+    "date": "2007–2011",
+    "a": "王立强",
+    "relation": "跨校合著",
+    "b": "雷美珍",
+    "text": "2007 年两份会议摘要，2009 年城轨电机控制论文和 2011 年振荡电机论文。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "中国控制会议 2007 · 虚拟仪器静态测试系统，程序册第 92 页",
+        "url": "https://tcct.amss.ac.cn/26thweb/CCC07_FinalProgram.pdf#page=92"
+      },
+      {
+        "title": "中国控制会议 2007 · 大气隙直线感应电机，程序册第 129 页",
+        "url": "https://tcct.amss.ac.cn/26thweb/CCC07_FinalProgram.pdf#page=129"
+      },
+      {
+        "title": "《控制理论与应用》2009 年第 7 期 · 城轨电机的矢量控制题录",
+        "url": "https://zhikuyun.lwinst.com/Liems/web/result/detail.htm?id=b1cdeeff130f4b30b78b0c909aa6c231&index=cgk_journal&type=achievement"
+      },
+      {
+        "title": "《中国机械工程》2011 年第 6 期 · 作者单位及研究内容",
+        "url": "https://www.cmemo.org.cn/CN/Y2011/V22/I6/642"
+      }
+    ]
+  },
+  {
+    "id": "1999-温源",
+    "other": "",
+    "date": "赴药明生物前",
+    "a": "温源",
+    "relation": "曾任职",
+    "b": "Life Technologies",
+    "text": "讲者履历所列美国工作经历，具体时间未列。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "BioPharm International · 温源的完整教育经历和历任岗位",
+        "url": "https://www.biopharminternational.com/view/global-biologics-manufacturing-excellence-across-quality-efficiency-and-cogs"
+      }
+    ]
+  },
+  {
+    "id": "1999-温源",
+    "other": "",
+    "date": "赴药明生物前",
+    "a": "温源",
+    "relation": "曾任职",
+    "b": "Thermo Fisher Scientific",
+    "text": "讲者履历所列美国工作经历，具体时间未列。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "BioPharm International · 温源的完整教育经历和历任岗位",
+        "url": "https://www.biopharminternational.com/view/global-biologics-manufacturing-excellence-across-quality-efficiency-and-cogs"
+      }
+    ]
+  },
+  {
+    "id": "1999-温源",
+    "other": "",
+    "date": "2022–2026",
+    "a": "温源",
+    "relation": "副总裁至高级副总裁",
+    "b": "药明生物（WuXi Biologics）",
+    "text": "2025、2026 年公司网页均列无锡马山基地负责人。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "药明直播间 2022 年 3 月活动信息 · 温源博士、中英文公司身份对照",
+        "url": "https://www.drugtimes.cn/2022/03/28/yaomingzhibojianyiliaoqixiexueshuanxingchengzhiruquanshendux/"
+      },
+      {
+        "title": "药明生物 · 全球生产管理讲座，网页发布于 2025 年 10 月 31 日",
+        "url": "https://www.wuxibiologics.com/webinars-podcasts/mfg/global-biologics-manufacturing/"
+      },
+      {
+        "title": "药明生物 · 双来源商业化供应策略，网页发布于 2026 年 12 月 8 日",
+        "url": "https://www.wuxibiologics.com/webinars-podcasts/mfg/building-a-global-manufacturing-network/"
+      }
+    ]
+  },
+  {
+    "id": "1999-李昌国",
+    "other": "",
+    "date": "2014-07",
+    "a": "李昌国",
+    "relation": "创办并出任董事、总裁",
+    "b": "友金所",
+    "text": "按公司管理页职务表述，未据此确认个人持股。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "友金所 · 管理团队，李昌国的银行岗位、创办时间和公司职务",
+        "url": "https://www.yyfaxgroup.com/aboutUs/manage"
+      },
+      {
+        "title": "团贷网历史平台资料 · 友金所团队履历列竺可桢学院创管班、环境工程",
+        "url": "https://wap.tuandai.com/baike/platformdetail_428.html"
+      }
+    ]
+  },
+  {
+    "id": "1999-李昌国",
+    "other": "",
+    "date": "2021-07",
+    "a": "用友网络科技股份有限公司",
+    "relation": "向其转让友金控股 44.6153%",
+    "b": "北京用友企业管理研究所有限公司",
+    "text": "2021 年 7 月完成工商变更，按公告与年度报告记录。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "用友网络 600588 · 临 2021-054，交易细节及第 4、5 页前后股东表",
+        "url": "https://file.finance.sina.com.cn/211.154.219.97%3A9494/MRGG/CNSESH_STOCK/2021/2021-7/2021-07-17/7385455.PDF#page=1"
+      },
+      {
+        "title": "用友网络 · 2021 年 7 月 17 日关联交易公告网页版",
+        "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=7385455&stockid=600588"
+      },
+      {
+        "title": "用友网络 2021 年年度报告 · 第 29 页，完成股权变更",
+        "url": "https://static.cninfo.com.cn/finalpage/2022-03-19/1212626485.PDF#page=29"
+      },
+      {
+        "title": "用友网络 2021 年报第 191 页 · 处置子公司及丧失控制权月份",
+        "url": "https://static.cninfo.com.cn/finalpage/2022-03-19/1212626485.PDF#page=191"
+      }
+    ]
+  },
+  {
+    "id": "1999-顾颖",
+    "other": "",
+    "date": "2024-11",
+    "a": "顾颖",
+    "relation": "与刘光慧、张维绮、曲静共同担任通讯作者",
+    "b": "Cell 多器官衰老研究",
+    "text": "按论文和机构新闻记录，未引申为共同创业。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "PubMed 39500323 · Cell 多器官衰老研究",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39500323/"
+      },
+      {
+        "title": "华大细胞 · 2024 年 11 月 5 日，研究分工与共同通讯作者",
+        "url": "https://www.bgicell.com/index.php?c=show&id=486"
+      }
+    ]
+  },
+  {
+    "id": "1999-顾颖",
+    "other": "",
+    "date": "2026-03-10",
+    "a": "华大细胞",
+    "relation": "顾颖参加校企交流",
+    "b": "清华大学生物医学工程学院",
+    "text": "活动报道列名和项目协作方向。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "清华大学生物医学影像研究中心 · 2026 年 3 月 10 日院企交流，列公司全称和职务",
+        "url": "https://cbir.bme.tsinghua.edu.cn/info/1016/1277.htm"
+      }
+    ]
+  },
+  {
+    "id": "1999-方毅",
+    "other": "",
+    "date": "2024–2025",
+    "a": "方毅",
+    "relation": "与陈积明、李超、谭炽烈共同发明",
+    "b": "交通卡口定位校正方法",
+    "text": "按专利文献列名，不据此确认其他三人均为 ITP 成员。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "国家知识产权局 · CN118711379A 首页申请人、署名及申请号",
+        "url": "https://patentimages.storage.googleapis.com/ef/40/ad/f1a80603e2b9d4/CN118711379A.pdf#page=1"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN118711379B/zh",
+        "title": "CN118711379B · 授权公告与法律事件，2025 年 1 月 24 日"
+      }
+    ]
+  },
+  {
+    "id": "1999-方毅",
+    "other": "",
+    "date": "2026-12-27",
+    "a": "每日互动股份有限公司",
+    "relation": "向关联法人采购数据服务",
+    "b": "北京数因科技有限公司",
+    "text": "年度预计上限 1,300 万元，前三季度实际发生 435.21 万元。两家公司董事葛欢阳回避表决。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "每日互动公告 2026-067｜年度日常关联交易预计、发生额和董事回避表决",
+        "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=80612243&gather=1&id=12787255"
+      },
+      {
+        "title": "东方证券核查意见｜每日互动 2026 年度日常关联交易预计，2026 年 12 月 28 日披露",
+        "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=80612243&gather=1&id=12787257"
+      }
+    ]
+  },
+  {
+    "id": "1999-方毅",
+    "other": "2002-董霖",
+    "date": "2022-06-24",
+    "a": "方毅",
+    "relation": "共同发明人",
+    "b": "董霖",
+    "text": "CN113115231B 发明人表中董霖排第一、方毅排第六。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "CN113115231B｜每日互动，六名发明人和授权日",
+        "url": "https://patentimages.storage.googleapis.com/15/98/8f/fd9be5c44745d6/CN113115231B.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "1999-樊俊锋",
+    "other": "",
+    "date": "2026-10-28",
+    "a": "纽创信安",
+    "relation": "签署汽车基础软件战略合作协议",
+    "b": "普华基础软件",
+    "text": "官网点名樊俊锋出席。没有把合作关系列成投资关系。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "纽创信安官网新闻｜10 月 30 日刊载与普华基础软件的签约记录",
+        "url": "https://osr-tech.com/technical-information-69-3-2.html"
+      }
+    ]
+  },
+  {
+    "id": "1999-孙凌云",
+    "other": "2019-阳月",
+    "date": "2021-07-13",
+    "a": "孙凌云",
+    "relation": "共同发明人",
+    "b": "阳月",
+    "text": "浙江大学 CN113103566A，阳月第二位，孙凌云第五位。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙江大学 CN113103566A｜可收缩的物品适配件，发明人表",
+        "url": "https://patentimages.storage.googleapis.com/50/ec/a3/399a0eea8d373e/CN113103566A.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "1999-沈超峰",
+    "other": "",
+    "date": "2026-08-26",
+    "a": "沈超峰",
+    "relation": "联合研发中心副主任",
+    "b": "浙江大学与杭州市能源集团绿色低碳能源与环境联合研发中心",
+    "text": "浙大工程师学院年度会议名单。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙江大学工程师学院｜绿色低碳能源与环境联合研发中心签约，2023-12-18",
+        "url": "https://pi.zju.edu.cn/2023/1218/c67022a2840021/page.htm"
+      },
+      {
+        "title": "浙江大学工程师学院｜联合研发中心年度会议及第三次管委会，2026-08-26",
+        "url": "https://pi.zju.edu.cn/2026/0826/c67022a3196982/page.htm"
+      }
+    ]
+  },
+  {
+    "id": "1999-金晓芬",
+    "other": "",
+    "date": "协会筹备时",
+    "a": "金晓芬",
+    "relation": "共同筹备绿色浙江",
+    "b": "阮俊华、蔡哲锋、潘仁君、杨邦、忻皓",
+    "text": "回忆文章列出六人，具体职业、班籍另需来源。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "阮俊华｜绿色浙江筹备往事，2022 年 4 月 14 日重刊",
+        "url": "https://blog.sina.cn/dpool/blog/s/blog_6b84aa070102z9s0.html?md=gd"
+      }
+    ]
+  },
+  {
+    "id": "1999-姚威",
+    "other": "",
+    "date": "2024-10",
+    "a": "姚威",
+    "relation": "指导教师",
+    "b": "丰城冷却塔加固案例团队",
+    "text": "第三届中国研究生工程管理案例大赛三等奖，“重大系统研发”赛道。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙江大学工程师学院｜第三届中国研究生工程管理案例大赛获奖表，三等奖最后一行",
+        "url": "https://pi.zju.edu.cn/2024/1030/c83696a2981893/page.htm"
+      }
+    ]
+  },
+  {
+    "id": "1999-吕景贵",
+    "other": "",
+    "date": "2006",
+    "a": "吕景贵",
+    "relation": "共同署名",
+    "b": "陶伟明、徐博侯、梁剑",
+    "text": "四人在《力学季刊》论文中共同署名。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "《力学季刊》2006 年第 3 期｜中文署名、作者单位与页码",
+        "url": "https://pubs.cstam.org.cn/article/doi/10.3969/j.issn.0254-0053.2006.03.014"
+      }
+    ]
+  },
+  {
+    "id": "1999-夏骏",
+    "other": "",
+    "date": "2011",
+    "a": "夏骏",
+    "relation": "博士导师",
+    "b": "Kevin Mackie",
+    "text": "中佛罗里达大学学位库列其为导师。两人另有桥面板与纤维排布研究合著。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "中佛罗里达大学 STARS｜2011 年春季博士论文，导师 Kevin Mackie",
+        "url": "https://stars.library.ucf.edu/etd/1994/"
+      },
+      {
+        "title": "美国混凝土学会 ACI Structural Journal｜2011 年第 108 卷第 5 期，第 601–609 页",
+        "url": "https://www.concrete.org/publications/internationalconcreteabstractsportal.aspx?id=51683217&m=details"
+      }
+    ]
+  },
+  {
+    "id": "1999-夏骏",
+    "other": "",
+    "date": "2023-04",
+    "a": "夏骏",
+    "relation": "滨水街区更新研究合作",
+    "b": "苏州奥英设计营造有限公司",
+    "text": "在北桥老街设计咨询项目中，夏骏列西浦土木工程系，企业参与者列在同一团队中。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "西浦 Cre8Place 实验室｜北桥老街滨水街区更新策略研究",
+        "url": "https://www.xjtlu.edu.cn/zh/study/departments/design-school/urban-planning-and-design/research/cre8place-lab/projects-cre8place"
+      }
+    ]
+  },
+  {
+    "id": "1999-夏骏",
+    "other": "",
+    "date": "2026-05",
+    "a": "夏骏",
+    "relation": "共同指导并合作立项",
+    "b": "陈冰",
+    "text": "2024 年共同指导郎村村研学竞赛，2026 年分别列为乡村振兴项目负责人、共同负责人。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "西交利物浦大学｜郎村村研学设计获全国“两山杯”三等奖，2024 年 12 月 13 日",
+        "url": "https://www.xjtlu.edu.cn/zh/news/2024/12/xiangcunzhenxingsandengjiang"
+      },
+      {
+        "url": "https://scholar.xjtlu.edu.cn/en/persons/29d7ad6d-3127-478b-9778-f6f6363bb592",
+        "title": "西浦科研档案｜Jun Xia，三段学位、任职、在研项目和获奖"
       }
     ]
   }

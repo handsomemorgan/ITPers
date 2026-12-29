@@ -247,7 +247,7 @@
     "id": "2014-李颖翀",
     "title": "从租一个展位到替品牌算一笔开店账",
     "key": "一次快闪活动，场地方关心哪一天租出去，品牌关心哪一个点位值这个价。李颖翀先把前一件事放上网。邻汇的投资方后来披露的一笔采购，说明团队怎样接着回答后一件事。",
-    "story": "汇纳科技投入 1,500 万元后，邻汇向它购买了客流数据分析服务。2024 年，邻汇分立出杭州可计算。2025 年，李颖翀作为首位发明人出现在邻汇的商业空间分析专利上。2026 年，海愿资本出资的则是下一层的浙江可计算。",
+    "story": "汇纳科技投入 1,500 万元后，邻汇向它购买了客流数据分析服务。2024 年，邻汇分立出杭州可计算。2025 年，李颖翀作为首位发明人出现在邻汇的商业空间分析专利上。2026 年，海愿资本出资的则是下一层的浙江可计算。 技术团队在采访中补足了专利没说的部分。陈特夫介绍，选好购物中心后，团队会用小面积试店验证目标客群。此前他已与李颖翀、施可共同署名不同申请人的专利。",
     "now": "工商摘要往下还有一家万一商业。它的两名股东，一名能向上追到可计算母子公司，另一名合伙企业也列李颖翀。沿两路分别相乘，表列份额合计约 30.40%。",
     "question": "分立协议中哪些业务、人员和知识产权发生转移？浙江公司这一轮的增资协议和合伙企业分配规则仍未见。投资方说数千万元，媒体的 4,500 万元和 3 亿元投后估值单列。",
     "sources": [
@@ -306,6 +306,22 @@
       {
         "title": "蓝鲨消费 · 6 月 25 日报道写浙江公司",
         "url": "https://www.sohu.com/a/1041337420_120773210"
+      },
+      {
+        "title": "拱墅新闻网｜可计算开店合伙人陈特夫介绍 LOCXX.AI 与门店测试",
+        "url": "https://www.gongshunews.com/content/2026-04/27/content_9893719.html"
+      },
+      {
+        "title": "CN120125266A · 线下商业空间动态定价，申请日与署名",
+        "url": "https://patents.google.com/patent/CN120125266A/zh"
+      },
+      {
+        "title": "CN119848322A · 商圈边界识别，申请、公布及授权日",
+        "url": "https://patents.google.com/patent/CN119848322A/zh"
+      },
+      {
+        "title": "水滴信用｜杭州摆客股东、主要人员及对外投资",
+        "url": "https://m.shuidi.cn/company-fbf00df00e29926cffccd08130b76e33.html"
       }
     ]
   },
@@ -472,6 +488,304 @@
       {
         "title": "浙大材料学院 · 第九届材料微结构探索大赛获奖公示",
         "url": "https://mse.zju.edu.cn/2018/1212/c50932a1627062/page.htm"
+      }
+    ]
+  },
+  {
+    "id": "2014-曲笑达",
+    "title": "一组旋转数据和两幅脑部影像，为什么都要考虑几何",
+    "key": "曲笑达读统计学博士时研究如何比较两个概率分布。他处理的数据里，一个观测值本身就可能是一整个旋转。",
+    "story": "第一篇论文和 Xiran Fan、Baba C. Vemuri 合作，讨论李群上的分布检验。第二年他和导师把问题推广到黎曼流形。想看这些理论怎样变成一个能实际运行的检验，可以沿着配套仓库找到函数和示例。2025 年末，他以这个方向完成博士论文。",
+    "now": "另一条合作从几何走到影像。配准模型要在两幅图像间找对应关系，还得考虑扩散信号自身的方向。2026 年 11 月更新的版本注明已获 NeurIPS 录用。两项工作共享一位导师和对几何结构的关注，采用的方法各不相同。",
+    "question": "南洋理工大学接收团队及其首个署名项目仍待接收单位或后续论文确认。",
+    "sources": [
+      {
+        "title": "IEEE 信息论汇刊 · 作者存档第 15 页的本科专业与任职院系",
+        "url": "https://www.cise.ufl.edu/~vemuri/paperphp/article.php?i=3&y=2024#page=15"
+      },
+      {
+        "title": "佛罗里达大学 2025 年秋季博士毕业典礼名册 · 论文与导师",
+        "url": "https://commencement.ufl.edu/media/commencementufledu/past-commencement-pdf/Fall-2025-Doctoral-Commencement-Program.pdf#page=27"
+      },
+      {
+        "title": "佛罗里达大学统计系 · 2026 年新生说明会的博士去向表",
+        "url": "https://stat.ufl.edu/wp-content/uploads/sites/373/orientation26.pdf#page=11"
+      },
+      {
+        "title": "Baba C. Vemuri 教授 · 学生与毕业去向",
+        "url": "https://www.cise.ufl.edu/~vemuri/students.htm"
+      },
+      {
+        "title": "扩散磁共振影像配准 · 作者于 2026 年 11 月 24 日更新录用信息",
+        "url": "https://arxiv.org/abs/2501.04794"
+      },
+      {
+        "url": "https://doi.org/10.1109/TIT.2024.3468212",
+        "title": "IEEE 信息论汇刊 · 2024 年 12 月正式论文及署名"
+      },
+      {
+        "title": "黎曼流形上的核 Stein 方法 · 2025 年 6 月第二版",
+        "url": "https://arxiv.org/abs/2501.00695"
+      },
+      {
+        "title": "佛罗里达大学计算机视觉研究组 · 拟合优度检验配套代码",
+        "url": "https://github.com/cvgmi/KSD-on-Riemannian-Manifolds"
+      }
+    ]
+  },
+  {
+    "id": "2014-沈栋",
+    "title": "从一张照片到一段视频，机器能学到什么",
+    "key": "在第一作者论文 ES-Net 中，研究者故意把画面中最能引起模型注意的部分遮住，迫使它回到图像中找更多信息。",
+    "story": "这条研究路径有两种公开记录。浙大的发明申请用中文列出沈栋、蔡登、何晓飞，论文用英文写出合作者，还附了沈栋的学位和研究经历。公开稿把求学经历和课题连在了一起。",
+    "now": "到了快手，问题变成怎样把视频画面和已有的知识联系起来。2023 年 5 月，沈栋、吴翔宇列名一件多媒体特征表示的发明申请。6 月，二人在视频与知识图谱联合建模的文章中再度共同署名。",
+    "question": "快手有没有将这些工作用于具体产品，模型在实际场景中效果如何，仍需产品发布记录或团队披露。",
+    "sources": [
+      {
+        "title": "浙江大学推荐 2018 年免试研究生公示 · 学校通知及名单附件",
+        "url": "https://ugrs.zju.edu.cn/2017/0922/c10409a641232/page.htm"
+      },
+      {
+        "title": "ES-Net 公开稿 · 第 11 页附作者介绍和肖像",
+        "url": "https://arxiv.org/pdf/2103.05918#page=11"
+      },
+      {
+        "url": "https://orcid.org/0000-0001-5592-8453",
+        "title": "Dong Shen · ORCID 研究者档案"
+      },
+      {
+        "title": "国家知识产权局 · 沈栋、蔡登、何晓飞的发明授权扉页",
+        "url": "https://patentimages.storage.googleapis.com/2d/e1/d8/71637466279134/CN112016661B.pdf#page=1"
+      },
+      {
+        "title": "网络训练与特征表示 · 发明人、申请日及授权记录",
+        "url": "https://patents.google.com/patent/CN116821674B/zh"
+      },
+      {
+        "url": "https://doi.org/10.1145/3591106.3592258",
+        "title": "A Unified Model for Video Understanding and Knowledge Embedding with Heterogeneous Knowledge Graph Dataset"
+      },
+      {
+        "url": "https://doi.org/10.1109/tip.2020.3046904",
+        "title": "ES-Net: Erasing Salient Parts to Learn More in Re-Identification"
+      }
+    ]
+  },
+  {
+    "id": "2014-叶育文",
+    "title": "一支电子设计竞赛队伍，在两年后的发明中再次相遇",
+    "key": "2019 年华东赛区获奖名单中，叶育文身边的另两位同学叫应充圣、闭云峰。此后，团队成员在两个方向留下了记录。",
+    "story": "一条线围绕车辆能看见什么。叶育文与张易把多次激光雷达扫描联系起来，从物体前后的位移预测运动。两人同时出现在浙大发明和 ACCV 论文里，后者还专门注明两人贡献相同。",
+    "now": "另一条线追问机器看见障碍后怎样行动。应充圣与叶育文一起出现在 2021 年提交的避障导航发明里，排在两人前面的是项志宇。",
+    "question": "没有见到 2019 年参赛作品的完整题目和成员分工。目前能确认他们后来再次合作，竞赛作品与发明是否承接仍待核。",
+    "sources": [
+      {
+        "title": "浙江大学推荐 2018 年免试研究生公示 · 学校通知及名单附件",
+        "url": "https://ugrs.zju.edu.cn/2017/0922/c10409a641232/page.htm"
+      },
+      {
+        "url": "https://orcid.org/0000-0002-8033-6641",
+        "title": "Yuwen Ye · ORCID 公开教育经历"
+      },
+      {
+        "title": "浙江大学项志宇个人主页 · 竞赛与论文动态",
+        "url": "https://person.zju.edu.cn/xiangzy/0.html"
+      },
+      {
+        "title": "ACCV 2020 · SDP-Net 论文首页，共同贡献标注及作者编号",
+        "url": "https://openaccess.thecvf.com/content/ACCV2020/papers/Zhang_SDP-Net_Scene_Flow_Based_Real-time_Object_Detection_and_Prediction_from_ACCV_2020_paper.pdf#page=1"
+      },
+      {
+        "title": "浙江大学 · 叶育文等三人申请多帧激光雷达目标检测发明",
+        "url": "https://patentimages.storage.googleapis.com/c6/ef/6f/d49e6eb85fbf05/CN111429514A.pdf#page=1"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN111429514B/zh",
+        "title": "浙江大学 · 多帧点云融合方法授权记录"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN112882469B/zh",
+        "title": "浙江大学 · 深度强化学习避障导航方法授权记录"
+      },
+      {
+        "url": "https://doi.org/10.1109/lra.2021.3060396",
+        "title": "DenseLiDAR: A Real-Time Pseudo Dense Depth Guided Depth Completion Network"
+      },
+      {
+        "url": "https://doi.org/10.1007/978-3-030-69525-5_9",
+        "title": "SDP-Net: Scene Flow Based Real-Time Object Detection and Prediction from Sequential 3D Point Clouds"
+      }
+    ]
+  },
+  {
+    "id": "2014-王永俊",
+    "title": "同一天的两件申请，为什么只计一件授权",
+    "key": "2019 年 11 月 22 日，浙江大学递交了两份发明申请。两份文件中出现了相同的五个人，王永俊的名字分列第二和第三。",
+    "story": "一件涉及管廊施工。施工分段进行时，两次作业的交界处怎样减少渗水，是这份文件关心的事。另一件面向结构试验，需要在实验室里对直角构件施加荷载。",
+    "now": "到 2021 年，王永俊和王激扬又在一篇研究桥墩抗震性能的文章上共同署名。同年 9 月，直角构件加载装置获授权。次年 2 月，防渗方案的记录出现了驳回事件。",
+    "question": "桥墩试验和直角构件加载装置处理的对象不同。没有实验设备清单，不能把论文写成装置使用效果的证明。",
+    "sources": [
+      {
+        "title": "浙江大学推荐 2018 年免试研究生公示 · 学校通知及名单附件",
+        "url": "https://ugrs.zju.edu.cn/2017/0922/c10409a641232/page.htm"
+      },
+      {
+        "title": "浙江大学 · 综合管廊施工缝防渗结构与施工方法的申请扉页",
+        "url": "https://patentimages.storage.googleapis.com/74/19/4d/427f7c652a7a0d/CN110924448A.pdf#page=1"
+      },
+      {
+        "title": "综合管廊施工缝防渗申请 · 末尾法律事件栏",
+        "url": "https://patents.google.com/patent/CN110924448A/zh"
+      },
+      {
+        "title": "浙江大学 · 用于直角构件力学加载试验的装置授权记录",
+        "url": "https://patentimages.storage.googleapis.com/78/f9/03/3965da643fdbb9/CN111307584B.pdf#page=1"
+      },
+      {
+        "title": "桥墩抗震性能论文 · 署名、单位及试件设计",
+        "url": "https://pdfs.semanticscholar.org/597b/5d9fb88a72d3d3ff72742374ec1a8e0f5b49.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "2014-宋沛润",
+    "title": "一串短促的声音，什么时候听起来像一个音",
+    "key": "宋沛润本科在浙大读的是自动化。博士阶段走向生物医学工程后，他开始关注感觉系统怎样把一段时间内的信息合在一起。",
+    "story": "早期综述讨论声音重复时反应的变化。后来的第一作者论文把关注点放在声音消失的瞬间，停下来之后出现的反应，可能保留了此前一段时间的信息。",
+    "now": "2025 年，他和合作者把问题放到音高上。时间上彼此分开的短声能够合在一起，让听者感知到音高。2026 年的合作工作又问起时间顺序和任务参与的影响。",
+    "question": "合作论文能确认研究题目和署名顺序。尚未发现他独立组建课题组或主持相关项目的正式公告。",
+    "sources": [
+      {
+        "title": "浙江大学推荐 2018 年免试研究生公示 · 学校通知及名单附件",
+        "url": "https://ugrs.zju.edu.cn/2017/0922/c10409a641232/page.htm"
+      },
+      {
+        "title": "浙大附属妇产科医院 · 2023 年 7 月 17 日博士后拟聘公示",
+        "url": "https://zp.womanhospital.cn/app/noticeInfo.action?keycode=64e6517f-9469-4ff2-bf1a-0bb8b924ca02"
+      },
+      {
+        "url": "https://orcid.org/0000-0001-6630-3328",
+        "title": "Peirun Song · ORCID 两段浙大教育经历"
+      },
+      {
+        "title": "Frontiers Loop · Peirun Song 的博士后研究岗位自述",
+        "url": "https://loop.frontiersin.org/people/3314890/publications"
+      },
+      {
+        "title": "星海音乐学院学报 · 中文引文中的余雄杰和宋沛润",
+        "url": "https://xhyy.cbpt.cnki.net/portal/journal/portal/client/paper/f964f08157d8d927d32d8c5db089257d"
+      },
+      {
+        "title": "National Science Review · 共同贡献标志与署名单位",
+        "url": "https://academic.oup.com/nsr/advance-article-pdf/doi/10.1093/nsr/nwaf026/61564375/nwaf026.pdf#page=1"
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42647585/",
+        "title": "PLoS biology · Behavioral engagement and stimulus regularities coordinate auditory-"
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42848840/",
+        "title": "PLoS biology · Distinct millisecond-scale click-train patterns evoke discriminable"
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37085022/",
+        "title": "Neuroscience and biobehavioral reviews · Stimulus-specific adaptation (SSA) in the auditory system: Functiona"
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39424927/",
+        "title": "Communications biology · A new function of offset response in the primate auditory cortex: ma"
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40475067/",
+        "title": "National science review · Temporal merging into pitch with click train in the macaque auditory"
+      }
+    ]
+  },
+  {
+    "id": "2014-赵科科",
+    "title": "公司拿到专利时，发明人可能早已开始下一段工作",
+    "key": "先按申请日排时间线，再看每件发明的后续归属。",
+    "story": "2019 年，赵科科与五名合作者在浙大递交了三份申请。它们反复追问同一个问题，供电的器件是否也能传信息。2021 年的中文论文和 2024 年的 IEEE 合著将这个问题带到光伏设备，后一篇署名单位已出现 MPS。",
+    "now": "美国的两项申请在 2023 年春天就已提交并转给成都 MPS。先授权的是署名第四的多相变换器控制发明，后授权的是署名第一的过冲控制发明。到了 2026 年底，早年留在学校的另一项发明才出现转让。",
+    "question": "这几组日期能把学校与企业合作串起来，也说明只按授权时间排列可能误判职业轨迹。学校专利的受让企业和美国文件中的成都公司需分别核对，未将两者视作同一个主体。",
+    "sources": [
+      {
+        "title": "赵科科职业页 · 浙江大学、Monolithic Power Systems、取水项目申请号与获奖自述",
+        "url": "https://cn.linkedin.com/in/%E7%A7%91%E7%A7%91-%E8%B5%B5-656a2013b"
+      },
+      {
+        "title": "浙江大学 · 节能转轮空气取水，2017 年申请与 2019 年授权",
+        "url": "https://patents.google.com/patent/CN107524196B/zh"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN110474361B/zh",
+        "title": "浙江大学 · 共用逆变电路发明 CN110474361B"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN110855359B/zh",
+        "title": "浙江大学 · LED 驱动器授权及 2026 年 12 月页面所列专利权转移"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN110460377B/zh",
+        "title": "浙江大学 · LED 光通信发明 CN110460377B"
+      },
+      {
+        "title": "浙江大学 · 谐振变换器输出端数据调制申请及 2023 年视为撤回",
+        "url": "https://patents.google.com/patent/CN113098290A/zh"
+      },
+      {
+        "title": "国家自然科学基金项目成果索引 · 分布式电源系统，项目号 51977189",
+        "url": "https://www.izaiwen.cn/detail.MzAzMDg2.html"
+      },
+      {
+        "title": "电力信息与通信技术 · 文后参考文献列光伏优化器研究的四名作者与期次",
+        "url": "https://csee.publish.founderss.cn/en/article/doi/10.16543/j.2095-641x.electric.power.ict.2025.08.04/"
+      },
+      {
+        "url": "https://doi.org/10.1109/jestpe.2024.3363208",
+        "title": "IEEE · 多输入光伏优化器系统，第 4 位作者单位为杭州 MPS"
+      },
+      {
+        "url": "https://patents.google.com/patent/US12438466B2/en",
+        "title": "美国专利 US12438466B2 · 六人发明，成都 MPS 受让"
+      },
+      {
+        "url": "https://patents.google.com/patent/US12712452B2/en",
+        "title": "美国专利 US12712452B2 · 首位发明人及成都 MPS 受让记录"
+      }
+    ]
+  },
+  {
+    "id": "2014-姚旭平",
+    "title": "一个外骨骼项目为什么会有两份授权记录",
+    "key": "项目自述给出了个人分工，两份专利则给出了团队和权利变化的时间。",
+    "story": "同在 2014 年 12 月 31 日，浙大递交了外骨骼机构发明和实用新型两份申请。题名只有细微差异，六个发明人的顺序完全一致。姚旭平排第五，另在项目经历中介绍了自己负责的软件工作。",
+    "now": "实用新型先获得授权。七个多月后，发明获授权，实用新型登记放弃以避免重复授权。2025 年末另有一次因年费导致的权利终止，对应的是发明。",
+    "question": "两份申请都在浙大名下。目前只有个人职业页列出华为经历，未核到该外骨骼由华为采用、受让或销售的证据。",
+    "sources": [
+      {
+        "title": "姚旭平职业主页 · 个人项目、华为经历和校内组织",
+        "url": "https://cn.linkedin.com/in/%E6%97%AD%E5%B9%B3-%E5%A7%9A-870a86b7"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN202567134U/zh",
+        "title": "旋转抽屉 · 四人合署，2012 年 6 月 1 日申请"
+      },
+      {
+        "title": "自行车 · 申请流水号、2012 年授权和 2014 年终止",
+        "url": "https://patents.google.com/patent/CN202574541U/en"
+      },
+      {
+        "title": "浙江大学 · 气动肌肉驱动的外骨骼助力机构，发明授权与后续法律事件",
+        "url": "https://patents.google.com/patent/CN104552276B/zh"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN204450526U/zh",
+        "title": "浙江大学 · 对应实用新型 CN204450526U，2016 年放弃事件"
+      },
+      {
+        "title": "国家知识产权局 · 气动肌肉驱动的外骨骼助力机构授权公告原件",
+        "url": "https://patentimages.storage.googleapis.com/5b/c9/c4/1eae363b9a6e52/CN104552276B.pdf#page=1"
       }
     ]
   }

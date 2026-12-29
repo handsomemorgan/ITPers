@@ -546,7 +546,7 @@
     "level": "直载",
     "sources": [
       {
-        "title": "海南职业技术学院 · 2023 年 6 月设备捐赠和实训合作交流",
+        "title": "海南职业技术学院 · 2023 年 6 月设备捐赠和实训合作交流（旧页暂未直达）",
         "url": "https://www.hcvt.cn/html/xinwenzixun/haizhixinwen/17284.html"
       }
     ]
@@ -1060,6 +1060,714 @@
       {
         "title": "浙大就业指导与服务中心 · 第八届“默沙东杯”两类获奖表，2020-06-14",
         "url": "https://www.career.zju.edu.cn/jyxt/jygz/new/newsDetail.zf?lmtype=2&xwid=A80602CD077839E5E055134CA39C9BD7"
+      }
+    ]
+  },
+  {
+    "id": "2017-姚沁田",
+    "other": "",
+    "date": "2019",
+    "a": "姚沁田",
+    "relation": "科研训练指导教师",
+    "b": "王宏全",
+    "text": "项目编号 X2019192，林寅、朱世奇列为参与学生。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙大环境实验室 · 2015–2019 年本科创新训练项目，第 78 项",
+        "url": "https://ereh.zju.edu.cn/2020/0609/c58349a2379096/page.htm"
+      }
+    ]
+  },
+  {
+    "id": "2017-叶智超",
+    "other": "",
+    "date": "本科毕业设计",
+    "a": "叶智超",
+    "relation": "参加储氢材料课题",
+    "b": "陈立新",
+    "text": "本人自述参与研究，未列为负责人。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙江大学 · 王启东纪念专文，叶智超署名的毕业设计回忆，2021-09-30",
+        "url": "https://www.zju.edu.cn/2021/0930/c63134a2426911/pagem.htm"
+      }
+    ]
+  },
+  {
+    "id": "2017-徐斯沛",
+    "other": "",
+    "date": "2022",
+    "a": "徐斯沛",
+    "relation": "合作署名",
+    "b": "Jia Zhang",
+    "text": "隔代照料与农村儿童身心状况研究，论文附贡献说明。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "IJERPH · 徐斯沛、Jia Zhang 论文及作者贡献声明",
+        "url": "https://www.mdpi.com/1660-4601/19/7/3949"
+      }
+    ]
+  },
+  {
+    "id": "2017-徐斯沛",
+    "other": "",
+    "date": "2022",
+    "a": "徐斯沛",
+    "relation": "合作署名",
+    "b": "Peng Zhan",
+    "text": "农业灾害与儿童发展研究。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "Frontiers in Public Health · Sipei Xu、Peng Zhan 论文及作者单位",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9666485/pdf/#page=1"
+      }
+    ]
+  },
+  {
+    "id": "2017-胡家翌",
+    "other": "",
+    "date": "2023–2026",
+    "a": "胡家翌",
+    "relation": "同一课题共同署名",
+    "b": "王勇",
+    "text": "群体机器人组网发明与制造场景论文的英文合作者 Yong Wang。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "Patsnap · 浙江大学群体机器人通信发明的授权题录，部分发明人可见",
+        "url": "https://eureka.patsnap.com/patent/CN117377027B"
+      },
+      {
+        "url": "https://doi.org/10.1049/icp.2024.1735",
+        "title": "IET 会议论文 · Jiayi Hu 所在的浙江大学控制学院"
+      }
+    ]
+  },
+  {
+    "id": "2017-顾晔",
+    "other": "",
+    "date": "2021–2022",
+    "a": "顾晔",
+    "relation": "硕士阶段导师",
+    "b": "Alex Clarke",
+    "text": "后续两篇工作也有共同署名。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "剑桥大学 Adaptive Brain Lab · 2021 年心理学与创新创业双项学历",
+        "url": "https://www.abg.psychol.cam.ac.uk/people/ye-gu"
+      },
+      {
+        "title": "PubMed · 2025 年 Cerebral Cortex，Ye Gu 第一作者",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41118387/"
+      },
+      {
+        "title": "bioRxiv · 2026 年与 Alex Clarke、Alexandra Krugliak 合作的预印本",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.10.15.759465v1"
+      }
+    ]
+  },
+  {
+    "id": "2017-顾晔",
+    "other": "",
+    "date": "2022 起",
+    "a": "顾晔",
+    "relation": "博士导师",
+    "b": "Zoe Kourtzi",
+    "text": "以实验室介绍为准。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "剑桥大学 Adaptive Brain Lab · 2021 年心理学与创新创业双项学历",
+        "url": "https://www.abg.psychol.cam.ac.uk/people/ye-gu"
+      }
+    ]
+  },
+  {
+    "id": "2017-顾晔",
+    "other": "",
+    "date": "2021",
+    "a": "顾晔",
+    "relation": "男双搭档",
+    "b": "James Pinder",
+    "text": "对阵莱斯特的校际比赛。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "剑桥学生报 Varsity · 2021 年 11 月 21 日男女校队赛况",
+        "url": "https://www.varsity.co.uk/sport/22526"
+      }
+    ]
+  },
+  {
+    "id": "2017-李相宜",
+    "other": "",
+    "date": "2022–2026",
+    "a": "李相宜",
+    "relation": "导师、共同作者",
+    "b": "吴越",
+    "text": "图书致谢及两种文字的共同署名。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "Land 论文 · 杭州城西科创大走廊，浙大建筑系与作者分工",
+        "url": "https://mdpi-res.com/d_attachment/land/land-11-02086/article_deploy/land-11-02086-v2.pdf?version=1669005617#page=1"
+      },
+      {
+        "title": "华中建筑 2024 年第 8 期 · 第 48 页吴越、李相宜",
+        "url": "https://www.hzjzha.com/view/258.html"
+      },
+      {
+        "title": "中国建筑工业出版社《科技城商业节点规划新模式》图书目录及摘要",
+        "url": "https://www.megbook.com.hk/mall/detail.jsp?proID=4269321"
+      },
+      {
+        "url": "https://orcid.org/0000-0001-9919-8819",
+        "title": "ORCID · Xiangyi Li，城市商业节点及城中村规划两篇论文"
+      }
+    ]
+  },
+  {
+    "id": "2017-孟脦崴",
+    "other": "",
+    "date": "2023–2026",
+    "a": "孟脦崴",
+    "relation": "共同发明人",
+    "b": "任沁源",
+    "text": "浙江大学机器人关节控制发明。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙大 CN117621064A · 机器人关节控制，含 2026 年授权记录",
+        "url": "https://patents.google.com/patent/CN117621064A/zh"
+      }
+    ]
+  },
+  {
+    "id": "2017-谷江飒",
+    "other": "",
+    "date": "2023-11",
+    "a": "浙江大学",
+    "relation": "共同专利权人",
+    "b": "杭州普健医疗科技有限公司",
+    "text": "限于 CN116258672B，谷江飒是共同发明人。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "国家知识产权局 · 浙江大学与杭州普健医疗共有 CN116258672B",
+        "url": "https://patentimages.storage.googleapis.com/3e/d2/0a/3c15ebec9aba92/CN116258672B.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "2017-谷江飒",
+    "other": "",
+    "date": "2022–2023",
+    "a": "谷江飒",
+    "relation": "共同发明人",
+    "b": "卜佳俊",
+    "text": "医学图像分割申请。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "国家知识产权局 · 浙江大学与杭州普健医疗共有 CN116258672B",
+        "url": "https://patentimages.storage.googleapis.com/3e/d2/0a/3c15ebec9aba92/CN116258672B.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "2017-谷江飒",
+    "other": "",
+    "date": "2022–2023",
+    "a": "谷江飒",
+    "relation": "共同发明人",
+    "b": "顾静军",
+    "text": "医学图像分割申请。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "国家知识产权局 · 浙江大学与杭州普健医疗共有 CN116258672B",
+        "url": "https://patentimages.storage.googleapis.com/3e/d2/0a/3c15ebec9aba92/CN116258672B.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "2017-王钟毓",
+    "other": "",
+    "date": "2022–2023",
+    "a": "王钟毓",
+    "relation": "共同发明人和论文合作者",
+    "b": "郑小林",
+    "text": "金智塔专利与浙大 ICWS、CIKM 两项会议工作。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "国家知识产权局 · 杭州金智塔科技有限公司授权公告 CN115329236B",
+        "url": "https://patentimages.storage.googleapis.com/5d/c4/5c/0ea982858f7cde/CN115329236B.pdf#page=1"
+      },
+      {
+        "url": "https://doi.org/10.1145/3583780.3614834",
+        "title": "ACM CIKM 2023 · 郑小林等，分布式推荐论文"
+      },
+      {
+        "url": "https://doi.org/10.1109/ICWS60048.2023.00059",
+        "title": "IEEE ICWS 2023 · 推荐系统里的延迟反馈问题"
+      }
+    ]
+  },
+  {
+    "id": "2017-王钟毓",
+    "other": "",
+    "date": "2022–2023",
+    "a": "王钟毓",
+    "relation": "共同发明人和论文合作者",
+    "b": "钱嘉曙",
+    "text": "金智塔专利与浙大 ICWS、CIKM 两项会议工作。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "国家知识产权局 · 杭州金智塔科技有限公司授权公告 CN115329236B",
+        "url": "https://patentimages.storage.googleapis.com/5d/c4/5c/0ea982858f7cde/CN115329236B.pdf#page=1"
+      },
+      {
+        "url": "https://doi.org/10.1145/3583780.3614834",
+        "title": "ACM CIKM 2023 · 郑小林等，分布式推荐论文"
+      },
+      {
+        "url": "https://doi.org/10.1109/ICWS60048.2023.00059",
+        "title": "IEEE ICWS 2023 · 推荐系统里的延迟反馈问题"
+      }
+    ]
+  },
+  {
+    "id": "2017-陈奕卓",
+    "other": "",
+    "date": "2026 年公开简介",
+    "a": "Yizhuo Chen",
+    "relation": "行业研究合作",
+    "b": "摩根大通",
+    "text": "奖学金公告确认与研究实验室合作。未将相关项目认作所在机构产品。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "Capital One Science · 2026–2027 学年研究奖学金名单、项目、导师及本科学校",
+        "url": "https://capitalone.science/blog/capital-one-fellows-2026-2027/"
+      }
+    ]
+  },
+  {
+    "id": "2017-陈奕卓",
+    "other": "",
+    "date": "2026 年公开简介",
+    "a": "Yizhuo Chen",
+    "relation": "行业研究合作",
+    "b": "亚马逊",
+    "text": "奖学金公告确认与研究实验室合作。未将相关项目认作所在机构产品。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "Capital One Science · 2026–2027 学年研究奖学金名单、项目、导师及本科学校",
+        "url": "https://capitalone.science/blog/capital-one-fellows-2026-2027/"
+      }
+    ]
+  },
+  {
+    "id": "2017-陈奕卓",
+    "other": "",
+    "date": "2026–2027 学年",
+    "a": "Yizhuo Chen",
+    "relation": "博士奖学金",
+    "b": "Capital One",
+    "text": "Fellows 名单列出课题、导师和学校。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "Capital One Science · 2026–2027 学年研究奖学金名单、项目、导师及本科学校",
+        "url": "https://capitalone.science/blog/capital-one-fellows-2026-2027/"
+      }
+    ]
+  },
+  {
+    "id": "2017-陈奕卓",
+    "other": "",
+    "date": "2024–2026",
+    "a": "Yizhuo Chen",
+    "relation": "博士导师",
+    "b": "Tarek Abdelzaher",
+    "text": "ICML 三届共同署名，奖学金公告列明师生关系。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "Capital One Science · 2026–2027 学年研究奖学金名单、项目、导师及本科学校",
+        "url": "https://capitalone.science/blog/capital-one-fellows-2026-2027/"
+      },
+      {
+        "title": "ICML 2025 正式出版 · PASS 作者顺位与摘要",
+        "url": "https://proceedings.mlr.press/v267/chen25h.html"
+      },
+      {
+        "title": "ICML 2024 正式出版 · MaSS 作者顺位与摘要",
+        "url": "https://proceedings.mlr.press/v235/chen24f.html"
+      },
+      {
+        "title": "ICML 2026 正式出版 · Dywave 作者顺位与摘要",
+        "url": "https://proceedings.mlr.press/v306/kimura26a.html"
+      }
+    ]
+  },
+  {
+    "id": "2017-林含蕾",
+    "other": "",
+    "date": "2020-03-29",
+    "a": "林含蕾",
+    "relation": "同队参赛",
+    "b": "郭婕",
+    "text": "北大光华案例大赛第八届企业管理组。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "北京大学光华管理学院 · 第八届案例大赛企业管理组题目与获奖名单",
+        "url": "https://www.gsm.pku.edu.cn/info/1022/21592.htm"
+      }
+    ]
+  },
+  {
+    "id": "2017-杨朗悦",
+    "other": "",
+    "date": "2020-03-29",
+    "a": "杨朗悦",
+    "relation": "同队参赛",
+    "b": "郭婕",
+    "text": "北大光华案例大赛第八届企业管理组。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "北京大学光华管理学院 · 第八届案例大赛企业管理组题目与获奖名单",
+        "url": "https://www.gsm.pku.edu.cn/info/1022/21592.htm"
+      }
+    ]
+  },
+  {
+    "id": "2017-林含蕾",
+    "other": "2017-杨朗悦",
+    "date": "2020-03-29",
+    "a": "林含蕾",
+    "relation": "同队参赛",
+    "b": "杨朗悦",
+    "text": "自动化与国际经济贸易同学在浙大队合作，分析工业富联管理案例。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "北京大学光华管理学院 · 第八届案例大赛企业管理组题目与获奖名单",
+        "url": "https://www.gsm.pku.edu.cn/info/1022/21592.htm"
+      }
+    ]
+  },
+  {
+    "id": "2017-陈佳威",
+    "other": "",
+    "date": "2020",
+    "a": "陈佳威",
+    "relation": "同队参赛",
+    "b": "朱皇品",
+    "text": "浙江省大学生机械设计竞赛家用小型篆刻机。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "第十七届浙江省大学生机械设计竞赛奖项公示第 12 项 · 家用小型篆刻机",
+        "url": "https://new.moocollege.com/edit/20201211/785c17c9563d9c30156d5e1d1a95889b/2ZQeJ82M_1607651650299/%E6%B5%99%E6%B1%9F%E7%9C%81%E7%AC%AC%E5%8D%81%E4%B8%83%E5%B1%8A%E2%80%9C%E6%95%8F%E5%AE%9E%E6%9D%AF%E2%80%9D%E5%A4%A7%E5%AD%A6%E7%94%9F%E6%9C%BA%E6%A2%B0%E8%AE%BE%E8%AE%A1%E7%AB%9E%E8%B5%9B%E8%8E%B7%E5%A5%96%E5%85%AC%E7%A4%BA.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "2017-陈佳威",
+    "other": "",
+    "date": "2020",
+    "a": "陈佳威",
+    "relation": "同队参赛",
+    "b": "陈铭威",
+    "text": "浙江省大学生机械设计竞赛家用小型篆刻机。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "第十七届浙江省大学生机械设计竞赛奖项公示第 12 项 · 家用小型篆刻机",
+        "url": "https://new.moocollege.com/edit/20201211/785c17c9563d9c30156d5e1d1a95889b/2ZQeJ82M_1607651650299/%E6%B5%99%E6%B1%9F%E7%9C%81%E7%AC%AC%E5%8D%81%E4%B8%83%E5%B1%8A%E2%80%9C%E6%95%8F%E5%AE%9E%E6%9D%AF%E2%80%9D%E5%A4%A7%E5%AD%A6%E7%94%9F%E6%9C%BA%E6%A2%B0%E8%AE%BE%E8%AE%A1%E7%AB%9E%E8%B5%9B%E8%8E%B7%E5%A5%96%E5%85%AC%E7%A4%BA.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "2017-林群书",
+    "other": "",
+    "date": "2023-06-05",
+    "a": "藕舫天使",
+    "relation": "参与 Pre-A 轮",
+    "b": "整数智能",
+    "text": "与翊宙资本、安益盛银、图灵启真并列。只确认机构层面的参投。",
+    "level": "直载",
+    "sources": [
+      {
+        "url": "https://news.pedaily.cn/202306/514939.shtml",
+        "title": "投资界｜整数智能融资及两位创始人的在校身份"
+      },
+      {
+        "title": "智东西引投资界报道｜整数智能 Pre-A 投资方、联合创始人及平台用途，2023 年 6 月 5 日",
+        "url": "https://zhidx.com/news/37772.html"
+      }
+    ]
+  },
+  {
+    "id": "2017-钱强",
+    "other": "",
+    "date": "2022-04",
+    "a": "布尔熊",
+    "relation": "《人生赢家》合作艺术家",
+    "b": "朱敬一",
+    "text": "与 howstore 合作发布。合作范围限该系列。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "36氪｜钱强谈与书法艺术家朱敬一合作的联名熊和发售计划",
+        "url": "https://www.36kr.com/p/1659997792827782"
+      },
+      {
+        "title": "《人生赢家》发行资料｜首发渠道与数量",
+        "url": "https://www.shipic.org/h-nd-774.html"
+      }
+    ]
+  },
+  {
+    "id": "2017-章菁",
+    "other": "",
+    "date": "本科期间",
+    "a": "章菁",
+    "relation": "实习及项目推荐",
+    "b": "腾讯双百投资",
+    "text": "推荐 ITP 学姐项目通过立项会，项目名称、是否最终出资、金额和股权未见披露。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "竺院 2017 级学生毕业报道转载｜章菁自述推荐 ITP 学姐的项目，2021 年 8 月 25 日",
+        "url": "https://www.sohu.com/a/485596446_120828047"
+      }
+    ]
+  },
+  {
+    "id": "2017-章菁",
+    "other": "",
+    "date": "本科期间",
+    "a": "章菁",
+    "relation": "投资机构实习",
+    "b": "达晨创投",
+    "text": "毕业报道只列实习经历，未说明项目、地点或时间。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "竺院 2017 级学生毕业报道转载｜章菁自述推荐 ITP 学姐的项目，2021 年 8 月 25 日",
+        "url": "https://www.sohu.com/a/485596446_120828047"
+      }
+    ]
+  },
+  {
+    "id": "2017-冯筱扬",
+    "other": "",
+    "date": "2016",
+    "a": "冯筱扬",
+    "relation": "动画项目洽谈",
+    "b": "游族影业",
+    "text": "据主创采访，代表《我的三体》团队接洽项目资金。公开报道未披露合同主体与具体条款。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "红星新闻访谈，新浪转载｜2016 年主创接洽资金及后续分工",
+        "url": "https://k.sina.cn/article_6105713761_16bedcc61019006o8b.html?from=news&subch=onews"
+      }
+    ]
+  },
+  {
+    "id": "2017-杨怿恒",
+    "other": "",
+    "date": "2023、2026",
+    "a": "杨怿恒",
+    "relation": "两次共同署名",
+    "b": "王永、张克俊",
+    "text": "2023 年合写中国外国文学研究索引数据库论文，2026 年同列 CCL 书目研究海报录用名单。",
+    "level": "直载",
+    "sources": [
+      {
+        "url": "https://isljournal.org/wp-content/uploads/2025/08/Vol.7-No.2-2023-ISL_90-101.pdf#page=1",
+        "title": "Interdisciplinary Studies of Literature 2023 年第 2 期｜中国外国文学研究索引数据库的研制，论文首页与作者简介"
+      },
+      {
+        "title": "第二十五届中国计算语言学大会｜Poster 录用名单，稿件 DI-2026-0879",
+        "url": "https://cips-cl.org/static/CCL2026/cclProgram/accepted/index.html"
+      }
+    ]
+  },
+  {
+    "id": "2017-杨怿恒",
+    "other": "",
+    "date": "2024—2026",
+    "a": "杨怿恒",
+    "relation": "共同署名",
+    "b": "黄居仁",
+    "text": "合作主题先后包括书评的语言特征、叙实性检测、语言模型的计算效率和文学书目语义标注。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "PACLIC 2024｜香港理工大学、浙江大学两校署名，论文首页",
+        "url": "https://aclanthology.org/2024.paclic-1.132.pdf#page=1"
+      },
+      {
+        "url": "https://aclanthology.org/2025.ccl-2.18.pdf#page=1",
+        "title": "CCL 2025｜论文首页的中文姓名、单位和评测结果"
+      },
+      {
+        "url": "https://aclanthology.org/2026.findings-eacl.270.pdf#page=1",
+        "title": "EACL 2026｜论文首页，第一作者同时署香港理工大学和浙大外国语学院"
+      },
+      {
+        "title": "第二十五届中国计算语言学大会｜Poster 录用名单，稿件 DI-2026-0879",
+        "url": "https://cips-cl.org/static/CCL2026/cclProgram/accepted/index.html"
+      }
+    ]
+  },
+  {
+    "id": "2017-高雅佩",
+    "other": "2017-王嘉伟",
+    "date": "2022-07-26",
+    "a": "高雅佩",
+    "relation": "校园文创同队",
+    "b": "王嘉伟",
+    "text": "云上高博会「不二潮」团队表列高雅佩、王嘉伟、田雨荷三人，郑刚指导。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "云上高博会 · 不二潮项目进度、三位成员、入学年份与指导教师，2022-07-26",
+        "url": "https://www.heecshop.cn/school/startup-project/2296.html"
+      },
+      {
+        "title": "浙大 2021 年接收推免硕士拟录取表转载件 · 第 60 页美术专业",
+        "url": "https://www.juyingonline.com/upload/202010/29/202010290902545913.pdf#page=60"
+      },
+      {
+        "title": "浙大 2021 年接收推免硕士拟录取表转载件 · 第 12 页土木工程专业",
+        "url": "https://www.juyingonline.com/upload/202010/29/202010290902545913.pdf#page=12"
+      },
+      {
+        "title": "浙江大学｜王嘉伟专访",
+        "url": "https://www.zju.edu.cn/2021/0525/c58317a2377965/pagem.htm"
+      },
+      {
+        "title": "浙大有一群人花13年时间，参与搜集12250余幅...",
+        "url": "https://m.thepaper.cn/newsDetail_forward_2423745"
+      }
+    ]
+  },
+  {
+    "id": "2017-高雅佩",
+    "other": "2017-田雨荷",
+    "date": "2022-07-26",
+    "a": "高雅佩",
+    "relation": "校园文创同队",
+    "b": "田雨荷",
+    "text": "云上高博会「不二潮」团队表列高雅佩、王嘉伟、田雨荷三人，郑刚指导。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "云上高博会 · 不二潮项目进度、三位成员、入学年份与指导教师，2022-07-26",
+        "url": "https://www.heecshop.cn/school/startup-project/2296.html"
+      },
+      {
+        "title": "浙大 2021 年接收推免硕士拟录取表转载件 · 第 60 页美术专业",
+        "url": "https://www.juyingonline.com/upload/202010/29/202010290902545913.pdf#page=60"
+      },
+      {
+        "title": "浙大 2021 年接收推免硕士拟录取表转载件 · 第 12 页土木工程专业",
+        "url": "https://www.juyingonline.com/upload/202010/29/202010290902545913.pdf#page=12"
+      },
+      {
+        "title": "浙江大学｜王嘉伟专访",
+        "url": "https://www.zju.edu.cn/2021/0525/c58317a2377965/pagem.htm"
+      },
+      {
+        "title": "浙大有一群人花13年时间，参与搜集12250余幅...",
+        "url": "https://m.thepaper.cn/newsDetail_forward_2423745"
+      }
+    ]
+  },
+  {
+    "id": "2017-王嘉伟",
+    "other": "2017-田雨荷",
+    "date": "2022-07-26",
+    "a": "王嘉伟",
+    "relation": "校园文创同队",
+    "b": "田雨荷",
+    "text": "云上高博会「不二潮」团队表列高雅佩、王嘉伟、田雨荷三人，郑刚指导。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "云上高博会 · 不二潮项目进度、三位成员、入学年份与指导教师，2022-07-26",
+        "url": "https://www.heecshop.cn/school/startup-project/2296.html"
+      },
+      {
+        "title": "浙大 2021 年接收推免硕士拟录取表转载件 · 第 60 页美术专业",
+        "url": "https://www.juyingonline.com/upload/202010/29/202010290902545913.pdf#page=60"
+      },
+      {
+        "title": "浙大 2021 年接收推免硕士拟录取表转载件 · 第 12 页土木工程专业",
+        "url": "https://www.juyingonline.com/upload/202010/29/202010290902545913.pdf#page=12"
+      },
+      {
+        "title": "浙江大学｜王嘉伟专访",
+        "url": "https://www.zju.edu.cn/2021/0525/c58317a2377965/pagem.htm"
+      },
+      {
+        "title": "浙大有一群人花13年时间，参与搜集12250余幅...",
+        "url": "https://m.thepaper.cn/newsDetail_forward_2423745"
+      }
+    ]
+  },
+  {
+    "id": "2017-王嘉伟",
+    "other": "",
+    "date": "2025",
+    "a": "王嘉伟",
+    "relation": "共同研究和发明",
+    "b": "郑俊、胡洁、吕庆",
+    "text": "浙大团队成果页把两篇岩体识别论文和一件授权发明列在一起。四人均在这三份署名表中。",
+    "level": "直载",
+    "sources": [
+      {
+        "url": "https://patents.google.com/patent/CN120279318B/zh",
+        "title": "Google Patents · CN120279318B 发明专利授权公告、申请人及日期"
+      },
+      {
+        "title": "浙江大学｜王嘉伟专访",
+        "url": "https://www.zju.edu.cn/2021/0525/c58317a2377965/pagem.htm"
+      },
+      {
+        "title": "浙大 2021 年接收推免硕士拟录取表转载件 · 第 12 页土木工程专业",
+        "url": "https://www.juyingonline.com/upload/202010/29/202010290902545913.pdf#page=12"
+      },
+      {
+        "title": "浙江大学科研团队成果目录 · 论文第 26 和 27 项、专利第 18 项",
+        "url": "https://lift.zju.edu.cn/91628/list.htm"
+      },
+      {
+        "title": "国家知识产权局 · CN120279318A 申请公布文本，首页列两家申请人及六位发明人",
+        "url": "https://patentimages.storage.googleapis.com/d6/62/cb/451ae85c344e27/CN120279318A.pdf#page=1"
+      },
+      {
+        "title": "Engineering Geology · 岩体块体识别论文，七位作者及个人贡献",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0013795225003825"
+      },
+      {
+        "title": "International Journal of Mining Science and Technology · 岩体结构面识别论文，浙大土木系与 Center for Balance Architecture 署名",
+        "url": "https://journal.hep.com.cn/ijmst/EN/1256622806171808356"
       }
     ]
   }

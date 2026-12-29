@@ -3,7 +3,7 @@
   "source": "https://web.archive.org/web/20050526100802id_/http://ckc.zju.edu.cn:80/news/ReadNews.asp?NewsID=1623&BigClassID=22&SmallClassID=18&SpecialID=0",
   "title": "竺可桢学院｜关于复合型特色班招生的通知",
   "expected": null,
-  "note": "2005年招生通知面向2003级，计划60名。未核得整届录取名单。",
+  "note": "2005 年招收 2003 级，计划 60 人。首轮面试附件列 137 人，现有八位另有独立班籍材料，罗佳驹的年级由选拔条件和面试记录推定。整届录取表仍缺。",
   "status": "部分实名",
   "people": [
     {
@@ -112,6 +112,23 @@
             {
               "title": "苹果中国区 App Store · 兔咚咚 SEL 开发者、版本历史和内购项目",
               "url": "https://apps.apple.com/cn/app/%E5%85%94%E5%92%9A%E5%92%9Asel/id6760290547"
+            }
+          ]
+        },
+        {
+          "date": "2026-09-27",
+          "kind": "投资复盘",
+          "title": "放弃投资的公司后来倒闭，为什么她仍认为当时有判断失误",
+          "text": "一家公司在 A 轮融资时，于红因商业模式、客单价和市场容量放弃投资。她说，后来付费用户的增长已经推翻了自己对价格和市场空间的两项判断。即使那家少儿英语企业最终没能持续经营，复盘时也应分开检验这三条理由。",
+          "match": "据播客 1:23:45 附近和文字整理。对谈没有明确公司名，不用赛道和估值反推企业。",
+          "sources": [
+            {
+              "title": "十字路口 Crossing｜Koji 对话于红，投资复盘见 1:23:45，投资人训练见 1:26:20",
+              "url": "https://www.xiaoyuzhoufm.com/episode/6ab7fb97e742e36efcbb881a"
+            },
+            {
+              "title": "十字路口 Crossing 文字稿转载｜于红回忆在浙大向段永平提问与投资复盘",
+              "url": "https://aitntnews.com/newDetail.html?newId=30172"
             }
           ]
         },
@@ -295,6 +312,48 @@
               "url": "https://www.36kr.com/p/1150055144260995"
             }
           ]
+        },
+        {
+          "date": "2007 年前后",
+          "kind": "在校经历",
+          "title": "还在浙大时，就曾向段永平提起教育",
+          "text": "于红在 2026 年的对谈中回忆，段永平来浙大交流时，她在观众席提问，谈到对公益和教育的兴趣。后来与美团龙珠的负责人谈职业规划，她把投资看作中期工作，长期想做教育。从投资教育产品到亲自做儿童课程，这个选择有更早的起点。",
+          "match": "时间来自本人多年后的回忆。这里只记现场提问，不延伸成投资、师徒或长期合作关系。",
+          "sources": [
+            {
+              "title": "十字路口 Crossing 文字稿转载｜于红回忆在浙大向段永平提问与投资复盘",
+              "url": "https://aitntnews.com/newDetail.html?newId=30172"
+            },
+            {
+              "title": "十字路口 Crossing｜Koji 对话于红，投资复盘见 1:23:45，投资人训练见 1:26:20",
+              "url": "https://www.xiaoyuzhoufm.com/episode/6ab7fb97e742e36efcbb881a"
+            }
+          ]
+        },
+        {
+          "date": "2005-05-30",
+          "kind": "班级记忆",
+          "title": "首轮面试表中的院系为计算机",
+          "text": "竺可桢学院当年面向 2003 级非管理类本科生招收强化班学员，计划 60 人。原公告的 137 人首轮面试附件按院系排列，于红排在第 44 位，院系栏为“计算机”。",
+          "match": "顺序由附件自上而下计数，与成绩无关。班籍另有校友报道或个人履历支持，面试表只辅助核对年级与院系。",
+          "sources": [
+            {
+              "url": "https://web.archive.org/web/20060105025908id_/http://ckc.zju.edu.cn:80/qhb/downfile/2005%C7%BF%BB%AF%B0%E0%D5%D0%C9%FA%B5%DA%D2%BB%C2%D6%C3%E6%CA%D4%C3%FB%B5%A5.doc",
+              "title": "强化班官网原附件 · 137 名首轮面试者与院系，Word 文档"
+            },
+            {
+              "url": "https://web.archive.org/web/20051201032703id_/http://ckc.zju.edu.cn:80/qhb/showdetail.asp?id=41",
+              "title": "强化班官网原站 · 2005 年 5 月 30 日第一轮面试通知"
+            },
+            {
+              "url": "https://web.archive.org/web/20050526100802id_/http://ckc.zju.edu.cn:80/news/ReadNews.asp?NewsID=1623&BigClassID=22&SmallClassID=18&SpecialID=0",
+              "title": "竺可桢学院 · 2005 年招生条件，限 2003 级非管理类本科生"
+            },
+            {
+              "url": "https://zjnews.zjol.com.cn/zjnews/zjxw/201601/t20160113_582443.shtml",
+              "title": "浙江在线｜高校如何锻造现象级创业潮"
+            }
+          ]
         }
       ]
     },
@@ -302,6 +361,7 @@
       "name": "林威",
       "kind": "校友报道",
       "status": "人物资料",
+      "major": "信息 · 光电（据校友介绍）",
       "note": "浙大管理学院明确标注林威为 2003 级 ITPer、杭州智聪网络科技有限公司 CEO。",
       "summary": "曾在宝洁做供应链，后负责年糕妈妈的运营和电商。团队从读者询问购买渠道做起，发展出团购、自营商品与付费内容。投资以后也经历了一次关于早教业务去留的决定。",
       "category": "创业/消费",
@@ -332,6 +392,23 @@
             {
               "title": "中国经济新闻网 · 2026 年 12 月绘本微光及其他公益项目",
               "url": "https://www.cet.com.cn/cms/show-10688657.html"
+            }
+          ]
+        },
+        {
+          "date": "2025-11-26",
+          "kind": "品牌运营",
+          "title": "从育儿内容团队的招聘信息，到自有品牌峰会嘉宾名单",
+          "text": "2024 年 5 月校方网站刊登杭州智聪的招聘公告，列林威为法定代表人，并介绍面向母婴内容的编辑岗位。2025 年 11 月，自有品牌产研协同峰会在 12 月杭州场次的预告中列他为杭州智聪（年糕妈妈）CEO。",
+          "match": "招聘公告的企业栏和活动嘉宾名单分别证明当时的对外身份。议程未证明实际出席或发言内容。",
+          "sources": [
+            {
+              "title": "人文学院就业信息栏目｜杭州智聪网络科技有限公司招聘公告，2024-05-24",
+              "url": "https://rwxy.zjhzu.edu.cn/2024/0524/c510a26720/page.htm"
+            },
+            {
+              "title": "Foodaily｜中国自有品牌产研协同峰会完整议程及嘉宾阵容，2025-11-26",
+              "url": "https://www.foodaily.com/articles/40792"
             }
           ]
         },
@@ -456,6 +533,31 @@
               "url": "https://finance.ifeng.com/c/7ZyA1v4rplv"
             }
           ]
+        },
+        {
+          "date": "2005-05-30",
+          "kind": "班级记忆",
+          "title": "首轮面试表中的院系为信息",
+          "text": "竺可桢学院当年面向 2003 级非管理类本科生招收强化班学员，计划 60 人。原公告的 137 人首轮面试附件按院系排列，林威排在第 102 位，院系栏为“信息”。",
+          "match": "顺序由附件自上而下计数，与成绩无关。班籍另有校友报道或个人履历支持，面试表只辅助核对年级与院系。",
+          "sources": [
+            {
+              "url": "https://web.archive.org/web/20060105025908id_/http://ckc.zju.edu.cn:80/qhb/downfile/2005%C7%BF%BB%AF%B0%E0%D5%D0%C9%FA%B5%DA%D2%BB%C2%D6%C3%E6%CA%D4%C3%FB%B5%A5.doc",
+              "title": "强化班官网原附件 · 137 名首轮面试者与院系，Word 文档"
+            },
+            {
+              "url": "https://web.archive.org/web/20051201032703id_/http://ckc.zju.edu.cn:80/qhb/showdetail.asp?id=41",
+              "title": "强化班官网原站 · 2005 年 5 月 30 日第一轮面试通知"
+            },
+            {
+              "url": "https://web.archive.org/web/20050526100802id_/http://ckc.zju.edu.cn:80/news/ReadNews.asp?NewsID=1623&BigClassID=22&SmallClassID=18&SpecialID=0",
+              "title": "竺可桢学院 · 2005 年招生条件，限 2003 级非管理类本科生"
+            },
+            {
+              "title": "浙江大学管理学院《ITP 创业琅琊榜》",
+              "url": "https://edp.zju.edu.cn/news/53"
+            }
+          ]
         }
       ]
     },
@@ -463,16 +565,17 @@
       "name": "梅杰",
       "kind": "校友报道",
       "status": "人物资料",
+      "major": "材化（面试表简称）",
       "note": "梅杰的专访和原创业团队的报道均指向浙大创新与创业管理强化班，按本科入学年份归档。",
       "summary": "从教育软件和在线英语转向语音 AI。与上海交大教授钱彦旻共同创办 VUI Labs，推动语音合成和实时对话技术产品化。",
       "category": "创业/教育",
       "org": "宇生月伴 VUI Labs／杰竞科技（早期）",
       "role": "VUI Labs 联合创始人、CEO",
-      "asof": "2026-12-04",
+      "asof": "2026-12 应用与公司资料，12 月 4 日签约报道",
       "education": "2003 至 2007 年就读浙大，获创新与创业管理强化班荣誉学位。校报称其为材化学院毕业生，求是强鹰介绍又记载了化工系研究生经历。",
       "career": "在校参与挑战杯，成为求是强鹰一期学员。创办晟睿教育，参与学智教育、小麦助教和潘哒的创业。企业介绍列其为潘哒联合创始人兼 CEO。后来与钱彦旻共同创办宇生月伴，负责产品和商业化。2026 年 12 月在杭州临平介绍机器人交互产品，企业参加当地产业签约。",
       "life": "在校参加过“挑战杯”创业计划竞赛及三井化学杯化工设计竞赛。",
-      "caution": "公开材料使用宇生月伴及 VUI Labs 品牌。各地同名或近名的法定主体仍需逐一核对。",
+      "caution": "公开资料中有“宇生月伴（杭州）人工智能有限公司”和“宇生月伴（杭州）智能科技有限公司”两种全称。前者股东栏列上海公司，后者在应用商店和服务协议中出现，未推定为同一法人。融资按日期和参与机构去重。",
       "tag": "国内代表",
       "revision": "补充核对",
       "rank": 15,
@@ -534,6 +637,40 @@
           ]
         },
         {
+          "date": "2026-12",
+          "kind": "应用上架",
+          "title": "Luna 同传把开发者和语音技术提供方分列",
+          "text": "查阅时，苹果应用商店写明开发者为宇生月伴（杭州）智能科技有限公司。应用支持实时双语字幕、多人会议同传和译音，介绍里说语音识别、翻译与合成由关联方上海宇生月伴智能科技有限公司提供。",
+          "match": "应用说明直接表明技术分工。日期指查阅月份，不能据此判定首发时间或两家公司的股权安排。",
+          "sources": [
+            {
+              "title": "Apple App Store｜Luna 同传，开发者及语音服务提供方说明",
+              "url": "https://apps.apple.com/hk/app/luna-%E5%90%8C%E5%82%B3/id6806330215"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-27",
+          "kind": "新投资方",
+          "title": "云启资本和交大 AI 未来基金出现在同一笔融资记录中",
+          "text": "证券之星援引 11 月 26 日的天眼查信息，投资界列 11 月 27 日。两处都写明两家投资方，均未给出金额。前者与投资界交易表均列 Pre-A，后者正文一处写作 A 轮。",
+          "match": "按一笔公开披露处理。未取得增资协议或完整股东表，不把披露日当成交割日，亦不推算新增持股或估值。",
+          "sources": [
+            {
+              "title": "证券之星引天眼查｜上海宇生月伴新一轮融资，2026 年 12 月 2 日",
+              "url": "https://stock.stockstar.com/RB2026120200035406.shtml"
+            },
+            {
+              "title": "投资界｜宇生月伴历次融资机构与披露日期",
+              "url": "https://m.pedaily.cn/vc/company/818499.html"
+            },
+            {
+              "title": "投资界｜2026 年 11 月 27 日交易详情，首段与表格轮次不同",
+              "url": "https://vc.pedaily.cn/invest/467423.html"
+            }
+          ]
+        },
+        {
           "date": "2026-08-21",
           "kind": "产品",
           "title": "Luna-TTS 从逐字发声走向整句生成",
@@ -568,6 +705,31 @@
           ]
         },
         {
+          "date": "2026-03-17",
+          "kind": "服务协议",
+          "title": "SaySo 的服务方名称与临平登记摘录差了几个字",
+          "text": "SaySo 用户协议把服务方写作“宇生月伴（杭州）智能科技有限公司及其关联公司”。浙大就业服务平台的招聘页和 8 月的余杭发布也使用“智能科技”的名称，后者还将该公司与 VUI Labs、Luna-TTS 连在一起。",
+          "match": "临平登记摘录写作“人工智能有限公司”。在统一社会信用代码或变更记录互相印证前，不把两组股东和职务放在一起。",
+          "sources": [
+            {
+              "title": "SaySo 官方用户协议｜2026 年 3 月 17 日更新",
+              "url": "https://sayso.cn/terms-of-service"
+            },
+            {
+              "title": "浙江大学就业服务平台｜宇生月伴（杭州）智能科技有限公司",
+              "url": "https://www.career.zju.edu.cn/jyxt/sczp/zpztgl/ckZpgwXq.zf?zpxxbh=451ADA3F226F07E0E0653A68DD0E9B18"
+            },
+            {
+              "title": "余杭发布｜VUI Labs 与 Luna-TTS，2026 年 8 月 21 日",
+              "url": "https://m.thepaper.cn/newsDetail_forward_33828281"
+            },
+            {
+              "title": "水滴点评｜宇生月伴（杭州）人工智能有限公司，股东及主要成员",
+              "url": "https://www.shuididp.cn/yp-39c1506558a0912cb154fd7cac1bf901.html"
+            }
+          ]
+        },
+        {
           "date": "2026-03-10",
           "kind": "融资",
           "title": "宇生月伴完成数千万元天使加轮",
@@ -581,6 +743,19 @@
             {
               "title": "上海语音企业融资报道｜梅杰、钱彦旻与宇生月伴",
               "url": "https://news.sina.cn/ai/2026-02-28/detail-inhpkpeq6981029.d.html?wm=3049_0015"
+            }
+          ]
+        },
+        {
+          "date": "2025-12-04",
+          "kind": "公司设立",
+          "title": "上海公司在临平设立了哪家企业",
+          "text": "水滴点评的企业信息页显示，宇生月伴（杭州）人工智能有限公司在这一天成立，登记机关为杭州市临平区市场监督管理局。梅杰列作法定代表人、经理、董事和财务负责人。股东栏只有上海宇生月伴智能科技有限公司，认缴 100 万元。",
+          "match": "成立日和查阅时股东表分开。聚合平台没有列出实缴金额，也没有证明后来协议使用的近名企业与它有更名关系。",
+          "sources": [
+            {
+              "title": "水滴点评｜宇生月伴（杭州）人工智能有限公司，股东及主要成员",
+              "url": "https://www.shuididp.cn/yp-39c1506558a0912cb154fd7cac1bf901.html"
             }
           ]
         },
@@ -606,6 +781,23 @@
           ]
         },
         {
+          "date": "2025-08-18",
+          "kind": "早期融资",
+          "title": "把靖亚、小苗朗程和菡源资产放回第一批投资记录",
+          "text": "金融界报道上海宇生月伴获得数千万元人民币融资，列靖亚资本、小苗朗程、菡源资产。投资界把同日同一组投资人列为天使轮，前一篇报道则称为 Pre-A。",
+          "match": "日期、公司和三家机构相同，按一次事件保留。2026 年同创伟业领投的融资另有报道。",
+          "sources": [
+            {
+              "title": "金融界引企业信息平台｜2025 年 8 月 18 日上海宇生月伴融资",
+              "url": "https://cj.sina.com.cn/articles/view/1704103183/65928d0f020096esu?froms=ggmp"
+            },
+            {
+              "title": "投资界｜宇生月伴历次融资机构与披露日期",
+              "url": "https://m.pedaily.cn/vc/company/818499.html"
+            }
+          ]
+        },
+        {
           "date": "2025",
           "kind": "大学与企业",
           "title": "语音研究怎样进入公司",
@@ -627,6 +819,27 @@
           ]
         },
         {
+          "date": "2019-04-29",
+          "kind": "创业交集",
+          "title": "十四年后又出现在同一份创业报道里",
+          "text": "2005 年首轮面试表第四人是材化的梅杰，第 105 人是信息的罗佳驹。2019 年投资界报道两人和林清豹共同创业，三人本科期间都参加过强化班。林清豹来自另一个年级。",
+          "match": "两份材料能说明就读时间和后来合作，不能确定两人首次结识是在面试现场。",
+          "sources": [
+            {
+              "url": "https://web.archive.org/web/20060105025908id_/http://ckc.zju.edu.cn:80/qhb/downfile/2005%C7%BF%BB%AF%B0%E0%D5%D0%C9%FA%B5%DA%D2%BB%C2%D6%C3%E6%CA%D4%C3%FB%B5%A5.doc",
+              "title": "强化班官网原附件 · 137 名首轮面试者与院系，Word 文档"
+            },
+            {
+              "title": "投资界 · 罗佳驹、梅杰、林清豹的本科强化班经历与创业项目",
+              "url": "https://pe.pedaily.cn/201904/442679.shtml"
+            },
+            {
+              "title": "杭州潘哒教育科技 · 企业介绍与三位高管的 ITP 履历",
+              "url": "https://m.zhipin.com/companys/00f116bafad0fe1e1nN83dm9E1Y~.html"
+            }
+          ]
+        },
+        {
           "date": "2007-06-01",
           "kind": "在校访谈",
           "title": "拿到三个创业奖以后",
@@ -640,6 +853,31 @@
             {
               "title": "36氪项目库 · 小麦助教与杰竞科技出资人",
               "url": "https://pitchhub.36kr.com/project/1678405613728771"
+            }
+          ]
+        },
+        {
+          "date": "2005-05-30",
+          "kind": "班级记忆",
+          "title": "首轮面试表中的院系为材化",
+          "text": "竺可桢学院当年面向 2003 级非管理类本科生招收强化班学员，计划 60 人。原公告的 137 人首轮面试附件按院系排列，梅杰排在第 4 位，院系栏为“材化”。",
+          "match": "顺序由附件自上而下计数，与成绩无关。班籍另有校友报道或个人履历支持，面试表只辅助核对年级与院系。",
+          "sources": [
+            {
+              "url": "https://web.archive.org/web/20060105025908id_/http://ckc.zju.edu.cn:80/qhb/downfile/2005%C7%BF%BB%AF%B0%E0%D5%D0%C9%FA%B5%DA%D2%BB%C2%D6%C3%E6%CA%D4%C3%FB%B5%A5.doc",
+              "title": "强化班官网原附件 · 137 名首轮面试者与院系，Word 文档"
+            },
+            {
+              "url": "https://web.archive.org/web/20051201032703id_/http://ckc.zju.edu.cn:80/qhb/showdetail.asp?id=41",
+              "title": "强化班官网原站 · 2005 年 5 月 30 日第一轮面试通知"
+            },
+            {
+              "url": "https://web.archive.org/web/20050526100802id_/http://ckc.zju.edu.cn:80/news/ReadNews.asp?NewsID=1623&BigClassID=22&SmallClassID=18&SpecialID=0",
+              "title": "竺可桢学院 · 2005 年招生条件，限 2003 级非管理类本科生"
+            },
+            {
+              "title": "AI Founder 请回答｜梅杰谈 VUI Labs 的语音技术与产品，2026-03-10",
+              "url": "https://finance.ifeng.com/c/8rNqLEzPknI"
             }
           ]
         },
@@ -707,14 +945,16 @@
     {
       "name": "向骞",
       "kind": "校友活动",
-      "status": "项目报道",
+      "status": "人物资料",
       "major": "通信工程",
       "note": "2017年集体演唱浙大120周年校庆主打歌《最美青春遇见你》。按报道中所列本科年级归档。",
-      "summary": "2017 年参与演唱浙大 120 周年校庆主打歌《最美青春遇见你》。主创名单标注其为2003级通信工程专业 ITP 学员。",
-      "category": "校园文化",
-      "org": "浙大 120 周年校庆",
-      "role": "集体演唱者",
+      "summary": "浙大信息学院 2003 级。学院将向骞列为驭光全景摄像机方案的参与学生，项目获 2006 年挑战杯全国金奖。2017 年参与浙大校庆主打歌演唱。",
+      "category": "创新创业竞赛",
+      "org": "浙江大学信息学院",
+      "role": "驭光项目方案设计参与者、校庆演唱者",
       "asof": "2017-05",
+      "career": "校方的项目回顾列出朱鹂、王辛、向骞等人。最初的媒体报道另列五名学生，两个名单均有朱鹂。",
+      "caution": "2007 年教学回顾合称光电信息专业，2017 年校庆名单单列向骞为通信工程专业。院系与入学年份相符。参赛项目未核实为注册公司。",
       "revision": "补充核对",
       "rank": 79,
       "enroll": [
@@ -736,6 +976,62 @@
               "url": "https://www.sohu.com/a/140445884_329003"
             }
           ]
+        },
+        {
+          "date": "2006-10-17",
+          "kind": "创业竞赛",
+          "title": "参与驭光全景摄像机方案设计，项目获挑战杯全国金奖",
+          "text": "信息学院在教学回顾中记载，朱鹂、王辛、向骞等人在白剑、林斌等老师指导下，参与驭光全景监控摄像机的整体方案设计。校档案馆记录该项目在第五届全国大学生创业计划竞赛中获金奖。",
+          "match": "校方两篇材料的姓名、学校、2003 级相合，首轮面试表也指向信息学院。教学回顾将三人合称光电信息专业学生，校庆名单对向骞单列通信工程。保留专业差异，个人贡献只按学院教学回顾登记。",
+          "sources": [
+            {
+              "title": "浙江大学信息学院 · 本科教学工作特色，朱鹂、王辛、向骞所在课题，2007-11-13",
+              "url": "https://www.zju.edu.cn/2007/1113/c32861a1516191/pagem.htm"
+            },
+            {
+              "title": "浙江大学档案馆 · 2006 年 10 月 17 日「驭光」全国金奖大事记，第 1246 条",
+              "url": "https://acv.zju.edu.cn/site/ztby_dsj_view.html?content=&currow=1240&pagesize=10&searchday=&searchmonth=&searchyear="
+            },
+            {
+              "url": "https://web.archive.org/web/20060105025908id_/http://ckc.zju.edu.cn:80/qhb/downfile/2005%C7%BF%BB%AF%B0%E0%D5%D0%C9%FA%B5%DA%D2%BB%C2%D6%C3%E6%CA%D4%C3%FB%B5%A5.doc",
+              "title": "强化班官网原附件 · 2005 年首轮面试名单中的信息学院学生"
+            },
+            {
+              "title": "浙大一百二十周年校庆主打歌演唱名单 · 姓名、年级、专业与 ITP",
+              "url": "https://www.sohu.com/a/140445884_329003"
+            }
+          ]
+        },
+        {
+          "date": "2005-05-30",
+          "kind": "班级记忆",
+          "title": "首轮面试表中的院系为信息",
+          "text": "竺可桢学院当年面向 2003 级非管理类本科生招收强化班学员，计划 60 人。原公告的 137 人首轮面试附件按院系排列，向骞排在第 114 位，院系栏为“信息”。",
+          "match": "顺序由附件自上而下计数，与成绩无关。班籍另有校友报道或个人履历支持，面试表只辅助核对年级与院系。",
+          "sources": [
+            {
+              "url": "https://web.archive.org/web/20060105025908id_/http://ckc.zju.edu.cn:80/qhb/downfile/2005%C7%BF%BB%AF%B0%E0%D5%D0%C9%FA%B5%DA%D2%BB%C2%D6%C3%E6%CA%D4%C3%FB%B5%A5.doc",
+              "title": "强化班官网原附件 · 137 名首轮面试者与院系，Word 文档"
+            },
+            {
+              "url": "https://web.archive.org/web/20051201032703id_/http://ckc.zju.edu.cn:80/qhb/showdetail.asp?id=41",
+              "title": "强化班官网原站 · 2005 年 5 月 30 日第一轮面试通知"
+            },
+            {
+              "url": "https://web.archive.org/web/20050526100802id_/http://ckc.zju.edu.cn:80/news/ReadNews.asp?NewsID=1623&BigClassID=22&SmallClassID=18&SpecialID=0",
+              "title": "竺可桢学院 · 2005 年招生条件，限 2003 级非管理类本科生"
+            },
+            {
+              "url": "https://www.sohu.com/a/140445884_329003",
+              "title": "浙江大学120周年校庆主打歌首发｜集体演唱者名单"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "都市快报经搜狐转载 · 校赛前采访张皓及当时公布的团队成员，2006-06-01",
+          "url": "https://news.sohu.com/20060601/n243514767.shtml"
         }
       ]
     },
@@ -800,12 +1096,41 @@
           "date": "2009",
           "kind": "论文",
           "title": "基于拉曼光谱的高密度聚乙烯质量检测",
-          "text": "浙江大学实验室年度论文目录第 101 项列陈杰勋、王靖岱。关注用光谱信号判断高密度聚乙烯的产品质量。",
+          "text": "《化工学报》原刊列陈杰勋、王靖岱、阳永荣三位作者。陈杰勋排第一，研究如何用光谱信号判断高密度聚乙烯的产品质量。",
           "match": "院校、化学工程硕士时段与课题组对应。",
           "sources": [
             {
+              "title": "化工学报 2009 年 60 卷 9 期 · 2365 至 2371 页，原刊三位作者",
+              "url": "https://hgxb.cip.com.cn/CN/Y2009/V60/I9/2365"
+            },
+            {
               "title": "浙江大学化学工程联合国家重点实验室｜2009 年发表论文，第 101 项",
               "url": "https://sklpre.zju.edu.cn/english/redir.php?catalog_id=12382&object_id=12612"
+            },
+            {
+              "title": "浙大化学工程与烯烃聚合团队｜陈杰勋的学业、SRTP 与创赛",
+              "url": "https://www.encregroup.zju.edu.cn/persons/chenjiexun.html"
+            }
+          ]
+        },
+        {
+          "date": "2005-05-30",
+          "kind": "班级记忆",
+          "title": "首轮面试表中的院系为材化",
+          "text": "竺可桢学院当年面向 2003 级非管理类本科生招收强化班学员，计划 60 人。原公告的 137 人首轮面试附件按院系排列，陈杰勋排在第 1 位，院系栏为“材化”。",
+          "match": "顺序由附件自上而下计数，与成绩无关。班籍另有校友报道或个人履历支持，面试表只辅助核对年级与院系。",
+          "sources": [
+            {
+              "url": "https://web.archive.org/web/20060105025908id_/http://ckc.zju.edu.cn:80/qhb/downfile/2005%C7%BF%BB%AF%B0%E0%D5%D0%C9%FA%B5%DA%D2%BB%C2%D6%C3%E6%CA%D4%C3%FB%B5%A5.doc",
+              "title": "强化班官网原附件 · 137 名首轮面试者与院系，Word 文档"
+            },
+            {
+              "url": "https://web.archive.org/web/20051201032703id_/http://ckc.zju.edu.cn:80/qhb/showdetail.asp?id=41",
+              "title": "强化班官网原站 · 2005 年 5 月 30 日第一轮面试通知"
+            },
+            {
+              "url": "https://web.archive.org/web/20050526100802id_/http://ckc.zju.edu.cn:80/news/ReadNews.asp?NewsID=1623&BigClassID=22&SmallClassID=18&SpecialID=0",
+              "title": "竺可桢学院 · 2005 年招生条件，限 2003 级非管理类本科生"
             },
             {
               "title": "浙大化学工程与烯烃聚合团队｜陈杰勋的学业、SRTP 与创赛",
@@ -832,12 +1157,13 @@
       "name": "门林娟",
       "kind": "署名回忆",
       "status": "人物资料",
+      "major": "人文（面试表简称）",
       "note": "署名门林娟 Rita 的回忆在谈及所读强化班时写到 03 级 ITP。校友资料有中英文姓名对照，迈阿密大学材料列 2007 年浙大学士。按 2003 级补录，尚未见当年录取原表。",
       "summary": "门林娟以 Linjuan Rita Men 署名，研究创业者和管理者怎样与员工沟通。她在佛罗里达大学创办内部沟通研究中心，2026 年团队为一项美国职场调查的经济模型做了验证。",
       "category": "学术/科研",
       "org": "佛罗里达大学新闻与传播学院",
       "role": "公共关系学教授、内部沟通研究中心创办人兼主任",
-      "asof": "2026-09 论文，7 月校方项目",
+      "asof": "2026-11-13 论文与学院公告",
       "education": "2007 年浙江大学学士，2009 年香港浸会大学传播学研究型硕士，2012 年迈阿密大学传播学博士。",
       "career": "校方简历列有与阿里巴巴、凯旋公关（Ketchum）等机构的工作经历及管理沟通咨询。2016—2020 年任美国公共关系研究所组织沟通研究中心首席研究编辑。2022 年获 AEJMC 的 Hillier Krieghbaum 青年学者奖，2025 年入选佛罗里达大学研究基金会研究教授。",
       "caution": "班级依据来自署名回忆的转载，校友资料仅协助中英文对照。学位年份优先使用学位授予单位的记录。校方没有给出与企业合作的具体职称或股权。",
@@ -859,6 +1185,36 @@
         }
       ],
       "updates": [
+        {
+          "date": "2026-11-13",
+          "kind": "论文",
+          "title": "正式渠道如何影响员工对组织议题的理解",
+          "text": "五位研究者调查了 996 名来自不同行业的美国全职员工。正式沟通渠道与员工对关键议题的共同理解有关，研究还比较了员工与组织的关系、主动推荐意愿和离职意向。",
+          "match": "学院新闻和 DOI 作者顺序均列 Linjuan Rita Men 第二。这是一项问卷研究。",
+          "sources": [
+            {
+              "title": "佛罗里达大学新闻与传播学院 · 11 月 13 日正式沟通渠道与员工认同研究",
+              "url": "https://www.jou.ufl.edu/2026/11/13/new-study-highlights-the-benefits-of-formal-communication-channels/"
+            },
+            {
+              "url": "https://doi.org/10.1108/CCIJ-01-2026-0012",
+              "title": "Corporate Communications · 2026 年 11 月论文的出版记录"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-05",
+          "kind": "学术影响",
+          "title": "佛罗里达大学新闻与传播学院公布入选作者",
+          "text": "学院披露七位教师入选当年的 Stanford／Elsevier 全球前 2% 科学家名单，门林娟在其中。全校入选 315 人。",
+          "match": "口径来自学院，反映引用影响相关统计，未据此声称教学或综合能力排名。",
+          "sources": [
+            {
+              "title": "佛罗里达大学新闻与传播学院 · 11 月 5 日发布七位入榜教师及名单范围",
+              "url": "https://www.jou.ufl.edu/2026/11/05/seven-ufcjc-faculty-included-in-2026-stanford-university-elsevier-top-2-scientists-list/"
+            }
+          ]
+        },
         {
           "date": "2026-09-05",
           "kind": "研究发表",
@@ -973,6 +1329,323 @@
             {
               "title": "国立浙江大学维基 · 佛罗里达大学校友的中英文姓名对照",
               "url": "https://ncku1897.cc/wiki/index.php?mobileaction=toggle_view_desktop&title=%E7%BE%8E%E5%9B%BD%E5%AD%A6%E6%9C%AF%E7%95%8C%E6%A0%A1%E5%8F%8B-%E7%BB%BC%E5%90%88%E6%80%A7%E5%A4%A7%E5%AD%A6"
+            }
+          ]
+        },
+        {
+          "date": "2005-05-30",
+          "kind": "班级记忆",
+          "title": "首轮面试表中的院系为人文",
+          "text": "竺可桢学院当年面向 2003 级非管理类本科生招收强化班学员，计划 60 人。原公告的 137 人首轮面试附件按院系排列，门林娟排在第 79 位，院系栏为“人文”。",
+          "match": "顺序由附件自上而下计数，与成绩无关。班籍另有校友报道或个人履历支持，面试表只辅助核对年级与院系。",
+          "sources": [
+            {
+              "url": "https://web.archive.org/web/20060105025908id_/http://ckc.zju.edu.cn:80/qhb/downfile/2005%C7%BF%BB%AF%B0%E0%D5%D0%C9%FA%B5%DA%D2%BB%C2%D6%C3%E6%CA%D4%C3%FB%B5%A5.doc",
+              "title": "强化班官网原附件 · 137 名首轮面试者与院系，Word 文档"
+            },
+            {
+              "url": "https://web.archive.org/web/20051201032703id_/http://ckc.zju.edu.cn:80/qhb/showdetail.asp?id=41",
+              "title": "强化班官网原站 · 2005 年 5 月 30 日第一轮面试通知"
+            },
+            {
+              "url": "https://web.archive.org/web/20050526100802id_/http://ckc.zju.edu.cn:80/news/ReadNews.asp?NewsID=1623&BigClassID=22&SmallClassID=18&SpecialID=0",
+              "title": "竺可桢学院 · 2005 年招生条件，限 2003 级非管理类本科生"
+            },
+            {
+              "title": "门林娟 Rita 署名回忆 · 2012 年转载，文中提及 03 级 ITP",
+              "url": "https://blog.sina.cn/dpool/blog/s/blog_5cc9b97c0102du7v.html?pos=6&vt=4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "罗佳驹",
+      "kind": "校友报道",
+      "status": "人物资料",
+      "group": "本科生",
+      "major": "信息（面试表简称）",
+      "note": "投资界与潘哒企业介绍均确认本科 ITP 经历。2005 年首轮面试名单第 105 人列信息，招生条件限定 2003 级。年级按两类材料推定，未获最终录取表。",
+      "summary": "参与过线下培训、本地即时零售和在线英语教育。创办 Panda ABC 后，分别用一对四小班和面向更多人的主题课服务不同学习阶段。",
+      "category": "创业/教育",
+      "org": "学智教育／小美快购／Panda ABC",
+      "role": "连续创业者、潘哒董事长（历史）",
+      "asof": "2020-01 校方报道，后续职务待核",
+      "education": "按 2005 年首轮面试表及当年选拔条件推定本科为 2003 级。投资界和企业介绍确认浙大本科期间的强化班经历，后参加求是强鹰实践成长计划。",
+      "career": "企业履历列其为学智教育创始人、小美快购联合创始人。与梅杰、林清豹共同参与潘哒创业。浙大 2020 年报道以潘哒董事长身份获评强鹰之星，后任强鹰导师。国家高等教育智慧教育平台收录其互联网教育创业课程。",
+      "caution": "学校活动稿写杭州潘哒网络科技，企业招聘页与项目库写杭州潘哒教育科技。按品牌合并讲述，未据此认定两个公司名称属于同一登记主体。董事长是早期称谓。",
+      "tag": "国内代表",
+      "revision": "新增名录",
+      "rank": 35,
+      "enroll": [
+        {
+          "title": "投资界 · 罗佳驹、梅杰、林清豹的本科强化班经历与创业项目",
+          "url": "https://pe.pedaily.cn/201904/442679.shtml"
+        },
+        {
+          "url": "https://web.archive.org/web/20060105025908id_/http://ckc.zju.edu.cn:80/qhb/downfile/2005%C7%BF%BB%AF%B0%E0%D5%D0%C9%FA%B5%DA%D2%BB%C2%D6%C3%E6%CA%D4%C3%FB%B5%A5.doc",
+          "title": "强化班官网原附件 · 137 名首轮面试者与院系，Word 文档"
+        },
+        {
+          "url": "https://web.archive.org/web/20051201032703id_/http://ckc.zju.edu.cn:80/qhb/showdetail.asp?id=41",
+          "title": "强化班官网原站 · 2005 年 5 月 30 日第一轮面试通知"
+        },
+        {
+          "url": "https://web.archive.org/web/20050526100802id_/http://ckc.zju.edu.cn:80/news/ReadNews.asp?NewsID=1623&BigClassID=22&SmallClassID=18&SpecialID=0",
+          "title": "竺可桢学院 · 2005 年招生条件，限 2003 级非管理类本科生"
+        },
+        {
+          "title": "投资界 · Panda ABC 的三位浙大强化班创业者与课程设计，2019-04-29",
+          "url": "https://m.pedaily.cn/news/442679"
+        },
+        {
+          "title": "杭州潘哒教育科技 · 企业介绍与三位高管的 ITP 履历",
+          "url": "https://m.zhipin.com/companys/00f116bafad0fe1e1nN83dm9E1Y~.html"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2020-01-05",
+          "kind": "校友活动",
+          "title": "从学员到强鹰导师",
+          "text": "浙江大学报道他在强鹰迎春会获强鹰之星称号。活动纪要记录他分享了先前项目获并购和新团队融资的经历，后续招募材料将他列为由学员转为导师的四位校友之一。",
+          "match": "校方、活动纪要和招募材料相互印证。强鹰与 ITP 为不同项目。",
+          "sources": [
+            {
+              "title": "浙江大学 · 强鹰创新创业新力量迎春会，2020-01-09",
+              "url": "https://www.zju.edu.cn/2020/0109/c32862a1947443/pagem.htm"
+            },
+            {
+              "title": "浙大强鹰活动纪要 · 罗佳驹从强鹰学员到分享嘉宾",
+              "url": "https://blog.sina.com.cn/s/blog_6b84aa070102z59s.html"
+            },
+            {
+              "title": "求是强鹰招募介绍 · 从学员转为导师的四位校友",
+              "url": "https://www.sohu.com/a/347730217_689025"
+            }
+          ]
+        },
+        {
+          "date": "2019-04-29",
+          "kind": "融资",
+          "title": "一亿元 A 轮的三种日期",
+          "text": "投资界 4 月 29 日报道团队于 2018 年 12 月完成一亿元 A 轮，列险峰、顺为、钟鼎为投资方，冲盈资本为财务顾问。团队招聘页另写 2018 年 7 月，项目库列 2019 年 4 月。",
+          "match": "同一公司、轮次和相近金额。暂作同一事件，披露日与各方所列成交月份分开，不累计。",
+          "sources": [
+            {
+              "title": "投资界 · Panda ABC 的三位浙大强化班创业者与课程设计，2019-04-29",
+              "url": "https://m.pedaily.cn/news/442679"
+            },
+            {
+              "title": "冲盈资本融资介绍转载 · 罗佳驹谈小班课与转介绍",
+              "url": "https://www.jinglingshuju.com/article/88351847013"
+            },
+            {
+              "title": "杭州潘哒教育科技 · 企业介绍与三位高管的 ITP 履历",
+              "url": "https://m.zhipin.com/companys/00f116bafad0fe1e1nN83dm9E1Y~.html"
+            },
+            {
+              "title": "36氪项目库 · AirCourse 和潘哒教育的团队、融资与工商摘要",
+              "url": "https://pitchhub.36kr.com/project/2144959341937928"
+            }
+          ]
+        },
+        {
+          "date": "2017-12",
+          "kind": "产品",
+          "title": "为什么既做小班又做大班",
+          "text": "潘哒教育成立后发力两种在线课程。Panda ABC 用一对四小班提供实时互动，AirCourse 面向更多人。罗佳驹在报道中解释，后者第一门课选择了每天围绕一个主题的单词课。",
+          "match": "项目名称、平台产品和受访人三项对应。",
+          "sources": [
+            {
+              "title": "杭州潘哒教育科技 · 企业介绍与三位高管的 ITP 履历",
+              "url": "https://m.zhipin.com/companys/00f116bafad0fe1e1nN83dm9E1Y~.html"
+            },
+            {
+              "title": "投资界 · Panda ABC 的三位浙大强化班创业者与课程设计，2019-04-29",
+              "url": "https://m.pedaily.cn/news/442679"
+            },
+            {
+              "title": "36氪项目库 · AirCourse 和潘哒教育的团队、融资与工商摘要",
+              "url": "https://pitchhub.36kr.com/project/2144959341937928"
+            }
+          ]
+        },
+        {
+          "date": "2005-05-30",
+          "kind": "班级记忆",
+          "title": "首轮面试表中的院系为信息",
+          "text": "竺可桢学院当年面向 2003 级非管理类本科生招收强化班学员，计划 60 人。原公告的 137 人首轮面试附件按院系排列，罗佳驹排在第 105 位，院系栏为“信息”。",
+          "match": "顺序由附件自上而下计数，与成绩无关。班籍另有校友报道或个人履历支持，面试表只辅助核对年级与院系。",
+          "sources": [
+            {
+              "url": "https://web.archive.org/web/20060105025908id_/http://ckc.zju.edu.cn:80/qhb/downfile/2005%C7%BF%BB%AF%B0%E0%D5%D0%C9%FA%B5%DA%D2%BB%C2%D6%C3%E6%CA%D4%C3%FB%B5%A5.doc",
+              "title": "强化班官网原附件 · 137 名首轮面试者与院系，Word 文档"
+            },
+            {
+              "url": "https://web.archive.org/web/20051201032703id_/http://ckc.zju.edu.cn:80/qhb/showdetail.asp?id=41",
+              "title": "强化班官网原站 · 2005 年 5 月 30 日第一轮面试通知"
+            },
+            {
+              "url": "https://web.archive.org/web/20050526100802id_/http://ckc.zju.edu.cn:80/news/ReadNews.asp?NewsID=1623&BigClassID=22&SmallClassID=18&SpecialID=0",
+              "title": "竺可桢学院 · 2005 年招生条件，限 2003 级非管理类本科生"
+            },
+            {
+              "title": "投资界 · 罗佳驹、梅杰、林清豹的本科强化班经历与创业项目",
+              "url": "https://pe.pedaily.cn/201904/442679.shtml"
+            }
+          ]
+        },
+        {
+          "date": "课程目录",
+          "kind": "公开课程",
+          "title": "互联网教育创业方法论",
+          "text": "国家高等教育智慧教育平台一门创业课程将他列作第 3.8 节分享人，主题涉及互联网与教育创业。",
+          "match": "课程目录以 PandaABC 创始人标注罗佳驹。",
+          "sources": [
+            {
+              "title": "国家高等教育智慧教育平台 · 罗佳驹的互联网教育创业课程",
+              "url": "https://chinaooc.com.cn/course/69052cde5345b68214577096"
+            }
+          ]
+        },
+        {
+          "date": "潘哒之前",
+          "kind": "连续创业",
+          "title": "从地方培训学校到小美快购",
+          "text": "企业履历列其为学智教育创始人、小美快购联合创始人。行业报道把学智描述为在浙江多座城市运营的线下培训机构，并称其于 2017 年被新东方并购。",
+          "match": "学智经历有团队履历与行业报道。收购交易范围及价格仍需交割文件核对。",
+          "sources": [
+            {
+              "title": "杭州潘哒教育科技 · 企业介绍与三位高管的 ITP 履历",
+              "url": "https://m.zhipin.com/companys/00f116bafad0fe1e1nN83dm9E1Y~.html"
+            },
+            {
+              "title": "投资界 · Panda ABC 的三位浙大强化班创业者与课程设计，2019-04-29",
+              "url": "https://m.pedaily.cn/news/442679"
+            },
+            {
+              "title": "浙大强鹰活动纪要 · 罗佳驹从强鹰学员到分享嘉宾",
+              "url": "https://blog.sina.com.cn/s/blog_6b84aa070102z59s.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "甘滔滔",
+      "kind": "校友报道",
+      "status": "人物资料",
+      "group": "本科生",
+      "major": "建工 · 土木工程建筑经济",
+      "note": "浙江在线明确记述竺院创新创业强化班经历和 2007 年浙大毕业年份。2005 年首轮面试表列建工，招生对象为 2003 级。按本科年级归档。",
+      "summary": "甘滔滔在浙大读土木工程建筑经济。回到台州后，他先在银行做了八年，后来创业。当地媒体报道，他推动置顶信息在浙江的区域股权市场挂牌，并入选台州市首届网络创业人物榜。",
+      "category": "创业/企业管理",
+      "org": "浙江置顶信息／浙江求是鱼资产管理有限公司",
+      "role": "置顶信息创始人、求是鱼资产管理执行董事（2017 年报道）",
+      "asof": "2017-08 公开报道，近期职务待核",
+      "education": "2003 级，首轮面试名单列建工。浙江在线报道其在校期间参加创新创业强化班学习，2007 年从浙江大学毕业。",
+      "career": "毕业后回台州在银行工作八年。浙江在线在 2017 年青桐计划启动活动的报道中，列其为浙江置顶信息创始人、浙江求是鱼资产管理有限公司执行董事。",
+      "caution": "“浙江置顶信息”为媒体所用名称，尚未找到交易中心原始挂牌文件、证券代码和完整的历次工商变更。历史职务不延伸至今。",
+      "revision": "新增名录",
+      "rank": 46,
+      "enroll": [
+        {
+          "title": "浙江在线台州频道 · 甘滔滔参加竺院强化班、毕业及返乡创业经历",
+          "url": "https://tz.zjol.com.cn/07tztk/system/2017/08/18/030330246.shtml"
+        },
+        {
+          "url": "https://web.archive.org/web/20060105025908id_/http://ckc.zju.edu.cn:80/qhb/downfile/2005%C7%BF%BB%AF%B0%E0%D5%D0%C9%FA%B5%DA%D2%BB%C2%D6%C3%E6%CA%D4%C3%FB%B5%A5.doc",
+          "title": "强化班官网原附件 · 137 名首轮面试者与院系，Word 文档"
+        },
+        {
+          "url": "https://web.archive.org/web/20051201032703id_/http://ckc.zju.edu.cn:80/qhb/showdetail.asp?id=41",
+          "title": "强化班官网原站 · 2005 年 5 月 30 日第一轮面试通知"
+        },
+        {
+          "url": "https://web.archive.org/web/20050526100802id_/http://ckc.zju.edu.cn:80/news/ReadNews.asp?NewsID=1623&BigClassID=22&SmallClassID=18&SpecialID=0",
+          "title": "竺可桢学院 · 2005 年招生条件，限 2003 级非管理类本科生"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2017-08-17",
+          "kind": "公司角色",
+          "title": "两家企业，两种不同的身份",
+          "text": "在台州为在外青年举办的青桐计划启动活动中，甘滔滔的经历被用作返乡创业案例。报道把他写作置顶信息的创始人，同时是浙江求是鱼资产管理有限公司的执行董事。",
+          "match": "一项是创业经历，一项是公司职务。没有把后者写成个人创办或管理的私募基金。",
+          "sources": [
+            {
+              "title": "浙江在线台州频道 · 甘滔滔参加竺院强化班、毕业及返乡创业经历",
+              "url": "https://tz.zjol.com.cn/07tztk/system/2017/08/18/030330246.shtml"
+            }
+          ]
+        },
+        {
+          "date": "2017-03-08",
+          "kind": "创业活动",
+          "title": "台州第一届网络风云榜上的名字",
+          "text": "《台州商报》报道，首届台州网络风云榜于 3 月 8 日颁奖，甘滔滔在十大网络创业人物（团体）名单中，与王莺、吕绍坤等创业者一同被提及。",
+          "match": "同期台州青年创新论坛报道提供了他的企业经历，结合城市、时间、姓名与创业身份核对。",
+          "sources": [
+            {
+              "title": "《台州商报》 · 首届网络风云榜，甘滔滔入选网络创业人物",
+              "url": "https://town.zjol.com.cn/czjsb/201703/t20170309_3495426.shtml"
+            },
+            {
+              "title": "浙江在线台州频道 · 甘滔滔参加竺院强化班、毕业及返乡创业经历",
+              "url": "https://tz.zjol.com.cn/07tztk/system/2017/08/18/030330246.shtml"
+            }
+          ]
+        },
+        {
+          "date": "2016",
+          "kind": "企业发展",
+          "title": "置顶信息走进浙江区域股权市场",
+          "text": "浙江在线次年的回顾写到，甘滔滔推动其控股的置顶信息在浙江省股权交易中心创新板挂牌。该文并未公布具体股份比例。",
+          "match": "区域股权交易中心挂牌按原报道表述。没有证券交易所上市或当次融资金额的依据。",
+          "sources": [
+            {
+              "title": "浙江在线台州频道 · 甘滔滔参加竺院强化班、毕业及返乡创业经历",
+              "url": "https://tz.zjol.com.cn/07tztk/system/2017/08/18/030330246.shtml"
+            }
+          ]
+        },
+        {
+          "date": "2007",
+          "kind": "职业起点",
+          "title": "读建筑经济，毕业后在银行工作八年",
+          "text": "甘滔滔毕业后的第一段经历发生在台州。浙江在线在青年创新论坛报道中，提到他在银行工作期间积累了资产管理经验，后来走上创业道路。",
+          "match": "八年是报道所述时长，报道没有列出银行名称和具体职务。",
+          "sources": [
+            {
+              "title": "浙江在线台州频道 · 甘滔滔参加竺院强化班、毕业及返乡创业经历",
+              "url": "https://tz.zjol.com.cn/07tztk/system/2017/08/18/030330246.shtml"
+            }
+          ]
+        },
+        {
+          "date": "2005-05-30",
+          "kind": "班级记忆",
+          "title": "首轮面试表中的院系为建工",
+          "text": "竺可桢学院当年面向 2003 级非管理类本科生招收强化班学员，计划 60 人。原公告的 137 人首轮面试附件按院系排列，甘滔滔排在第 52 位，院系栏为“建工”。",
+          "match": "顺序由附件自上而下计数，与成绩无关。班籍另有校友报道或个人履历支持，面试表只辅助核对年级与院系。",
+          "sources": [
+            {
+              "url": "https://web.archive.org/web/20060105025908id_/http://ckc.zju.edu.cn:80/qhb/downfile/2005%C7%BF%BB%AF%B0%E0%D5%D0%C9%FA%B5%DA%D2%BB%C2%D6%C3%E6%CA%D4%C3%FB%B5%A5.doc",
+              "title": "强化班官网原附件 · 137 名首轮面试者与院系，Word 文档"
+            },
+            {
+              "url": "https://web.archive.org/web/20051201032703id_/http://ckc.zju.edu.cn:80/qhb/showdetail.asp?id=41",
+              "title": "强化班官网原站 · 2005 年 5 月 30 日第一轮面试通知"
+            },
+            {
+              "url": "https://web.archive.org/web/20050526100802id_/http://ckc.zju.edu.cn:80/news/ReadNews.asp?NewsID=1623&BigClassID=22&SmallClassID=18&SpecialID=0",
+              "title": "竺可桢学院 · 2005 年招生条件，限 2003 级非管理类本科生"
+            },
+            {
+              "title": "浙江在线台州频道 · 甘滔滔参加竺院强化班、毕业及返乡创业经历",
+              "url": "https://tz.zjol.com.cn/07tztk/system/2017/08/18/030330246.shtml"
             }
           ]
         }

@@ -14,7 +14,7 @@ const schema = {
   trails: 'id other holder date firm pct note kind group steps sources',
   votes: 'id firm date holder classA classB ownA ownB voteA voteB economic voting note sources',
   financials: 'code id firm period unit sales profit profitRate prev delta scope link note sources',
-  patents: 'number title ids events sources',
+  patents: 'number title ids events sources application filing inventors otherDocs credit',
 };
 const byCohort = ['investigations', 'relations', 'works'];
 const root = new URL('../data/research/', import.meta.url);
@@ -160,8 +160,35 @@ export function compileResearch(people, input) {
     data.patents.map((t) => t.number),
     '专利号',
   );
+  const byApplication = new Map();
+  const eventKeys = new Set();
+  for (const t of data.patents) {
+    if (t.application) {
+      if (!byApplication.has(t.application)) byApplication.set(t.application, []);
+      byApplication.get(t.application).push(t.number);
+    }
+  }
   for (const t of data.patents) {
     words(t, 'number title', '专利');
+    ok(
+      typeof t.credit === 'string' && typeof t.application === 'string',
+      t.number + ' 申请号和说明应为文本',
+    );
+    ok(
+      typeof t.filing === 'string' &&
+        (!t.filing || /^\d{4}-(0[1-9]|1[0-2])(-[0-3]\d)?$/.test(t.filing)),
+      t.number + ' 申请时间无效',
+    );
+    rows(t.inventors, t.number, 0);
+    for (const name of t.inventors) text(name, t.number + ' 署名');
+    if (!t.inventors.length || !t.application) text(t.credit, t.number + ' 缺项说明');
+    rows(t.otherDocs, t.number, 0);
+    unique(t.otherDocs, t.number);
+    const same = (byApplication.get(t.application) || []).filter((n) => n !== t.number);
+    ok(
+      same.length === t.otherDocs.length && same.every((n) => t.otherDocs.includes(n)),
+      t.number + ' 同一申请的文献号不匹配',
+    );
     rows(t.ids, t.number);
     unique(t.ids, t.number);
     for (const id of t.ids) member(id, t.number);
@@ -170,6 +197,9 @@ export function compileResearch(people, input) {
       fields(e, 'date code event', t.number);
       words(e, 'date code event', t.number);
       ok(/^\d{4}-\d{2}-\d{2}$/.test(e.date), t.number + ' 事件日期无效');
+      const key = JSON.stringify([t.application || t.number, e.date, e.code, e.event]);
+      ok(!eventKeys.has(key), t.number + ' 同一申请中重复收录专利事件');
+      eventKeys.add(key);
     }
   }
 

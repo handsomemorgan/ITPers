@@ -4,9 +4,25 @@
     "title": "一张材料样品，到一条能连续交货的产线",
     "key": "从 2014 年投入到 2022 年商业化，陈博屹花了八年把实验室工艺搬上产线。",
     "story": "他曾在光伏与半导体材料领域创业。闪蒸纺材料吸引他的原因之一，是防水和透气这两个看似矛盾的要求可以同时满足。从实验室样品到客户能用的鲲纶，还要让原料配方、设备和连续工艺配套。上海团队创业时间早于江苏生产主体的工商设立时间，二者不能混写。",
-    "now": "2026 年披露的新一轮融资把中化和国新旗下的基金带到一起。青昀将医疗包装、工业防护和建筑列为应用方向。12 月陈博屹回到校友论坛讲解从实验室进入市场遇到的难题。",
+    "now": "2026 年披露的新一轮融资把中化和国新旗下的基金带到一起。青昀将医疗包装、工业防护和建筑列为应用方向。12 月陈博屹回到校友论坛讲解从实验室进入市场遇到的难题。 从投资方看，东方雨虹 2026 年半年报已经把江苏青昀列入处置后终止确认的项目。早期投资人名单不能当成今天的股东名册。",
     "question": "公开的 1.5 万吨是产能口径。要判断商业化进度，还缺分用途的出货量、成品率、客户验证周期与现金回收情况。历史股权也不能代替最新股东表。",
     "sources": [
+      {
+        "title": "东方雨虹 2026 年半年报｜其他权益工具投资及终止确认，江苏青昀一行",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-20/1225483958.PDF#page=134"
+      },
+      {
+        "title": "东方雨虹 2025 年报｜江苏青昀其他权益工具期末余额",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-04-17/1225114217.PDF#page=212"
+      },
+      {
+        "title": "动脉网｜江苏青昀新材料有限公司，股东认缴及 2023 年 8 月变更记录",
+        "url": "https://www.vbdata.cn/comp/5831a997a867d2c576c1a8adf799831e"
+      },
+      {
+        "title": "水滴信用｜江苏青昀碳基创新材料有限公司，核准日期 2026-10-26",
+        "url": "https://m.shuidi.cn/company-dbf808d3fb6267e6e2f74cdcd1bf9901.html"
+      },
       {
         "title": "36氪｜陈博屹专访",
         "url": "https://www.36kr.com/p/2055989267170951"
@@ -109,7 +125,7 @@
       },
       {
         "title": "每日互动｜董霖在 2026 数据安全发展大会谈个知工作站",
-        "url": "https://pitchhub.36kr.com/project/1678561556509704"
+        "url": "https://www.getui.com/news/2026052603"
       },
       {
         "title": "每日互动｜董霖与中科可控、麒麟软件共同发布个知工作站信创版，2026-07-13",
@@ -484,6 +500,282 @@
       {
         "title": "摩根士丹利 · 分析师手册，PDF 第 24 页，Qianlei Fan 及油轮运输研究首页",
         "url": "https://www.morganstanley.com/asiaresearch/assets/pdf/2027/morgan-stanley-2027-all-asia-research-brochure.pdf#page=24"
+      }
+    ]
+  },
+  {
+    "id": "2002-彭黔平",
+    "title": "上一家企业清算的第五天，新公司成立了",
+    "key": "2015 年 5 月 13 日，杭州炎慧决定成立清算组，彭黔平任副组长。五天后，他和陈楠、重庆斯欧又出现在方得智能的股东表上。",
+    "story": "新公司成立时，彭黔平占 35%，重庆斯欧占 11%。斯欧准备挂牌，把经营范围重叠列为同业竞争问题，随后披露将其中 9% 转给彭黔平、2% 转给王为松。到了另一张注册资本 125 万元的表，彭黔平列 46%。这中间还有股本和其他股东的变化。",
+    "now": "沿投资人魔秀的财报能看到金山安全与北京猎豹的两条间接持股路径。沿产品则能看见他本人从做多轮对话，走到电梯呼叫和无障碍通话。捐赠由基金会记录，技术分工另有他和闵楠的专利申请。 临安区法院于 2026 年 11 月公告，已受理方得智能破产清算案。",
+    "question": "没有足够材料还原每一次增资、实际到账金额和目前股东结构。2018 年上游的表决权安排不能说明谁控制今天的方得。",
+    "sources": [
+      {
+        "title": "36 氪项目库 · 彭黔平的浙大学历、方得智能履历与融资标签",
+        "url": "https://pitchhub.36kr.com/project/1678472957916169"
+      },
+      {
+        "title": "城西科创大走廊报道转载 · 浙大工科校友团队在青山湖创业，公开索引",
+        "url": "https://www.10100.com/article/34665887"
+      },
+      {
+        "title": "又拍云 Open Talk 第 55 期 · 彭黔平的《爱芽智能助理引擎及其应用》课件",
+        "url": "https://opentalk.upyun.com/opentalk/456.html"
+      },
+      {
+        "title": "门罗公园 · 2018-04-02 专访方得智能 CEO 彭黔平",
+        "url": "https://www.sohu.com/a/226999690_561602"
+      },
+      {
+        "title": "国浩律师事务所 · 斯欧信息挂牌法律意见书，方得最初五名股东（上）",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201612210205391888_1.pdf#page=60"
+      },
+      {
+        "title": "国浩律师事务所 · 方得出资及转让协议、炎慧出资和注销记录",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201612210205391888_1.pdf#page=61"
+      },
+      {
+        "title": "斯欧信息公开转让说明书 · 第 125 页方得七名股东、治理及工商变更",
+        "url": "https://qccdata.qichacha.com/ReportData/PDF/199547a14bb85afb916b388548f4507c.pdf#page=125"
+      },
+      {
+        "title": "魔秀科技 2018 半年报 · 第 66 页持有方得 10%，账面余额 415 万元",
+        "url": "https://qccdata.qichacha.com/ReportData/PDF/54659cebdb091da8920e45d8306720ba.pdf#page=66"
+      },
+      {
+        "title": "杭州网 · 2020-03-24 方得 CEO 讲语音呼梯器开发",
+        "url": "https://hznews.hangzhou.com.cn/jingji/content/2020-03/24/content_7700794.htm"
+      },
+      {
+        "title": "中国残疾人福利基金会 · 2021 年 3 月简报，集善畅聊捐赠仪式",
+        "url": "https://static.cfdp.org/uploads/2021/08/11/d44f65b5922e8ad4f4f060bf436e559a.pdf#page=4"
+      },
+      {
+        "title": "浙江省经信厅、省人社厅 · 信息技术工程高级工程师名单，附件 2 第 513 项",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3690/site/attach/0/10cb78555fe04a12acf98ccff052e8f4.pdf#page=51"
+      },
+      {
+        "title": "斯欧信息公开转让说明书 · 第 124 页杭州炎慧的清算经过",
+        "url": "https://qccdata.qichacha.com/ReportData/PDF/199547a14bb85afb916b388548f4507c.pdf#page=124"
+      },
+      {
+        "title": "魔秀科技 2018 半年报 · 第 16 页期末股本与前五名股东",
+        "url": "https://qccdata.qichacha.com/ReportData/PDF/54659cebdb091da8920e45d8306720ba.pdf#page=16"
+      },
+      {
+        "title": "魔秀科技 2018 半年报 · 第 76 页母公司持股和表决权、关联方",
+        "url": "https://qccdata.qichacha.com/ReportData/PDF/54659cebdb091da8920e45d8306720ba.pdf#page=76"
+      },
+      {
+        "title": "太平洋证券 · 2018 年 3 月魔秀收购财务顾问报告，PDF 第 7 页表决权委托",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201803141103816599_1.pdf#page=7"
+      },
+      {
+        "title": "发明专利申请公布文本 · 听障人士的沟通系统，彭黔平、闵楠",
+        "url": "https://patentimages.storage.googleapis.com/a6/fd/9c/3dead8ee42fcd7/CN113194203A.pdf#page=1"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN113194203A/zh",
+        "title": "CN113194203A · 申请、公布、实审和驳回事件"
+      },
+      {
+        "url": "https://pccz.court.gov.cn/pcajxxw/pcgg/ggxq?id=20172338941390848",
+        "title": "杭州市临安区人民法院 · （2026）浙0112破91号，2026-11-17 第一次债权人会议公告"
+      }
+    ]
+  },
+  {
+    "id": "2002-崔天蜂",
+    "title": "先从参考文献里找到英文名",
+    "key": "崔天蜂在旧名册里的院系只写了“竺可桢”。一条 2019 年期刊参考文献补上了 2008 年的院系、论文题名和姓名拼写。",
+    "story": "沿着氟化铕这一具体材料，可以把浙江大学专利中的三个人和以 Tianfeng Cui 为第一作者的相关论文接起来。按合著者再找，还能看到他在 2008 年氧化锡论文中列第四位。",
+    "now": "另一位 ITP 校友陈加和的浙大硅材料专利上也有杨德仁的名字。两人的技术方向和发明人名单不完全相同，分成两个项目展示。",
+    "question": "专利权归学校。暂时没有足够的连续履历确认这位研究生毕业后的任职。",
+    "sources": [
+      {
+        "title": "《硅酸盐学报》2019 年第 7 期 · 参考文献 13 所列浙大论文、院系和英文署名",
+        "url": "https://jccsoc.cbpt.cnki.net/portal/journal/portal/client/paper/b0f3643adfd788e95e3353f5204da748"
+      },
+      {
+        "title": "学位论文索引 · 浙江大学 2008 年硕士论文书目",
+        "url": "https://www.xueweilunwen.com/tag/%E8%A1%A8%E9%9D%A2%E7%AD%89%E7%A6%BB%E5%AD%90%E5%85%B1%E6%8C%AF"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN100569653C/zh",
+        "title": "浙江大学 · CN100569653C 授权专利和后续年费事件"
+      },
+      {
+        "title": "Materials Chemistry and Physics · 氟化铕结构论文，Tianfeng Cui 第一作者",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0254058409000054"
+      },
+      {
+        "url": "https://doi.org/10.1016/j.materresbull.2007.12.015",
+        "title": "Materials Research Bulletin · 氧化锡纳米晶，Hui Zhang 第一作者"
+      },
+      {
+        "title": "CN1644767A · 掺碳硅片，授权、实施许可及后续事件",
+        "url": "https://patents.google.com/patent/CN1644767A/zh"
+      }
+    ]
+  },
+  {
+    "id": "2002-王珂",
+    "title": "产品总监回到学校，学生在木工坊里验证设计",
+    "key": "履历里容易混在一起的三段经历，王珂分别用来解决不同的问题。工业设计关心产品怎样做，传播学关心用户怎样接受信息，企业产品岗位则要求把想法落地。",
+    "story": "最能看见这条路径的是 2025 年的毕业作品《童宠屋》。四个学生想让儿童与宠物共享一套家具。木工坊参与后，实木结构、模块怎样重组、孩子长大后家具能不能继续用，成了作品说明里的具体问题。王珂负责指导。",
+    "now": "2026 届的毕业作品又出现新材料做的徒步用品。教师主页还列有 21 项专利发明人署名，其中 10 项列首位。这是院系介绍的总数。",
+    "question": "原上市公司名称、任职起止时间和 21 项专利的逐项清单还缺原始材料。",
+    "sources": [
+      {
+        "title": "西安美术学院设计艺术学院 · 教师王珂，本科院系、ITP 辅修与工作方向",
+        "url": "https://sheji.xafa.edu.cn/team/show/41.html"
+      },
+      {
+        "title": "西安美术学院人事处 · 2015 年 7 月 14 日拟聘公示，第 4 项",
+        "url": "https://renshi.xafa.edu.cn/tzgg/2.htm"
+      },
+      {
+        "title": "西安美术学院设计艺术学院 · 2025 年联合毕业展，童宠屋与合作单位",
+        "url": "https://sheji.xafa.edu.cn/dynamic/show/540.html"
+      },
+      {
+        "title": "西安美术学院 2026 届硕士生作品展转载 · 王珂指导的产品设计作品",
+        "url": "https://www.shejijingsai.com/2026/07/1556495.html"
+      }
+    ]
+  },
+  {
+    "id": "2002-叶谦",
+    "title": "从友盟 CEO 到友盟+ COO，中间发生了什么",
+    "key": "2011 年，已经在百度带团队的叶谦选择了一份现金报酬更低的工作。四个月后，他回到浙大，在创新工场的活动中向学弟学妹解释自己为什么愿意试一试移动互联网。",
+    "story": "后来他对 CSDN 讲得更具体。开发者想知道，用户装了应用之后还会不会回来，哪些功能最常用。友盟需要一个能把这些信息变成判断的数据团队，叶谦从组人开始做起。阿里巴巴完成收购约一年半后，他从数据平台负责人升任友盟 CEO。",
+    "now": "2016 年，友盟要把移动端能力与 CNZZ 的网站统计、缔元信的数据服务放在一起。新公司的负责人是朋新宇。叶谦任 COO，既要对外解释合并后客户能得到什么，也要对内面对三支团队技术选择不一的问题。",
+    "question": "公开报道能串起业务和职务变化。期权是否兑现、收购时个人所得、三家主体间的具体换股安排和后续去向均未确认。",
+    "sources": [
+      {
+        "title": "都市快报，第一财经转载 · 叶谦、罗兆波与创新工场，2011 年 10 月 21 日",
+        "url": "https://m.yicai.com/news/1151083.html"
+      },
+      {
+        "title": "CSDN 移动访谈 · 叶谦谈加入友盟和接任 CEO，2015 年 7 月 15 日",
+        "url": "https://www.sohu.com/a/22834956_115128"
+      },
+      {
+        "title": "中国经济网报道，凤凰网转载 · 三家业务合并及四人管理团队",
+        "url": "https://finance.ifeng.com/c/7ZxgwLVzUBy"
+      },
+      {
+        "title": "新浪科技 · 2016 年 6 月 24 日友盟+ COO 叶谦演讲与配图",
+        "url": "https://tech.sina.com.cn/it/2016-06-24/doc-ifxtmwei9272394.shtml"
+      },
+      {
+        "title": "2017 UBDC 峰会 · 叶谦解读全域互联网发展报告",
+        "url": "https://news.ikanchai.com/2017/0523/135052.shtml"
+      },
+      {
+        "title": "友盟+ 服务条款 · 品牌所涉多家运营主体",
+        "url": "https://www.umeng.com/terms.html"
+      },
+      {
+        "title": "人民网转载中华工商时报 · 2013 年 11 月 26 日确认收购完成",
+        "url": "https://finance.people.com.cn/n/2013/1126/c70846-23658681.html"
+      },
+      {
+        "title": "友盟技术团队 · 2014 年 12 月 12 日数据平台负责人演讲",
+        "url": "https://www.cnblogs.com/Umeng/p/archive/2014/12/12"
+      },
+      {
+        "title": "数据猿采访友盟+ CEO 朋新宇 · 合并后的管理分工",
+        "url": "https://cloud.tencent.cn/developer/article/1103815?policyId=1003"
+      },
+      {
+        "title": "InfoQ · 2017 年叶谦谈合并后的技术选择",
+        "url": "https://www.infoq.cn/article/2017/03/youmeng-bigdata-interview"
+      }
+    ]
+  },
+  {
+    "id": "2002-蔡蓉",
+    "title": "从一杯酸奶到一条冷链，怎样读懂蔡蓉的投资经历",
+    "key": "2004 年，蔡蓉还是为强化班整理毕业感言的学生。十七年后，斯道资本在宣布她晋升合伙人时，特别写到了一项不大容易从融资新闻里看到的工作，她要指导消费团队的年轻同事。",
+    "story": "两份 2021 年的交易记录能看出她关心的两个问题。消费者为什么会再次选择一个新的酸奶品牌。品牌扩大供货范围时，分散在各地的冷链资源又能否稳定地把产品送到。她在 Blueglass 与瑞云冷链的两次融资报道中，分别解释了相应判断。",
+    "now": "到 2023 年，她在斯道两份公告中讨论上游企业。对 Changing Biotech，斯道是新跟进的投资方，对 Cataya，斯道与红杉中国共同领投。这些角色需要逐笔看公告。没有材料表明这几家被投企业彼此存在供货关系。",
+    "question": "基金在各轮的实际出资、股比和治理权仍待股东名册或正式交易文件。也尚未取得更新的任职确认。",
+    "sources": [
+      {
+        "title": "强化班校友会｜毕业感言（2004年）",
+        "url": "https://web.archive.org/web/20050418202334id_/http://ckc.zju.edu.cn:80/qhb/alumni/elite.htm"
+      },
+      {
+        "title": "浙大学工部 2006 届省级优秀毕业生公示 · 同期公开转载",
+        "url": "https://groups.google.com/g/cn.bbs.campus.zju/c/CIPv2-M05zQ"
+      },
+      {
+        "title": "Betty Cai 本人职业资料 · Eight Roads 及浙江大学 2002 至 2008 年",
+        "url": "https://cn.linkedin.com/in/betty-cai-78a57010"
+      },
+      {
+        "title": "投资界 · 蔡蓉与张矩晋升、早期负责的投资项目和学历",
+        "url": "https://news.pedaily.cn/202101/465427.shtml"
+      },
+      {
+        "title": "Eight Roads 全球公告 · 晋升生效日期及 Betty Cai 的职责",
+        "url": "https://eightroads.com/en/news/eight-roads-announces-4-partner-promotions"
+      },
+      {
+        "title": "斯道资本中文公告 · 瑞云冷链天使轮，2021 年 5 月 20 日",
+        "url": "https://www.eightroads.com/cn/news/ervc-invests-in-ruiyun-cold-chain"
+      },
+      {
+        "title": "Eight Roads · Cataya A+ 轮，2023 年 10 月 23 日",
+        "url": "https://eightroads.com/en/news/our-investment-in-cataya/"
+      },
+      {
+        "title": "猎云网报道 · Blueglass B 轮与领投机构，2021 年 7 月",
+        "url": "https://finance.tom.com/202107/1140014403.html"
+      },
+      {
+        "title": "财联社 · 2021 年 1 月 19 日斯道资本中国团队晋升消息",
+        "url": "https://www.cls.cn/detail/666671"
+      },
+      {
+        "title": "Eight Roads · Changing Biotech A 轮，2023 年 10 月 23 日",
+        "url": "https://eightroads.com/en/news/our-investment-in-changing-biotech"
+      }
+    ]
+  },
+  {
+    "id": "2002-俞盛盛",
+    "title": "药学学位之外，第二个荣誉学位让同名区分更可靠",
+    "key": "仅凭 Shengsheng Yu 这组拼音，会同时检索到化学、土木工程和医药论文。本人在讲师页面列出的两个本科方向与强化班名册相合。",
+    "story": "从浙大药学院到芝加哥的药学研究，之后的论文先研究疾病负担和资源使用。2016 年期刊作者介绍明确写出全球市场准入经理。到 2025 年，两篇肝癌论文与一份结直肠癌海报都列出同一组三位 Exelixis 作者。",
+    "now": "2026 年《The Oncologist》论文列其为通讯作者，主题是肾癌患者的症状与生活质量。",
+    "question": "本人教育介绍使用英文姓名。未把第三方资料中的现任职级或论文日期直接写成任职起止日期。",
+    "sources": [
+      {
+        "title": "ProBalance 中文讲师介绍｜Shengsheng Yu 自列浙江大学药学、创新与创业荣誉学位及 UIC 博士和硕士",
+        "url": "https://www.probalancestudio.com/mandarinpilatesclass"
+      },
+      {
+        "title": "伊利诺伊大学芝加哥分校药学院｜Shengsheng Yu，2009 年硕士论文目录",
+        "url": "https://pharmacy.uic.edu/programs/graduate-programs/phd-programs/pharmacy-systems-outcomes-and-policy/alumni/"
+      },
+      {
+        "title": "JMCP｜Shengsheng Yu 第一作者，公开全文列职务及作者分工，2016 年 3 月",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10397849/"
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34236672/",
+        "title": "PubMed 34236672｜Advances in therapy · 2021 年作者与题名"
+      },
+      {
+        "title": "ISPOR 2025｜海报摘要 4169，六名署名作者及通讯作者",
+        "url": "https://www.ispor.org/docs/default-source/cti-meeting-21021-documents/8bb57cde-a2ae-4f78-ab1d-d623576d97af.pdf#page=1"
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40795838/",
+        "title": "PubMed 40795838｜The oncologist · 2025 年作者与题名"
       }
     ]
   }

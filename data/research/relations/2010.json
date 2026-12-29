@@ -578,5 +578,157 @@
         "url": "https://www.acabridge.cn/news/201704/t20170407_1504820.shtml"
       }
     ]
+  },
+  {
+    "id": "2010-任侃",
+    "other": "",
+    "date": "2019",
+    "a": "任侃",
+    "relation": "博士导师",
+    "b": "上海交通大学俞勇",
+    "text": "博士论文封面与上科大教师专访一致。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "上海科技大学信息学院 · 研究方向、微软开源项目与课题组培养",
+        "url": "https://sist.shanghaitech.edu.cn/_t335/2024/0301/c2858a1089322/page.htm"
+      },
+      {
+        "title": "上海交通大学 · 任侃博士论文封面与摘要",
+        "url": "https://saying.ren/thesis/phd_thesis_Kan_Ren.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "2010-王轶伦",
+    "other": "",
+    "date": "2014",
+    "a": "王轶伦",
+    "relation": "研究期间参与微软研究院城市计算，与郑宇合作",
+    "b": "道路行程估计与纽约噪声地图",
+    "text": "本科生指导记录和论文相符。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "微软研究院 · 郑宇简历第 19 页第 56 位本科生和斯坦福去向",
+        "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2016/07/YuZheng-CV_2016.pdf#page=19"
+      },
+      {
+        "title": "微软研究院 · 郑宇简历第 11 页 KDD 与 UbiComp 工作",
+        "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2016/07/YuZheng-CV_2016.pdf#page=11"
+      },
+      {
+        "title": "微软研究院 · 稀疏轨迹路径耗时研究，首页列微软和浙大双署名",
+        "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/frp0557-zheng1.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "2010-王轶伦",
+    "other": "",
+    "date": "2020 下半年",
+    "a": "王轶伦",
+    "relation": "与赵行讨论自动驾驶研究",
+    "b": "理想汽车早期产学合作",
+    "text": "报道追溯其与赵行的早期讨论。后续 DriveVLM 的作者归属以论文为准。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "智能驾驶自研团队回顾 · 赵行和王轶伦早期讨论，新浪转载",
+        "url": "https://finance.sina.com.cn/stock/t/2025-08-29/doc-infnqzvq6170530.shtml"
+      }
+    ]
+  },
+  {
+    "id": "2010-王轶伦",
+    "other": "",
+    "date": "2021",
+    "a": "王轶伦",
+    "relation": "与关书伟、贾鹏分工研发",
+    "b": "理想汽车高速 NOA 项目",
+    "text": "郎咸朋访谈和项目报道，按团队合作列入。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "晚点 Auto · 2025 年 11 月 4 日对话郎咸朋，初代研发团队具体分工",
+        "url": "https://chejiahao.autohome.com.cn/info/23737040"
+      },
+      {
+        "title": "2026 年 4 月对高速 NOA 卫城项目的回顾，新浪转载",
+        "url": "https://finance.sina.com.cn/stock/relnews/hk/2026-04-01/doc-inhsxeis1899715.shtml"
+      }
+    ]
+  },
+  {
+    "id": "2010-杨世远",
+    "other": "",
+    "date": "2025-09-17",
+    "a": "DYNA Robotics",
+    "relation": "上海硬件研发团队",
+    "b": "上海达纳灵动科技有限公司",
+    "text": "财新说明上海研发中心与达纳灵动的对应关系，企业全称另见行业报道。这里记录业务关系，股权路径待核。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "财新｜Dyna Robotics 的创立及上海硬件研发团队，2025 年 9 月 17 日",
+        "url": "https://www.caixin.com/2025-09-17/102363125.html"
+      },
+      {
+        "title": "科技区角｜达纳灵动的境内公司全称与设立月份，文末行业对照",
+        "url": "https://m.x-techcon.com/article/17970.html"
+      }
+    ]
+  },
+  {
+    "id": "2010-王云帆",
+    "other": "",
+    "date": "2024-10-22",
+    "a": "王云帆",
+    "relation": "四件中国公开申请的共同发明人",
+    "b": "管晋",
+    "text": "两件同题名显示申请、图像元素显示以及一件陶瓷材料申请。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "CN116612726A｜浙江炽云，金康、王云帆、管晋",
+        "url": "https://patentimages.storage.googleapis.com/57/29/86/ba277cbae2fc38/CN116612726A.pdf#page=1"
+      },
+      {
+        "title": "CN118295137A｜浙江炽云，邱光、王云帆、管晋",
+        "url": "https://patentimages.storage.googleapis.com/82/6a/54/cbeacd9d412346/CN118295137A.pdf#page=1"
+      },
+      {
+        "title": "CN118818777A｜浙江炽云，图像元素的显示方法",
+        "url": "https://patentimages.storage.googleapis.com/3a/42/87/61ca83259fcbf1/CN118818777A.pdf#page=1"
+      },
+      {
+        "title": "CN118479867A｜浙江炽云，复合陶瓷材料、制备方法和应用",
+        "url": "https://patentimages.storage.googleapis.com/6c/66/0d/2dfc0089471bd1/CN118479867A.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "2010-易昊翔",
+    "other": "",
+    "date": "2021–2022",
+    "a": "易昊翔",
+    "relation": "多件回车电子申请共同发明人",
+    "b": "陈子豪",
+    "text": "对照 2021 年两件申请与 2022 年申请，三位署名重叠，具体顺序不同。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "杭州回车电子科技有限公司｜CN113520409B，发明人栏及授权日",
+        "url": "https://patentimages.storage.googleapis.com/f5/c4/40/194cbf73fe3fc6/CN113520409B.pdf#page=1"
+      },
+      {
+        "title": "杭州回车电子科技有限公司｜CN113812965B，发明人栏及授权日",
+        "url": "https://qxb-img-osscache.qixin.com/patents_pdf_new/a01a13e6f1389bdac81eb55df8af1719.pdf#page=1"
+      },
+      {
+        "title": "杭州回车电子科技有限公司｜CN115005803A，发明人栏和申请日",
+        "url": "https://patentimages.storage.googleapis.com/02/5f/79/3d076623b7f235/CN115005803A.pdf#page=1"
+      }
+    ]
   }
 ]

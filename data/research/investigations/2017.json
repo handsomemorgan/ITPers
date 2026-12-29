@@ -168,7 +168,7 @@
         "url": "https://kyc.hceb.edu.cn/info/1005/1198.htm"
       },
       {
-        "title": "海南职业技术学院 · 2023 年 6 月设备捐赠和实训合作交流",
+        "title": "海南职业技术学院 · 2023 年 6 月设备捐赠和实训合作交流（旧页暂未直达）",
         "url": "https://www.hcvt.cn/html/xinwenzixun/haizhixinwen/17284.html"
       }
     ]
@@ -209,11 +209,11 @@
   },
   {
     "id": "2017-杨怿恒",
-    "title": "两次金奖之间，还有一场容易被漏掉的会议",
-    "key": "杨怿恒的专业写着翻译。只按院系搜，很难把两次国赛和两篇英文署名放回同一段经历。",
-    "story": "2018 年获奖名单把杨怿恒和刘洪甫列在同一支队伍。2019 年的 ACM 演示日程把两人的英文署名列在同一标题下面，负责人郑涵佳和指导教师张克俊也在。2020 年的另一支金奖团队则在做室内空气项目。",
-    "now": "再回到音乐方向，2022 年 SongDriver 的作者里，张克俊和 Yiheng Yang 再次同列。第一作者王子豪在实验室名录中明确把这项工作列为自己的研究。",
-    "question": "2019 年可用同题项目和多名队员互证。2022 年依靠课题组连续署名匹配，证据稍弱。两次比赛均无个人分工清单，未推断创业股权或当前去向。",
+    "title": "从音乐创作到外国文学书目，合作者怎样重新相遇",
+    "key": "翻译专业的杨怿恒既出现在音乐创作应用团队里，也写过文学数据库和语言模型论文。两条经历在 2026 年的一份录用名单里再次相遇。",
+    "story": "2018 年的 MindBand 团队和次年 ACM 演示论文里都有杨怿恒、刘洪甫。2022 年张克俊与杨怿恒再次合作发表实时伴奏论文。次年，两人和王永合写中国外国文学研究索引论文，作者简介写明杨怿恒在浙大外国语学院研究知识工程。",
+    "now": "2024 年，他和黄居仁、王永从 68 个语言特征入手比较书评。2026 年 3 月，他与 Chersoni、黄居仁等人发表 CLADA。随后 CCL 海报录用表中的书目研究，把两组作者汇到了一起，五人同时署名。",
+    "question": "书目研究目前有会议录用名单。是否为 2023 年同一资助项目的后续工作，仍需正式论文或课题说明。校际署名不等同于在两校任职。",
     "sources": [
       {
         "url": "https://doi.org/10.1145/3343031.3350610",
@@ -246,6 +246,26 @@
       {
         "title": "ACM Multimedia 2022 · 会议日程与作者单位",
         "url": "https://2022.acmmm.org/wp-content/uploads/2022/09/ACM-Multimedia-2022-Program-Detailed-Sep29.pdf#page=8"
+      },
+      {
+        "url": "https://isljournal.org/wp-content/uploads/2025/08/Vol.7-No.2-2023-ISL_90-101.pdf#page=1",
+        "title": "Interdisciplinary Studies of Literature 2023 年第 2 期｜中国外国文学研究索引数据库的研制，论文首页与作者简介"
+      },
+      {
+        "title": "PACLIC 2024｜香港理工大学、浙江大学两校署名，论文首页",
+        "url": "https://aclanthology.org/2024.paclic-1.132.pdf#page=1"
+      },
+      {
+        "url": "https://aclanthology.org/2025.ccl-2.18.pdf#page=1",
+        "title": "CCL 2025｜论文首页的中文姓名、单位和评测结果"
+      },
+      {
+        "url": "https://aclanthology.org/2026.findings-eacl.270.pdf#page=1",
+        "title": "EACL 2026｜论文首页，第一作者同时署香港理工大学和浙大外国语学院"
+      },
+      {
+        "title": "第二十五届中国计算语言学大会｜Poster 录用名单，稿件 DI-2026-0879",
+        "url": "https://cips-cl.org/static/CCL2026/cclProgram/accepted/index.html"
       }
     ]
   },
@@ -254,8 +274,8 @@
     "title": "工程课以外的三种练习",
     "key": "一周里，有一段时间王嘉伟总会留给乐队排练。成绩、班级事务和排练怎么排到一起，是这位建工学生谈到最多的校园问题之一。",
     "story": "他在学期初留意考试和大作业的关键日期，做班长又把复习安排变成同学可以一起参加的活动。在四川昭觉，他和队友尝试把当地服饰特色转成可供义卖的文创产品。",
-    "now": "2021 年浙大访谈明确记载土木、ITP、班长及乐队主唱几种身份，保研成绩第二也出自同一份访问。",
-    "question": "保研成绩没有说明最终录取院校，人物材料暂时止于毕业季。",
+    "now": "2021 年浙大访谈也交代了他的研究选择。家乡地质不稳定带来的不便让他希望研究灾害预测。2025 年，浙大土木系两篇岩体识别论文把 Jiawei Wang 列在第一位，中文发明专利与研究团队目录让多位合作者对应起来。",
+    "question": "论文列出王嘉伟在研究中的具体分工。后续是否任职于合作单位、成果有无商业转化，仍需独立核实。",
     "sources": [
       {
         "title": "浙江大学｜王嘉伟专访",
@@ -264,6 +284,30 @@
       {
         "title": "浙大澎湃号｜从乐队主唱到十佳大学生",
         "url": "https://m.thepaper.cn/newsDetail_forward_12177505"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN120279318B/zh",
+        "title": "Google Patents · CN120279318B 发明专利授权公告、申请人及日期"
+      },
+      {
+        "title": "浙大 2021 年接收推免硕士拟录取表转载件 · 第 12 页土木工程专业",
+        "url": "https://www.juyingonline.com/upload/202010/29/202010290902545913.pdf#page=12"
+      },
+      {
+        "title": "浙江大学科研团队成果目录 · 论文第 26 和 27 项、专利第 18 项",
+        "url": "https://lift.zju.edu.cn/91628/list.htm"
+      },
+      {
+        "title": "国家知识产权局 · CN120279318A 申请公布文本，首页列两家申请人及六位发明人",
+        "url": "https://patentimages.storage.googleapis.com/d6/62/cb/451ae85c344e27/CN120279318A.pdf#page=1"
+      },
+      {
+        "title": "Engineering Geology · 岩体块体识别论文，七位作者及个人贡献",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0013795225003825"
+      },
+      {
+        "title": "International Journal of Mining Science and Technology · 岩体结构面识别论文，浙大土木系与 Center for Balance Architecture 署名",
+        "url": "https://journal.hep.com.cn/ijmst/EN/1256622806171808356"
       }
     ]
   },
@@ -478,6 +522,306 @@
       {
         "url": "https://doi.org/10.3390/app13021171",
         "title": "Calculation of Main Circuit Steady-State Parameters for Capacitor Commutated Converter System"
+      }
+    ]
+  },
+  {
+    "id": "2017-顾晔",
+    "title": "从杭州到剑桥，两段羽毛球经历和一项视觉研究",
+    "key": "实验室介绍同时写明浙大的两个学位，校报又留下了另一条个人经历。",
+    "story": "浙大省大运会甲组名单里有顾晔。2021 年秋，他到剑桥读硕士，11 月校报就报道了 Ye Gu 和 James Pinder 的双打比赛。姓名之外，专业、毕业年份、创新创业荣誉学位和体育经历都能对应。",
+    "now": "硕士阶段，他关心一个日常问题，如果先看到一个场景，我们会不会更快认出里面应该出现的东西？2025 年他与导师合作发表论文。下一篇预印本又出现相同三人，作者顺序已有变化。",
+    "question": "按校报核对比赛，按论文核对研究。两者都属于公开经历，现有材料没有把比赛表现与科研结论联系起来。",
+    "sources": [
+      {
+        "title": "剑桥大学 Adaptive Brain Lab · 2021 年心理学与创新创业双项学历",
+        "url": "https://www.abg.psychol.cam.ac.uk/people/ye-gu"
+      },
+      {
+        "title": "浙江大学公共体育与艺术部 · 省大运会羽毛球甲组代表队",
+        "url": "https://www.tyys.zju.edu.cn/english/redir.php?catalog_id=172445&object_id=181668"
+      },
+      {
+        "title": "剑桥学生报 Varsity · 2021 年 11 月 21 日男女校队赛况",
+        "url": "https://www.varsity.co.uk/sport/22526"
+      },
+      {
+        "title": "PubMed · 2025 年 Cerebral Cortex，Ye Gu 第一作者",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41118387/"
+      },
+      {
+        "title": "bioRxiv · 2026 年与 Alex Clarke、Alexandra Krugliak 合作的预印本",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.10.15.759465v1"
+      }
+    ]
+  },
+  {
+    "id": "2017-李相宜",
+    "title": "科技园区里的商业该建在哪儿",
+    "key": "一个杭州案例从空间数据分析延伸到中文论文和专著。",
+    "story": "园区规划常常要在企业真正入驻前决定商业设施放在哪里。2022 年，李相宜和吴越等人从杭州城西科创大走廊入手，把企业和商业服务的位置放在一起看。论文的分工声明很具体，数据整理、调查、分析、图示和初稿都有她的名字。",
+    "now": "两年后，中文论文转向线上商业。2026 年的书把线上和实体服务放在一起，还把大型和中小型企业分开讨论。图书致谢写明指导教师吴越，进一步核对了论文中的作者身份。",
+    "question": "论文分析的是空间关联。还需要规划方案、采用文件或实施评估才能说明具体项目采用了哪些建议。",
+    "sources": [
+      {
+        "title": "Land 论文 · 杭州城西科创大走廊，浙大建筑系与作者分工",
+        "url": "https://mdpi-res.com/d_attachment/land/land-11-02086/article_deploy/land-11-02086-v2.pdf?version=1669005617#page=1"
+      },
+      {
+        "title": "华中建筑 2024 年第 8 期 · 第 48 页吴越、李相宜",
+        "url": "https://www.hzjzha.com/view/258.html"
+      },
+      {
+        "title": "中国建筑工业出版社《科技城商业节点规划新模式》图书目录及摘要",
+        "url": "https://www.megbook.com.hk/mall/detail.jsp?proID=4269321"
+      },
+      {
+        "url": "https://orcid.org/0000-0001-9919-8819",
+        "title": "ORCID · Xiangyi Li，城市商业节点及城中村规划两篇论文"
+      }
+    ]
+  },
+  {
+    "id": "2017-欧阳淑怡",
+    "title": "从圈出图片中的物体到读懂一张线路图",
+    "key": "题目从识别目标扩展到理解多个目标之间的关系。",
+    "story": "一句话可以让人迅速找到画面里的某个物体。对模型来说，先把语言里的对象和画面联系起来，再定位边界，是两个不同的难点。2023 年，欧阳淑怡作为第一作者发表的 SLViT 围绕这一问题展开。",
+    "now": "到 2026 年，ReasonMap 团队把交通线路图交给模型。即便能读出地名，模型仍要理解站点顺序与线路连接，才能答对问题。项目公开了论文作者和评测材料，Shuyi Ouyang 排第三。",
+    "question": "研究跨过多家机构。论文署名与共同作者可以查到，个别项目里的数据整理、代码编写或经费安排未按姓名披露。",
+    "sources": [
+      {
+        "title": "浙江大学计算机学院 2021 年研究生代表大会报道转载 · 主席团名单",
+        "url": "https://www.sohu.com/a/493675780_121123685"
+      },
+      {
+        "title": "Lacuna · Shuyi Ouyang 2017–2021 本科与 2021–2026 博士阶段",
+        "url": "https://lacuna.tiptreesystems.com/author/shuyi-ouyang"
+      },
+      {
+        "title": "国际人工智能联合会议 IJCAI 2023 · SLViT 作者与摘要",
+        "url": "https://www.ijcai.org/proceedings/2023/144"
+      },
+      {
+        "title": "ReasonMap 项目主页 · CVPR 2026、作者与署名单位",
+        "url": "https://github.com/fscdc/ReasonMap"
+      },
+      {
+        "url": "https://orcid.org/0000-0003-4507-4153",
+        "title": "ORCID · Shuyi Ouyang，含 HSVLT、SLViT 等五项成果"
+      }
+    ]
+  },
+  {
+    "id": "2017-孟脦崴",
+    "title": "两件浙大发明，两个不同的工程问题",
+    "key": "一项试图让物体被识别，另一项研究机器怎样与物体接触。",
+    "story": "2020 年的六人名单中，孟脦崴排第二。团队设计一种依靠结构传递信息的射频标签，探索减少芯片需求的办法。",
+    "now": "2023 年，同一姓名重新出现在浙大的申请文件上，这次只有两名发明人，问题也转到了机器人关节。此后先有公开文本，再有 2026 年 6 月的授权记录。",
+    "question": "目前无法确认两组研究是否有直接联系。专利中的发明人次序也不能说明具体承担了设计、实验或工程实现中的哪部分工作。",
+    "sources": [
+      {
+        "url": "https://patents.google.com/patent/CN112241776A/zh",
+        "title": "浙大 CN112241776A · 六名发明人和授权记录"
+      },
+      {
+        "title": "浙大 CN117621064A · 机器人关节控制，含 2026 年授权记录",
+        "url": "https://patents.google.com/patent/CN117621064A/zh"
+      }
+    ]
+  },
+  {
+    "id": "2017-王钟毓",
+    "title": "同一组名字从企业专利走进两篇论文",
+    "key": "正式署名把杭州金智塔与浙大的研究连在一起，也帮助区分了不同的 Zhongyu Wang。",
+    "story": "授权公告把郑小林、王钟毓和钱嘉曙列在发明人前三位。申请的公司是杭州金智塔科技，关注页面操作所反映的用户行为。",
+    "now": "一年内，这三个名字的英文拼写又在两篇推荐系统论文中一起出现。作者单位和研究问题都与软件工程方向相符。另有做通信、材料的同名作者，但他们没有这组连续合作者。",
+    "question": "可以确认一项企业专利上的个人署名。具体是否在公司任职、与企业的分成安排，以及和伍金奖团队里的同名队员是否为本人，仍需合同披露或个人简历。",
+    "sources": [
+      {
+        "title": "国家知识产权局 · 杭州金智塔科技有限公司授权公告 CN115329236B",
+        "url": "https://patentimages.storage.googleapis.com/5d/c4/5c/0ea982858f7cde/CN115329236B.pdf#page=1"
+      },
+      {
+        "url": "https://doi.org/10.1145/3583780.3614834",
+        "title": "ACM CIKM 2023 · 郑小林等，分布式推荐论文"
+      },
+      {
+        "url": "https://doi.org/10.1109/ICWS60048.2023.00059",
+        "title": "IEEE ICWS 2023 · 推荐系统里的延迟反馈问题"
+      },
+      {
+        "title": "教育部第五届大赛总决赛金奖 · 和伍系统科技成员名单",
+        "url": "https://www.moe.gov.cn/srcsite/A08/s5672/202001/W020260304374457774791.pdf#page=3"
+      }
+    ]
+  },
+  {
+    "id": "2017-陈奕卓",
+    "title": "为什么银行会支持这项博士研究",
+    "key": "研究怎样尽量保留数据的分析价值，同时减少个人信息的暴露。",
+    "story": "在 2024 年的 ICML 论文中，Yizhuo Chen 和合作者把多个敏感属性放在一起研究。一年后的论文转向替代数据。两篇工作他都列第一，和博士导师 Tarek Abdelzaher 共同署名。",
+    "now": "2026 年 9 月，Capital One 在博士研究奖学金公告中，把他的课题写成面向生成式 AI 模型开发的数据清理。公告还确认了他与两家行业研究实验室合作的经历，补足了单看论文时不容易发现的一段职业联系。",
+    "question": "公开材料没有说明银行的具体数据、部署安排或商业回报。中英文作者虽然可通过本科时间及泛在计算方向对应，仍需本人直接确认。",
+    "sources": [
+      {
+        "title": "2020 年公开学员分组表转载 · 第 13 页浙大陈奕卓与泛在计算系统研究中心",
+        "url": "https://cdn1.kybimg.com/ohr/2020/07/16/180424_5f102628bff56.pdf#page=13"
+      },
+      {
+        "title": "Capital One Science · 2026–2027 学年研究奖学金名单、项目、导师及本科学校",
+        "url": "https://capitalone.science/blog/capital-one-fellows-2026-2027/"
+      },
+      {
+        "title": "Lacuna · Yizhuo Chen 浙大学籍时间与行业研究经历",
+        "url": "https://lacuna.tiptreesystems.com/author/yizhuo-chen/aut_b907ecbeee4340a0923c7b3a57b16c6a"
+      },
+      {
+        "url": "https://orcid.org/0009-0001-8178-8316",
+        "title": "ORCID · Yizhuo Chen，伊利诺伊大学阶段的论文"
+      },
+      {
+        "title": "ICML 2024 正式出版 · MaSS 作者顺位与摘要",
+        "url": "https://proceedings.mlr.press/v235/chen24f.html"
+      },
+      {
+        "title": "ICML 2025 正式出版 · PASS 作者顺位与摘要",
+        "url": "https://proceedings.mlr.press/v267/chen25h.html"
+      }
+    ]
+  },
+  {
+    "id": "2017-章菁",
+    "title": "一位学姐的创业项目，如何进入投资机构的立项会",
+    "key": "在校友关系和机构投资之间，能确认到哪一步？",
+    "story": "章菁本科主修金融学，曾任浙大互联网协会会长。她在毕业报道中专门谈到跨届校友的联系。实习期间，她把一位 ITP 学姐的创业项目推荐给腾讯双百投资，项目通过了立项会。",
+    "now": "清华经管两份公示可以核实她的升学节点。关于项目，现有材料能确认的是章菁本人回忆的推荐和立项结果。",
+    "question": "报道没有给出创始人或公司的名称。需要项目方或投资机构披露，才能继续核实是否出资及具体主体。",
+    "sources": [
+      {
+        "title": "竺院 2017 级学生毕业报道转载｜章菁自述推荐 ITP 学姐的项目，2021 年 8 月 25 日",
+        "url": "https://www.sohu.com/a/485596446_120828047"
+      },
+      {
+        "title": "清华经管学院｜2021 年管理硕士推免复试名单",
+        "url": "https://mis.sem.tsinghua.edu.cn/ueditor/jsp/upload/file/20200915/1600139651719081749.pdf#page=1"
+      },
+      {
+        "title": "清华经管学院｜2021 年接收推荐免试直硕生拟录取公示，管理硕士，第 5 页",
+        "url": "https://mis.sem.tsinghua.edu.cn/ueditor/jsp/upload/file/20201020/1603188026430088523.pdf#page=5"
+      }
+    ]
+  },
+  {
+    "id": "2017-彭影彤",
+    "title": "从彩色水稻到一篇论文的第 4、5 部分",
+    "key": "2019 年，彭影彤与同伴把浙大团队培育的彩色水稻带到安徽青阳。第二年，她作为《杭州日报》通讯员，在另一种场合讲同一项农业实践。",
+    "story": "在学校，她把近六万字校史材料整理成不同来访者能够听懂的解说词，后来进入《中国日报》参与国际新闻研究。浙大专访将她的专业转向与一次次走进村镇的经历联系起来。",
+    "now": "清华大学新闻与传播学院的论文给出了具体分工。她负责查找材料，修订知识图谱应用和虚实交互两节。随后又以第一作者身份发表人机融合研究。",
+    "question": "学校报道提到团队取得两项实用新型授权，尚需核对授权公告上的个人署名。硕士学习之后的职业方向也待补充。",
+    "sources": [
+      {
+        "title": "浙江大学｜用行动构筑成长，彭影彤的农科项目、创业实践和推免去向，2021 年 1 月 21 日",
+        "url": "https://www.zju.edu.cn/2021/0121/c56330a2246726/pagem.htm"
+      },
+      {
+        "title": "杭州日报｜浙大水稻专家“玩出新花样”赋能乡村振兴，2020 年 12 月 4 日，浙江在线",
+        "url": "https://zjnews.zjol.com.cn/202012/t20201204_12457763_ext.shtml"
+      },
+      {
+        "title": "图书情报知识｜向安玲等，2022 年第 1 期，首页和作者机构",
+        "url": "https://dik.whu.edu.cn/jwk3/tsqbzs/CN/article/downloadArticleFile.do?attachType=PDF&id=5729#page=1"
+      },
+      {
+        "title": "图书情报知识｜作者贡献说明，印刷页 37，PDF 第 8 页",
+        "url": "https://dik.whu.edu.cn/jwk3/tsqbzs/CN/article/downloadArticleFile.do?attachType=PDF&id=5729#page=8"
+      },
+      {
+        "title": "北京大学机构知识库｜情报科学 2022 年第 11 期，题名、作者、机构和出版日，检索题录",
+        "url": "https://ir.pku.edu.cn/handle/20.500.11897/669035"
+      },
+      {
+        "title": "EBSCO｜西安交通大学学报（社会科学版）2023 年第 2 期，题名和作者次序",
+        "url": "https://openurl.ebsco.com/contentitem/gcd%3A162906410?crl=c&id=ebsco%3Agcd%3A162906410&jrnl=1008245X&sid=ebsco%3Aplink%3Acrawler-gcd"
+      },
+      {
+        "title": "清华大学新闻与传播学院｜第六期清新科研公开组会回顾，署名年级及报告题目",
+        "url": "https://qxcm.tsjc.tsinghua.edu.cn/pc/folder125/2026-01-19/5I38usMxodC1Qkuf.html"
+      }
+    ]
+  },
+  {
+    "id": "2017-冯筱扬",
+    "title": "写动画剧本的医学生后来研究什么",
+    "key": "冯筱扬在钱江晚报的公开演讲中同时介绍了自己的研究生专业和《我的三体》主编剧身份。东南大学的回访补上了到浙大读研这一段。",
+    "story": "早期动画制作组依赖跨国协作，人员流动让一集十多分钟的内容拖上数月。冯筱扬在编剧工作之外向游族影业接洽支持。到了北京读博后，他又在高校交流会上讲专业训练怎样影响科幻创作。",
+    "now": "2023 年学术大会的中英文摘要、2024 年国际会议安排和 2025 年共同第一作者论文，能把北京大学第六医院的中文署名与 Xiaoyang Feng 对上。2026 年仍有合作论文发表。",
+    "question": "博雅博士后公示只到候选阶段。动画项目资金支持和个人在企业的身份也应分别看待。",
+    "sources": [
+      {
+        "title": "东南大学学生事务服务中心回访｜浙大研究生、《我的三体》主编剧",
+        "url": "https://www.sohu.com/a/307558042_697085"
+      },
+      {
+        "title": "红星新闻访谈，新浪转载｜2016 年主创接洽资金及后续分工",
+        "url": "https://k.sina.cn/article_6105713761_16bedcc61019006o8b.html?from=news&subch=onews"
+      },
+      {
+        "title": "钱江晚报演讲实录｜主编剧自述脑科学与脑医学研究生身份",
+        "url": "https://wapbaike.baidu.com/tashuo/browse/content?fromModule=tashuo-article_bottom-tashuo-feed&id=114318e9ddc6c4eee79397a8"
+      },
+      {
+        "title": "中国作家网｜2021 年北京站交流会，北大博士研究生与动画创作",
+        "url": "https://www.chinawriter.com.cn/n1/2021/0913/c404079-32225611.html"
+      },
+      {
+        "title": "中华医学会精神医学分会第二十一次全国精神医学学术大会论文汇编｜第 73 页中文摘要",
+        "url": "https://file-bj.mscps.com/ueditor/20638/file/595bpI129_CSP2023%E8%AE%BA%E6%96%87%E6%B1%87%E7%BC%96.pdf#page=74"
+      },
+      {
+        "title": "同次大会论文汇编｜第 366 页英文摘要及单位",
+        "url": "https://file-bj.mscps.com/ueditor/20638/file/595bpI129_CSP2023%E8%AE%BA%E6%96%87%E6%B1%87%E7%BC%96.pdf#page=367"
+      },
+      {
+        "title": "CINP 2024 会议日程｜Short Communications 26，第 4 项",
+        "url": "https://cinp2024.org/wp-content/themes/CINP/file/CINP-FC_SC.pdf#page=14"
+      },
+      {
+        "title": "Journal of Big Data｜2025 年论文、作者单位与同等贡献附注",
+        "url": "https://link.springer.com/article/10.1186/s40537-025-01160-3"
+      },
+      {
+        "title": "北京大学医学部人事处｜2025 年第二批博雅博士后候选人公示",
+        "url": "https://rsc.bjmu.edu.cn/docs/2025-11/f63f7c4ee0b24d2fb0b724c4157e0c5f.pdf#page=3"
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42803521/",
+        "title": "PubMed｜Psychological medicine，PMID 42803521 的作者与单位"
+      }
+    ]
+  },
+  {
+    "id": "2017-田雨荷",
+    "title": "同一套绘画资料，两次走进田雨荷的学习生活",
+    "key": "第一次接触「中国历代绘画大系」，田雨荷的工作是核对作品资料。五年后，在紫金港校区的志愿服务集市上，她谈的是怎样让观众听得入神。",
+    "story": "从幕后整理走到面对公众，中间还穿插两次文创实践。她为稻鱼共生项目设计鱼米香商标，又与高雅佩、王嘉伟出现在不二潮的团队表中。",
+    "now": "2023 年学院团队用《宋画全集》做「百生进百馆」宣讲，田雨荷说古人谈星座的话题很受欢迎。",
+    "question": "商标设计有团队采访明确分工。不二潮只列成员，暂时无法把具体产品的设计或商业收入归到个人。",
+    "sources": [
+      {
+        "title": "浙大有一群人花13年时间，参与搜集12250余幅...",
+        "url": "https://m.thepaper.cn/newsDetail_forward_2423745"
+      },
+      {
+        "title": "浙大团队竟然在改变传承1200多年的稻田养鱼！",
+        "url": "https://www.sohu.com/a/304439697_165095"
+      },
+      {
+        "title": "云上高博会 · 不二潮项目进度、三位成员、入学年份与指导教师，2022-07-26",
+        "url": "https://www.heecshop.cn/school/startup-project/2296.html"
+      },
+      {
+        "title": "潮新闻 · 浙大学生的志愿服务，田雨荷谈「百生进百馆」，2023-03-05",
+        "url": "https://tidenews.com.cn/news.html?from_channel=5d8b4d25cf8dfd0001a4143c&id=2389263&top_id=2389278"
       }
     ]
   }

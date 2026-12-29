@@ -6474,5 +6474,1050 @@
         "url": "https://m.shuidi.cn/company-db0ec7434a4c902c3f2d8db32e2b6001.html"
       }
     ]
+  },
+  {
+    "id": "2002-彭黔平",
+    "other": "",
+    "holder": "北京金山安全软件有限公司",
+    "date": "2018-06-30",
+    "firm": "杭州方得智能科技有限公司",
+    "steps": [
+      {
+        "a": "北京金山安全软件有限公司",
+        "b": "魔秀科技（北京）股份有限公司",
+        "part": 17396980,
+        "total": 35862630,
+        "unit": "股",
+        "pct": 0.48510050712956637,
+        "running": 0.48510050712956637,
+        "sources": [
+          {
+            "title": "魔秀科技 2018 半年报 · 第 16 页期末股本与前五名股东",
+            "url": "https://qccdata.qichacha.com/ReportData/PDF/54659cebdb091da8920e45d8306720ba.pdf#page=16"
+          }
+        ]
+      },
+      {
+        "a": "魔秀科技（北京）股份有限公司",
+        "b": "杭州方得智能科技有限公司",
+        "part": 10,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.1,
+        "running": 0.04851005071295664,
+        "sources": [
+          {
+            "title": "魔秀科技 2018 半年报 · 第 66 页持有方得 10%，账面余额 415 万元",
+            "url": "https://qccdata.qichacha.com/ReportData/PDF/54659cebdb091da8920e45d8306720ba.pdf#page=66"
+          }
+        ]
+      }
+    ],
+    "pct": 0.04851005071295664,
+    "note": "同一份半年报，第一段按普通股数，第二段按投资人披露比例。仅代表金山安全这一路径，未加投票权或其他股东。",
+    "kind": "历史折算",
+    "group": "",
+    "sources": [
+      {
+        "title": "魔秀科技 2018 半年报 · 第 16 页期末股本与前五名股东",
+        "url": "https://qccdata.qichacha.com/ReportData/PDF/54659cebdb091da8920e45d8306720ba.pdf#page=16"
+      },
+      {
+        "title": "魔秀科技 2018 半年报 · 第 66 页持有方得 10%，账面余额 415 万元",
+        "url": "https://qccdata.qichacha.com/ReportData/PDF/54659cebdb091da8920e45d8306720ba.pdf#page=66"
+      }
+    ]
+  },
+  {
+    "id": "2002-彭黔平",
+    "other": "",
+    "holder": "北京猎豹移动科技有限公司",
+    "date": "2018-06-30",
+    "firm": "杭州方得智能科技有限公司",
+    "steps": [
+      {
+        "a": "北京猎豹移动科技有限公司",
+        "b": "魔秀科技（北京）股份有限公司",
+        "part": 3.0684,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.030684,
+        "running": 0.030684,
+        "sources": [
+          {
+            "title": "魔秀科技 2018 半年报 · 第 76 页母公司持股和表决权、关联方",
+            "url": "https://qccdata.qichacha.com/ReportData/PDF/54659cebdb091da8920e45d8306720ba.pdf#page=76"
+          }
+        ]
+      },
+      {
+        "a": "魔秀科技（北京）股份有限公司",
+        "b": "杭州方得智能科技有限公司",
+        "part": 10,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.1,
+        "running": 0.0030684,
+        "sources": [
+          {
+            "title": "魔秀科技 2018 半年报 · 第 66 页持有方得 10%，账面余额 415 万元",
+            "url": "https://qccdata.qichacha.com/ReportData/PDF/54659cebdb091da8920e45d8306720ba.pdf#page=66"
+          }
+        ]
+      }
+    ],
+    "pct": 0.0030684,
+    "note": "使用魔秀关联方表列出的北京猎豹持股比例，保留源表四位小数精度。该路径不归为傅盛个人持股。",
+    "kind": "历史折算",
+    "group": "",
+    "sources": [
+      {
+        "title": "魔秀科技 2018 半年报 · 第 76 页母公司持股和表决权、关联方",
+        "url": "https://qccdata.qichacha.com/ReportData/PDF/54659cebdb091da8920e45d8306720ba.pdf#page=76"
+      },
+      {
+        "title": "魔秀科技 2018 半年报 · 第 66 页持有方得 10%，账面余额 415 万元",
+        "url": "https://qccdata.qichacha.com/ReportData/PDF/54659cebdb091da8920e45d8306720ba.pdf#page=66"
+      }
+    ]
+  },
+  {
+    "id": "2000-杨波",
+    "other": "2000-杨波",
+    "holder": "杨波",
+    "date": "2025-12-31",
+    "firm": "杭州禾迈电力电子股份有限公司",
+    "steps": [
+      {
+        "a": "杨波",
+        "b": "海南信荷投资合伙企业（有限合伙）",
+        "part": 5156.25,
+        "total": 7500,
+        "unit": "万元",
+        "pct": 0.6875,
+        "running": 0.6875,
+        "sources": [
+          {
+            "title": "禾迈简式权益变动报告书 · 海南信荷认缴出资人和出资额，PDF 第 5 页",
+            "url": "https://star.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-02-14/688032_20260214_91NN.pdf#page=5"
+          },
+          {
+            "title": "禾迈 2025 年报 · 海南信荷合伙份额及一致行动说明，PDF 第 114 页",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225266006.PDF#page=114"
+          }
+        ]
+      },
+      {
+        "a": "海南信荷投资合伙企业（有限合伙）",
+        "b": "杭州禾迈电力电子股份有限公司",
+        "part": 22414866,
+        "total": 124073545,
+        "unit": "股",
+        "pct": 0.1806578993128632,
+        "running": 0.12420230577759345,
+        "sources": [
+          {
+            "title": "禾迈 2025 年报 · 期末持股数量，PDF 第 113 页",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225266006.PDF#page=113"
+          },
+          {
+            "title": "禾迈 2025 年报 · 期末总股本，PDF 第 127 页",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225266006.PDF#page=127"
+          }
+        ]
+      }
+    ],
+    "pct": 0.12420230577759345,
+    "note": "只展示合伙层间接路径。直接持股另列，过户后的基金份额未知。",
+    "kind": "历史折算",
+    "group": "",
+    "sources": [
+      {
+        "title": "禾迈简式权益变动报告书 · 海南信荷认缴出资人和出资额，PDF 第 5 页",
+        "url": "https://star.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-02-14/688032_20260214_91NN.pdf#page=5"
+      },
+      {
+        "title": "禾迈 2025 年报 · 海南信荷合伙份额及一致行动说明，PDF 第 114 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225266006.PDF#page=114"
+      },
+      {
+        "title": "禾迈 2025 年报 · 期末持股数量，PDF 第 113 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225266006.PDF#page=113"
+      },
+      {
+        "title": "禾迈 2025 年报 · 期末总股本，PDF 第 127 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225266006.PDF#page=127"
+      }
+    ]
+  },
+  {
+    "id": "2000-杨波",
+    "other": "2000-杨波",
+    "holder": "杨波",
+    "date": "2026-09-30",
+    "firm": "杭州禾迈电力电子股份有限公司",
+    "steps": [
+      {
+        "a": "杨波",
+        "b": "海南信荷投资合伙企业（有限合伙）",
+        "part": 5156.25,
+        "total": 7500,
+        "unit": "万元",
+        "pct": 0.6875,
+        "running": 0.6875,
+        "sources": [
+          {
+            "title": "禾迈简式权益变动报告书 · 海南信荷认缴出资人和出资额，PDF 第 5 页",
+            "url": "https://star.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-02-14/688032_20260214_91NN.pdf#page=5"
+          },
+          {
+            "title": "禾迈 2026 年三季报 · 合伙人和一致行动关系，PDF 第 6 页",
+            "url": "https://dataclouds.cninfo.com.cn/shgonggao/hsomarket/2026/20261030/ec8b468f9ee145a5b4eb454f48b1a82e.PDF#page=6"
+          }
+        ]
+      },
+      {
+        "a": "海南信荷投资合伙企业（有限合伙）",
+        "b": "杭州禾迈电力电子股份有限公司",
+        "part": 14982866,
+        "total": 124073545,
+        "unit": "股",
+        "pct": 0.12075794239618123,
+        "running": 0.0830210853973746,
+        "sources": [
+          {
+            "title": "禾迈公告 2026-040 · 9 月 24 日过户登记、转让前后对比，PDF 第 2 页",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-09-29/1225584094.PDF#page=2"
+          },
+          {
+            "title": "禾迈 2026 年三季报 · 过户后的股东结构，PDF 第 5 页",
+            "url": "https://dataclouds.cninfo.com.cn/shgonggao/hsomarket/2026/20261030/ec8b468f9ee145a5b4eb454f48b1a82e.PDF#page=5"
+          },
+          {
+            "title": "禾迈 2026 年三季报 · 股本，PDF 第 9 页",
+            "url": "https://dataclouds.cninfo.com.cn/shgonggao/hsomarket/2026/20261030/ec8b468f9ee145a5b4eb454f48b1a82e.PDF#page=9"
+          }
+        ]
+      }
+    ],
+    "pct": 0.0830210853973746,
+    "note": "只展示合伙层间接路径。直接持股另列，过户后的基金份额未知。",
+    "kind": "历史折算",
+    "group": "",
+    "sources": [
+      {
+        "title": "禾迈简式权益变动报告书 · 海南信荷认缴出资人和出资额，PDF 第 5 页",
+        "url": "https://star.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-02-14/688032_20260214_91NN.pdf#page=5"
+      },
+      {
+        "title": "禾迈 2026 年三季报 · 合伙人和一致行动关系，PDF 第 6 页",
+        "url": "https://dataclouds.cninfo.com.cn/shgonggao/hsomarket/2026/20261030/ec8b468f9ee145a5b4eb454f48b1a82e.PDF#page=6"
+      },
+      {
+        "title": "禾迈公告 2026-040 · 9 月 24 日过户登记、转让前后对比，PDF 第 2 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-09-29/1225584094.PDF#page=2"
+      },
+      {
+        "title": "禾迈 2026 年三季报 · 过户后的股东结构，PDF 第 5 页",
+        "url": "https://dataclouds.cninfo.com.cn/shgonggao/hsomarket/2026/20261030/ec8b468f9ee145a5b4eb454f48b1a82e.PDF#page=5"
+      },
+      {
+        "title": "禾迈 2026 年三季报 · 股本，PDF 第 9 页",
+        "url": "https://dataclouds.cninfo.com.cn/shgonggao/hsomarket/2026/20261030/ec8b468f9ee145a5b4eb454f48b1a82e.PDF#page=9"
+      }
+    ]
+  },
+  {
+    "id": "2000-杨波",
+    "other": "",
+    "holder": "浙江大学",
+    "date": "2021 年 5 月问询披露",
+    "firm": "杭州禾迈电力电子股份有限公司",
+    "steps": [
+      {
+        "a": "浙江大学",
+        "b": "浙江大学科技创业投资有限公司",
+        "part": 20,
+        "total": 100,
+        "unit": "间接权益比例",
+        "pct": 0.2,
+        "running": 0.2,
+        "sources": [
+          {
+            "title": "禾迈上市首轮问询回复 · 港智投资、普通合伙人及上层出资人，PDF 第 114 页",
+            "url": "https://qccdata.qichacha.com/ReportData/PDF/9ee5c12891c468d02a1b193dd0bbc48c.pdf#page=114"
+          }
+        ]
+      },
+      {
+        "a": "浙江大学科技创业投资有限公司",
+        "b": "浙大九智（杭州）投资管理有限公司",
+        "part": 100,
+        "total": 1000,
+        "unit": "万元",
+        "pct": 0.1,
+        "running": 0.02,
+        "sources": [
+          {
+            "title": "禾迈上市首轮问询回复 · 港智投资、普通合伙人及上层出资人，PDF 第 114 页",
+            "url": "https://qccdata.qichacha.com/ReportData/PDF/9ee5c12891c468d02a1b193dd0bbc48c.pdf#page=114"
+          }
+        ]
+      },
+      {
+        "a": "浙大九智（杭州）投资管理有限公司",
+        "b": "杭州港智投资合伙企业（有限合伙）",
+        "part": 20.05,
+        "total": 100,
+        "unit": "出资比例",
+        "pct": 0.2005,
+        "running": 0.00401,
+        "sources": [
+          {
+            "title": "禾迈招股说明书 · 两位合伙人及港智投资出资人，PDF 第 71 页",
+            "url": "https://www.jjckb.cn/download/2021121524.pdf#page=71"
+          }
+        ]
+      },
+      {
+        "a": "杭州港智投资合伙企业（有限合伙）",
+        "b": "杭州禾迈电力电子股份有限公司",
+        "part": 3750000,
+        "total": 30000000,
+        "unit": "股",
+        "pct": 0.125,
+        "running": 0.00050125,
+        "sources": [
+          {
+            "title": "禾迈上市首轮问询回复 · 股份制改造后股东表，精确至股，PDF 第 101 页",
+            "url": "https://qccdata.qichacha.com/ReportData/PDF/9ee5c12891c468d02a1b193dd0bbc48c.pdf#page=101"
+          },
+          {
+            "title": "禾迈上市首轮问询回复 · 发行前表决权和持股结构，PDF 第 112 页",
+            "url": "https://qccdata.qichacha.com/ReportData/PDF/9ee5c12891c468d02a1b193dd0bbc48c.pdf#page=112"
+          }
+        ]
+      }
+    ],
+    "pct": 0.00050125,
+    "note": "首层为问询披露的间接比例。普通合伙人在港智的比例按招股书复核。不同披露日仅作历史测算，招股书中普通合伙人上层股东名称已变化。不能作为浙大总持股、收益或控制权。",
+    "kind": "历史折算",
+    "group": "",
+    "sources": [
+      {
+        "title": "禾迈上市首轮问询回复 · 港智投资、普通合伙人及上层出资人，PDF 第 114 页",
+        "url": "https://qccdata.qichacha.com/ReportData/PDF/9ee5c12891c468d02a1b193dd0bbc48c.pdf#page=114"
+      },
+      {
+        "title": "禾迈招股说明书 · 两位合伙人及港智投资出资人，PDF 第 71 页",
+        "url": "https://www.jjckb.cn/download/2021121524.pdf#page=71"
+      },
+      {
+        "title": "禾迈上市首轮问询回复 · 股份制改造后股东表，精确至股，PDF 第 101 页",
+        "url": "https://qccdata.qichacha.com/ReportData/PDF/9ee5c12891c468d02a1b193dd0bbc48c.pdf#page=101"
+      },
+      {
+        "title": "禾迈上市首轮问询回复 · 发行前表决权和持股结构，PDF 第 112 页",
+        "url": "https://qccdata.qichacha.com/ReportData/PDF/9ee5c12891c468d02a1b193dd0bbc48c.pdf#page=112"
+      }
+    ]
+  },
+  {
+    "id": "2001-陈艺超",
+    "other": "",
+    "holder": "上海竞骐网络科技合伙企业（有限合伙）",
+    "date": "项目库与 2025 年中报",
+    "firm": "上海薇龙新媒体科技有限公司",
+    "steps": [
+      {
+        "a": "上海竞骐网络科技合伙企业（有限合伙）",
+        "b": "上海薇龙文化传播有限公司",
+        "part": 27.77,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.2777,
+        "running": 0.2777,
+        "sources": [
+          {
+            "title": "36氪项目库｜薇龙文化的融资、登记主体及三名股东",
+            "url": "https://pitchhub.36kr.com/project/1679736865706754"
+          }
+        ]
+      },
+      {
+        "a": "上海薇龙文化传播有限公司",
+        "b": "上海薇龙新媒体科技有限公司",
+        "part": 100,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 1.0,
+        "running": 0.2777,
+        "sources": [
+          {
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN202508221732416607_1.pdf#page=64",
+            "title": "游戏多 2025 年半年报｜其他关联方，附注第 64 页"
+          },
+          {
+            "title": "游戏多 2024 年年报｜竞骐、薇龙文化及相关企业",
+            "url": "https://qxb-pdf-osscache.qixin.com/AnBaseinfo/3c4a83180de2feb7f4ca877e1cdd986c.pdf#page=88"
+          },
+          {
+            "title": "游戏多 2024 年半年报｜其他关联方与本期关联交易，附注第 64 页",
+            "url": "https://file.finance.sina.com.cn/211.154.219.97%3A9494/MRGG/SBGG/2024/2024-8/2024-08-29/10444096.PDF#page=64"
+          }
+        ]
+      }
+    ],
+    "pct": 0.2777,
+    "note": "以机构为起点。项目库与报告日期不完全可比，乘积仅表示按两表所列比例折算的路径。未穿到自然人或推算表决权。",
+    "kind": "跨期折算",
+    "group": "",
+    "sources": [
+      {
+        "title": "36氪项目库｜薇龙文化的融资、登记主体及三名股东",
+        "url": "https://pitchhub.36kr.com/project/1679736865706754"
+      },
+      {
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN202508221732416607_1.pdf#page=64",
+        "title": "游戏多 2025 年半年报｜其他关联方，附注第 64 页"
+      },
+      {
+        "title": "游戏多 2024 年年报｜竞骐、薇龙文化及相关企业",
+        "url": "https://qxb-pdf-osscache.qixin.com/AnBaseinfo/3c4a83180de2feb7f4ca877e1cdd986c.pdf#page=88"
+      },
+      {
+        "title": "游戏多 2024 年半年报｜其他关联方与本期关联交易，附注第 64 页",
+        "url": "https://file.finance.sina.com.cn/211.154.219.97%3A9494/MRGG/SBGG/2024/2024-8/2024-08-29/10444096.PDF#page=64"
+      }
+    ]
+  },
+  {
+    "id": "2001-陈艺超",
+    "other": "",
+    "holder": "上海竞骐网络科技合伙企业（有限合伙）",
+    "date": "项目库与 2025 年中报",
+    "firm": "本溪薇龙文化传播有限公司",
+    "steps": [
+      {
+        "a": "上海竞骐网络科技合伙企业（有限合伙）",
+        "b": "上海薇龙文化传播有限公司",
+        "part": 27.77,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.2777,
+        "running": 0.2777,
+        "sources": [
+          {
+            "title": "36氪项目库｜薇龙文化的融资、登记主体及三名股东",
+            "url": "https://pitchhub.36kr.com/project/1679736865706754"
+          }
+        ]
+      },
+      {
+        "a": "上海薇龙文化传播有限公司",
+        "b": "本溪薇龙文化传播有限公司",
+        "part": 100,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 1.0,
+        "running": 0.2777,
+        "sources": [
+          {
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN202508221732416607_1.pdf#page=64",
+            "title": "游戏多 2025 年半年报｜其他关联方，附注第 64 页"
+          },
+          {
+            "title": "游戏多 2024 年年报｜竞骐、薇龙文化及相关企业",
+            "url": "https://qxb-pdf-osscache.qixin.com/AnBaseinfo/3c4a83180de2feb7f4ca877e1cdd986c.pdf#page=88"
+          },
+          {
+            "title": "游戏多 2024 年半年报｜其他关联方与本期关联交易，附注第 64 页",
+            "url": "https://file.finance.sina.com.cn/211.154.219.97%3A9494/MRGG/SBGG/2024/2024-8/2024-08-29/10444096.PDF#page=64"
+          }
+        ]
+      }
+    ],
+    "pct": 0.2777,
+    "note": "以机构为起点。项目库与报告日期不完全可比，乘积仅表示按两表所列比例折算的路径。未穿到自然人或推算表决权。",
+    "kind": "跨期折算",
+    "group": "",
+    "sources": [
+      {
+        "title": "36氪项目库｜薇龙文化的融资、登记主体及三名股东",
+        "url": "https://pitchhub.36kr.com/project/1679736865706754"
+      },
+      {
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN202508221732416607_1.pdf#page=64",
+        "title": "游戏多 2025 年半年报｜其他关联方，附注第 64 页"
+      },
+      {
+        "title": "游戏多 2024 年年报｜竞骐、薇龙文化及相关企业",
+        "url": "https://qxb-pdf-osscache.qixin.com/AnBaseinfo/3c4a83180de2feb7f4ca877e1cdd986c.pdf#page=88"
+      },
+      {
+        "title": "游戏多 2024 年半年报｜其他关联方与本期关联交易，附注第 64 页",
+        "url": "https://file.finance.sina.com.cn/211.154.219.97%3A9494/MRGG/SBGG/2024/2024-8/2024-08-29/10444096.PDF#page=64"
+      }
+    ]
+  },
+  {
+    "id": "2001-陈艺超",
+    "other": "",
+    "holder": "上海竞骐网络科技合伙企业（有限合伙）",
+    "date": "项目库与 2025 年中报",
+    "firm": "上海火刻信息科技有限公司",
+    "steps": [
+      {
+        "a": "上海竞骐网络科技合伙企业（有限合伙）",
+        "b": "上海薇龙文化传播有限公司",
+        "part": 27.77,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.2777,
+        "running": 0.2777,
+        "sources": [
+          {
+            "title": "36氪项目库｜薇龙文化的融资、登记主体及三名股东",
+            "url": "https://pitchhub.36kr.com/project/1679736865706754"
+          }
+        ]
+      },
+      {
+        "a": "上海薇龙文化传播有限公司",
+        "b": "上海火刻信息科技有限公司",
+        "part": 49,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.49,
+        "running": 0.136073,
+        "sources": [
+          {
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN202508221732416607_1.pdf#page=64",
+            "title": "游戏多 2025 年半年报｜其他关联方，附注第 64 页"
+          },
+          {
+            "title": "游戏多 2024 年年报｜竞骐、薇龙文化及相关企业",
+            "url": "https://qxb-pdf-osscache.qixin.com/AnBaseinfo/3c4a83180de2feb7f4ca877e1cdd986c.pdf#page=88"
+          },
+          {
+            "title": "游戏多 2024 年半年报｜其他关联方与本期关联交易，附注第 64 页",
+            "url": "https://file.finance.sina.com.cn/211.154.219.97%3A9494/MRGG/SBGG/2024/2024-8/2024-08-29/10444096.PDF#page=64"
+          }
+        ]
+      }
+    ],
+    "pct": 0.136073,
+    "note": "以机构为起点。项目库与报告日期不完全可比，乘积仅表示按两表所列比例折算的路径。未穿到自然人或推算表决权。",
+    "kind": "跨期折算",
+    "group": "",
+    "sources": [
+      {
+        "title": "36氪项目库｜薇龙文化的融资、登记主体及三名股东",
+        "url": "https://pitchhub.36kr.com/project/1679736865706754"
+      },
+      {
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN202508221732416607_1.pdf#page=64",
+        "title": "游戏多 2025 年半年报｜其他关联方，附注第 64 页"
+      },
+      {
+        "title": "游戏多 2024 年年报｜竞骐、薇龙文化及相关企业",
+        "url": "https://qxb-pdf-osscache.qixin.com/AnBaseinfo/3c4a83180de2feb7f4ca877e1cdd986c.pdf#page=88"
+      },
+      {
+        "title": "游戏多 2024 年半年报｜其他关联方与本期关联交易，附注第 64 页",
+        "url": "https://file.finance.sina.com.cn/211.154.219.97%3A9494/MRGG/SBGG/2024/2024-8/2024-08-29/10444096.PDF#page=64"
+      }
+    ]
+  },
+  {
+    "id": "2001-陈艺超",
+    "other": "",
+    "holder": "上海竞骐网络科技合伙企业（有限合伙）",
+    "date": "项目库与 2025 年中报",
+    "firm": "上海有娱信息科技有限公司",
+    "steps": [
+      {
+        "a": "上海竞骐网络科技合伙企业（有限合伙）",
+        "b": "上海薇龙文化传播有限公司",
+        "part": 27.77,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.2777,
+        "running": 0.2777,
+        "sources": [
+          {
+            "title": "36氪项目库｜薇龙文化的融资、登记主体及三名股东",
+            "url": "https://pitchhub.36kr.com/project/1679736865706754"
+          }
+        ]
+      },
+      {
+        "a": "上海薇龙文化传播有限公司",
+        "b": "上海有娱信息科技有限公司",
+        "part": 49,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.49,
+        "running": 0.136073,
+        "sources": [
+          {
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN202508221732416607_1.pdf#page=64",
+            "title": "游戏多 2025 年半年报｜其他关联方，附注第 64 页"
+          },
+          {
+            "title": "游戏多 2024 年年报｜竞骐、薇龙文化及相关企业",
+            "url": "https://qxb-pdf-osscache.qixin.com/AnBaseinfo/3c4a83180de2feb7f4ca877e1cdd986c.pdf#page=88"
+          },
+          {
+            "title": "游戏多 2024 年半年报｜其他关联方与本期关联交易，附注第 64 页",
+            "url": "https://file.finance.sina.com.cn/211.154.219.97%3A9494/MRGG/SBGG/2024/2024-8/2024-08-29/10444096.PDF#page=64"
+          }
+        ]
+      }
+    ],
+    "pct": 0.136073,
+    "note": "以机构为起点。项目库与报告日期不完全可比，乘积仅表示按两表所列比例折算的路径。未穿到自然人或推算表决权。",
+    "kind": "跨期折算",
+    "group": "",
+    "sources": [
+      {
+        "title": "36氪项目库｜薇龙文化的融资、登记主体及三名股东",
+        "url": "https://pitchhub.36kr.com/project/1679736865706754"
+      },
+      {
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN202508221732416607_1.pdf#page=64",
+        "title": "游戏多 2025 年半年报｜其他关联方，附注第 64 页"
+      },
+      {
+        "title": "游戏多 2024 年年报｜竞骐、薇龙文化及相关企业",
+        "url": "https://qxb-pdf-osscache.qixin.com/AnBaseinfo/3c4a83180de2feb7f4ca877e1cdd986c.pdf#page=88"
+      },
+      {
+        "title": "游戏多 2024 年半年报｜其他关联方与本期关联交易，附注第 64 页",
+        "url": "https://file.finance.sina.com.cn/211.154.219.97%3A9494/MRGG/SBGG/2024/2024-8/2024-08-29/10444096.PDF#page=64"
+      }
+    ]
+  },
+  {
+    "id": "2001-陈艺超",
+    "other": "",
+    "holder": "上海竞骐网络科技合伙企业（有限合伙）",
+    "date": "项目库与 2025 年中报",
+    "firm": "上海菖普信息科技有限公司",
+    "steps": [
+      {
+        "a": "上海竞骐网络科技合伙企业（有限合伙）",
+        "b": "上海薇龙文化传播有限公司",
+        "part": 27.77,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.2777,
+        "running": 0.2777,
+        "sources": [
+          {
+            "title": "36氪项目库｜薇龙文化的融资、登记主体及三名股东",
+            "url": "https://pitchhub.36kr.com/project/1679736865706754"
+          }
+        ]
+      },
+      {
+        "a": "上海薇龙文化传播有限公司",
+        "b": "上海菖普信息科技有限公司",
+        "part": 49,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.49,
+        "running": 0.136073,
+        "sources": [
+          {
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN202508221732416607_1.pdf#page=64",
+            "title": "游戏多 2025 年半年报｜其他关联方，附注第 64 页"
+          },
+          {
+            "title": "游戏多 2024 年年报｜竞骐、薇龙文化及相关企业",
+            "url": "https://qxb-pdf-osscache.qixin.com/AnBaseinfo/3c4a83180de2feb7f4ca877e1cdd986c.pdf#page=88"
+          },
+          {
+            "title": "游戏多 2024 年半年报｜其他关联方与本期关联交易，附注第 64 页",
+            "url": "https://file.finance.sina.com.cn/211.154.219.97%3A9494/MRGG/SBGG/2024/2024-8/2024-08-29/10444096.PDF#page=64"
+          }
+        ]
+      }
+    ],
+    "pct": 0.136073,
+    "note": "以机构为起点。项目库与报告日期不完全可比，乘积仅表示按两表所列比例折算的路径。未穿到自然人或推算表决权。",
+    "kind": "跨期折算",
+    "group": "",
+    "sources": [
+      {
+        "title": "36氪项目库｜薇龙文化的融资、登记主体及三名股东",
+        "url": "https://pitchhub.36kr.com/project/1679736865706754"
+      },
+      {
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN202508221732416607_1.pdf#page=64",
+        "title": "游戏多 2025 年半年报｜其他关联方，附注第 64 页"
+      },
+      {
+        "title": "游戏多 2024 年年报｜竞骐、薇龙文化及相关企业",
+        "url": "https://qxb-pdf-osscache.qixin.com/AnBaseinfo/3c4a83180de2feb7f4ca877e1cdd986c.pdf#page=88"
+      },
+      {
+        "title": "游戏多 2024 年半年报｜其他关联方与本期关联交易，附注第 64 页",
+        "url": "https://file.finance.sina.com.cn/211.154.219.97%3A9494/MRGG/SBGG/2024/2024-8/2024-08-29/10444096.PDF#page=64"
+      }
+    ]
+  },
+  {
+    "id": "2001-陈艺超",
+    "other": "",
+    "holder": "上海竞骐网络科技合伙企业（有限合伙）",
+    "date": "项目库与 2025 年中报",
+    "firm": "上海禾嘉芯信息科技有限公司",
+    "steps": [
+      {
+        "a": "上海竞骐网络科技合伙企业（有限合伙）",
+        "b": "上海薇龙文化传播有限公司",
+        "part": 27.77,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.2777,
+        "running": 0.2777,
+        "sources": [
+          {
+            "title": "36氪项目库｜薇龙文化的融资、登记主体及三名股东",
+            "url": "https://pitchhub.36kr.com/project/1679736865706754"
+          }
+        ]
+      },
+      {
+        "a": "上海薇龙文化传播有限公司",
+        "b": "上海禾嘉芯信息科技有限公司",
+        "part": 49,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 0.49,
+        "running": 0.136073,
+        "sources": [
+          {
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN202508221732416607_1.pdf#page=64",
+            "title": "游戏多 2025 年半年报｜其他关联方，附注第 64 页"
+          },
+          {
+            "title": "游戏多 2024 年年报｜竞骐、薇龙文化及相关企业",
+            "url": "https://qxb-pdf-osscache.qixin.com/AnBaseinfo/3c4a83180de2feb7f4ca877e1cdd986c.pdf#page=88"
+          },
+          {
+            "title": "游戏多 2024 年半年报｜其他关联方与本期关联交易，附注第 64 页",
+            "url": "https://file.finance.sina.com.cn/211.154.219.97%3A9494/MRGG/SBGG/2024/2024-8/2024-08-29/10444096.PDF#page=64"
+          }
+        ]
+      }
+    ],
+    "pct": 0.136073,
+    "note": "以机构为起点。项目库与报告日期不完全可比，乘积仅表示按两表所列比例折算的路径。未穿到自然人或推算表决权。",
+    "kind": "跨期折算",
+    "group": "",
+    "sources": [
+      {
+        "title": "36氪项目库｜薇龙文化的融资、登记主体及三名股东",
+        "url": "https://pitchhub.36kr.com/project/1679736865706754"
+      },
+      {
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN202508221732416607_1.pdf#page=64",
+        "title": "游戏多 2025 年半年报｜其他关联方，附注第 64 页"
+      },
+      {
+        "title": "游戏多 2024 年年报｜竞骐、薇龙文化及相关企业",
+        "url": "https://qxb-pdf-osscache.qixin.com/AnBaseinfo/3c4a83180de2feb7f4ca877e1cdd986c.pdf#page=88"
+      },
+      {
+        "title": "游戏多 2024 年半年报｜其他关联方与本期关联交易，附注第 64 页",
+        "url": "https://file.finance.sina.com.cn/211.154.219.97%3A9494/MRGG/SBGG/2024/2024-8/2024-08-29/10444096.PDF#page=64"
+      }
+    ]
+  },
+  {
+    "id": "2012-许旸洋",
+    "other": "2012-许旸洋",
+    "holder": "许旸洋",
+    "date": "登记页与 2026-08 发行版",
+    "firm": "宇树科技股份有限公司",
+    "steps": [
+      {
+        "a": "许旸洋",
+        "b": "海南初者之心企业管理咨询有限公司",
+        "part": 228.2,
+        "total": 793.2,
+        "unit": "万元",
+        "pct": 0.28769541099344426,
+        "running": 0.28769541099344426,
+        "sources": [
+          {
+            "title": "水滴信用｜海南初者之心，核准日期、认缴资本和股东列表",
+            "url": "https://www.shuididp.cn/yp-199edd4826892c87d4b670f160119d91.html"
+          },
+          {
+            "title": "经济导报、界面新闻｜潍坊市初者之心的股东结构，2025-07-23",
+            "url": "https://www.jiemian.com/article/13071730.html"
+          },
+          {
+            "url": "https://static.cninfo.com.cn/finalpage/2026-08-14/1225472621.PDF#page=13",
+            "title": "宇树科技招股说明书｜8 月发行版，海南初心的曾用名"
+          }
+        ]
+      },
+      {
+        "a": "海南初者之心企业管理咨询有限公司",
+        "b": "宇树科技股份有限公司",
+        "part": 45.6498,
+        "total": 40446.434,
+        "unit": "万股",
+        "pct": 0.0011286483253381498,
+        "running": 0.0003247069438252216,
+        "sources": [
+          {
+            "url": "https://static.cninfo.com.cn/finalpage/2026-08-14/1225472621.PDF#page=78",
+            "title": "宇树科技招股说明书｜8 月发行版，海南初心持股与发行股本"
+          },
+          {
+            "url": "https://static.cninfo.com.cn/finalpage/2026-08-14/1225472621.PDF#page=82",
+            "title": "宇树科技招股说明书｜8 月发行版，三家机构的一致行动关系"
+          }
+        ]
+      }
+    ],
+    "pct": 0.0003247069438252216,
+    "note": "企业登记核准日与上市股份分母并非同一天。只演示该路径的比例乘法，未推定实益所有权、可支配股份或收益。",
+    "kind": "跨期折算",
+    "group": "",
+    "sources": [
+      {
+        "title": "水滴信用｜海南初者之心，核准日期、认缴资本和股东列表",
+        "url": "https://www.shuididp.cn/yp-199edd4826892c87d4b670f160119d91.html"
+      },
+      {
+        "title": "经济导报、界面新闻｜潍坊市初者之心的股东结构，2025-07-23",
+        "url": "https://www.jiemian.com/article/13071730.html"
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-14/1225472621.PDF#page=13",
+        "title": "宇树科技招股说明书｜8 月发行版，海南初心的曾用名"
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-14/1225472621.PDF#page=78",
+        "title": "宇树科技招股说明书｜8 月发行版，海南初心持股与发行股本"
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-14/1225472621.PDF#page=82",
+        "title": "宇树科技招股说明书｜8 月发行版，三家机构的一致行动关系"
+      }
+    ]
+  },
+  {
+    "id": "2002-徐岚",
+    "other": "",
+    "holder": "国泰海通证券股份有限公司",
+    "date": "2026-12",
+    "firm": "国泰君安创新投资有限公司",
+    "steps": [
+      {
+        "a": "国泰海通证券股份有限公司",
+        "b": "国泰海通开元投资有限公司",
+        "part": 100,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 1.0,
+        "running": 1.0,
+        "sources": [
+          {
+            "url": "https://static.sse.com.cn/disclosure/bond/announcement/company/c/new/2026-12-08/246382_20261208_88TH.pdf#page=152",
+            "title": "国泰海通债券募集说明书｜国泰海通开元股权比例"
+          }
+        ]
+      },
+      {
+        "a": "国泰海通开元投资有限公司",
+        "b": "国泰君安创新投资有限公司",
+        "part": 100,
+        "total": 100,
+        "unit": "百分点",
+        "pct": 1.0,
+        "running": 1.0,
+        "sources": [
+          {
+            "url": "https://static.sse.com.cn/disclosure/bond/announcement/company/c/new/2026-12-08/246382_20261208_88TH.pdf#page=49",
+            "title": "国泰海通 12 月债券募集说明书｜注 4 创投股权划转，注 5 证裕吸收合并"
+          },
+          {
+            "title": "水滴信用｜国泰君安创新投资有限公司，股东和主要人员，核准日期 2026-10-23",
+            "url": "https://m.shuidi.cn/company-c4771817f79c3097d55c91f29f39d432.html"
+          },
+          {
+            "title": "上交所｜江西昌兴航空装备发行保荐书，国泰君安创新投资信息，2026-12-11",
+            "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202612/010006_20261211_M9HA.pdf#page=33"
+          }
+        ]
+      }
+    ],
+    "pct": 1.0,
+    "note": "两层皆为企业持股，徐岚的任职与所有权分列。",
+    "kind": "历史折算",
+    "group": "",
+    "sources": [
+      {
+        "url": "https://static.sse.com.cn/disclosure/bond/announcement/company/c/new/2026-12-08/246382_20261208_88TH.pdf#page=152",
+        "title": "国泰海通债券募集说明书｜国泰海通开元股权比例"
+      },
+      {
+        "url": "https://static.sse.com.cn/disclosure/bond/announcement/company/c/new/2026-12-08/246382_20261208_88TH.pdf#page=49",
+        "title": "国泰海通 12 月债券募集说明书｜注 4 创投股权划转，注 5 证裕吸收合并"
+      },
+      {
+        "title": "水滴信用｜国泰君安创新投资有限公司，股东和主要人员，核准日期 2026-10-23",
+        "url": "https://m.shuidi.cn/company-c4771817f79c3097d55c91f29f39d432.html"
+      },
+      {
+        "title": "上交所｜江西昌兴航空装备发行保荐书，国泰君安创新投资信息，2026-12-11",
+        "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202612/010006_20261211_M9HA.pdf#page=33"
+      }
+    ]
+  },
+  {
+    "id": "2004-金良",
+    "other": "",
+    "holder": "浙江柯桥转型升级产业基金有限公司",
+    "date": "2017 年出资表 × 2018 年一季度投后",
+    "firm": "浙江迅实科技有限公司",
+    "steps": [
+      {
+        "a": "浙江柯桥转型升级产业基金有限公司",
+        "b": "绍兴柯桥锦聚创业投资合伙企业（有限合伙）",
+        "part": 900,
+        "total": 3000,
+        "unit": "万元",
+        "pct": 0.3,
+        "running": 0.3,
+        "sources": [
+          {
+            "title": "新锐传媒公开转让说明书｜锦聚创投合伙人出资表，第 21 页",
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN201707310758952242_1.pdf#page=21"
+          }
+        ]
+      },
+      {
+        "a": "绍兴柯桥锦聚创业投资合伙企业（有限合伙）",
+        "b": "浙江迅实科技有限公司",
+        "part": 2.7,
+        "total": 100,
+        "unit": "%",
+        "pct": 0.027,
+        "running": 0.0081,
+        "sources": [
+          {
+            "title": "浙江省转型升级产业基金｜2018 年一季度工作情况报告，子基金新增项目，2018 年 7 月 17 日",
+            "url": "https://www.zjkim.com/details_2957"
+          }
+        ]
+      }
+    ],
+    "pct": 0.0081,
+    "note": "若早期出资比例持续至投资日，按出资比例机械折算为 0.81%。未核实同期条款、分成及后来稀释，不代表直接持股、表决权或现时权益。",
+    "kind": "跨期示意",
+    "group": "",
+    "sources": [
+      {
+        "title": "新锐传媒公开转让说明书｜锦聚创投合伙人出资表，第 21 页",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201707310758952242_1.pdf#page=21"
+      },
+      {
+        "title": "浙江省转型升级产业基金｜2018 年一季度工作情况报告，子基金新增项目，2018 年 7 月 17 日",
+        "url": "https://www.zjkim.com/details_2957"
+      }
+    ]
+  },
+  {
+    "id": "2002-董霖",
+    "other": "",
+    "holder": "每日互动股份有限公司",
+    "date": "2026-06-30",
+    "firm": "浙江个知智能科技有限公司",
+    "steps": [
+      {
+        "a": "每日互动股份有限公司",
+        "b": "杭州应景科技有限公司",
+        "part": 100,
+        "total": 100,
+        "unit": "%",
+        "pct": 1.0,
+        "running": 1.0,
+        "sources": [
+          {
+            "title": "每日互动｜2026 年半年报第 66 页，公司全称及简称",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225529667.PDF#page=66"
+          },
+          {
+            "title": "每日互动｜2026 年半年报第 113 页，子公司注册资本和持股比例",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225529667.PDF#page=113"
+          },
+          {
+            "title": "每日互动｜2026 年半年报第 114 页，注 1 说明应景科技出资设立",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225529667.PDF#page=114"
+          },
+          {
+            "title": "每日互动｜募集说明书注册稿第 15 页，杭州应景、浙江个知的控制关系及曾用名",
+            "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-10-27/f8f19001-c4a8-414e-82aa-54e68a8618e2.PDF#page=15"
+          }
+        ]
+      },
+      {
+        "a": "杭州应景科技有限公司",
+        "b": "浙江个知智能科技有限公司",
+        "part": 70,
+        "total": 100,
+        "unit": "%",
+        "pct": 0.7,
+        "running": 0.7,
+        "sources": [
+          {
+            "title": "每日互动｜2026 年半年报第 66 页，公司全称及简称",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225529667.PDF#page=66"
+          },
+          {
+            "title": "每日互动｜2026 年半年报第 113 页，子公司注册资本和持股比例",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225529667.PDF#page=113"
+          },
+          {
+            "title": "每日互动｜2026 年半年报第 114 页，注 1 说明应景科技出资设立",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225529667.PDF#page=114"
+          },
+          {
+            "title": "每日互动｜募集说明书注册稿第 15 页，杭州应景、浙江个知的控制关系及曾用名",
+            "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-10-27/f8f19001-c4a8-414e-82aa-54e68a8618e2.PDF#page=15"
+          }
+        ]
+      }
+    ],
+    "pct": 0.7,
+    "note": "按 2026 年半年报的集团持股口径复算。未将上市公司或子公司的权益归于董霖。",
+    "kind": "历史折算",
+    "group": "",
+    "sources": [
+      {
+        "title": "每日互动｜2026 年半年报第 66 页，公司全称及简称",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225529667.PDF#page=66"
+      },
+      {
+        "title": "每日互动｜2026 年半年报第 113 页，子公司注册资本和持股比例",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225529667.PDF#page=113"
+      },
+      {
+        "title": "每日互动｜2026 年半年报第 114 页，注 1 说明应景科技出资设立",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225529667.PDF#page=114"
+      },
+      {
+        "title": "每日互动｜募集说明书注册稿第 15 页，杭州应景、浙江个知的控制关系及曾用名",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-10-27/f8f19001-c4a8-414e-82aa-54e68a8618e2.PDF#page=15"
+      }
+    ]
   }
 ]

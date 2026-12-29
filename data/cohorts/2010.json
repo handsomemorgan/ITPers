@@ -15,7 +15,7 @@
       "category": "创业/科技",
       "org": "DYNA Robotics／Caper AI",
       "role": "DYNA 联合创始人，曾任 Caper CTO",
-      "asof": "2026-12-02 融资进度另标",
+      "asof": "2026-12-24 旧业务专利公开，12 月 2 日融资报道",
       "education": "浙大信息与通信工程本科，加州大学洛杉矶分校计算机硕士。英文名 York Yang。",
       "career": "2016 年加入智能零售创业团队，任 Caper 联合创始人、CTO。2021 年美国运营主体由 Instacart 全资收购。2024 年与 Lindon Gao、Jason Ma 创立 DYNA，先在真实洗衣房和餐饮场景部署机器人，再延伸到多步骤工作。",
       "life": "在 I Talk Party 嘉宾介绍中，他将通用具身智能机器人的商业化列为工作重点。",
@@ -30,6 +30,31 @@
         }
       ],
       "updates": [
+        {
+          "date": "2026-12-24",
+          "kind": "专利延续",
+          "title": "为什么决定收尾购物车业务后仍有新专利公开",
+          "text": "12 月 24 日公开的 US20260411311A1，把店内固定参照物与车轮运动数据组合，用于估计购物车位置。它是 9 月 1 日递交的延续申请，往前可以追到 2024 年 11 月和 2022 年 7 月两件美国申请。11 月 3 日授权的两件相关文献也同列 Lin Gao、Yilin Huang、Shiyuan Yang 等六人。",
+          "match": "公开日期晚于收购方 10 月的经营决定，申请日期在前。延续申请和授权公告都不能证明产品恢复运营或创始人仍在原公司任职。",
+          "sources": [
+            {
+              "url": "https://patents.google.com/patent/US20260411311A1/en",
+              "title": "US20260411311A1 · Shopping cart self-tracking in an indoor environment"
+            },
+            {
+              "url": "https://patents.google.com/patent/US12780282B2/en",
+              "title": "US12780282B2 · Shopping cart self-tracking in an indoor environment"
+            },
+            {
+              "url": "https://patents.google.com/patent/US12780281B2/en",
+              "title": "US12780281B2 · Training a machine-learning model to predict location using wheel motion data"
+            },
+            {
+              "url": "https://patents.google.com/patent/US12227219B2/en",
+              "title": "US12227219B2 · Shopping cart self-tracking in an indoor environment"
+            }
+          ]
+        },
         {
           "date": "2026-12-02",
           "kind": "融资进度",
@@ -107,6 +132,44 @@
           ]
         },
         {
+          "date": "2025-09-17",
+          "kind": "公司与团队",
+          "title": "DYNA 的硬件研发团队在上海",
+          "text": "财新在报道 A 轮时，将美国硅谷的 DYNA Robotics、上海硬件研发中心和达纳灵动联系起来。行业报道把境内主体写作上海达纳灵动科技有限公司，称其于 2025 年 2 月设立。公司招聘材料也将 York Yang 与 Lindon Gao、Jason Ma 并列。",
+          "match": "境内公司全称及设立月份采用行业报道。未取得可核对持股比例的登记材料，不据此认定个人直接持股或境外公司全资控股。",
+          "sources": [
+            {
+              "title": "财新｜Dyna Robotics 的创立及上海硬件研发团队，2025 年 9 月 17 日",
+              "url": "https://www.caixin.com/2025-09-17/102363125.html"
+            },
+            {
+              "title": "科技区角｜达纳灵动的境内公司全称与设立月份，文末行业对照",
+              "url": "https://m.x-techcon.com/article/17970.html"
+            },
+            {
+              "title": "DYNA Robotics 招聘页面｜三位联合创始人及上海团队",
+              "url": "https://dynarobotics.jobs.feishu.cn/index"
+            }
+          ]
+        },
+        {
+          "date": "2025-09-09",
+          "kind": "研发",
+          "title": "购物车还能替线上业务查看货架上有没有货",
+          "text": "朝内的相机看顾客拿了什么，朝外的相机能看货架。美国授权文本 US12412148B2 描述如何利用车外图像判断门店商品是否在架，向线上履约系统提供可用性信息。另一件 US12536519B2 则利用秤判断何时放入物品，减少处理无关画面消耗的电量。",
+          "match": "两件申请分别在 2022 年 9 月和 7 月提交，署名均见 Lin Gao、Yilin Huang、Shiyuan Yang。这里记录方案，不据此推算部署门店数。",
+          "sources": [
+            {
+              "url": "https://patents.google.com/patent/US12412148B2/en",
+              "title": "US12412148B2 · Cart-based availability determination for an online concierge system"
+            },
+            {
+              "url": "https://patents.google.com/patent/US12536519B2/en",
+              "title": "US12536519B2 · Training a model to identify items based on image data and load curve data"
+            }
+          ]
+        },
+        {
           "date": "2025-09",
           "kind": "创业",
           "title": "DYNA Robotics 完成 1.2 亿美元融资",
@@ -120,6 +183,27 @@
             {
               "title": "三个华人小伙，叠毛巾叠出200亿 | 投中网",
               "url": "https://www.chinaventure.com.cn/news/114-20261209-394398.html"
+            }
+          ]
+        },
+        {
+          "date": "2023-03-28",
+          "kind": "跨国专利",
+          "title": "杨世远与 Shiyuan Yang 的对应关系可从一份中国申请核对",
+          "text": "枫熊有限公司的中国申请 CN115862043A 列杨世远、高霖、何玉峰、周潇和黄一林等八位发明人。美国授权文本 US12340360B2 引用 2021 年 9 月 23 日同一中国优先权，前五位依次写作 Shiyuan Yang、Lin Gao、Yufeng He、Xiao Zhou 和 Yilin Huang。",
+          "match": "两地文本的优先权、商品辨识主题和共同署名顺序对应。中国文本于 2023 年 3 月公开，2024 年 10 月进入实审，美国文本于 2025 年 6 月授权。",
+          "sources": [
+            {
+              "title": "中国发明专利申请 CN115862043A｜用于商品辨识的系统和方法，扉页和署名",
+              "url": "https://patentimages.storage.googleapis.com/ac/29/a4/07c2c473845e6c/CN115862043A.pdf#page=1"
+            },
+            {
+              "url": "https://patents.google.com/patent/CN115862043A/zh",
+              "title": "中国申请 CN115862043A 及实质审查事件"
+            },
+            {
+              "url": "https://patents.google.com/patent/US12340360B2/en",
+              "title": "US12340360B2 · Systems and methods for item recognition"
             }
           ]
         },
@@ -183,6 +267,23 @@
             {
               "title": "SEC｜Maplebear 424B4 招股书，F-38 至 F-39，SBOT Technologies Inc. 收购对价与资产分配",
               "url": "https://www.sec.gov/Archives/edgar/data/1579091/000119312523237900/d55348d424b4.htm"
+            }
+          ]
+        },
+        {
+          "date": "2020-08-18",
+          "kind": "研发",
+          "title": "购物车本身会动，怎样知道顾客放进了多少东西",
+          "text": "在 Caper 早期团队的美国专利 US10745039B1 中，传感器既要读出放入商品后的受力变化，又要识别购物车运动对读数的影响。另一项设计将称重和视觉识别放在一起。把一台固定的收银秤搬上轮子，首先要解决误差来自商品还是车身。",
+          "match": "两件美国授权文本均列 Shiyuan Yang、Lin Gao，受让主体为 SBOT。",
+          "sources": [
+            {
+              "url": "https://patents.google.com/patent/US10745039B1/en",
+              "title": "US10745039B1 · Accurate weight measurement system and method operable with a movable device"
+            },
+            {
+              "url": "https://patents.google.com/patent/US11017641B2/en",
+              "title": "US11017641B2 · Visual recognition and sensor fusion weight detection system and method"
             }
           ]
         },
@@ -370,6 +471,27 @@
           ]
         },
         {
+          "date": "2024-04-09",
+          "kind": "研发协作",
+          "title": "三位发明人在不同产品线反复合作",
+          "text": "回车电子的信号识别和睡眠状态识别两件申请分别在 2024 年 3 月 26 日和 4 月 9 日获授权。陈子豪、易昊翔、童路遥都在两份发明人表中。三人也出现在 2022 年公开的呼吸检测申请里，第四位署名人为肖玉柱。",
+          "match": "第三件仅按所核申请公开记录。共同发明可以确认合作，不据此推定三人的职务或股权。",
+          "sources": [
+            {
+              "title": "杭州回车电子科技有限公司｜CN113520409B，发明人栏及授权日",
+              "url": "https://patentimages.storage.googleapis.com/f5/c4/40/194cbf73fe3fc6/CN113520409B.pdf#page=1"
+            },
+            {
+              "title": "杭州回车电子科技有限公司｜CN113812965B，发明人栏及授权日",
+              "url": "https://qxb-img-osscache.qixin.com/patents_pdf_new/a01a13e6f1389bdac81eb55df8af1719.pdf#page=1"
+            },
+            {
+              "title": "杭州回车电子科技有限公司｜CN115005803A，发明人栏和申请日",
+              "url": "https://patentimages.storage.googleapis.com/02/5f/79/3d076623b7f235/CN115005803A.pdf#page=1"
+            }
+          ]
+        },
+        {
           "date": "2022-04-15",
           "kind": "授权发明",
           "title": "创赛名单中三人共同署名头戴设备发明",
@@ -446,10 +568,27 @@
           ]
         },
         {
+          "date": "2015-10-07",
+          "kind": "校企创业",
+          "title": "从实验室里的赛车原型追到早期专利",
+          "text": "易昊翔访谈中提到的赛车方向，在杭州回车电子的公开发明申请中也能找到。公司 2015 年 6 月 18 日提交路轨赛车系统申请，10 月 7 日公布。童路遥和易昊翔分别排在八位发明人中的第六、第七位。",
+          "match": "按申请号及署名记录。它与 2013 年学生作品方向一致，尚无材料证明实物和申请方案完全相同。",
+          "sources": [
+            {
+              "url": "https://patents.google.com/patent/CN104958911A/zh",
+              "title": "CN104958911A · 基于脑机接口的路轨赛车系统及控制方法"
+            },
+            {
+              "title": "杭州回车电子科技有限公司｜轨道赛车申请 CN104958911A，发明人栏",
+              "url": "https://patentimages.storage.googleapis.com/8f/df/c9/032c9556fe1ff1/CN104958911A.pdf#page=1"
+            }
+          ]
+        },
+        {
           "date": "2014-07",
           "kind": "融资",
           "title": "脑电控制灯得到早期投资者关注",
-          "text": "易昊翔在浙大读生物医学工程，大三和同学做能用脑电波控制的灯。校园比赛中遇到张洁，后来与方毅交流，选择留下创业。项目库列 2014 年 7 月天使轮 200 万元，投资方包含华旦、泰有、天使湾。",
+          "text": "易昊翔在浙大读生物医学工程，大三和同学做能用脑电波控制的灯。校园比赛中遇到张洁，后来与方毅交流，选择留下创业。项目库列 2014 年 7 月天使轮 200 万元，投资方包含华旦、泰有、天使湾。 杭州网后来报道，张洁和方毅曾专门空出周六下午，旁听回车科技的会议，和易昊翔团队一起改进产品。",
           "match": "两次校友采访与项目库相互印证。融资金额为整轮项目库口径。",
           "sources": [
             {
@@ -463,6 +602,10 @@
             {
               "title": "回车科技 | 项目信息-36氪",
               "url": "https://pitchhub.36kr.com/project/1713072203344389"
+            },
+            {
+              "title": "杭州网｜“浙大系”创业团队，张洁、方毅与回车科技的周六例会，2018 年 7 月 13 日",
+              "url": "https://hznews.hangzhou.com.cn/jingji/content/2018-07/13/content_7035194_3.htm"
             }
           ]
         },
@@ -729,8 +872,10 @@
       "name": "王晓翔",
       "kind": "校友会记录",
       "status": "校友记录",
+      "major": "建筑工程学院 · 土木工程",
       "note": "强化班同学会2013新年公告署名，标为10级。当时列入秘书处工作人员名单。",
-      "summary": "强化班同学会2013新年公告署名，标为10级。当时列入秘书处工作人员名单。",
+      "summary": "建工学院校友名册将王晓翔列在 2010 级土木工程。同学会记录了他在强化班活动中的服务经历。",
+      "education": "浙江大学建筑工程学院 2010 级土木工程。",
       "revision": "补充核对",
       "enroll": [
         {
@@ -749,6 +894,19 @@
             {
               "title": "ITP 原站存档｜2013新年祝福及强化班同学会秘书处工作人员名单",
               "url": "https://web.archive.org/web/20131206163545id_/http://itper.org/index.php/Index/viewPost/id/17"
+            }
+          ]
+        },
+        {
+          "date": "2010 级",
+          "kind": "学业安排",
+          "title": "建工学院校友名册列在土木工程专业",
+          "text": "2017 年印制的建工学院校友名册中，王晓翔列在 2010 级土木工程一栏。",
+          "match": "年级、学校、姓名与强化班早期活动名单相符。",
+          "sources": [
+            {
+              "url": "https://www.ccea.zju.edu.cn/_upload/article/files/10/b8/f814249b4251b2c4685c8ca6c076/f8be696f-24dc-4a34-9e0d-e2e1e7b7afdd.pdf",
+              "title": "浙江大学建工学院 2017 年校友名册 · 表内 75 页行序 1867，2010 级土木工程"
             }
           ]
         }
@@ -872,6 +1030,19 @@
           ]
         },
         {
+          "date": "2025-06-27",
+          "kind": "授权专利",
+          "title": "王云帆列为抬头显示模组杂散光分析发明的第一发明人",
+          "text": "浙江炽云 2022 年 10 月 21 日申请，2025 年 6 月 27 日获授权。该发明讨论怎样识别抬头显示系统中干扰成像的杂散光，发明人是王云帆、高昌达。",
+          "match": "技术工作始于更早的申请阶段。专利权人是浙江炽云科技有限公司。",
+          "sources": [
+            {
+              "title": "CN115598836B｜浙江炽云，抬头显示模组的杂散光分析",
+              "url": "https://patentimages.storage.googleapis.com/9a/de/2e/893d8f9e3f845b/CN115598836B.pdf#page=1"
+            }
+          ]
+        },
+        {
           "date": "2025",
           "kind": "产品落地",
           "title": "从给整车厂交完整系统到供给光学零件和算法",
@@ -889,6 +1060,40 @@
             {
               "title": "炽云科技 · 2026-05-29 的 SHUD 量产进展及获奖消息",
               "url": "https://chiyun.tech/resources/news/627/"
+            }
+          ]
+        },
+        {
+          "date": "2024-10-22",
+          "kind": "技术方向",
+          "title": "显示器里的图像与做曲面镜用的材料",
+          "text": "2024 年 8 月，浙江炽云公开一份复合陶瓷材料申请，文件列举了玻璃曲面镜模砖这一用途。10 月另一份申请写的是抬头显示设备中图像元素的布局。两件都有王云帆和管晋署名，第一发明人分别为王磊和汤睿宬。",
+          "match": "应用举例来自文件，未据此认定某家车厂已经采用。",
+          "sources": [
+            {
+              "title": "CN118479867A｜浙江炽云，复合陶瓷材料、制备方法和应用",
+              "url": "https://patentimages.storage.googleapis.com/6c/66/0d/2dfc0089471bd1/CN118479867A.pdf#page=1"
+            },
+            {
+              "title": "CN118818777A｜浙江炽云，图像元素的显示方法",
+              "url": "https://patentimages.storage.googleapis.com/3a/42/87/61ca83259fcbf1/CN118818777A.pdf#page=1"
+            }
+          ]
+        },
+        {
+          "date": "2023-08 至 2024-07",
+          "kind": "申请对照",
+          "title": "两件《一种图像显示方法及相关设备》，同名但申请号不同",
+          "text": "2023 年公开的 CN116612726A 由金康、王云帆、管晋署名，讨论如何在屏幕上分配左右眼图像。2024 年公开的 CN118295137A 把第一位发明人换成邱光，着眼于驾驶者眼睛位置变化后可能看到的反射图像。",
+          "match": "两件的申请日期分别为 2023 年 5 月 26 日与 2024 年 3 月 25 日。标题完全相同，按申请号分开。",
+          "sources": [
+            {
+              "title": "CN116612726A｜浙江炽云，金康、王云帆、管晋",
+              "url": "https://patentimages.storage.googleapis.com/57/29/86/ba277cbae2fc38/CN116612726A.pdf#page=1"
+            },
+            {
+              "title": "CN118295137A｜浙江炽云，邱光、王云帆、管晋",
+              "url": "https://patentimages.storage.googleapis.com/82/6a/54/cbeacd9d412346/CN118295137A.pdf#page=1"
             }
           ]
         },
@@ -1091,10 +1296,17 @@
     {
       "name": "吕铖",
       "kind": "校友会记录",
-      "status": "校友记录",
+      "status": "项目报道",
+      "major": "理科试验班",
       "note": "强化班同学会2013新年公告署名，标为10级。当时列入秘书处工作人员名单。",
-      "summary": "强化班同学会2013新年公告署名，标为10级。当时列入秘书处工作人员名单。",
+      "summary": "吕铖在浙大理科试验班就读，入选 2011 年洛杉矶加州大学暑期班名单。2012 年参加浙江省首届民生民意杯，获大学生统计调查方案设计大赛二等奖。",
+      "category": "在校项目/统计调查",
+      "org": "浙江大学",
+      "role": "统计调查设计竞赛二等奖获奖成员",
+      "asof": "2012 年 11 月",
+      "caution": "将校方两份同名材料与同届强化班记录交叉对应。具体参赛题名、个人分工和后来去向均未核。",
       "revision": "补充核对",
+      "rank": 56,
       "enroll": [
         {
           "url": "https://web.archive.org/web/20131206163545id_/http://itper.org/index.php/Index/viewPost/id/17",
@@ -1112,6 +1324,32 @@
             {
               "title": "ITP 原站存档｜2013新年祝福及强化班同学会秘书处工作人员名单",
               "url": "https://web.archive.org/web/20131206163545id_/http://itper.org/index.php/Index/viewPost/id/17"
+            }
+          ]
+        },
+        {
+          "date": "2012-11-21",
+          "kind": "竞赛",
+          "title": "浙江省民生民意杯统计调查方案设计大赛二等奖",
+          "text": "吕铖与高一凡、柴宇曦、金宾斌、陆善孜等名字出现在校方报道的二等奖名单中。",
+          "match": "据报道原文的获奖段落。对名单标点不足以确认的分组，不补填个人角色。",
+          "sources": [
+            {
+              "title": "浙大本科生院 · 首届浙江省民生民意杯大学生统计调查方案设计大赛",
+              "url": "https://ugrs.zju.edu.cn/2012/1121/c1325a157160/page.htm"
+            }
+          ]
+        },
+        {
+          "date": "2011-04-19",
+          "kind": "学业安排",
+          "title": "列入洛杉矶加州大学暑期班名单",
+          "text": "校方暑期班名单第 35 位列吕铖，班级为 2010 级理科试验班。",
+          "match": "按公布名单记录，未确认成行。",
+          "sources": [
+            {
+              "title": "浙大本科生院 · 2011 年洛杉矶加州大学暑期班名单第 35 位",
+              "url": "https://ugrs.zju.edu.cn/dwjlfwpt/2011/0419/c42992a1864273/page.htm"
             }
           ]
         }
@@ -1120,10 +1358,22 @@
     {
       "name": "王轶伦",
       "kind": "校友会记录",
-      "status": "校友记录",
+      "status": "人物资料",
+      "major": "竺可桢学院 · 计算机科学与技术",
       "note": "强化班同学会2013新年公告署名，标为10级。当时列入秘书处工作人员名单。",
-      "summary": "强化班同学会2013新年公告署名，标为10级。当时列入秘书处工作人员名单。",
+      "summary": "王轶伦的浙大本科论文研究城市计算。在微软研究院，他参与估算道路行程时间和绘制纽约噪声地图。后来从宽凳科技、华为汽车业务走到理想汽车，带领感知和地图算法团队，是理想第一代自研智能驾驶骨干。",
+      "category": "科技/智能驾驶与企业管理",
+      "org": "理想汽车（曾任）",
+      "role": "智能驾驶 AI 算法负责人、AI 首席科学家",
+      "asof": "任职至 2022 年前后，团队回顾至 2026 年 4 月",
+      "education": "竺可桢学院，2014 届计算机科学与技术本科。媒体报道在斯坦福大学取得计算机专业硕士学位。",
+      "career": "机器之心还列出 Zoox 等机构经历，具体任职形式及期限未详。2018 年任宽凳科技首席 AI 架构师，曾任华为汽车 BU 高级专家。2020 年 12 月加入理想汽车，参与 2021 年智能驾驶自研。后续访谈确认已离开。",
+      "caution": "校方活动和毕业论文均列王轶伦。郑宇的指导名单列 Yilun Wang 来自浙大、后去斯坦福，计算机专业、毕业年和研究主题与中文材料相符。 强化班身份来自同学会的早年记录。未核实离开理想后的正式去向。",
+      "aliases": [
+        "Yilun Wang"
+      ],
       "revision": "补充核对",
+      "rank": 15,
       "enroll": [
         {
           "url": "https://web.archive.org/web/20131206163545id_/http://itper.org/index.php/Index/viewPost/id/17",
@@ -1131,6 +1381,103 @@
         }
       ],
       "updates": [
+        {
+          "date": "2022-10 至 2025-11",
+          "kind": "职业",
+          "title": "两份同期离职回应不同，后续访谈确认离开",
+          "text": "2022 年 10 月，36氪报道理想向其否认离职消息。界面新闻另记载理想回应为正常人员流动。2023 年钛媒体将王轶伦列为已离开。2025 年郎咸朋在访谈中回顾了王轶伦和关书伟的离开。",
+          "match": "按材料发布时间区分，未填未经确认的最后工作日和离职原因。",
+          "sources": [
+            {
+              "title": "界面新闻 · 理想回应岗位变动，智能驾驶感知和地图分工",
+              "url": "https://www.jiemian.com/article/8268715.html"
+            },
+            {
+              "title": "36氪 · 加入理想的时间、此前任职与公司当时的回应，新浪转载",
+              "url": "https://finance.sina.com.cn/tech/it/2022-10-25/doc-imqmmthc2028257.shtml"
+            },
+            {
+              "title": "钛媒体 · 2023 年 8 月智能驾驶团队变动回顾",
+              "url": "https://www.tmtpost.com/6645644.html?rss=souhu"
+            },
+            {
+              "title": "晚点 Auto · 2025 年 11 月 4 日对话郎咸朋，初代研发团队具体分工",
+              "url": "https://chejiahao.autohome.com.cn/info/23737040"
+            }
+          ]
+        },
+        {
+          "date": "2021",
+          "kind": "研发团队",
+          "title": "理想第一代智能驾驶自研骨干如何分工",
+          "text": "郎咸朋回忆，王轶伦是算法主力，关书伟是软件主力，贾鹏负责数据闭环。后续报道把三人列在高速 NOA 的卫城项目团队中。",
+          "match": "三人的分工来自受访者，项目名和范围来自后续报道。",
+          "sources": [
+            {
+              "title": "晚点 Auto · 2025 年 11 月 4 日对话郎咸朋，初代研发团队具体分工",
+              "url": "https://chejiahao.autohome.com.cn/info/23737040"
+            },
+            {
+              "title": "2026 年 4 月对高速 NOA 卫城项目的回顾，新浪转载",
+              "url": "https://finance.sina.com.cn/stock/relnews/hk/2026-04-01/doc-inhsxeis1899715.shtml"
+            }
+          ]
+        },
+        {
+          "date": "2018–2020",
+          "kind": "职业",
+          "title": "从高精地图创业公司到车企的算法团队",
+          "text": "媒体回顾列出宽凳科技首席 AI 架构师和华为汽车 BU 高级专家两段经历。2020 年 12 月加入理想汽车，工作涉及感知和地图算法。",
+          "match": "媒体对后两段任职和分工有交叉印证，未据此推断持股。",
+          "sources": [
+            {
+              "title": "机器之心 · 浙大、斯坦福计算机硕士和宽凳等早年经历，腾讯云转载",
+              "url": "https://cloud.tencent.com.cn/developer/article/2193583"
+            },
+            {
+              "title": "界面新闻 · 理想回应岗位变动，智能驾驶感知和地图分工",
+              "url": "https://www.jiemian.com/article/8268715.html"
+            },
+            {
+              "title": "36氪 · 加入理想的时间、此前任职与公司当时的回应，新浪转载",
+              "url": "https://finance.sina.com.cn/tech/it/2022-10-25/doc-imqmmthc2028257.shtml"
+            }
+          ]
+        },
+        {
+          "date": "2014-11-25",
+          "kind": "学业荣誉",
+          "title": "《基于张量分解的城市计算研究》入选浙大百篇特优本科论文",
+          "text": "第 88 项的学生是计算机科学与技术专业王轶伦，指导教师列鲁伟明、庄越挺。",
+          "match": "校方原件直接列名。",
+          "sources": [
+            {
+              "title": "浙江大学本科生院 · 浙大本发〔2014〕23 号，PDF 第 9 页第 88 项",
+              "url": "https://bksy.zju.edu.cn/_upload/article/files/d1/64/0aa5b91242b699ea4856d0272fdb/3a450d9f-5c2b-4680-ae66-250843c4e452.pdf#page=9"
+            }
+          ]
+        },
+        {
+          "date": "2014",
+          "kind": "论文",
+          "title": "在微软研究院与郑宇、Yexiang Xue 合作估算一段路的用时",
+          "text": "当车载 GPS 样本只覆盖部分道路，怎样估算某条路线当下要花多久？王轶伦在 KDD 的相关论文中署名第一。同年还有两篇 UbiComp 工作关心纽约市的噪声分布。",
+          "match": "校方活动和毕业论文均列王轶伦。郑宇的指导名单列 Yilun Wang 来自浙大、后去斯坦福，计算机专业、毕业年和研究主题与中文材料相符。",
+          "sources": [
+            {
+              "title": "微软研究院 · 郑宇简历第 19 页第 56 位本科生和斯坦福去向",
+              "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2016/07/YuZheng-CV_2016.pdf#page=19"
+            },
+            {
+              "title": "微软研究院 · 郑宇简历第 11 页 KDD 与 UbiComp 工作",
+              "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2016/07/YuZheng-CV_2016.pdf#page=11"
+            },
+            {
+              "title": "微软研究院 · 稀疏轨迹路径耗时研究，首页列微软和浙大双署名",
+              "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/frp0557-zheng1.pdf#page=1"
+            }
+          ]
+        },
         {
           "date": "2013 年新年",
           "kind": "班级服务",
@@ -1143,6 +1490,50 @@
               "url": "https://web.archive.org/web/20131206163545id_/http://itper.org/index.php/Index/viewPost/id/17"
             }
           ]
+        },
+        {
+          "date": "2013",
+          "kind": "校园活动",
+          "title": "同年列入科研推荐表和中国计算机学会活动计划",
+          "text": "3 月 15 日校方发布的推荐表列王轶伦申请加州大学戴维斯分校暑期科研。CCF 浙大学生分会活动计划的 3 月 30 日和 5 月安排中也出现了这个名字。",
+          "match": "两个来源同年同校同方向。推荐不代表成行，计划不证明活动已办。",
+          "sources": [
+            {
+              "title": "浙江大学本科生院 · 2013 年加州大学戴维斯分校暑期科研推荐表第 38 项",
+              "url": "https://ugrs.zju.edu.cn/dwjlfwpt/2013/0315/c42992a1864627/page.htm"
+            },
+            {
+              "title": "中国计算机学会 · 浙大学生分会 2013 年活动计划",
+              "url": "https://yocsef.ccf.org.cn/c/2013-05-09/648500.shtml"
+            }
+          ]
+        },
+        {
+          "date": "2011",
+          "kind": "创赛",
+          "title": "王轶伦、刘煜涛、蔡灏旻队 · 参赛奖",
+          "text": "浙江大学第九届大学生数学建模竞赛，王轶伦列为参赛队员。参赛奖名单第 24 队。王轶伦、刘煜涛来自竺可桢学院，蔡灏旻来自求是学院。 年份按学年汇总表的发布年。",
+          "match": "校方暑研推荐名单与竞赛名单均列王轶伦和竺可桢学院。",
+          "sources": [
+            {
+              "title": "浙江大学本科生院 · 2011 年 6 月 7 日公布学科竞赛汇总附件与目录",
+              "url": "https://ugrs.zju.edu.cn/2011/0607/c1299a156558/page.htm"
+            },
+            {
+              "title": "浙江大学 · 2010 至 2011 学年学科竞赛获奖名单，Word 原件",
+              "url": "https://ugrs.zju.edu.cn/_upload/article/files/da/ca/6e75e98e4daaba67b6c3caaaafcd/3268bd95-509e-4431-89e5-5bf8d127db29.doc"
+            },
+            {
+              "title": "浙江大学本科生院 · 2013 年加州大学戴维斯分校暑期科研推荐表第 38 项",
+              "url": "https://ugrs.zju.edu.cn/dwjlfwpt/2013/0315/c42992a1864627/page.htm"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "智能驾驶自研团队回顾 · 赵行和王轶伦早期讨论，新浪转载",
+          "url": "https://finance.sina.com.cn/stock/t/2025-08-29/doc-infnqzvq6170530.shtml"
         }
       ]
     },
@@ -1152,7 +1543,7 @@
       "status": "人物资料",
       "major": "计算机科学与技术",
       "note": "本人中英文主页列明竺院 ITP 辅修，学校资料册给出 2010 至 2014 年本科学习时间。按本科入学年归档。",
-      "summary": "研究时间序列、智能体与机器学习。曾在微软亚洲研究院从事机器学习研究。现带领团队研究如何让模型同时理解曲线、文字和条件变化。",
+      "summary": "任侃在交大读博时研究实时广告拍卖。到微软亚洲研究院后，他参与了 SeqML 和 Qlib 等开源工作。2023 年底到上海科技大学组建课题组，把序列建模用于金融交易、曲线预测和智能体学习。2026 年 12 月个人主页公布了六项 ICLR 2027 接收成果。",
       "category": "科研/人工智能",
       "org": "上海科技大学信息科学与技术学院",
       "role": "助理教授、研究员、博士生导师",
@@ -1160,6 +1551,9 @@
       "education": "2010 至 2014 年就读浙大计算机，辅修 ITP。2014 至 2019 年就读上海交通大学计算机科学与技术专业，师从俞勇，获博士学位。",
       "career": "博士期间在阿里妈妈做研究实习。2019 年 7 月加入微软亚洲研究院机器学习组，曾任高级研究员。2023 年 12 月加入上海科技大学。",
       "tag": "国际学术",
+      "aliases": [
+        "Kan Ren"
+      ],
       "revision": "新增名录",
       "rank": 12,
       "enroll": [
@@ -1256,6 +1650,19 @@
           ]
         },
         {
+          "date": "2026-02",
+          "kind": "学术交流",
+          "title": "获选微软亚洲研究院 StarTrack Scholar",
+          "text": "任侃在二月的个人动态中公布入选信息。",
+          "match": "本人主页自述，未据此推定恢复在微软任职。",
+          "sources": [
+            {
+              "title": "任侃个人主页｜教育、ITP 辅修、论文、代码与近况",
+              "url": "https://saying.ren/"
+            }
+          ]
+        },
+        {
           "date": "2023-12",
           "kind": "任职",
           "title": "进入上海科技大学组建研究团队",
@@ -1273,6 +1680,23 @@
           ]
         },
         {
+          "date": "2021–2023",
+          "kind": "开源研究",
+          "title": "从单个交易指令扩展到多个指令协作",
+          "text": "AAAI 2021 论文研究利用示范策略来训练交易执行模型。KDD 2023 工作继续研究多个订单间怎样交换意图。两篇均由 Yuchen Fang 署名在前，任侃个人目录注明自己为通讯作者。上科大介绍称相关成果已开源到微软 Qlib。",
+          "match": "论文项目页、个人目录与上科大访谈对照。",
+          "sources": [
+            {
+              "url": "https://saying.ren/publications-chronological.html",
+              "title": "任侃个人论文目录 · 年份、排序和特殊贡献说明"
+            },
+            {
+              "title": "上海科技大学信息学院 · 研究方向、微软开源项目与课题组培养",
+              "url": "https://sist.shanghaitech.edu.cn/_t335/2024/0301/c2858a1089322/page.htm"
+            }
+          ]
+        },
+        {
           "date": "2019-07",
           "kind": "任职",
           "title": "在微软亚洲研究院做机器学习研究",
@@ -1286,6 +1710,40 @@
             {
               "title": "上海科技大学信息学院｜教师资料册第 33 页，任侃教育和任职时间",
               "url": "https://sist.shanghaitech.edu.cn/_upload/article/files/d0/82/218152ad4bd29c54d8a89d0e6be7/ddce2ce5-e97b-4a78-8607-1504bbbfd125.pdf#page=33"
+            }
+          ]
+        },
+        {
+          "date": "2019-05-20",
+          "kind": "博士论文",
+          "title": "一次广告竞价的成本和效果分别怎样估计",
+          "text": "博士论文《实时竞价广告中的建模与决策优化》把出价拆成几个相关问题，包括如何判断市场成交价的分布，以及怎样利用用户反馈估计投放效益。",
+          "match": "论文封面列专业、导师俞勇及答辩日期，与上科大介绍一致。",
+          "sources": [
+            {
+              "title": "上海交通大学 · 任侃博士论文封面与摘要",
+              "url": "https://saying.ren/thesis/phd_thesis_Kan_Ren.pdf#page=1"
+            },
+            {
+              "title": "上海科技大学信息学院 · 研究方向、微软开源项目与课题组培养",
+              "url": "https://sist.shanghaitech.edu.cn/_t335/2024/0301/c2858a1089322/page.htm"
+            }
+          ]
+        },
+        {
+          "date": "2014–2019",
+          "kind": "科研项目",
+          "title": "博士论文附录列明四项参与经历",
+          "text": "论文印刷页 129 列出个性化推荐系统面上项目 61772333、网络广告拍卖博弈与计算重点项目 61632017、多域离散数据学习青年项目 61702327，以及上海扬帆计划 17YF1428200。",
+          "match": "项目编号和参与身份来自论文末页，起止年为博士学习阶段，各项目执行期和负责人未作推定。",
+          "sources": [
+            {
+              "title": "上海交通大学 · 博士论文末页，攻读学位期间参与的项目",
+              "url": "https://saying.ren/thesis/phd_thesis_Kan_Ren.pdf#page=147"
+            },
+            {
+              "title": "上海科技大学信息学院 · 研究方向、微软开源项目与课题组培养",
+              "url": "https://sist.shanghaitech.edu.cn/_t335/2024/0301/c2858a1089322/page.htm"
             }
           ]
         }

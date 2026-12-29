@@ -1142,5 +1142,1025 @@
         "url": "https://www.linkedin.com/in/tianrunyan/zh-cn"
       }
     ]
+  },
+  {
+    "id": "2020-吴航宇",
+    "date": "2023-10-01",
+    "online": "",
+    "print": "2023-10-01",
+    "doi": "10.1109/iros55552.2023.10342325",
+    "url": "https://doi.org/10.1109/iros55552.2023.10342325",
+    "orcid": "",
+    "title": "LiDAR-Inertial SLAM with Efficiently Extracted Planes",
+    "author": "Hangyu Wu",
+    "position": 2,
+    "total": 6,
+    "journal": "2023 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
+    "type": "会议论文",
+    "why": "浙江大学实验室本人条目明确列出该文，姓名、顺序和会议均与出版元数据相符。",
+    "sources": [
+      {
+        "title": "浙江大学 APRIL 实验室 · Hangyu Wu 的本科学校、方向与论文",
+        "url": "https://april.zju.edu.cn/team/hangyu-wu/"
+      },
+      {
+        "title": "APRIL 实验室 · 2023 年 IROS 论文存档",
+        "url": "https://april.zju.edu.cn/core/papercite-data/pdf/chen2023lidar.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "2020-潘泽城",
+    "date": "2025-10-22",
+    "online": "",
+    "print": "2025-10-22",
+    "doi": "10.1109/icta68203.2025.11329921",
+    "url": "https://doi.org/10.1109/icta68203.2025.11329921",
+    "orcid": "",
+    "title": "Hybrid Inference Framework with Heterogeneous Memristor Mapping for Efficient Inverse Modeling in RRAM CIM Systems",
+    "author": "Zecheng Pan",
+    "position": 1,
+    "total": 5,
+    "journal": "2025 IEEE International Conference on Integrated Circuits, Technologies and Applications (ICTA)",
+    "type": "会议论文",
+    "why": "第一作者和议程报告人一致，单位为清华。",
+    "sources": [
+      {
+        "title": "教育部 2022 至 2023 学年度本专科生国家奖学金浙江大学段落 · 高考直通车转载",
+        "url": "https://app.gaokaozhitongche.com/news/h/pzMmaEBz"
+      },
+      {
+        "title": "Lacuna 作者履历 · 2020 至 2024 浙大本科、2024 起清华硕士，关联 OpenReview",
+        "url": "https://lacuna.tiptreesystems.com/author/zecheng-pan/aut_bc1bf77ce94147a1b95d7f91e153d254"
+      },
+      {
+        "title": "Nature · 中英文对照作者表、单位和发表日期",
+        "url": "https://www.nature.com/articles/s41586-025-09931-x"
+      },
+      {
+        "title": "清华大学 · 任天令团队介绍 FLEXI 和边缘智能应用",
+        "url": "https://www.tsinghua.edu.cn/info/1175/124208.htm"
+      },
+      {
+        "title": "arXiv 2511.19561 · 模型持续融合的预印本",
+        "url": "https://arxiv.org/abs/2511.19561"
+      },
+      {
+        "title": "ICTA 2025 · 澳门会议议程第 56 页，报告者 Zecheng Pan（旧页暂未直达）",
+        "url": "https://www.ieee-icta.org/upload/file/20251020/6389658442375530616545149.pdf#page=56"
+      },
+      {
+        "url": "https://doi.org/10.1109/ICTA68203.2025.11329921",
+        "title": "ICTA 论文出版记录 · 第一作者及机构"
+      }
+    ]
+  },
+  {
+    "id": "2020-潘泽城",
+    "date": "2026-03-01",
+    "online": "",
+    "print": "2026-03-01",
+    "doi": "10.1109/edtm65772.2026.11496803",
+    "url": "https://doi.org/10.1109/edtm65772.2026.11496803",
+    "orcid": "",
+    "title": "Heterogeneous Bit- and Channel-Aware Mapping Framework for Area-Efficient and Robust RRAM-based CIM",
+    "author": "Zecheng Pan",
+    "position": 1,
+    "total": 7,
+    "journal": "2026 10th IEEE Electron Devices Technology & Manufacturing Conference (EDTM)",
+    "type": "会议论文",
+    "why": "两届会议的作者和议程可以交叉验证。",
+    "sources": [
+      {
+        "title": "教育部 2022 至 2023 学年度本专科生国家奖学金浙江大学段落 · 高考直通车转载",
+        "url": "https://app.gaokaozhitongche.com/news/h/pzMmaEBz"
+      },
+      {
+        "title": "Lacuna 作者履历 · 2020 至 2024 浙大本科、2024 起清华硕士，关联 OpenReview",
+        "url": "https://lacuna.tiptreesystems.com/author/zecheng-pan/aut_bc1bf77ce94147a1b95d7f91e153d254"
+      },
+      {
+        "title": "Nature · 中英文对照作者表、单位和发表日期",
+        "url": "https://www.nature.com/articles/s41586-025-09931-x"
+      },
+      {
+        "title": "清华大学 · 任天令团队介绍 FLEXI 和边缘智能应用",
+        "url": "https://www.tsinghua.edu.cn/info/1175/124208.htm"
+      },
+      {
+        "title": "arXiv 2511.19561 · 模型持续融合的预印本",
+        "url": "https://arxiv.org/abs/2511.19561"
+      },
+      {
+        "title": "EDTM 2026 · 会议议程第 73 页，报告者 Zecheng Pan",
+        "url": "https://ieee-edtm.org/files/technicalprog.pdf#page=73"
+      },
+      {
+        "url": "https://doi.org/10.1109/EDTM65772.2026.11496803",
+        "title": "EDTM 论文出版记录 · 完整作者及页次"
+      }
+    ]
+  },
+  {
+    "id": "2020-潘泽城",
+    "date": "2026-01-28",
+    "online": "2026-01-28",
+    "print": "2026-01-29",
+    "doi": "10.1038/s41586-025-09931-x",
+    "url": "https://doi.org/10.1038/s41586-025-09931-x",
+    "orcid": "",
+    "title": "A flexible digital compute-in-memory chip for edge intelligence",
+    "author": "Zecheng Pan",
+    "position": 10,
+    "total": 19,
+    "journal": "Nature",
+    "type": "期刊论文",
+    "why": "Nature 将英文与中文作者名并列，姓名、单位和多个合作者吻合。",
+    "sources": [
+      {
+        "title": "教育部 2022 至 2023 学年度本专科生国家奖学金浙江大学段落 · 高考直通车转载",
+        "url": "https://app.gaokaozhitongche.com/news/h/pzMmaEBz"
+      },
+      {
+        "title": "Lacuna 作者履历 · 2020 至 2024 浙大本科、2024 起清华硕士，关联 OpenReview",
+        "url": "https://lacuna.tiptreesystems.com/author/zecheng-pan/aut_bc1bf77ce94147a1b95d7f91e153d254"
+      },
+      {
+        "title": "Nature · 中英文对照作者表、单位和发表日期",
+        "url": "https://www.nature.com/articles/s41586-025-09931-x"
+      },
+      {
+        "title": "清华大学 · 任天令团队介绍 FLEXI 和边缘智能应用",
+        "url": "https://www.tsinghua.edu.cn/info/1175/124208.htm"
+      },
+      {
+        "title": "arXiv 2511.19561 · 模型持续融合的预印本",
+        "url": "https://arxiv.org/abs/2511.19561"
+      }
+    ]
+  },
+  {
+    "id": "2020-潘泽城",
+    "date": "2025-11-24",
+    "online": "2025-11-24",
+    "print": "",
+    "doi": "10.48550/arxiv.2511.19561",
+    "url": "https://arxiv.org/abs/2511.19561",
+    "orcid": "",
+    "title": "Merging without Forgetting: Continual Fusion of Task-Specific Models via Optimal Transport",
+    "author": "Zecheng Pan",
+    "position": 1,
+    "total": 12,
+    "journal": "arXiv 2511.19561",
+    "type": "预印本",
+    "why": "作者索引列出这篇预印本，与 Nature 作者表中多位合作者一致。",
+    "sources": [
+      {
+        "title": "教育部 2022 至 2023 学年度本专科生国家奖学金浙江大学段落 · 高考直通车转载",
+        "url": "https://app.gaokaozhitongche.com/news/h/pzMmaEBz"
+      },
+      {
+        "title": "Lacuna 作者履历 · 2020 至 2024 浙大本科、2024 起清华硕士，关联 OpenReview",
+        "url": "https://lacuna.tiptreesystems.com/author/zecheng-pan/aut_bc1bf77ce94147a1b95d7f91e153d254"
+      },
+      {
+        "title": "Nature · 中英文对照作者表、单位和发表日期",
+        "url": "https://www.nature.com/articles/s41586-025-09931-x"
+      },
+      {
+        "title": "清华大学 · 任天令团队介绍 FLEXI 和边缘智能应用",
+        "url": "https://www.tsinghua.edu.cn/info/1175/124208.htm"
+      },
+      {
+        "title": "arXiv 2511.19561 · 模型持续融合的预印本",
+        "url": "https://arxiv.org/abs/2511.19561"
+      }
+    ]
+  },
+  {
+    "id": "2020-王子骏",
+    "date": "2025-08",
+    "online": "",
+    "print": "",
+    "doi": "10.1145/3690624.3709242",
+    "url": "https://yangy.org/works/gnn/KDD25_GraphPatches.pdf#page=1",
+    "orcid": "",
+    "title": "Handling Feature Heterogeneity with Learnable Graph Patches",
+    "author": "Zijun Wang",
+    "position": 4,
+    "total": 7,
+    "journal": "KDD 2025",
+    "type": "会议论文",
+    "why": "英文作者主页直接列出，浙大学籍时间和专业匹配，英文名未获双语确认。",
+    "sources": [
+      {
+        "title": "浙江大学 · 计算机学院大二王子骏第一个挑战高空断桥",
+        "url": "https://www.zju.edu.cn/2022/0701/c69261a2600306/pagem.htm"
+      },
+      {
+        "title": "Zijun Wang 学术主页 · 浙大计算机 2020.09 至 2024.06，研究及实习经历",
+        "url": "https://asillycat.github.io/"
+      },
+      {
+        "title": "KDD 2025 · 杨洋团队图学习论文，首页列明作者和机构",
+        "url": "https://yangy.org/works/gnn/KDD25_GraphPatches.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "2020-王子骏",
+    "date": "2026-05-28",
+    "online": "2026-05-28",
+    "print": "",
+    "doi": "10.48550/arxiv.2605.30621",
+    "url": "https://arxiv.org/abs/2605.30621",
+    "orcid": "",
+    "title": "Harness Updating Is Not Harness Benefit: Disentangling Evolution Capabilities in Self-Evolving LLM Agents",
+    "author": "Zijun Wang",
+    "position": 3,
+    "total": 17,
+    "journal": "arXiv 2605.30621",
+    "type": "预印本",
+    "why": "英文作者主页直接列出，浙大学籍时间和专业匹配，英文名未获双语确认。",
+    "sources": [
+      {
+        "title": "浙江大学 · 计算机学院大二王子骏第一个挑战高空断桥",
+        "url": "https://www.zju.edu.cn/2022/0701/c69261a2600306/pagem.htm"
+      },
+      {
+        "title": "Zijun Wang 学术主页 · 浙大计算机 2020.09 至 2024.06，研究及实习经历",
+        "url": "https://asillycat.github.io/"
+      }
+    ]
+  },
+  {
+    "id": "2020-王子骏",
+    "date": "2026-04-22",
+    "online": "2026-04-22",
+    "print": "",
+    "doi": "10.48550/arxiv.2604.20200",
+    "url": "https://arxiv.org/abs/2604.20200",
+    "orcid": "",
+    "title": "Chasing the Public Score: User Pressure and Evaluation Exploitation in Coding Agent Workflows",
+    "author": "Zijun Wang",
+    "position": 6,
+    "total": 11,
+    "journal": "arXiv 2604.20200",
+    "type": "预印本",
+    "why": "英文作者主页直接列出，浙大学籍时间和专业匹配，英文名未获双语确认。",
+    "sources": [
+      {
+        "title": "浙江大学 · 计算机学院大二王子骏第一个挑战高空断桥",
+        "url": "https://www.zju.edu.cn/2022/0701/c69261a2600306/pagem.htm"
+      },
+      {
+        "title": "Zijun Wang 学术主页 · 浙大计算机 2020.09 至 2024.06，研究及实习经历",
+        "url": "https://asillycat.github.io/"
+      }
+    ]
+  },
+  {
+    "id": "2020-王子骏",
+    "date": "2026",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://proceedings.mlr.press/v306/zhou26af.html",
+    "orcid": "",
+    "title": "InfoLaw: Information Scaling Laws for Large Language Models with Quality-Weighted Mixture Data and Repetition",
+    "author": "Zijun Wang",
+    "position": 5,
+    "total": 10,
+    "journal": "ICML 2026 · PMLR 306",
+    "type": "会议论文",
+    "why": "英文作者主页直接列出，浙大学籍时间和专业匹配，英文名未获双语确认。",
+    "sources": [
+      {
+        "title": "浙江大学 · 计算机学院大二王子骏第一个挑战高空断桥",
+        "url": "https://www.zju.edu.cn/2022/0701/c69261a2600306/pagem.htm"
+      },
+      {
+        "title": "Zijun Wang 学术主页 · 浙大计算机 2020.09 至 2024.06，研究及实习经历",
+        "url": "https://asillycat.github.io/"
+      },
+      {
+        "title": "ICML 2026 正式论文集 · InfoLaw",
+        "url": "https://proceedings.mlr.press/v306/zhou26af.html"
+      },
+      {
+        "url": "https://arxiv.org/abs/2605.02364",
+        "title": "arXiv 2605.02364 · InfoLaw: Information Scaling Laws for Large Language"
+      }
+    ]
+  },
+  {
+    "id": "2020-王子骏",
+    "date": "2024-10-11",
+    "online": "2024-10-11",
+    "print": "",
+    "doi": "10.48550/arxiv.2410.09040",
+    "url": "https://arxiv.org/abs/2410.09040",
+    "orcid": "",
+    "title": "AttnGCG: Enhancing Jailbreaking Attacks on LLMs with Attention Manipulation",
+    "author": "Zijun Wang",
+    "position": 1,
+    "total": 6,
+    "journal": "arXiv 2410.09040",
+    "type": "预印本",
+    "why": "英文作者主页直接列出，浙大学籍时间和专业匹配，英文名未获双语确认。",
+    "sources": [
+      {
+        "title": "浙江大学 · 计算机学院大二王子骏第一个挑战高空断桥",
+        "url": "https://www.zju.edu.cn/2022/0701/c69261a2600306/pagem.htm"
+      },
+      {
+        "title": "Zijun Wang 学术主页 · 浙大计算机 2020.09 至 2024.06，研究及实习经历",
+        "url": "https://asillycat.github.io/"
+      }
+    ]
+  },
+  {
+    "id": "2020-王子骏",
+    "date": "2023-11-27",
+    "online": "2023-11-27",
+    "print": "",
+    "doi": "10.48550/arxiv.2311.16101",
+    "url": "https://arxiv.org/abs/2311.16101",
+    "orcid": "",
+    "title": "How Many Unicorns Are in This Image? A Safety Evaluation Benchmark for Vision LLMs",
+    "author": "Zijun Wang",
+    "position": 3,
+    "total": 9,
+    "journal": "arXiv 2311.16101",
+    "type": "预印本",
+    "why": "英文作者主页直接列出，浙大学籍时间和专业匹配，英文名未获双语确认。",
+    "sources": [
+      {
+        "title": "浙江大学 · 计算机学院大二王子骏第一个挑战高空断桥",
+        "url": "https://www.zju.edu.cn/2022/0701/c69261a2600306/pagem.htm"
+      },
+      {
+        "title": "Zijun Wang 学术主页 · 浙大计算机 2020.09 至 2024.06，研究及实习经历",
+        "url": "https://asillycat.github.io/"
+      }
+    ]
+  },
+  {
+    "id": "2020-王子骏",
+    "date": "2026-10-08",
+    "online": "2026-10-08",
+    "print": "",
+    "doi": "10.48550/arxiv.2610.12235",
+    "url": "https://arxiv.org/abs/2610.12235",
+    "orcid": "",
+    "title": "Language Models as AI Research World Models",
+    "author": "Zijun Wang",
+    "position": 1,
+    "total": 13,
+    "journal": "arXiv 2610.12235",
+    "type": "预印本",
+    "why": "英文作者主页直接列出，浙大学籍时间和专业匹配，英文名未获双语确认。",
+    "sources": [
+      {
+        "title": "浙江大学 · 计算机学院大二王子骏第一个挑战高空断桥",
+        "url": "https://www.zju.edu.cn/2022/0701/c69261a2600306/pagem.htm"
+      },
+      {
+        "title": "Zijun Wang 学术主页 · 浙大计算机 2020.09 至 2024.06，研究及实习经历",
+        "url": "https://asillycat.github.io/"
+      }
+    ]
+  },
+  {
+    "id": "2020-王子骏",
+    "date": "2026-10-16",
+    "online": "2026-10-16",
+    "print": "",
+    "doi": "10.48550/arxiv.2610.23344",
+    "url": "https://arxiv.org/abs/2610.23344",
+    "orcid": "",
+    "title": "Language Models Learn to Improve Language Models",
+    "author": "Zijun Wang",
+    "position": 2,
+    "total": 10,
+    "journal": "arXiv 2610.23344",
+    "type": "预印本",
+    "why": "英文作者主页直接列出，浙大学籍时间和专业匹配，英文名未获双语确认。",
+    "sources": [
+      {
+        "title": "浙江大学 · 计算机学院大二王子骏第一个挑战高空断桥",
+        "url": "https://www.zju.edu.cn/2022/0701/c69261a2600306/pagem.htm"
+      },
+      {
+        "title": "Zijun Wang 学术主页 · 浙大计算机 2020.09 至 2024.06，研究及实习经历",
+        "url": "https://asillycat.github.io/"
+      }
+    ]
+  },
+  {
+    "id": "2020-王子骏",
+    "date": "2026-04-06",
+    "online": "2026-04-06",
+    "print": "",
+    "doi": "10.48550/arxiv.2604.04759",
+    "url": "https://arxiv.org/abs/2604.04759",
+    "orcid": "",
+    "title": "Your Agent, Their Asset: A Real-World Safety Analysis of OpenClaw",
+    "author": "Zijun Wang",
+    "position": 1,
+    "total": 14,
+    "journal": "arXiv 2604.04759",
+    "type": "预印本",
+    "why": "英文作者主页直接列出，浙大学籍时间和专业匹配，英文名未获双语确认。",
+    "sources": [
+      {
+        "title": "浙江大学 · 计算机学院大二王子骏第一个挑战高空断桥",
+        "url": "https://www.zju.edu.cn/2022/0701/c69261a2600306/pagem.htm"
+      },
+      {
+        "title": "Zijun Wang 学术主页 · 浙大计算机 2020.09 至 2024.06，研究及实习经历",
+        "url": "https://asillycat.github.io/"
+      }
+    ]
+  },
+  {
+    "id": "2020-王子骏",
+    "date": "2026",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://proceedings.mlr.press/v306/wang26hk.html",
+    "orcid": "",
+    "title": "Target-Oriented Pretraining Data Selection via Neuron-Activated Graph",
+    "author": "Zijun Wang",
+    "position": 1,
+    "total": 10,
+    "journal": "ICML 2026 · PMLR 306",
+    "type": "会议论文",
+    "why": "英文作者主页直接列出，浙大学籍时间和专业匹配，英文名未获双语确认。",
+    "sources": [
+      {
+        "title": "浙江大学 · 计算机学院大二王子骏第一个挑战高空断桥",
+        "url": "https://www.zju.edu.cn/2022/0701/c69261a2600306/pagem.htm"
+      },
+      {
+        "title": "Zijun Wang 学术主页 · 浙大计算机 2020.09 至 2024.06，研究及实习经历",
+        "url": "https://asillycat.github.io/"
+      },
+      {
+        "title": "ICML 2026 正式论文集 · NAG",
+        "url": "https://proceedings.mlr.press/v306/wang26hk.html"
+      },
+      {
+        "url": "https://arxiv.org/abs/2604.15706",
+        "title": "arXiv 2604.15706 · Target-Oriented Pretraining Data Selection via Neuro"
+      }
+    ]
+  },
+  {
+    "id": "2020-王子骏",
+    "date": "2025-04-02",
+    "online": "2025-04-02",
+    "print": "",
+    "doi": "10.48550/arxiv.2504.01903",
+    "url": "https://arxiv.org/abs/2504.01903",
+    "orcid": "",
+    "title": "STAR-1: Safer Alignment of Reasoning LLMs with 1K Data",
+    "author": "Zijun Wang",
+    "position": 1,
+    "total": 9,
+    "journal": "arXiv 2504.01903",
+    "type": "预印本",
+    "why": "英文作者主页直接列出，浙大学籍时间和专业匹配，英文名未获双语确认。",
+    "sources": [
+      {
+        "title": "浙江大学 · 计算机学院大二王子骏第一个挑战高空断桥",
+        "url": "https://www.zju.edu.cn/2022/0701/c69261a2600306/pagem.htm"
+      },
+      {
+        "title": "Zijun Wang 学术主页 · 浙大计算机 2020.09 至 2024.06，研究及实习经历",
+        "url": "https://asillycat.github.io/"
+      }
+    ]
+  },
+  {
+    "id": "2020-王子骏",
+    "date": "2026-06-15",
+    "online": "2026-06-15",
+    "print": "",
+    "doi": "10.48550/arxiv.2606.16295",
+    "url": "https://arxiv.org/abs/2606.16295",
+    "orcid": "",
+    "title": "VisualClaw: A Real-Time, Personalized Agent for the Physical World",
+    "author": "Zijun Wang",
+    "position": 3,
+    "total": 17,
+    "journal": "arXiv 2606.16295",
+    "type": "预印本",
+    "why": "英文作者主页直接列出，浙大学籍时间和专业匹配，英文名未获双语确认。",
+    "sources": [
+      {
+        "title": "浙江大学 · 计算机学院大二王子骏第一个挑战高空断桥",
+        "url": "https://www.zju.edu.cn/2022/0701/c69261a2600306/pagem.htm"
+      },
+      {
+        "title": "Zijun Wang 学术主页 · 浙大计算机 2020.09 至 2024.06，研究及实习经历",
+        "url": "https://asillycat.github.io/"
+      }
+    ]
+  },
+  {
+    "id": "2020-王子骏",
+    "date": "2026-04-23",
+    "online": "2026-04-23",
+    "print": "",
+    "doi": "10.48550/arxiv.2604.21375",
+    "url": "https://arxiv.org/abs/2604.21375",
+    "orcid": "",
+    "title": "VLAA-GUI: Knowing When to Stop, Recover, and Search, A Modular Framework for GUI Automation",
+    "author": "Zijun Wang",
+    "position": 3,
+    "total": 14,
+    "journal": "arXiv 2604.21375",
+    "type": "预印本",
+    "why": "英文作者主页直接列出，浙大学籍时间和专业匹配，英文名未获双语确认。",
+    "sources": [
+      {
+        "title": "浙江大学 · 计算机学院大二王子骏第一个挑战高空断桥",
+        "url": "https://www.zju.edu.cn/2022/0701/c69261a2600306/pagem.htm"
+      },
+      {
+        "title": "Zijun Wang 学术主页 · 浙大计算机 2020.09 至 2024.06，研究及实习经历",
+        "url": "https://asillycat.github.io/"
+      }
+    ]
+  },
+  {
+    "id": "2020-王子骏",
+    "date": "2025-11-04",
+    "online": "2025-11-04",
+    "print": "",
+    "doi": "10.48550/arxiv.2511.02779",
+    "url": "https://arxiv.org/abs/2511.02779",
+    "orcid": "",
+    "title": "When Visualizing is the First Step to Reasoning: MIRA, a Benchmark for Visual Chain-of-Thought",
+    "author": "Zijun Wang",
+    "position": 3,
+    "total": 14,
+    "journal": "arXiv 2511.02779",
+    "type": "预印本",
+    "why": "英文作者主页直接列出，浙大学籍时间和专业匹配，英文名未获双语确认。",
+    "sources": [
+      {
+        "title": "浙江大学 · 计算机学院大二王子骏第一个挑战高空断桥",
+        "url": "https://www.zju.edu.cn/2022/0701/c69261a2600306/pagem.htm"
+      },
+      {
+        "title": "Zijun Wang 学术主页 · 浙大计算机 2020.09 至 2024.06，研究及实习经历",
+        "url": "https://asillycat.github.io/"
+      }
+    ]
+  },
+  {
+    "id": "2020-王子骏",
+    "date": "2026-10-21",
+    "online": "2026-10-21",
+    "print": "",
+    "doi": "10.48550/arxiv.2610.30120",
+    "url": "https://arxiv.org/abs/2610.30120",
+    "orcid": "",
+    "title": "ALPS: Visual State Encoders for World Models",
+    "author": "Zijun Wang",
+    "position": 4,
+    "total": 8,
+    "journal": "arXiv 2610.30120",
+    "type": "预印本",
+    "why": "英文作者主页直接列出，浙大学籍时间和专业匹配，英文名未获双语确认。",
+    "sources": [
+      {
+        "title": "浙江大学 · 计算机学院大二王子骏第一个挑战高空断桥",
+        "url": "https://www.zju.edu.cn/2022/0701/c69261a2600306/pagem.htm"
+      },
+      {
+        "title": "Zijun Wang 学术主页 · 浙大计算机 2020.09 至 2024.06，研究及实习经历",
+        "url": "https://asillycat.github.io/"
+      }
+    ]
+  },
+  {
+    "id": "2020-王子骏",
+    "date": "2026-05-19",
+    "online": "2026-05-19",
+    "print": "",
+    "doi": "10.48550/arxiv.2605.20176",
+    "url": "https://arxiv.org/abs/2605.20176",
+    "orcid": "",
+    "title": "ClinSeekAgent: Automating Multimodal Evidence Seeking for Agentic Clinical Reasoning",
+    "author": "Zijun Wang",
+    "position": 6,
+    "total": 12,
+    "journal": "arXiv 2605.20176",
+    "type": "预印本",
+    "why": "英文作者主页直接列出，浙大学籍时间和专业匹配，英文名未获双语确认。",
+    "sources": [
+      {
+        "title": "浙江大学 · 计算机学院大二王子骏第一个挑战高空断桥",
+        "url": "https://www.zju.edu.cn/2022/0701/c69261a2600306/pagem.htm"
+      },
+      {
+        "title": "Zijun Wang 学术主页 · 浙大计算机 2020.09 至 2024.06，研究及实习经历",
+        "url": "https://asillycat.github.io/"
+      }
+    ]
+  },
+  {
+    "id": "2020-王子骏",
+    "date": "2025-08-24",
+    "online": "2025-08-24",
+    "print": "",
+    "doi": "10.48550/arxiv.2508.17380",
+    "url": "https://arxiv.org/abs/2508.17380",
+    "orcid": "",
+    "title": "Mimicking the Physicist's Eye:A VLM-centric Approach for Physics Formula Discovery",
+    "author": "Zijun Wang",
+    "position": 8,
+    "total": 15,
+    "journal": "arXiv 2508.17380",
+    "type": "预印本",
+    "why": "英文作者主页直接列出，浙大学籍时间和专业匹配，英文名未获双语确认。",
+    "sources": [
+      {
+        "title": "浙江大学 · 计算机学院大二王子骏第一个挑战高空断桥",
+        "url": "https://www.zju.edu.cn/2022/0701/c69261a2600306/pagem.htm"
+      },
+      {
+        "title": "Zijun Wang 学术主页 · 浙大计算机 2020.09 至 2024.06，研究及实习经历",
+        "url": "https://asillycat.github.io/"
+      }
+    ]
+  },
+  {
+    "id": "2020-王子骏",
+    "date": "2025-08-29",
+    "online": "2025-08-29",
+    "print": "",
+    "doi": "10.48550/arxiv.2508.21376",
+    "url": "https://arxiv.org/abs/2508.21376",
+    "orcid": "",
+    "title": "AHELM: A Holistic Evaluation of Audio-Language Models",
+    "author": "Zijun Wang",
+    "position": 4,
+    "total": 9,
+    "journal": "arXiv 2508.21376",
+    "type": "预印本",
+    "why": "英文作者主页直接列出，浙大学籍时间和专业匹配，英文名未获双语确认。",
+    "sources": [
+      {
+        "title": "浙江大学 · 计算机学院大二王子骏第一个挑战高空断桥",
+        "url": "https://www.zju.edu.cn/2022/0701/c69261a2600306/pagem.htm"
+      },
+      {
+        "title": "Zijun Wang 学术主页 · 浙大计算机 2020.09 至 2024.06，研究及实习经历",
+        "url": "https://asillycat.github.io/"
+      }
+    ]
+  },
+  {
+    "id": "2020-王子骏",
+    "date": "2025-10-13",
+    "online": "2025-10-13",
+    "print": "",
+    "doi": "10.48550/arxiv.2510.10880",
+    "url": "https://arxiv.org/abs/2510.10880",
+    "orcid": "",
+    "title": "Where on Earth? A Vision-Language Benchmark for Probing Model Geolocation Skills Across Scales",
+    "author": "Zijun Wang",
+    "position": 5,
+    "total": 12,
+    "journal": "arXiv 2510.10880",
+    "type": "预印本",
+    "why": "英文作者主页直接列出，浙大学籍时间和专业匹配，英文名未获双语确认。",
+    "sources": [
+      {
+        "title": "浙江大学 · 计算机学院大二王子骏第一个挑战高空断桥",
+        "url": "https://www.zju.edu.cn/2022/0701/c69261a2600306/pagem.htm"
+      },
+      {
+        "title": "Zijun Wang 学术主页 · 浙大计算机 2020.09 至 2024.06，研究及实习经历",
+        "url": "https://asillycat.github.io/"
+      }
+    ]
+  },
+  {
+    "id": "2020-王子骏",
+    "date": "2025-05-20",
+    "online": "2025-05-20",
+    "print": "",
+    "doi": "10.48550/arxiv.2505.14835",
+    "url": "https://arxiv.org/abs/2505.14835",
+    "orcid": "",
+    "title": "Robust and Efficient AI-Based Attack Recovery in Autonomous Drones",
+    "author": "Zijun Wang",
+    "position": 4,
+    "total": 7,
+    "journal": "arXiv 2505.14835",
+    "type": "预印本",
+    "why": "英文作者主页直接列出，浙大学籍时间和专业匹配，英文名未获双语确认。",
+    "sources": [
+      {
+        "title": "浙江大学 · 计算机学院大二王子骏第一个挑战高空断桥",
+        "url": "https://www.zju.edu.cn/2022/0701/c69261a2600306/pagem.htm"
+      },
+      {
+        "title": "Zijun Wang 学术主页 · 浙大计算机 2020.09 至 2024.06，研究及实习经历",
+        "url": "https://asillycat.github.io/"
+      }
+    ]
+  },
+  {
+    "id": "2020-赵宇骐",
+    "date": "2024-12-01",
+    "online": "2024-12-02",
+    "print": "2024-12-01",
+    "doi": "10.1063/5.0235403",
+    "url": "https://doi.org/10.1063/5.0235403",
+    "orcid": "0009-0001-5513-7026",
+    "title": "High-performance full-etched fiber-to-chip grating couplers at 3.7-micron wavelength on silicon",
+    "author": "Yuqi Zhao",
+    "position": 6,
+    "total": 10,
+    "journal": "APL Photonics",
+    "type": "期刊论文",
+    "why": "论文标注浙江大学光电学院。与作者简历中的 JLT 论文使用同一研究者号，合作者还包括戴道锌。",
+    "sources": [
+      {
+        "url": "https://doi.org/10.1063/5.0235403",
+        "title": "出版记录｜High-performance full-etched fiber-to-chip grating couplers at 3."
+      },
+      {
+        "url": "https://orcid.org/0009-0001-5513-7026",
+        "title": "ORCID｜Yuqi Zhao，光波导与耦合器"
+      },
+      {
+        "url": "https://doi.org/10.1109/jlt.2023.3315214",
+        "title": "IEEE Journal of Lightwave Technology｜赵宇骐参与的弯曲定向耦合器研究"
+      }
+    ]
+  },
+  {
+    "id": "2020-赵安恬",
+    "date": "2025-02-20",
+    "online": "2025-02-20",
+    "print": "",
+    "doi": "10.1038/s41378-024-00809-y",
+    "url": "https://doi.org/10.1038/s41378-024-00809-y",
+    "orcid": "0000-0003-2435-7859",
+    "title": "Design and developing a robot-assisted cell batch microinjection system for zebrafish embryo",
+    "author": "Antian Zhao",
+    "position": 2,
+    "total": 8,
+    "journal": "Microsystems & Nanoengineering",
+    "type": "期刊论文",
+    "why": "英文署名、浙大生工食品学院、共同作者周鸣川与浙大发明申请对应。另有曾指导参赛的蒋焕煜、应义斌。",
+    "sources": [
+      {
+        "title": "Microsystems & Nanoengineering｜2025 年 2 月 20 日期刊作者表，Antian Zhao 列第二",
+        "url": "https://www.nature.com/articles/s41378-024-00809-y"
+      },
+      {
+        "title": "PubMed 39979250｜作者所属机构及合作名单",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39979250/"
+      },
+      {
+        "title": "国家知识产权局｜同列周鸣川与赵安恬的浙大公开申请，首页",
+        "url": "https://patentimages.storage.googleapis.com/52/22/29/538c4579913e15/CN118130140A.pdf#page=1"
+      },
+      {
+        "title": "浙大团队报道｜ASABE 参赛成员及蒋焕煜、应义斌等指导教师",
+        "url": "https://www.thepaper.cn/newsDetail_forward_24300234"
+      }
+    ]
+  },
+  {
+    "id": "2020-蒲观涛",
+    "date": "2026-05-11",
+    "online": "2026-05-11",
+    "print": "",
+    "doi": "10.48550/arxiv.2605.10455",
+    "url": "https://arxiv.org/abs/2605.10455",
+    "orcid": "",
+    "title": "AxiomOcean: Forecasting the Three-Dimensional Structure of the Upper Ocean",
+    "author": "Guantao Pu",
+    "position": 3,
+    "total": 12,
+    "journal": "arXiv 2605.10455",
+    "type": "预印本",
+    "why": "吴森森与杜震洪在波塞冬项目中同为指导教师，在这里分列首位和末位。学校、姓名、研究对象与另一篇期刊文章也相合。",
+    "sources": [
+      {
+        "title": "AxiomOcean｜预印本题录、作者次序和初稿日期",
+        "url": "https://arxiv.org/abs/2605.10455"
+      },
+      {
+        "title": "2024 年挑战杯揭榜挂帅专项赛｜波塞冬参赛团队及指导教师，浙大报道转载",
+        "url": "https://www.sohu.com/a/830968718_121117455"
+      },
+      {
+        "title": "PubMed｜Environmental Research 第 311 卷，文章 126083，作者和日期",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42966526/"
+      }
+    ]
+  },
+  {
+    "id": "2020-蒲观涛",
+    "date": "2026-10-31",
+    "online": "2026-10-31",
+    "print": "2026-12-15",
+    "doi": "10.1016/j.envres.2026.126083",
+    "url": "https://doi.org/10.1016/j.envres.2026.126083",
+    "orcid": "",
+    "title": "Interpreting optical-biogeochemical associations underlying satellite nitrate retrieval in coastal waters using explainable AI",
+    "author": "Guantao Pu",
+    "position": 8,
+    "total": 10,
+    "journal": "Environmental Research · 311, 126083",
+    "type": "期刊论文",
+    "why": "同一地球科学学院与研究方向，论文作者中有 Sensen Wu、Jin Qi、Keyi Yang、Yijun Chen 和 Zhenhong Du，与 AxiomOcean 的作者表相合。",
+    "sources": [
+      {
+        "title": "PubMed｜Environmental Research 第 311 卷，文章 126083，作者和日期",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42966526/"
+      },
+      {
+        "title": "AxiomOcean｜预印本题录、作者次序和初稿日期",
+        "url": "https://arxiv.org/abs/2605.10455"
+      },
+      {
+        "title": "2024 年挑战杯揭榜挂帅专项赛｜波塞冬参赛团队及指导教师，浙大报道转载",
+        "url": "https://www.sohu.com/a/830968718_121117455"
+      }
+    ]
+  },
+  {
+    "id": "2020-潘嘉蔚",
+    "date": "2023-09-08",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://journal.psych.ac.cn/xlkxjz/CN/Y2023/V31/Isuppl./76",
+    "orcid": "",
+    "title": "通过社会注意线索转移工作记忆中的注意焦点",
+    "author": "潘嘉蔚",
+    "position": 2,
+    "total": 4,
+    "journal": "心理科学进展 · 31 卷增刊，第 76 页",
+    "type": "增刊摘要",
+    "why": "浙大心理与行为科学系。两份摘要均列邱余波、潘嘉蔚和高在峰，第一作者次序不同。",
+    "sources": [
+      {
+        "title": "心理科学进展｜邱余波等，2023 年第 31 卷增刊第 76 页",
+        "url": "https://journal.psych.ac.cn/xlkxjz/CN/Y2023/V31/Isuppl./76"
+      },
+      {
+        "title": "心理科学进展｜潘嘉蔚等，2023 年第 31 卷增刊第 87 页",
+        "url": "https://journal.psych.ac.cn/xlkxjz/CN/abstract/abstract6868.shtml"
+      }
+    ]
+  },
+  {
+    "id": "2020-俞谦益",
+    "date": "2024-09",
+    "online": "",
+    "print": "",
+    "doi": "10.1016/j.aspen.2024.102286",
+    "url": "https://doi.org/10.1016/j.aspen.2024.102286",
+    "orcid": "",
+    "title": "Characterization and novel gene rearrangements in the mitochondrial genome of Chelonus munakatae (Hymenoptera: Braconidae): Insights into evolutionary dynamics and genomic variability",
+    "author": "Qianyi Yu",
+    "position": 1,
+    "total": 10,
+    "journal": "Journal of Asia-Pacific Entomology",
+    "type": "期刊论文",
+    "why": "以姓名拼写、浙大农学院、在校时段及同年清禾益农指导教师唐璞的共同署名交叉匹配。作者顺序由出版方与合作者的 ORCID 记录核对。",
+    "sources": [
+      {
+        "title": "中国农业大学｜“天天学农杯”第三届农科学子创新创业大赛全国总决赛，现代农业赛道第 2 项",
+        "url": "https://cab.cau.edu.cn/module/download/downfile.jsp?classid=0&filename=673e02e73739474a87f9fd3a556a79fc.pdf#page=1"
+      },
+      {
+        "url": "https://doi.org/10.1016/j.aspen.2024.102286",
+        "title": "Journal of Asia-Pacific Entomology｜2024 年 9 月，文章号 102286"
+      },
+      {
+        "title": "Ruizhong Yuan 的 ORCID 公开成果表｜文章号 102286 及十名作者",
+        "url": "https://orcid.org/0000-0003-4968-9702"
+      },
+      {
+        "title": "浙江大学农业与生物技术学院｜唐璞中文教师页",
+        "url": "https://person.zju.edu.cn/putang"
+      },
+      {
+        "title": "浙江大学｜Pu Tang 英文教师页",
+        "url": "https://person.zju.edu.cn/en/0013791"
+      },
+      {
+        "title": "国家自然科学基金项目公开成果整理｜浙江大学项目 32070467 的第 5 篇论文",
+        "url": "https://www.izaiwen.cn/detail.MjkzOTU0.html"
+      }
+    ]
+  },
+  {
+    "id": "2020-应周骏",
+    "date": "2026-12-16",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://arxiv.org/abs/2612.26847",
+    "orcid": "",
+    "title": "VLMark: Vision-Language Guided Geometry Grounding for Cross-Domain Facial Landmark Detection",
+    "author": "Zhoujun Ying",
+    "position": 1,
+    "total": 7,
+    "journal": "arXiv 2612.26847",
+    "type": "预印本",
+    "why": "作者拼音、浙大及 CAD&CG 实验室与中文讲座资料相合。第 2 版首页列七名作者，版本合并。",
+    "sources": [
+      {
+        "title": "arXiv 2612.26847｜VLMark 作者顺序与两次提交日期",
+        "url": "https://arxiv.org/abs/2612.26847"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2612.26847v2#page=1",
+        "title": "VLMark｜第二版论文首页，浙大 CAD&CG 与 Faceunity 作者单位"
+      },
+      {
+        "title": "浙大计算机学院走进全国重点实验室活动报道转载｜2025 年 11 月 19 日活动",
+        "url": "https://www.sohu.com/a/957583608_121123685"
+      }
+    ]
+  },
+  {
+    "id": "2020-宋文松",
+    "date": "2026-03",
+    "online": "",
+    "print": "",
+    "doi": "10.1609/aaai.v40i11.37866",
+    "url": "https://doi.org/10.1609/aaai.v40i11.37866",
+    "orcid": "",
+    "title": "Insert Anything: Image Insertion via In-Context Editing in DiT",
+    "author": "Wensong Song",
+    "position": 1,
+    "total": 6,
+    "journal": "Proceedings of the AAAI Conference on Artificial Intelligence 40(11), 9097–9105",
+    "type": "会议论文",
+    "why": "正式会议论文及口头报告安排均列六人。与早期五人预印本合并记录。",
+    "sources": [
+      {
+        "url": "https://doi.org/10.1609/aaai.v40i11.37866",
+        "title": "Proceedings of the AAAI Conference on Artificial Intelligence｜40 卷 11 期，9097–9105 页"
+      },
+      {
+        "title": "AAAI 2026 论文｜Insert Anything，六名作者与作者单位",
+        "url": "https://ojs.aaai.org/index.php/AAAI/article/download/37866/41828#page=1"
+      },
+      {
+        "title": "AAAI 2026 官方口头报告日程｜第 21 页，编号 3052，六位作者",
+        "url": "https://aaai.org/wp-content/uploads/2026/01/Main-track-oral-talks.pdf#page=21"
+      },
+      {
+        "title": "Wensong Song｜个人学术主页，本科时间、强化班、博士研究及导师",
+        "url": "https://song-wensong.github.io/"
+      }
+    ]
+  },
+  {
+    "id": "2020-宋文松",
+    "date": "2026-09",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://link.springer.com/book/10.1007/978-3-032-37467-7?page=2",
+    "orcid": "",
+    "title": "UniGeo: Unifying Geometric Guidance for Camera-Controllable View Synthesis via Video Models",
+    "author": "Wensong Song",
+    "position": 2,
+    "total": 5,
+    "journal": "Computer Vision – ECCV 2026",
+    "type": "会议论文",
+    "why": "Springer 目录列第二位作者，合作者个人页注明 ECCV 2026，与同组五人署名的预印本合并。",
+    "sources": [
+      {
+        "title": "Springer｜Computer Vision – ECCV 2026 论文集，UniGeo 章节与五位作者",
+        "url": "https://link.springer.com/book/10.1007/978-3-032-37467-7?page=2"
+      },
+      {
+        "title": "arXiv 2604.17565｜UniGeo 预印本及版本历史，2026 年 4 至 6 月",
+        "url": "https://arxiv.org/abs/2604.17565"
+      },
+      {
+        "title": "合作者 Zongxin Yang 论文目录｜AAAI 2026 口头报告与 ECCV 2026 条目",
+        "url": "https://z-x-yang.github.io/publications/"
+      }
+    ]
   }
 ]

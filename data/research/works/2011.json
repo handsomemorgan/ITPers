@@ -137,32 +137,6 @@
   },
   {
     "id": "2011-费铮豪",
-    "date": "2025-09-18",
-    "online": "2025-09-18",
-    "print": "",
-    "doi": "10.48550/arxiv.2509.14530",
-    "url": "https://arxiv.org/abs/2509.14530",
-    "orcid": "",
-    "title": "Learning to Pick: A Visuomotor Policy for Clustered Strawberry Picking",
-    "author": "Zhenghao Fei",
-    "position": 1,
-    "total": 4,
-    "journal": "arXiv 2509.14530",
-    "type": "预印本",
-    "why": "本人科研主页逐篇列出，作者姓名、研究场景和发表信息对齐。",
-    "sources": [
-      {
-        "title": "Zhenghao Fei · 本人任职起止年、研究和发表目录",
-        "url": "https://zhenghaofei.github.io/"
-      },
-      {
-        "title": "Learning to Pick · arXiv 投稿页及四人署名",
-        "url": "https://arxiv.org/abs/2509.14530"
-      }
-    ]
-  },
-  {
-    "id": "2011-费铮豪",
     "date": "2026-09-16",
     "online": "",
     "print": "",
@@ -1787,7 +1761,7 @@
     "author": "Yiming Shen",
     "position": 4,
     "total": 6,
-    "journal": "2025 IEEE International Electric Machines &amp; Drives Conference (IEMDC)",
+    "journal": "2025 IEEE International Electric Machines & Drives Conference (IEMDC)",
     "type": "会议论文",
     "why": "南洋理工电机研究、Christopher H. T. Lee 等人合作记录与实验室及期刊论文交叉对应。",
     "sources": [
@@ -1813,7 +1787,7 @@
     "author": "Yiming Shen",
     "position": 3,
     "total": 7,
-    "journal": "2025 IEEE International Electric Machines &amp; Drives Conference (IEMDC)",
+    "journal": "2025 IEEE International Electric Machines & Drives Conference (IEMDC)",
     "type": "会议论文",
     "why": "南洋理工电机研究、Christopher H. T. Lee 等人合作记录与实验室及期刊论文交叉对应。",
     "sources": [
@@ -1839,7 +1813,7 @@
     "author": "Yiming Shen",
     "position": 1,
     "total": 6,
-    "journal": "2025 IEEE International Electric Machines &amp; Drives Conference (IEMDC)",
+    "journal": "2025 IEEE International Electric Machines & Drives Conference (IEMDC)",
     "type": "会议论文",
     "why": "南洋理工电机研究、Christopher H. T. Lee 等人合作记录与实验室及期刊论文交叉对应。",
     "sources": [
@@ -1917,7 +1891,7 @@
     "author": "Yiming Shen",
     "position": 4,
     "total": 6,
-    "journal": "2025 IEEE International Electric Machines &amp; Drives Conference (IEMDC)",
+    "journal": "2025 IEEE International Electric Machines & Drives Conference (IEMDC)",
     "type": "会议论文",
     "why": "南洋理工电机研究、Christopher H. T. Lee 等人合作记录与实验室及期刊论文交叉对应。",
     "sources": [
@@ -2046,6 +2020,2674 @@
       {
         "title": "On-line detection method for industrial control loop multi-period oscillation",
         "url": "https://patents.google.com/patent/CN103970124A/en"
+      }
+    ]
+  },
+  {
+    "id": "2011-王汗青",
+    "date": "2019-02",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://www.zju.edu.cn/2019/0328/c32861a1136004/pagem.htm",
+    "orcid": "",
+    "title": "学习循环圈：换个角度看学习过程的解构与重构",
+    "author": "王汗青",
+    "position": 1,
+    "total": 1,
+    "journal": "《教育家》2019 年第 4 期",
+    "type": "专题文章",
+    "why": "作者、学院、毕业年和题名均由浙大校报列明。",
+    "sources": [
+      {
+        "title": "浙大校报 · 2019 年专题论文及作者本人毕业年级",
+        "url": "https://www.zju.edu.cn/2019/0328/c32861a1136004/pagem.htm"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2026-11",
+    "online": "",
+    "print": "",
+    "doi": "10.48550/arXiv.2611.24940",
+    "url": "https://arxiv.org/abs/2611.24940",
+    "orcid": "",
+    "title": "Z-sight: Unifying Vision-Language-Action and Latent World Modeling",
+    "author": "Yue Wang",
+    "position": 14,
+    "total": 15,
+    "journal": "arXiv",
+    "type": "预印本",
+    "why": "据个人发表目录列作者，时间取 arXiv 编号年月。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2026-11",
+    "online": "",
+    "print": "",
+    "doi": "10.48550/arXiv.2611.22275",
+    "url": "https://arxiv.org/abs/2611.22275",
+    "orcid": "",
+    "title": "Heave-Ho: Decentralized Long-Horizon Multi-Humanoid Collaboration",
+    "author": "Yue Wang",
+    "position": 10,
+    "total": 10,
+    "journal": "arXiv",
+    "type": "预印本",
+    "why": "据个人发表目录列作者，时间取 arXiv 编号年月。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2026-11",
+    "online": "",
+    "print": "",
+    "doi": "10.48550/arXiv.2611.07229",
+    "url": "https://arxiv.org/abs/2611.07229",
+    "orcid": "",
+    "title": "Spatial-UMI-Dream: Scaling World Action Models with Metric Geometry for UMI Manipulation",
+    "author": "Yue Wang",
+    "position": 7,
+    "total": 7,
+    "journal": "arXiv",
+    "type": "预印本",
+    "why": "据个人发表目录列作者，时间取 arXiv 编号年月。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2026-09",
+    "online": "",
+    "print": "",
+    "doi": "10.48550/arXiv.2609.38443",
+    "url": "https://arxiv.org/abs/2609.38443",
+    "orcid": "",
+    "title": "BIND: Binding 3D Robot Actions to 2D Image Features",
+    "author": "Yue Wang",
+    "position": 4,
+    "total": 6,
+    "journal": "arXiv",
+    "type": "预印本",
+    "why": "据个人发表目录列作者，时间取 arXiv 编号年月。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2026-09",
+    "online": "",
+    "print": "",
+    "doi": "10.48550/arXiv.2609.31620",
+    "url": "https://arxiv.org/abs/2609.31620",
+    "orcid": "",
+    "title": "FuseReg: Regularizing Layer Fusion Mitigates the Reconstruction-Generation Gap in Representation Autoencoders",
+    "author": "Yue Wang",
+    "position": 16,
+    "total": 16,
+    "journal": "arXiv",
+    "type": "预印本",
+    "why": "据个人发表目录列作者，时间取 arXiv 编号年月。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2026-07",
+    "online": "",
+    "print": "",
+    "doi": "10.48550/arXiv.2607.27670",
+    "url": "https://arxiv.org/abs/2607.27670",
+    "orcid": "",
+    "title": "JigShape: Evaluating Visual-Geometric Reasoning in VLMs through Jigsaw Puzzles",
+    "author": "Yue Wang",
+    "position": 10,
+    "total": 14,
+    "journal": "arXiv",
+    "type": "预印本",
+    "why": "据个人发表目录列作者，时间取 arXiv 编号年月。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2026-06",
+    "online": "",
+    "print": "",
+    "doi": "10.48550/arXiv.2606.20990",
+    "url": "https://arxiv.org/abs/2606.20990",
+    "orcid": "",
+    "title": "Duet: Dual-Robot Understanding via Efficient Teaching",
+    "author": "Yue Wang",
+    "position": 13,
+    "total": 13,
+    "journal": "arXiv",
+    "type": "预印本",
+    "why": "据个人发表目录列作者，时间取 arXiv 编号年月。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2026",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://arxiv.org/abs/2606.08278",
+    "orcid": "",
+    "title": "SIMPLE: Simulation-Based Policy Learning and Evaluation for Humanoid Loco-manipulation",
+    "author": "Yue Wang",
+    "position": 12,
+    "total": 12,
+    "journal": "The Conference on Robot Learning",
+    "type": "会议论文",
+    "why": "个人发表目录的标题、作者顺序与年份。会议版本按目录归类，预印本链接供阅读。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2026",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://arxiv.org/abs/2606.05873",
+    "orcid": "",
+    "title": "LadderMan: Learning Humanoid Perceptive Ladder Climbing",
+    "author": "Yue Wang",
+    "position": 7,
+    "total": 9,
+    "journal": "The Conference on Robot Learning",
+    "type": "会议论文",
+    "why": "个人发表目录的标题、作者顺序与年份。会议版本按目录归类，预印本链接供阅读。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2026",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://arxiv.org/abs/2510.05070",
+    "orcid": "",
+    "title": "ResMimic: From General Motion Tracking to Humanoid Whole-Body Loco-Manipulation via Residual Learning",
+    "author": "Yue Wang",
+    "position": 3,
+    "total": 7,
+    "journal": "IEEE-RAS International Conference on Humanoid Robots",
+    "type": "会议论文",
+    "why": "个人发表目录的标题、作者顺序与年份。会议版本按目录归类，预印本链接供阅读。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2026",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://arxiv.org/abs/2603.07530",
+    "orcid": "",
+    "title": "ICLR: In-Context Imitation Learning with Visual Reasoning",
+    "author": "Yue Wang",
+    "position": 6,
+    "total": 6,
+    "journal": "International Conference on Intelligent Robots and Systems",
+    "type": "会议论文",
+    "why": "个人发表目录的标题、作者顺序与年份。会议版本按目录归类，预印本链接供阅读。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2026",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://arxiv.org/abs/2603.11655",
+    "orcid": "",
+    "title": "Concurrent Prehensile and Nonprehensile Manipulation: A Practical Approach to Multi-Stage Dexterous Tasks",
+    "author": "Yue Wang",
+    "position": 3,
+    "total": 5,
+    "journal": "International Conference on Intelligent Robots and Systems",
+    "type": "会议论文",
+    "why": "个人发表目录的标题、作者顺序与年份。会议版本按目录归类，预印本链接供阅读。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2026",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://arxiv.org/abs/2510.13310",
+    "orcid": "",
+    "title": "InstantSfM: Towards GPU-Native SfM for the Deep Learning Era",
+    "author": "Yue Wang",
+    "position": 9,
+    "total": 9,
+    "journal": "International Conference on Intelligent Robots and Systems",
+    "type": "会议论文",
+    "why": "个人发表目录的标题、作者顺序与年份。会议版本按目录归类，预印本链接供阅读。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2026",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://openreview.net/forum?id=1AaRO6hSB2",
+    "orcid": "",
+    "title": "The Neverwhere Visual Parkour Benchmark Suite",
+    "author": "Yue Wang",
+    "position": 15,
+    "total": 15,
+    "journal": "International Conference on Intelligent Robots and Systems",
+    "type": "会议论文",
+    "why": "个人发表目录的标题、作者顺序与年份。会议版本按目录归类，预印本链接供阅读。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2026",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://arxiv.org/abs/2606.02577",
+    "orcid": "",
+    "title": "RoboDream: Controllable and Scalable Robot Data Synthesis via Embodiment-Aware World Models",
+    "author": "Yue Wang",
+    "position": 9,
+    "total": 9,
+    "journal": "International Conference on Intelligent Robots and Systems",
+    "type": "会议论文",
+    "why": "个人发表目录的标题、作者顺序与年份。会议版本按目录归类，预印本链接供阅读。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2026",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://arxiv.org/abs/2512.05398",
+    "orcid": "",
+    "title": "The Dynamic Prior: Understanding 3D Structures for Casual Dynamic Videos",
+    "author": "Yue Wang",
+    "position": 4,
+    "total": 5,
+    "journal": "The European Conference on Computer Vision",
+    "type": "会议论文",
+    "why": "个人发表目录的标题、作者顺序与年份。会议版本按目录归类，预印本链接供阅读。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2026",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://arxiv.org/abs/2603.15603",
+    "orcid": "",
+    "title": "Fast SAM 3D Body: Accelerating SAM 3D Body for Real-Time Full-Body Human Mesh Recovery",
+    "author": "Yue Wang",
+    "position": 7,
+    "total": 7,
+    "journal": "The European Conference on Computer Vision",
+    "type": "会议论文",
+    "why": "个人发表目录的标题、作者顺序与年份。会议版本按目录归类，预印本链接供阅读。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2026",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://arxiv.org/abs/2601.23286",
+    "orcid": "",
+    "title": "VideoGPA: Distilling Geometry Priors for 3D-Consistent Video Generation",
+    "author": "Yue Wang",
+    "position": 10,
+    "total": 10,
+    "journal": "International Conference on Machine Learning",
+    "type": "会议论文",
+    "why": "个人发表目录的标题、作者顺序与年份。会议版本按目录归类，预印本链接供阅读。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2026",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://arxiv.org/abs/2603.12263",
+    "orcid": "",
+    "title": "Psi-0: An Open Foundation Model Towards Universal Humanoid Loco-Manipulation",
+    "author": "Yue Wang",
+    "position": 15,
+    "total": 15,
+    "journal": "Robotics: Science and Systems",
+    "type": "会议论文",
+    "why": "个人发表目录的标题、作者顺序与年份。会议版本按目录归类，预印本链接供阅读。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2026",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://arxiv.org/abs/2604.28190",
+    "orcid": "",
+    "title": "Representation Fréchet Loss for Visual Generation",
+    "author": "Yue Wang",
+    "position": 5,
+    "total": 5,
+    "journal": "Conference on Neural Information Processing Systems",
+    "type": "会议论文",
+    "why": "个人发表目录的标题、作者顺序与年份。会议版本按目录归类，预印本链接供阅读。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2026",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://arxiv.org/abs/2510.08807",
+    "orcid": "",
+    "title": "Humanoid Everyday: A Comprehensive Robotic Dataset for Open-World Humanoid Manipulation",
+    "author": "Yue Wang",
+    "position": 10,
+    "total": 10,
+    "journal": "International Conference on Robotics and Automation",
+    "type": "会议论文",
+    "why": "个人发表目录的标题、作者顺序与年份。会议版本按目录归类，预印本链接供阅读。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2026",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://arxiv.org/abs/2511.08583",
+    "orcid": "",
+    "title": "SeFA-Policy: Fast and Accurate Visuomotor Policy Learning with Selective Flow Alignment",
+    "author": "Yue Wang",
+    "position": 4,
+    "total": 4,
+    "journal": "International Conference on Robotics and Automation",
+    "type": "会议论文",
+    "why": "个人发表目录的标题、作者顺序与年份。会议版本按目录归类，预印本链接供阅读。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2026",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://arxiv.org/abs/2512.11797",
+    "orcid": "",
+    "title": "AnchorDream: Repurposing Video Diffusion for Embodiment-Aware Robot Data Synthesis",
+    "author": "Yue Wang",
+    "position": 6,
+    "total": 7,
+    "journal": "International Conference on Robotics and Automation",
+    "type": "会议论文",
+    "why": "个人发表目录的标题、作者顺序与年份。会议版本按目录归类，预印本链接供阅读。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2026",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://arxiv.org/abs/2511.07416",
+    "orcid": "",
+    "title": "Robot Learning from a Physical World Model",
+    "author": "Yue Wang",
+    "position": 12,
+    "total": 12,
+    "journal": "International Conference on Robotics and Automation",
+    "type": "会议论文",
+    "why": "个人发表目录的标题、作者顺序与年份。会议版本按目录归类，预印本链接供阅读。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2026",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://arxiv.org/abs/2603.01151",
+    "orcid": "",
+    "title": "D-REX: Differentiable Real-to-Sim-to-Real Engine for Learning Dexterous Grasping",
+    "author": "Yue Wang",
+    "position": 12,
+    "total": 12,
+    "journal": "International Conference on Learning Representations",
+    "type": "会议论文",
+    "why": "个人发表目录的标题、作者顺序与年份。会议版本按目录归类，预印本链接供阅读。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2026",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://arxiv.org/abs/2511.01163",
+    "orcid": "",
+    "title": "ROVER: Benchmarking Reciprocal Cross-Modal Reasoning for Omnimodal Generation",
+    "author": "Yue Wang",
+    "position": 9,
+    "total": 10,
+    "journal": "International Conference on Learning Representations",
+    "type": "会议论文",
+    "why": "个人发表目录的标题、作者顺序与年份。会议版本按目录归类，预印本链接供阅读。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2026",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://arxiv.org/abs/2510.03312",
+    "orcid": "",
+    "title": "Universal Beta Splatting",
+    "author": "Yue Wang",
+    "position": 9,
+    "total": 11,
+    "journal": "International Conference on Learning Representations",
+    "type": "会议论文",
+    "why": "个人发表目录的标题、作者顺序与年份。会议版本按目录归类，预印本链接供阅读。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2026",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://arxiv.org/abs/2507.15856",
+    "orcid": "",
+    "title": "Latent Denoising Makes Good Visual Tokenizers",
+    "author": "Yue Wang",
+    "position": 5,
+    "total": 5,
+    "journal": "International Conference on Learning Representations",
+    "type": "会议论文",
+    "why": "个人发表目录的标题、作者顺序与年份。会议版本按目录归类，预印本链接供阅读。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2025",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/45197f019e9c0a5933a2277f700cab4b-Abstract-Conference.html",
+    "orcid": "",
+    "title": "Seeing the Wind from a Falling Leaf",
+    "author": "Yue Wang",
+    "position": 8,
+    "total": 8,
+    "journal": "Conference on Neural Information Processing Systems",
+    "type": "会议论文",
+    "why": "个人发表目录的标题、作者顺序与年份。会议版本按目录归类，预印本链接供阅读。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2025",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://arxiv.org/abs/2507.07978",
+    "orcid": "",
+    "title": "Martian World Model: Controllable Video Synthesis with Physically Accurate 3D Reconstructions",
+    "author": "Yue Wang",
+    "position": 9,
+    "total": 13,
+    "journal": "Conference on Neural Information Processing Systems",
+    "type": "会议论文",
+    "why": "个人发表目录的标题、作者顺序与年份。会议版本按目录归类，预印本链接供阅读。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2025",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://sihengz02.github.io/RoLA/",
+    "orcid": "",
+    "title": "Robot Learning from Any Images",
+    "author": "Yue Wang",
+    "position": 14,
+    "total": 14,
+    "journal": "The Conference on Robot Learning",
+    "type": "会议论文",
+    "why": "个人发表目录的标题、作者顺序与年份。会议版本按目录归类，预印本链接供阅读。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2025",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://arxiv.org/abs/2505.09698",
+    "orcid": "",
+    "title": "ManipBench: Benchmarking Vision-Language Models for Low-Level Robot Manipulation",
+    "author": "Yue Wang",
+    "position": 7,
+    "total": 8,
+    "journal": "The Conference on Robot Learning",
+    "type": "会议论文",
+    "why": "个人发表目录的标题、作者顺序与年份。会议版本按目录归类，预印本链接供阅读。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2025",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://arxiv.org/abs/2508.08254",
+    "orcid": "",
+    "title": "Learning an Implicit Physics Model for Image-based Fluid Simulation",
+    "author": "Yue Wang",
+    "position": 5,
+    "total": 5,
+    "journal": "The International Conference on Computer Vision",
+    "type": "会议论文",
+    "why": "个人发表目录的标题、作者顺序与年份。会议版本按目录归类，预印本链接供阅读。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2025",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://arxiv.org/abs/2412.03934",
+    "orcid": "",
+    "title": "InfiniCube: Unbounded and Controllable Dynamic 3D Driving Scene Generation with World-Guided Video Models",
+    "author": "Yue Wang",
+    "position": 7,
+    "total": 11,
+    "journal": "The International Conference on Computer Vision",
+    "type": "会议论文",
+    "why": "个人发表目录的标题、作者顺序与年份。会议版本按目录归类，预印本链接供阅读。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2025",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://arxiv.org/pdf/2412.05256",
+    "orcid": "",
+    "title": "Extrapolated Urban View Synthesis Benchmark",
+    "author": "Yue Wang",
+    "position": 8,
+    "total": 11,
+    "journal": "The International Conference on Computer Vision",
+    "type": "会议论文",
+    "why": "个人发表目录的标题、作者顺序与年份。会议版本按目录归类，预印本链接供阅读。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2025",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://arxiv.org/abs/2412.14172",
+    "orcid": "",
+    "title": "Learning from Massive Human Videos for Universal Humanoid Pose Control",
+    "author": "Yue Wang",
+    "position": 10,
+    "total": 10,
+    "journal": "International Conference on Humanoid Robots",
+    "type": "会议论文",
+    "why": "个人发表目录的标题、作者顺序与年份。会议版本按目录归类，预印本链接供阅读。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2025",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://arxiv.org/abs/2501.18630",
+    "orcid": "",
+    "title": "Deformable Beta Splatting",
+    "author": "Yue Wang",
+    "position": 4,
+    "total": 5,
+    "journal": "ACM SIGGRAPH",
+    "type": "会议论文",
+    "why": "个人发表目录的标题、作者顺序与年份。会议版本按目录归类，预印本链接供阅读。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2025",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://arxiv.org/abs/2504.18904",
+    "orcid": "",
+    "title": "RoboVerse: Towards a Unified Platform, Dataset and Benchmark for Scalable and Generalizable Robot Learning",
+    "author": "Yue Wang",
+    "position": 35,
+    "total": 37,
+    "journal": "Robotics: Science and Systems",
+    "type": "会议论文",
+    "why": "个人发表目录的标题、作者顺序与年份。会议版本按目录归类，预印本链接供阅读。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2025",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://arxiv.org/abs/2501.00601",
+    "orcid": "",
+    "title": "DreamDrive: Generative 4D Scene Modeling from Street View Images",
+    "author": "Yue Wang",
+    "position": 10,
+    "total": 10,
+    "journal": "International Conference on Robotics and Automation",
+    "type": "会议论文",
+    "why": "个人发表目录的标题、作者顺序与年份。会议版本按目录归类，预印本链接供阅读。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2025",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://jay-ye.github.io/smart/",
+    "orcid": "",
+    "title": "SMART: Advancing Scalable Map Priors for Driving Topology Reasoning",
+    "author": "Yue Wang",
+    "position": 7,
+    "total": 8,
+    "journal": "International Conference on Robotics and Automation",
+    "type": "会议论文",
+    "why": "个人发表目录的标题、作者顺序与年份。会议版本按目录归类，预印本链接供阅读。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2025",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://openreview.net/pdf?id=Q6a9W6kzv5",
+    "orcid": "",
+    "title": "PhysBench: Benchmarking and Enhancing Vision-Language Models for Physical World Understanding",
+    "author": "Yue Wang",
+    "position": 6,
+    "total": 6,
+    "journal": "International Conference on Learning Representations",
+    "type": "会议论文",
+    "why": "个人发表目录的标题、作者顺序与年份。会议版本按目录归类，预印本链接供阅读。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2025",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://arxiv.org/abs/2408.16760",
+    "orcid": "",
+    "title": "OmniRe: Omni Urban Scene Reconstruction",
+    "author": "Yue Wang",
+    "position": 12,
+    "total": 12,
+    "journal": "International Conference on Learning Representations",
+    "type": "会议论文",
+    "why": "个人发表目录的标题、作者顺序与年份。会议版本按目录归类，预印本链接供阅读。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2025",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://arxiv.org/abs/2412.07746",
+    "orcid": "",
+    "title": "LoRA3D: Low-Rank Self-Calibration of 3D Geometric Foundation models",
+    "author": "Yue Wang",
+    "position": 7,
+    "total": 7,
+    "journal": "International Conference on Learning Representations",
+    "type": "会议论文",
+    "why": "个人发表目录的标题、作者顺序与年份。会议版本按目录归类，预印本链接供阅读。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2025",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://arxiv.org/abs/2501.00602",
+    "orcid": "",
+    "title": "STORM: Spatio-Temporal Reconstruction Model for Large-Scale Outdoor Scenes",
+    "author": "Yue Wang",
+    "position": 12,
+    "total": 13,
+    "journal": "International Conference on Learning Representations",
+    "type": "会议论文",
+    "why": "个人发表目录的标题、作者顺序与年份。会议版本按目录归类，预印本链接供阅读。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2025",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://arxiv.org/abs/2411.19458",
+    "orcid": "",
+    "title": "Multiview Equivariance Improves 3D Correspondence Understanding with Minimal Feature Finetuning",
+    "author": "Yue Wang",
+    "position": 4,
+    "total": 5,
+    "journal": "International Conference on Learning Representations",
+    "type": "会议论文",
+    "why": "个人发表目录的标题、作者顺序与年份。会议版本按目录归类，预印本链接供阅读。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2025",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://arxiv.org/abs/2410.02031",
+    "orcid": "",
+    "title": "Scene Flow as a Partial Differential Equation",
+    "author": "Yue Wang",
+    "position": 7,
+    "total": 10,
+    "journal": "International Conference on Learning Representations",
+    "type": "会议论文",
+    "why": "个人发表目录的标题、作者顺序与年份。会议版本按目录归类，预印本链接供阅读。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2025",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://arxiv.org/abs/2406.14526",
+    "orcid": "",
+    "title": "Fantastic Copyrighted Beasts and How (Not) to Generate Them",
+    "author": "Yue Wang",
+    "position": 6,
+    "total": 10,
+    "journal": "International Conference on Learning Representations",
+    "type": "会议论文",
+    "why": "个人发表目录的标题、作者顺序与年份。会议版本按目录归类，预印本链接供阅读。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2025",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://arxiv.org/abs/2405.03685",
+    "orcid": "",
+    "title": "Language-Image Models with 3D Understanding",
+    "author": "Yue Wang",
+    "position": 5,
+    "total": 11,
+    "journal": "International Conference on Learning Representations",
+    "type": "会议论文",
+    "why": "个人发表目录的标题、作者顺序与年份。会议版本按目录归类，预印本链接供阅读。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2024",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://arxiv.org/abs/2410.18956",
+    "orcid": "",
+    "title": "Large Spatial Model: Real-time Unposed Images to Semantic 3D",
+    "author": "Yue Wang",
+    "position": 13,
+    "total": 13,
+    "journal": "Conference on Neural Information Processing Systems",
+    "type": "会议论文",
+    "why": "个人发表目录的标题、作者顺序与年份。会议版本按目录归类，预印本链接供阅读。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2024",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://arxiv.org/abs/2405.17187",
+    "orcid": "",
+    "title": "Memorize What Matters: Emergent Scene Decomposition from Multitraverse",
+    "author": "Yue Wang",
+    "position": 3,
+    "total": 8,
+    "journal": "Conference on Neural Information Processing Systems",
+    "type": "会议论文",
+    "why": "个人发表目录的标题、作者顺序与年份。会议版本按目录归类，预印本链接供阅读。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2024",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://arxiv.org/abs/2406.12095",
+    "orcid": "",
+    "title": "DistillNeRF: Perceiving 3D Scenes from Single-Glance Images by Distilling Neural Fields and Foundation Model Features",
+    "author": "Yue Wang",
+    "position": 7,
+    "total": 10,
+    "journal": "Conference on Neural Information Processing Systems",
+    "type": "会议论文",
+    "why": "个人发表目录的标题、作者顺序与年份。会议版本按目录归类，预印本链接供阅读。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2024",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://arxiv.org/abs/2407.04689",
+    "orcid": "",
+    "title": "RAM: Retrieval-Based Affordance Transfer for Generalizable Zero-Shot Robotic Manipulation",
+    "author": "Yue Wang",
+    "position": 8,
+    "total": 8,
+    "journal": "The Conference on Robot Learning",
+    "type": "会议论文",
+    "why": "个人发表目录的标题、作者顺序与年份。会议版本按目录归类，预印本链接供阅读。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2024",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://arxiv.org/abs/2403.08125",
+    "orcid": "",
+    "title": "Q-SLAM: Quadric Representations for Monocular SLAM",
+    "author": "Yue Wang",
+    "position": 3,
+    "total": 9,
+    "journal": "The Conference on Robot Learning",
+    "type": "会议论文",
+    "why": "个人发表目录的标题、作者顺序与年份。会议版本按目录归类，预印本链接供阅读。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2024",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://arxiv.org/abs/2407.00959",
+    "orcid": "",
+    "title": "Tokenize the World into Object-level Knowledge to Address Long-tail Events in Autonomous Driving",
+    "author": "Yue Wang",
+    "position": 6,
+    "total": 8,
+    "journal": "The Conference on Robot Learning",
+    "type": "会议论文",
+    "why": "个人发表目录的标题、作者顺序与年份。会议版本按目录归类，预印本链接供阅读。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2024",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://arxiv.org/abs/2311.10813",
+    "orcid": "",
+    "title": "A Language Agent for Autonomous Driving",
+    "author": "Yue Wang",
+    "position": 5,
+    "total": 5,
+    "journal": "Conference on Language Modeling",
+    "type": "会议论文",
+    "why": "个人发表目录的标题、作者顺序与年份。会议版本按目录归类，预印本链接供阅读。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2024",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://arxiv.org/abs/2401.02957",
+    "orcid": "",
+    "title": "Denoising Vision Transformers",
+    "author": "Yue Wang",
+    "position": 8,
+    "total": 8,
+    "journal": "The European Conference on Computer Vision",
+    "type": "会议论文",
+    "why": "个人发表目录的标题、作者顺序与年份。会议版本按目录归类，预印本链接供阅读。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2024",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://arxiv.org/abs/2403.09079",
+    "orcid": "",
+    "title": "PreSight: Enhancing Autonomous Vehicle Perception with City-Scale NeRF Priors",
+    "author": "Yue Wang",
+    "position": 5,
+    "total": 6,
+    "journal": "The European Conference on Computer Vision",
+    "type": "会议论文",
+    "why": "个人发表目录的标题、作者顺序与年份。会议版本按目录归类，预印本链接供阅读。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2024",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://openreview.net/pdf/433a790aac2db75eb630e31cdb55d4b96258c0a9.pdf",
+    "orcid": "",
+    "title": "Parallelized Spatiotemporal Slot Binding for Videos",
+    "author": "Yue Wang",
+    "position": 2,
+    "total": 7,
+    "journal": "International Conference on Machine Learning",
+    "type": "会议论文",
+    "why": "个人发表目录的标题、作者顺序与年份。会议版本按目录归类，预印本链接供阅读。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2024",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://arxiv.org/abs/2404.00815",
+    "orcid": "",
+    "title": "Towards Realistic Scene Generation with LiDAR Diffusion Models",
+    "author": "Yue Wang",
+    "position": 3,
+    "total": 3,
+    "journal": "The Conference on Computer Vision and Pattern Recognition",
+    "type": "会议论文",
+    "why": "个人发表目录的标题、作者顺序与年份。会议版本按目录归类，预印本链接供阅读。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2024",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Li_Driving_Everywhere_with_Large_Language_Model_Policy_Adaptation_CVPR_2024_paper.pdf",
+    "orcid": "",
+    "title": "Driving Everywhere with Large Language Model Policy Adaptation",
+    "author": "Yue Wang",
+    "position": 2,
+    "total": 7,
+    "journal": "The Conference on Computer Vision and Pattern Recognition",
+    "type": "会议论文",
+    "why": "个人发表目录的标题、作者顺序与年份。会议版本按目录归类，预印本链接供阅读。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2024",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://openaccess.thecvf.com/content/CVPR2024/html/Weng_PARA-Drive_Parallelized_Architecture_for_Real-time_Autonomous_Driving_CVPR_2024_paper.html",
+    "orcid": "",
+    "title": "PARA-Drive: Parallelized Architecture for Real-time Autonomous Driving",
+    "author": "Yue Wang",
+    "position": 4,
+    "total": 5,
+    "journal": "The Conference on Computer Vision and Pattern Recognition",
+    "type": "会议论文",
+    "why": "个人主页的 BibTeX 缺作者，按 CVF 正式会议论文第 4 位、共 5 位作者补正。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      },
+      {
+        "url": "https://openaccess.thecvf.com/content/CVPR2024/html/Weng_PARA-Drive_Parallelized_Architecture_for_Real-time_Autonomous_Driving_CVPR_2024_paper.html",
+        "title": "CVF · PARA-Drive，CVPR 2024 作者原表，第 15449 至 15458 页"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2024",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://arxiv.org/abs/2311.02077",
+    "orcid": "",
+    "title": "EmerNeRF: Emergent Spatial-Temporal Scene Decomposition via Self-Supervision",
+    "author": "Yue Wang",
+    "position": 11,
+    "total": 11,
+    "journal": "International Conference on Learning Representations",
+    "type": "会议论文",
+    "why": "个人发表目录的标题、作者顺序与年份。会议版本按目录归类，预印本链接供阅读。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2024",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://arxiv.org/abs/2311.04079",
+    "orcid": "",
+    "title": "Augmenting Lane Perception and Topology Understanding with Standard Definition Navigation Map",
+    "author": "Yue Wang",
+    "position": 7,
+    "total": 8,
+    "journal": "International Conference on Robotics and Automation",
+    "type": "会议论文",
+    "why": "个人发表目录的标题、作者顺序与年份。会议版本按目录归类，预印本链接供阅读。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2023-11",
+    "online": "",
+    "print": "",
+    "doi": "10.48550/arXiv.2311.16504",
+    "url": "https://arxiv.org/abs/2311.16504",
+    "orcid": "",
+    "title": "LiNeRF: Rethinking Directional Integration in Neural Radiance Fields",
+    "author": "Yue Wang",
+    "position": 4,
+    "total": 4,
+    "journal": "arXiv",
+    "type": "预印本",
+    "why": "据个人发表目录列作者，时间取 arXiv 编号年月。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2023-10",
+    "online": "",
+    "print": "",
+    "doi": "10.48550/arXiv.2310.01415",
+    "url": "https://arxiv.org/abs/2310.01415",
+    "orcid": "",
+    "title": "GPT-Driver: Learning to Drive with GPT",
+    "author": "Yue Wang",
+    "position": 4,
+    "total": 4,
+    "journal": "arXiv",
+    "type": "预印本",
+    "why": "据个人发表目录列作者，时间取 arXiv 编号年月。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2023",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://arxiv.org/abs/2304.14365",
+    "orcid": "",
+    "title": "Occ3D: A Large-Scale 3D Occupancy Prediction Benchmark for Autonomous Driving",
+    "author": "Yue Wang",
+    "position": 6,
+    "total": 8,
+    "journal": "Conference on Neural Information Processing Systems",
+    "type": "会议论文",
+    "why": "个人发表目录的标题、作者顺序与年份。会议版本按目录归类，预印本链接供阅读。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2023",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://openreview.net/pdf?id=dIgCPoy8E3",
+    "orcid": "",
+    "title": "Cross-Dataset Sensor Alignment: Making Visual 3D Object Detector Generalizable",
+    "author": "Yue Wang",
+    "position": 3,
+    "total": 4,
+    "journal": "The Conference on Robot Learning",
+    "type": "会议论文",
+    "why": "个人发表目录的标题、作者顺序与年份。会议版本按目录归类，预印本链接供阅读。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2023",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://arxiv.org/abs/2303.07418",
+    "orcid": "",
+    "title": "FreeNeRF: Improving Few-shot Neural Rendering with Free Frequency Regularization",
+    "author": "Yue Wang",
+    "position": 3,
+    "total": 3,
+    "journal": "The Conference on Computer Vision and Pattern Recognition",
+    "type": "会议论文",
+    "why": "个人发表目录的标题、作者顺序与年份。会议版本按目录归类，预印本链接供阅读。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2023",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://arxiv.org/abs/2305.08808",
+    "orcid": "",
+    "title": "GeoMAE: Masked Geometric Target Prediction for Self-supervised Point Cloud Pre-Training",
+    "author": "Yue Wang",
+    "position": 3,
+    "total": 4,
+    "journal": "The Conference on Computer Vision and Pattern Recognition",
+    "type": "会议论文",
+    "why": "个人发表目录的标题、作者顺序与年份。会议版本按目录归类，预印本链接供阅读。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2023",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://arxiv.org/abs/2208.01582",
+    "orcid": "",
+    "title": "Vip3d: End-to-End Visual Trajectory Prediction via 3D Agent Queries",
+    "author": "Yue Wang",
+    "position": 6,
+    "total": 7,
+    "journal": "The Conference on Computer Vision and Pattern Recognition",
+    "type": "会议论文",
+    "why": "个人发表目录的标题、作者顺序与年份。会议版本按目录归类，预印本链接供阅读。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2023",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://arxiv.org/abs/2304.08481",
+    "orcid": "",
+    "title": "Neural Map Prior for Autonomous Driving",
+    "author": "Yue Wang",
+    "position": 4,
+    "total": 6,
+    "journal": "The Conference on Computer Vision and Pattern Recognition",
+    "type": "会议论文",
+    "why": "个人发表目录的标题、作者顺序与年份。会议版本按目录归类，预印本链接供阅读。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2023",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://arxiv.org/abs/2206.08920",
+    "orcid": "",
+    "title": "VectorMapNet: End-to-End Vectorized HD Map Learning",
+    "author": "Yue Wang",
+    "position": 3,
+    "total": 5,
+    "journal": "International Conference on Machine Learning",
+    "type": "会议论文",
+    "why": "个人发表目录的标题、作者顺序与年份。会议版本按目录归类，预印本链接供阅读。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2022",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://openreview.net/forum?id=nuAGobCwb8V",
+    "orcid": "",
+    "title": "Representation Learning for Object Detection from Unlabeled Point Cloud Sequences",
+    "author": "Yue Wang",
+    "position": 2,
+    "total": 6,
+    "journal": "The Conference on Robot Learning",
+    "type": "会议论文",
+    "why": "个人发表目录的标题、作者顺序与年份。会议版本按目录归类，预印本链接供阅读。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2022",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://openreview.net/forum?id=hW0tcXOJas2",
+    "orcid": "",
+    "title": "Self-Supervised Collaborative Scene Completion: Towards Task-Agnostic Multi-Robot Perception",
+    "author": "Yue Wang",
+    "position": 4,
+    "total": 5,
+    "journal": "The Conference on Robot Learning",
+    "type": "会议论文",
+    "why": "个人发表目录的标题、作者顺序与年份。会议版本按目录归类，预印本链接供阅读。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2022",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://arxiv.org/abs/2107.06307",
+    "orcid": "",
+    "title": "HDMapNet: An Online HD Map Construction and Evaluation Framework",
+    "author": "Yue Wang",
+    "position": 2,
+    "total": 4,
+    "journal": "International Conference on Robotics and Automation",
+    "type": "会议论文",
+    "why": "个人发表目录的标题、作者顺序与年份。会议版本按目录归类，预印本链接供阅读。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2021",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://arxiv.org/abs/2110.06923",
+    "orcid": "",
+    "title": "Object DGCNN: 3D Object Detection using Dynamic Graphs",
+    "author": "Yue Wang",
+    "position": 1,
+    "total": 2,
+    "journal": "Conference on Neural Information Processing Systems",
+    "type": "会议论文",
+    "why": "个人发表目录的标题、作者顺序与年份。会议版本按目录归类，预印本链接供阅读。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2021",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://arxiv.org/abs/2110.06922",
+    "orcid": "",
+    "title": "DETR3D: 3D Object Detection from Multi-view Images via 3D-to-2D Queries",
+    "author": "Yue Wang",
+    "position": 1,
+    "total": 6,
+    "journal": "The Conference on Robot Learning",
+    "type": "会议论文",
+    "why": "个人发表目录的标题、作者顺序与年份。会议版本按目录归类，预印本链接供阅读。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2021",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://arxiv.org/abs/2105.00470",
+    "orcid": "",
+    "title": "On Feature Decorrelation in Self-Supervised Learning",
+    "author": "Yue Wang",
+    "position": 4,
+    "total": 6,
+    "journal": "The International Conference on Computer Vision",
+    "type": "会议论文",
+    "why": "个人发表目录的标题、作者顺序与年份。会议版本按目录归类，预印本链接供阅读。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2021",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://arxiv.org/abs/2108.01225",
+    "orcid": "",
+    "title": "A Multi-Hypothesis Approach to Pose Ambiguity in Object-Based SLAM",
+    "author": "Yue Wang",
+    "position": 4,
+    "total": 5,
+    "journal": "International Conference on Intelligent Robots and Systems",
+    "type": "会议论文",
+    "why": "个人发表目录的标题、作者顺序与年份。会议版本按目录归类，预印本链接供阅读。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2021",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://openaccess.thecvf.com/content/ICCV2021W/VIPriors/papers/Liu_Few-Shot_Learning_With_Online_Self-Distillation_ICCVW_2021_paper.pdf",
+    "orcid": "",
+    "title": "Few-Shot Learning With Online Self-Distillation",
+    "author": "Yue Wang",
+    "position": 2,
+    "total": 2,
+    "journal": "Visual Inductive Priors for Data-Efficient Deep Learning Workshop at The International Conference on Computer Vision",
+    "type": "会议扩展摘要／附刊",
+    "why": "个人发表目录的标题、作者顺序与年份。会议版本按目录归类，预印本链接供阅读。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2021",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://ui.adsabs.harvard.edu/abs/2021AJ....161..216Y/abstract",
+    "orcid": "",
+    "title": "Active Optical Control with Machine Learning: A Proof of Concept for the Vera C. Rubin Observatory",
+    "author": "Yue Wang",
+    "position": 5,
+    "total": 5,
+    "journal": "The Astronomical Journal",
+    "type": "期刊论文",
+    "why": "个人发表目录的标题、作者顺序与年份。会议版本按目录归类，预印本链接供阅读。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2020",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://arxiv.org/abs/2003.11539",
+    "orcid": "",
+    "title": "Rethinking few-shot image classification: a good embedding is all you need?",
+    "author": "Yue Wang",
+    "position": 2,
+    "total": 5,
+    "journal": "The European Conference on Computer Vision",
+    "type": "会议论文",
+    "why": "个人发表目录的标题、作者顺序与年份。会议版本按目录归类，预印本链接供阅读。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2020",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://arxiv.org/abs/2007.10323",
+    "orcid": "",
+    "title": "Pillar-based Object Detection for Autonomous Driving",
+    "author": "Yue Wang",
+    "position": 1,
+    "total": 7,
+    "journal": "The European Conference on Computer Vision",
+    "type": "会议论文",
+    "why": "个人发表目录的标题、作者顺序与年份。会议版本按目录归类，预印本链接供阅读。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2020",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://arxiv.org/abs/2009.11859",
+    "orcid": "",
+    "title": "Multi-Frame to Single-Frame: Knowledge Distillation for 3D Object Detection",
+    "author": "Yue Wang",
+    "position": 1,
+    "total": 5,
+    "journal": "The Workshop on Perception for Autonomous Driving at The European Conference on Computer Vision",
+    "type": "会议扩展摘要／附刊",
+    "why": "个人发表目录的标题、作者顺序与年份。会议版本按目录归类，预印本链接供阅读。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2020",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://arxiv.org/abs/1810.05591",
+    "orcid": "",
+    "title": "Pointgrow: Autoregressively Learned Point Cloud Generation with Self-attention",
+    "author": "Yue Wang",
+    "position": 2,
+    "total": 5,
+    "journal": "Winter Conference On Applications of Computer Vision",
+    "type": "会议论文",
+    "why": "个人发表目录的标题、作者顺序与年份。会议版本按目录归类，预印本链接供阅读。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2019",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://arxiv.org/abs/1910.12240",
+    "orcid": "",
+    "title": "PRNet: Self-Supervised Learning for Partial-to-Partial Registration",
+    "author": "Yue Wang",
+    "position": 1,
+    "total": 2,
+    "journal": "Conference on Neural Information Processing Systems",
+    "type": "会议论文",
+    "why": "个人发表目录的标题、作者顺序与年份。会议版本按目录归类，预印本链接供阅读。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2019",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://arxiv.org/abs/1905.03304",
+    "orcid": "",
+    "title": "Deep Closest Point: Learning Representations for Point Cloud Registration",
+    "author": "Yue Wang",
+    "position": 1,
+    "total": 2,
+    "journal": "The International Conference on Computer Vision",
+    "type": "会议论文",
+    "why": "个人发表目录的标题、作者顺序与年份。会议版本按目录归类，预印本链接供阅读。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2019",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://arxiv.org/abs/1801.07829",
+    "orcid": "",
+    "title": "Dynamic Graph CNN for Learning on Point Clouds",
+    "author": "Yue Wang",
+    "position": 1,
+    "total": 6,
+    "journal": "ACM Transactions on Graphics",
+    "type": "期刊论文",
+    "why": "个人发表目录的标题、作者顺序与年份。会议版本按目录归类，预印本链接供阅读。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2018-04",
+    "online": "",
+    "print": "",
+    "doi": "10.48550/arXiv.1804.06375",
+    "url": "https://arxiv.org/abs/1804.06375",
+    "orcid": "",
+    "title": "Im2Avatar: Colorful 3D Reconstruction from a Single Image",
+    "author": "Yue Wang",
+    "position": 3,
+    "total": 4,
+    "journal": "arXiv",
+    "type": "预印本",
+    "why": "据个人发表目录列作者，时间取 arXiv 编号年月。",
+    "sources": [
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2020",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://dspace.mit.edu/entities/publication/9149960b-bcfc-42ff-a217-cd6b967baf82",
+    "orcid": "",
+    "title": "DGCNN: Learning Point Cloud Representations by Dynamic Graph CNN",
+    "author": "Yue Wang",
+    "position": 1,
+    "total": 1,
+    "journal": "Massachusetts Institute of Technology",
+    "type": "学位论文",
+    "why": "学位库原始记录，论文名与导师信息可对照。",
+    "sources": [
+      {
+        "title": "MIT 学位库 · 2020 年 DGCNN 点云表示学习",
+        "url": "https://dspace.mit.edu/entities/publication/9149960b-bcfc-42ff-a217-cd6b967baf82"
+      },
+      {
+        "title": "Yue Wang 学术履历 · 浙大计算机 2011 至 2015、港大交流、UCSD、MIT 和 NVIDIA",
+        "url": "https://yuewang.xyz/assets/files/CV_YueWang.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "2011-王越",
+    "date": "2022-05",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://dspace.mit.edu/entities/publication/07491b6a-ed1d-4eaf-bf24-b63aaa3720fc",
+    "orcid": "",
+    "title": "Learning 3D Representations from Data",
+    "author": "Yue Wang",
+    "position": 1,
+    "total": 1,
+    "journal": "Massachusetts Institute of Technology",
+    "type": "博士论文",
+    "why": "学位库原始记录，论文名与导师信息可对照。",
+    "sources": [
+      {
+        "title": "MIT 学位库 · Learning 3D Representations from Data，2022 年博士论文",
+        "url": "https://dspace.mit.edu/entities/publication/07491b6a-ed1d-4eaf-bf24-b63aaa3720fc"
+      },
+      {
+        "title": "Yue Wang 学术履历 · 浙大计算机 2011 至 2015、港大交流、UCSD、MIT 和 NVIDIA",
+        "url": "https://yuewang.xyz/assets/files/CV_YueWang.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "2011-夏顺杰",
+    "date": "2023-06-22",
+    "online": "",
+    "print": "",
+    "doi": "10.1007/s12072-023-10552-7",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37349627/",
+    "orcid": "",
+    "title": "Activation of IGFBP4 via unconventional mechanism of miRNA attenuates metastasis of intrahepatic cholangiocarcinoma",
+    "author": "Shunjie Xia",
+    "position": 6,
+    "total": 13,
+    "journal": "Hepatology international",
+    "type": "期刊论文",
+    "why": "Theranostics 的作者简介列浙大医学院 2016 年本科毕业。按医学学制、浙大邵逸夫医院署名、徐俊杰和蔡秀军等共同作者，以及中文发明人名单交叉对应。",
+    "sources": [
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37349627/",
+        "title": "PubMed 37349627 · Activation of IGFBP4 via unconventional mechanism of miRNA attenuates metastasis of intrahepatic cholangiocarcinoma"
+      },
+      {
+        "title": "Theranostics · 论文首页共同贡献标记，文末 Shunjie Xia 教育背景与研究方向",
+        "url": "https://www.thno.org/v10p8834.htm"
+      },
+      {
+        "title": "浙江大学 PCT 国际申请 · 五位发明人及 2024 年未进入欧洲阶段的事件",
+        "url": "https://patents.google.com/patent/WO2022156610A1/en"
+      }
+    ]
+  },
+  {
+    "id": "2011-夏顺杰",
+    "date": "2021-05-07",
+    "online": "",
+    "print": "",
+    "doi": "10.3389/fonc.2021.652272",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34026628/",
+    "orcid": "",
+    "title": "Efficacy of Laparoscopic Hepatectomy versus Open Surgery for Hepatocellular Carcinoma With Cirrhosis: A Meta-analysis of Case-Matched Studies",
+    "author": "Shunjie Xia",
+    "position": 2,
+    "total": 5,
+    "journal": "Frontiers in oncology",
+    "type": "期刊论文",
+    "why": "Theranostics 的作者简介列浙大医学院 2016 年本科毕业。按医学学制、浙大邵逸夫医院署名、徐俊杰和蔡秀军等共同作者，以及中文发明人名单交叉对应。",
+    "sources": [
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34026628/",
+        "title": "PubMed 34026628 · Efficacy of Laparoscopic Hepatectomy versus Open Surgery for Hepatocellular Carcinoma With Cirrhosis: A Meta-analysis of Case-Matched Studies"
+      },
+      {
+        "title": "Theranostics · 论文首页共同贡献标记，文末 Shunjie Xia 教育背景与研究方向",
+        "url": "https://www.thno.org/v10p8834.htm"
+      },
+      {
+        "title": "浙江大学 PCT 国际申请 · 五位发明人及 2024 年未进入欧洲阶段的事件",
+        "url": "https://patents.google.com/patent/WO2022156610A1/en"
+      }
+    ]
+  },
+  {
+    "id": "2011-夏顺杰",
+    "date": "2021-05-18",
+    "online": "",
+    "print": "",
+    "doi": "10.1038/s41392-021-00594-4",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34001851/",
+    "orcid": "",
+    "title": "UBQLN1 mediates sorafenib resistance through regulating mitochondrial biogenesis and ROS homeostasis by targeting PGC1β in hepatocellular carcinoma",
+    "author": "Shunjie Xia",
+    "position": 6,
+    "total": 12,
+    "journal": "Signal transduction and targeted therapy",
+    "type": "期刊论文",
+    "why": "Theranostics 的作者简介列浙大医学院 2016 年本科毕业。按医学学制、浙大邵逸夫医院署名、徐俊杰和蔡秀军等共同作者，以及中文发明人名单交叉对应。",
+    "sources": [
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34001851/",
+        "title": "PubMed 34001851 · UBQLN1 mediates sorafenib resistance through regulating mitochondrial biogenesis and ROS homeostasis by targeting PGC1β in hepatocellular carcinoma"
+      },
+      {
+        "title": "Theranostics · 论文首页共同贡献标记，文末 Shunjie Xia 教育背景与研究方向",
+        "url": "https://www.thno.org/v10p8834.htm"
+      },
+      {
+        "title": "浙江大学 PCT 国际申请 · 五位发明人及 2024 年未进入欧洲阶段的事件",
+        "url": "https://patents.google.com/patent/WO2022156610A1/en"
+      }
+    ]
+  },
+  {
+    "id": "2011-夏顺杰",
+    "date": "2021-05-05",
+    "online": "",
+    "print": "",
+    "doi": "10.1016/j.jcmgh.2021.04.016",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33962073/",
+    "orcid": "",
+    "title": "TAK1 Is a Novel Target in Hepatocellular Carcinoma and Contributes to Sorafenib Resistance",
+    "author": "Shunjie Xia",
+    "position": 1,
+    "total": 11,
+    "journal": "Cellular and molecular gastroenterology and hepatology",
+    "type": "期刊论文",
+    "why": "Theranostics 的作者简介列浙大医学院 2016 年本科毕业。按医学学制、浙大邵逸夫医院署名、徐俊杰和蔡秀军等共同作者，以及中文发明人名单交叉对应。",
+    "sources": [
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33962073/",
+        "title": "PubMed 33962073 · TAK1 Is a Novel Target in Hepatocellular Carcinoma and Contributes to Sorafenib Resistance"
+      },
+      {
+        "title": "Theranostics · 论文首页共同贡献标记，文末 Shunjie Xia 教育背景与研究方向",
+        "url": "https://www.thno.org/v10p8834.htm"
+      },
+      {
+        "title": "浙江大学 PCT 国际申请 · 五位发明人及 2024 年未进入欧洲阶段的事件",
+        "url": "https://patents.google.com/patent/WO2022156610A1/en"
+      }
+    ]
+  },
+  {
+    "id": "2011-夏顺杰",
+    "date": "2020-11-23",
+    "online": "",
+    "print": "",
+    "doi": "10.1186/s12943-020-01281-8",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33222692/",
+    "orcid": "",
+    "title": "N6-methyladenosine-modified CircRNA-SORE sustains sorafenib resistance in hepatocellular carcinoma by regulating β-catenin signaling",
+    "author": "Shunjie Xia",
+    "position": 9,
+    "total": 13,
+    "journal": "Molecular cancer",
+    "type": "期刊论文",
+    "why": "Theranostics 的作者简介列浙大医学院 2016 年本科毕业。按医学学制、浙大邵逸夫医院署名、徐俊杰和蔡秀军等共同作者，以及中文发明人名单交叉对应。",
+    "sources": [
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33222692/",
+        "title": "PubMed 33222692 · N6-methyladenosine-modified CircRNA-SORE sustains sorafenib resistance in hepatocellular carcinoma by regulating β-catenin signaling"
+      },
+      {
+        "title": "Theranostics · 论文首页共同贡献标记，文末 Shunjie Xia 教育背景与研究方向",
+        "url": "https://www.thno.org/v10p8834.htm"
+      },
+      {
+        "title": "浙江大学 PCT 国际申请 · 五位发明人及 2024 年未进入欧洲阶段的事件",
+        "url": "https://patents.google.com/patent/WO2022156610A1/en"
+      }
+    ]
+  },
+  {
+    "id": "2011-夏顺杰",
+    "date": "2020-07-11",
+    "online": "",
+    "print": "",
+    "doi": "10.7150/thno.45158",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32754282/",
+    "orcid": "",
+    "title": "LXR activation potentiates sorafenib sensitivity in HCC by activating microRNA-378a transcription",
+    "author": "Shunjie Xia",
+    "position": 2,
+    "total": 13,
+    "journal": "Theranostics",
+    "type": "期刊论文",
+    "why": "Theranostics 的作者简介列浙大医学院 2016 年本科毕业。按医学学制、浙大邵逸夫医院署名、徐俊杰和蔡秀军等共同作者，以及中文发明人名单交叉对应。",
+    "sources": [
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32754282/",
+        "title": "PubMed 32754282 · LXR activation potentiates sorafenib sensitivity in HCC by activating microRNA-378a transcription"
+      },
+      {
+        "title": "Theranostics · 论文首页共同贡献标记，文末 Shunjie Xia 教育背景与研究方向",
+        "url": "https://www.thno.org/v10p8834.htm"
+      },
+      {
+        "title": "浙江大学 PCT 国际申请 · 五位发明人及 2024 年未进入欧洲阶段的事件",
+        "url": "https://patents.google.com/patent/WO2022156610A1/en"
+      }
+    ]
+  },
+  {
+    "id": "2011-夏顺杰",
+    "date": "2020-04-20",
+    "online": "",
+    "print": "",
+    "doi": "10.1038/s41419-020-2413-4",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32313144/",
+    "orcid": "",
+    "title": "miR-486-3p mediates hepatocellular carcinoma sorafenib resistance by targeting FGFR4 and EGFR",
+    "author": "Shunjie Xia",
+    "position": 4,
+    "total": 9,
+    "journal": "Cell death & disease",
+    "type": "期刊论文",
+    "why": "Theranostics 的作者简介列浙大医学院 2016 年本科毕业。按医学学制、浙大邵逸夫医院署名、徐俊杰和蔡秀军等共同作者，以及中文发明人名单交叉对应。",
+    "sources": [
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32313144/",
+        "title": "PubMed 32313144 · miR-486-3p mediates hepatocellular carcinoma sorafenib resistance by targeting FGFR4 and EGFR"
+      },
+      {
+        "title": "Theranostics · 论文首页共同贡献标记，文末 Shunjie Xia 教育背景与研究方向",
+        "url": "https://www.thno.org/v10p8834.htm"
+      },
+      {
+        "title": "浙江大学 PCT 国际申请 · 五位发明人及 2024 年未进入欧洲阶段的事件",
+        "url": "https://patents.google.com/patent/WO2022156610A1/en"
+      }
+    ]
+  },
+  {
+    "id": "2011-夏顺杰",
+    "date": "2020-01-06",
+    "online": "",
+    "print": "",
+    "doi": "10.1016/j.ebiom.2019.102610",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31918403/",
+    "orcid": "",
+    "title": "The microenvironmental and metabolic aspects of sorafenib resistance in hepatocellular carcinoma",
+    "author": "Shunjie Xia",
+    "position": 1,
+    "total": 5,
+    "journal": "EBioMedicine",
+    "type": "期刊论文",
+    "why": "Theranostics 的作者简介列浙大医学院 2016 年本科毕业。按医学学制、浙大邵逸夫医院署名、徐俊杰和蔡秀军等共同作者，以及中文发明人名单交叉对应。",
+    "sources": [
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31918403/",
+        "title": "PubMed 31918403 · The microenvironmental and metabolic aspects of sorafenib resistance in hepatocellular carcinoma"
+      },
+      {
+        "title": "Theranostics · 论文首页共同贡献标记，文末 Shunjie Xia 教育背景与研究方向",
+        "url": "https://www.thno.org/v10p8834.htm"
+      },
+      {
+        "title": "浙江大学 PCT 国际申请 · 五位发明人及 2024 年未进入欧洲阶段的事件",
+        "url": "https://patents.google.com/patent/WO2022156610A1/en"
+      }
+    ]
+  },
+  {
+    "id": "2011-张瀚元",
+    "date": "2018-05",
+    "online": "",
+    "print": "2018-05",
+    "doi": "10.1109/ispsd.2018.8393612",
+    "url": "https://doi.org/10.1109/ispsd.2018.8393612",
+    "orcid": "",
+    "title": "GaN-on-Si lateral power devices with symmetric vertical leakage: The impact of floating substrate",
+    "author": "Hanyuan Zhang",
+    "position": 1,
+    "total": 3,
+    "journal": "2018 IEEE 30th International Symposium on Power Semiconductor Devices and ICs (ISPSD)",
+    "type": "会议论文",
+    "why": "以竺院与电气学院的中文公示、浙大专利中文发明人和 IEEE 会议中的三人组合对应 Hanyuan Zhang、Shu Yang、Kuang Sheng。",
+    "sources": [
+      {
+        "title": "浙江大学 · 2015 年浙大与帝国理工联合培养研究生学位项目奖学金公示第 3 位",
+        "url": "https://www.zju.edu.cn/2015/0626/c33481a1512137/pagem.htm"
+      },
+      {
+        "title": "浙江大学 · 场效应传感器跨阻型读出方法及电路发明授权",
+        "url": "https://patents.google.com/patent/CN110865112B/zh"
+      },
+      {
+        "title": "IEEE ISPSD 2018 · 会议目录第 6 页，浙大三位作者与第 100 页论文",
+        "url": "https://www.proceedings.com/content/039/039818webtoc.pdf#page=6"
+      },
+      {
+        "url": "https://www.mdpi.com/1996-1944/13/8/1903",
+        "title": "Materials · 2020 年器件封装研究与逐人贡献声明"
+      },
+      {
+        "title": "国家自然科学基金项目 51807175 的公开成果索引 · 中文发明人和英文论文",
+        "url": "https://www.izaiwen.cn/detail.MzAyNDMw.html"
+      },
+      {
+        "url": "https://doi.org/10.1038/s41378-021-00278-7",
+        "title": "Microsystems & Nanoengineering · 栅极相关传感器检测限论文原文"
+      },
+      {
+        "url": "https://doi.org/10.1038/s41378-021-00283-w",
+        "title": "Microsystems & Nanoengineering · 同文更正说明"
+      }
+    ]
+  },
+  {
+    "id": "2011-张瀚元",
+    "date": "2019-12",
+    "online": "",
+    "print": "2019-12",
+    "doi": "10.1016/j.talanta.2019.120134",
+    "url": "https://doi.org/10.1016/j.talanta.2019.120134",
+    "orcid": "",
+    "title": "Optimization of gate geometry towards high-sensitivity AlGaN/GaN pH sensor",
+    "author": "Hanyuan Zhang",
+    "position": 1,
+    "total": 5,
+    "journal": "Talanta",
+    "type": "期刊论文",
+    "why": "以竺院与电气学院的中文公示、浙大专利中文发明人和 IEEE 会议中的三人组合对应 Hanyuan Zhang、Shu Yang、Kuang Sheng。",
+    "sources": [
+      {
+        "title": "浙江大学 · 2015 年浙大与帝国理工联合培养研究生学位项目奖学金公示第 3 位",
+        "url": "https://www.zju.edu.cn/2015/0626/c33481a1512137/pagem.htm"
+      },
+      {
+        "title": "浙江大学 · 场效应传感器跨阻型读出方法及电路发明授权",
+        "url": "https://patents.google.com/patent/CN110865112B/zh"
+      },
+      {
+        "title": "IEEE ISPSD 2018 · 会议目录第 6 页，浙大三位作者与第 100 页论文",
+        "url": "https://www.proceedings.com/content/039/039818webtoc.pdf#page=6"
+      },
+      {
+        "url": "https://www.mdpi.com/1996-1944/13/8/1903",
+        "title": "Materials · 2020 年器件封装研究与逐人贡献声明"
+      },
+      {
+        "title": "国家自然科学基金项目 51807175 的公开成果索引 · 中文发明人和英文论文",
+        "url": "https://www.izaiwen.cn/detail.MzAyNDMw.html"
+      },
+      {
+        "url": "https://doi.org/10.1038/s41378-021-00278-7",
+        "title": "Microsystems & Nanoengineering · 栅极相关传感器检测限论文原文"
+      },
+      {
+        "url": "https://doi.org/10.1038/s41378-021-00283-w",
+        "title": "Microsystems & Nanoengineering · 同文更正说明"
+      }
+    ]
+  },
+  {
+    "id": "2011-张瀚元",
+    "date": "2020-04-17",
+    "online": "2020-04-17",
+    "print": "",
+    "doi": "10.3390/ma13081903",
+    "url": "https://doi.org/10.3390/ma13081903",
+    "orcid": "",
+    "title": "The Leakage Mechanism of the Package of the AlGaN/GaN Liquid Sensor",
+    "author": "Hanyuan Zhang",
+    "position": 1,
+    "total": 3,
+    "journal": "Materials",
+    "type": "期刊论文",
+    "why": "以竺院与电气学院的中文公示、浙大专利中文发明人和 IEEE 会议中的三人组合对应 Hanyuan Zhang、Shu Yang、Kuang Sheng。",
+    "sources": [
+      {
+        "title": "浙江大学 · 2015 年浙大与帝国理工联合培养研究生学位项目奖学金公示第 3 位",
+        "url": "https://www.zju.edu.cn/2015/0626/c33481a1512137/pagem.htm"
+      },
+      {
+        "title": "浙江大学 · 场效应传感器跨阻型读出方法及电路发明授权",
+        "url": "https://patents.google.com/patent/CN110865112B/zh"
+      },
+      {
+        "title": "IEEE ISPSD 2018 · 会议目录第 6 页，浙大三位作者与第 100 页论文",
+        "url": "https://www.proceedings.com/content/039/039818webtoc.pdf#page=6"
+      },
+      {
+        "url": "https://www.mdpi.com/1996-1944/13/8/1903",
+        "title": "Materials · 2020 年器件封装研究与逐人贡献声明"
+      },
+      {
+        "title": "国家自然科学基金项目 51807175 的公开成果索引 · 中文发明人和英文论文",
+        "url": "https://www.izaiwen.cn/detail.MzAyNDMw.html"
+      },
+      {
+        "url": "https://doi.org/10.1038/s41378-021-00278-7",
+        "title": "Microsystems & Nanoengineering · 栅极相关传感器检测限论文原文"
+      },
+      {
+        "url": "https://doi.org/10.1038/s41378-021-00283-w",
+        "title": "Microsystems & Nanoengineering · 同文更正说明"
+      }
+    ]
+  },
+  {
+    "id": "2011-张瀚元",
+    "date": "2021-03-01",
+    "online": "",
+    "print": "2021-03-01",
+    "doi": "10.1109/jsen.2020.3040802",
+    "url": "https://doi.org/10.1109/jsen.2020.3040802",
+    "orcid": "",
+    "title": "The Safe Operating Area of AlGaN/GaN-Based Sensor",
+    "author": "Hanyuan Zhang",
+    "position": 1,
+    "total": 3,
+    "journal": "IEEE Sensors Journal",
+    "type": "期刊论文",
+    "why": "以竺院与电气学院的中文公示、浙大专利中文发明人和 IEEE 会议中的三人组合对应 Hanyuan Zhang、Shu Yang、Kuang Sheng。",
+    "sources": [
+      {
+        "title": "浙江大学 · 2015 年浙大与帝国理工联合培养研究生学位项目奖学金公示第 3 位",
+        "url": "https://www.zju.edu.cn/2015/0626/c33481a1512137/pagem.htm"
+      },
+      {
+        "title": "浙江大学 · 场效应传感器跨阻型读出方法及电路发明授权",
+        "url": "https://patents.google.com/patent/CN110865112B/zh"
+      },
+      {
+        "title": "IEEE ISPSD 2018 · 会议目录第 6 页，浙大三位作者与第 100 页论文",
+        "url": "https://www.proceedings.com/content/039/039818webtoc.pdf#page=6"
+      },
+      {
+        "url": "https://www.mdpi.com/1996-1944/13/8/1903",
+        "title": "Materials · 2020 年器件封装研究与逐人贡献声明"
+      },
+      {
+        "title": "国家自然科学基金项目 51807175 的公开成果索引 · 中文发明人和英文论文",
+        "url": "https://www.izaiwen.cn/detail.MzAyNDMw.html"
+      },
+      {
+        "url": "https://doi.org/10.1038/s41378-021-00278-7",
+        "title": "Microsystems & Nanoengineering · 栅极相关传感器检测限论文原文"
+      },
+      {
+        "url": "https://doi.org/10.1038/s41378-021-00283-w",
+        "title": "Microsystems & Nanoengineering · 同文更正说明"
+      }
+    ]
+  },
+  {
+    "id": "2011-张瀚元",
+    "date": "2021-07-01",
+    "online": "2021-07-01",
+    "print": "",
+    "doi": "10.1038/s41378-021-00278-7",
+    "url": "https://doi.org/10.1038/s41378-021-00278-7",
+    "orcid": "",
+    "title": "Low limit of detection of the AlGaN/GaN-based sensor by the Kelvin connection detection technique",
+    "author": "Hanyuan Zhang",
+    "position": 1,
+    "total": 5,
+    "journal": "Microsystems & Nanoengineering",
+    "type": "期刊论文",
+    "why": "以竺院与电气学院的中文公示、浙大专利中文发明人和 IEEE 会议中的三人组合对应 Hanyuan Zhang、Shu Yang、Kuang Sheng。",
+    "sources": [
+      {
+        "title": "浙江大学 · 2015 年浙大与帝国理工联合培养研究生学位项目奖学金公示第 3 位",
+        "url": "https://www.zju.edu.cn/2015/0626/c33481a1512137/pagem.htm"
+      },
+      {
+        "title": "浙江大学 · 场效应传感器跨阻型读出方法及电路发明授权",
+        "url": "https://patents.google.com/patent/CN110865112B/zh"
+      },
+      {
+        "title": "IEEE ISPSD 2018 · 会议目录第 6 页，浙大三位作者与第 100 页论文",
+        "url": "https://www.proceedings.com/content/039/039818webtoc.pdf#page=6"
+      },
+      {
+        "url": "https://www.mdpi.com/1996-1944/13/8/1903",
+        "title": "Materials · 2020 年器件封装研究与逐人贡献声明"
+      },
+      {
+        "title": "国家自然科学基金项目 51807175 的公开成果索引 · 中文发明人和英文论文",
+        "url": "https://www.izaiwen.cn/detail.MzAyNDMw.html"
+      },
+      {
+        "url": "https://doi.org/10.1038/s41378-021-00278-7",
+        "title": "Microsystems & Nanoengineering · 栅极相关传感器检测限论文原文"
+      },
+      {
+        "url": "https://doi.org/10.1038/s41378-021-00283-w",
+        "title": "Microsystems & Nanoengineering · 同文更正说明"
+      }
+    ]
+  },
+  {
+    "id": "2011-费铮豪",
+    "date": "2022-07-05",
+    "online": "2022-07-05",
+    "print": "2022-12",
+    "doi": "10.1002/rob.22106",
+    "url": "https://doi.org/10.1002/rob.22106",
+    "orcid": "0000-0001-9132-354X",
+    "title": "A strawberry harvest‐aiding system with crop‐transport collaborative robots: Design, development, and field evaluation",
+    "author": "Zhenghao Fei",
+    "position": 4,
+    "total": 5,
+    "journal": "Journal of Field Robotics",
+    "type": "期刊论文",
+    "why": "与此前两篇农机论文的研究者标识相同，并与作者履历中的农业工程经历、合作作者和成果目录核对。",
+    "sources": [
+      {
+        "url": "https://doi.org/10.1002/rob.22106",
+        "title": "出版记录｜A strawberry harvest‐aiding system with crop‐transport collaborat"
+      },
+      {
+        "title": "费铮豪｜个人研究履历与成果列表",
+        "url": "https://zhenghaofei.github.io/"
+      },
+      {
+        "url": "https://orcid.org/0000-0001-9132-354X",
+        "title": "ORCID｜Zhenghao Fei，农业机器人研究"
+      }
+    ]
+  },
+  {
+    "id": "2011-费铮豪",
+    "date": "2023-01-09",
+    "online": "2023-01-09",
+    "print": "",
+    "doi": "10.3390/machines11010084",
+    "url": "https://doi.org/10.3390/machines11010084",
+    "orcid": "0000-0001-9132-354X",
+    "title": "GNSS-Free End-of-Row Detection and Headland Maneuvering for Orchard Navigation Using a Depth Camera",
+    "author": "Zhenghao Fei",
+    "position": 2,
+    "total": 3,
+    "journal": "Machines",
+    "type": "期刊论文",
+    "why": "与此前两篇农机论文的研究者标识相同，并与作者履历中的农业工程经历、合作作者和成果目录核对。",
+    "sources": [
+      {
+        "url": "https://doi.org/10.3390/machines11010084",
+        "title": "出版记录｜GNSS-Free End-of-Row Detection and Headland Maneuvering for Orcha"
+      },
+      {
+        "title": "费铮豪｜个人研究履历与成果列表",
+        "url": "https://zhenghaofei.github.io/"
+      },
+      {
+        "url": "https://orcid.org/0000-0001-9132-354X",
+        "title": "ORCID｜Zhenghao Fei，农业机器人研究"
+      }
+    ]
+  },
+  {
+    "id": "2011-费铮豪",
+    "date": "2026-09-10",
+    "online": "2026-09-10",
+    "print": "2026",
+    "doi": "10.1007/978-3-032-37359-5_36",
+    "url": "https://doi.org/10.1007/978-3-032-37359-5_36",
+    "orcid": "0000-0001-9132-354X",
+    "title": "GEAR-Seg: A Grounded Explainable Agent for Reasoning Segmentation and Data Engine",
+    "author": "Zhenghao Fei",
+    "position": 4,
+    "total": 4,
+    "journal": "Lecture Notes in Computer Science Computer Vision – ECCV 2026",
+    "type": "书籍章节",
+    "why": "与此前两篇农机论文的研究者标识相同，并与作者履历中的农业工程经历、合作作者和成果目录核对。",
+    "sources": [
+      {
+        "url": "https://doi.org/10.1007/978-3-032-37359-5_36",
+        "title": "出版记录｜GEAR-Seg: A Grounded Explainable Agent for Reasoning Segmentation"
+      },
+      {
+        "title": "费铮豪｜个人研究履历与成果列表",
+        "url": "https://zhenghaofei.github.io/"
+      },
+      {
+        "url": "https://orcid.org/0000-0001-9132-354X",
+        "title": "ORCID｜Zhenghao Fei，农业机器人研究"
+      }
+    ]
+  },
+  {
+    "id": "2011-费铮豪",
+    "date": "2026-02-04",
+    "online": "2026-02-04",
+    "print": "2026-09",
+    "doi": "10.1109/tafe.2026.3655755",
+    "url": "https://doi.org/10.1109/tafe.2026.3655755",
+    "orcid": "0000-0001-9132-354X",
+    "title": "Learning to Pick: A Visuomotor Policy for Clustered Strawberry Picking",
+    "author": "Zhenghao Fei",
+    "position": 1,
+    "total": 5,
+    "journal": "IEEE Transactions on AgriFood Electronics",
+    "type": "期刊论文",
+    "why": "与此前两篇农机论文的研究者标识相同，并与作者履历中的农业工程经历、合作作者和成果目录核对。 按 IEEE 学会目录记首次发表日。2025 年 9 月的预印本列为关联版本，作品目录保留正式期刊一条。",
+    "sources": [
+      {
+        "title": "IEEE 电路与系统学会｜TAFE 第 4 卷第 2 期，Learning to Pick 的发布日期",
+        "url": "https://ieee-cas.org/tafe-current-issue"
+      },
+      {
+        "url": "https://arxiv.org/abs/2509.14530",
+        "title": "arXiv｜Learning to Pick 早期公开版本，2025-09"
+      },
+      {
+        "url": "https://doi.org/10.1109/tafe.2026.3655755",
+        "title": "出版记录｜Learning to Pick: A Visuomotor Policy for Clustered Strawberry Pi"
+      },
+      {
+        "title": "费铮豪｜个人研究履历与成果列表",
+        "url": "https://zhenghaofei.github.io/"
+      },
+      {
+        "url": "https://orcid.org/0000-0001-9132-354X",
+        "title": "ORCID｜Zhenghao Fei，农业机器人研究"
+      }
+    ]
+  },
+  {
+    "id": "2011-谷裴祯",
+    "date": "2014-09-24",
+    "online": "",
+    "print": "",
+    "doi": "10.1093/bioinformatics/btu633",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25256573/",
+    "orcid": "",
+    "title": "MTide: an integrated tool for the identification of miRNA-target interaction in plants",
+    "author": "Peizhen Gu",
+    "position": 4,
+    "total": 5,
+    "journal": "Bioinformatics",
+    "type": "期刊论文",
+    "why": "陈铭课题组直接并列谷裴祯与 Peizhen Gu，年份为 2013 至 2014 年。论文作者表列 Peizhen Gu 和 Ming Chen，单位包含浙江大学控制科学与工程学系，院系另有校方选拔表印证。",
+    "sources": [
+      {
+        "title": "浙大陈铭课题组 · 来访人员名录，谷裴祯中英文姓名及年份",
+        "url": "https://bis.zju.edu.cn/binfo/members.htm"
+      },
+      {
+        "title": "PubMed · 2014 年 9 月 24 日上线论文的署名和院系，PMID 25256573",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25256573/"
+      },
+      {
+        "title": "浙大本科生院 · 佐治亚理工学院联合博士生项目面试通知，2014-12-30",
+        "url": "https://ugrs.zju.edu.cn/dwjlfwpt/2014/1230/c42992a1865036/page.htm"
+      },
+      {
+        "title": "浙大本科生院 · 瑞典皇家理工学院硕士项目申请名单与面试预通知，2014-11-26",
+        "url": "https://ugrs.zju.edu.cn/dwjlfwpt/2014/1126/c42992a1865007/page.htm"
       }
     ]
   }

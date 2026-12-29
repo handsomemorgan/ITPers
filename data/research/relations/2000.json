@@ -513,8 +513,8 @@
     "date": "2021-10",
     "a": "张新觉",
     "relation": "格栅灯共同发明人",
-    "b": "郑志宏、谢文锋、金名亮",
-    "text": "专利权人是火丁智能照明。",
+    "b": "郑志宏、谢文锋、金名亮、陈三强",
+    "text": "格栅灯首页共列五名发明人，专利权人是火丁智能照明（广东）有限公司。",
     "level": "直载",
     "sources": [
       {
@@ -746,7 +746,7 @@
         "url": "https://patentimages.storage.googleapis.com/73/5c/b5/675e10ecca350b/CN2588670Y.pdf#page=1"
       },
       {
-        "title": "KTH · Jiajia Chen 学术简历，含教育经历、中瑞研究中心及指导工作",
+        "title": "KTH · Jiajia Chen 学术简历，含教育经历、中瑞研究中心及指导工作（旧页暂未直达）",
         "url": "https://people.kth.se/~jiajiac/jiajiachen.pdf#page=1"
       }
     ]
@@ -896,6 +896,1002 @@
       {
         "title": "Justia Patents · 美国同族授权 10,737,820，2020-08-11",
         "url": "https://patents.justia.com/patent/10737820"
+      }
+    ]
+  },
+  {
+    "id": "2000-刘福珉",
+    "other": "1999-方毅",
+    "date": "2003-05",
+    "a": "刘福珉",
+    "relation": "在班刊回忆筹组工作",
+    "b": "方毅",
+    "text": "刘福珉把组织反思的提议明确归于方毅。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙大强化班《教务评论》试行第四期 · 编者按，供稿人及年级",
+        "url": "https://web.archive.org/web/20050530064726id_/http://ckc.zju.edu.cn:80/qhb/ases/doc/review/MayII2003/preface.pdf#page=1"
+      },
+      {
+        "title": "浙大强化班《教务评论》试行第四期 · 第 13 页，Fumin Liu《说说内省》",
+        "url": "https://web.archive.org/web/20050530081503id_/http://ckc.zju.edu.cn:80/qhb/ases/doc/review/MayII2003/content.pdf#page=13"
+      }
+    ]
+  },
+  {
+    "id": "2000-魏仕杰",
+    "other": "2000-张新觉",
+    "date": "2003-04",
+    "a": "魏仕杰",
+    "relation": "文章致谢",
+    "b": "张新觉",
+    "text": "魏仕杰感谢同学提供意见，文章由魏仕杰单独署名。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙大强化班《教务评论》试行第二期 · 第 10 页，Shijie Wei 文章及对张新觉的致谢",
+        "url": "https://web.archive.org/web/20050530070004id_/http://ckc.zju.edu.cn:80/qhb/ases/doc/review/AprII2003/review2.pdf#page=10"
+      }
+    ]
+  },
+  {
+    "id": "2000-魏仕杰",
+    "other": "1998-李寒莹",
+    "date": "2003-06-07 刊出",
+    "a": "魏仕杰",
+    "relation": "回忆共同参与电视节目",
+    "b": "李寒莹",
+    "text": "文中指明同乡李寒莹及节目主题。年份按发文时间，未确定录制日。",
+    "level": "同学回忆",
+    "sources": [
+      {
+        "title": "浙大强化班《教务评论》试行第五期 · 第 5 页，Shijie Wei 写到李寒莹和浙江电视台",
+        "url": "https://web.archive.org/web/20050530080656id_/http://ckc.zju.edu.cn:80/qhb/ases/doc/review/JuneI2003/content.pdf#page=5"
+      },
+      {
+        "title": "浙大强化班《教务评论》试行第五期 · 编者按，宣讲人、企业调研与作者",
+        "url": "https://web.archive.org/web/20050530075722id_/http://ckc.zju.edu.cn:80/qhb/ases/doc/review/JuneI2003/preface.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "2000-李朵",
+    "other": "2000-张新觉",
+    "date": "2003-04",
+    "a": "李朵",
+    "relation": "同组提出专业介绍会建议",
+    "b": "张新觉",
+    "text": "管理沟通课记录列第三组的两位同学。下个月李朵主持，张新觉参与汇报并写下反思。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙大强化班《教务评论》试行第二期 · 第 11 页，管理沟通课各组发言及提案",
+        "url": "https://web.archive.org/web/20050530070004id_/http://ckc.zju.edu.cn:80/qhb/ases/doc/review/AprII2003/review2.pdf#page=11"
+      },
+      {
+        "title": "浙大强化班《教务评论》试行第四期 · 编者按，供稿人及年级",
+        "url": "https://web.archive.org/web/20050530064726id_/http://ckc.zju.edu.cn:80/qhb/ases/doc/review/MayII2003/preface.pdf#page=1"
+      },
+      {
+        "title": "浙大强化班《教务评论》试行第四期 · 第 9 页，Xinjue Zhang 和 Xinmin Zhao 讨论汇报与时间分配",
+        "url": "https://web.archive.org/web/20050530081503id_/http://ckc.zju.edu.cn:80/qhb/ases/doc/review/MayII2003/content.pdf#page=9"
+      }
+    ]
+  },
+  {
+    "id": "2000-李朵",
+    "other": "2000-温凌雁",
+    "date": "2003-06",
+    "a": "李朵",
+    "relation": "共同走访新中大",
+    "b": "温凌雁",
+    "text": "文中既写了一同前往，也分别说明各自做了什么。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙大强化班《教务评论》试行第五期 · 第 9 页，李朵、温凌雁走访新中大",
+        "url": "https://web.archive.org/web/20050530080656id_/http://ckc.zju.edu.cn:80/qhb/ases/doc/review/JuneI2003/content.pdf#page=9"
+      },
+      {
+        "title": "浙大强化班《教务评论》试行第五期 · 编者按，宣讲人、企业调研与作者",
+        "url": "https://web.archive.org/web/20050530075722id_/http://ckc.zju.edu.cn:80/qhb/ases/doc/review/JuneI2003/preface.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "2000-李朵",
+    "other": "1999-方毅",
+    "date": "2003-06",
+    "a": "方毅",
+    "relation": "回应调研文章",
+    "b": "李朵",
+    "text": "Yi Fang 的署名讨论紧接在《新中大归来》之后。未记为参与走访。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙大强化班《教务评论》试行第五期 · 第 9 页，李朵、温凌雁走访新中大",
+        "url": "https://web.archive.org/web/20050530080656id_/http://ckc.zju.edu.cn:80/qhb/ases/doc/review/JuneI2003/content.pdf#page=9"
+      },
+      {
+        "title": "浙大强化班《教务评论》试行第五期 · 第 10 页，方毅和求非曲参与讨论",
+        "url": "https://web.archive.org/web/20050530080656id_/http://ckc.zju.edu.cn:80/qhb/ases/doc/review/JuneI2003/content.pdf#page=10"
+      }
+    ]
+  },
+  {
+    "id": "2000-李朵",
+    "other": "2000-求非曲",
+    "date": "2003-06",
+    "a": "求非曲",
+    "relation": "回应调研文章",
+    "b": "李朵",
+    "text": "Feiqu Qiu 在后续讨论中给出沟通建议。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙大强化班《教务评论》试行第五期 · 第 9 页，李朵、温凌雁走访新中大",
+        "url": "https://web.archive.org/web/20050530080656id_/http://ckc.zju.edu.cn:80/qhb/ases/doc/review/JuneI2003/content.pdf#page=9"
+      },
+      {
+        "title": "浙大强化班《教务评论》试行第五期 · 第 10 页，方毅和求非曲参与讨论",
+        "url": "https://web.archive.org/web/20050530080656id_/http://ckc.zju.edu.cn:80/qhb/ases/doc/review/JuneI2003/content.pdf#page=10"
+      }
+    ]
+  },
+  {
+    "id": "2000-赵建平",
+    "other": "",
+    "date": "2003-06",
+    "a": "赵建平",
+    "relation": "问卷调研",
+    "b": "东信冠群软件有限公司",
+    "text": "原文记录准备、两次到访和与研发人员交流的过程。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙大强化班《教务评论》试行第五期 · 编者按，宣讲人、企业调研与作者",
+        "url": "https://web.archive.org/web/20050530075722id_/http://ckc.zju.edu.cn:80/qhb/ases/doc/review/JuneI2003/preface.pdf#page=1"
+      },
+      {
+        "title": "浙大强化班《教务评论》试行第五期 · 第 11 页，走访东信冠群软件前的准备",
+        "url": "https://web.archive.org/web/20050530080656id_/http://ckc.zju.edu.cn:80/qhb/ases/doc/review/JuneI2003/content.pdf#page=11"
+      },
+      {
+        "title": "浙大强化班《教务评论》试行第五期 · 第 12 页，约见经过及问卷的局限",
+        "url": "https://web.archive.org/web/20050530080656id_/http://ckc.zju.edu.cn:80/qhb/ases/doc/review/JuneI2003/content.pdf#page=12"
+      }
+    ]
+  },
+  {
+    "id": "2000-潘晓菡",
+    "other": "2000-程柯",
+    "date": "2003-04",
+    "a": "潘晓菡",
+    "relation": "管理沟通课同组发言",
+    "b": "程柯",
+    "text": "同一期课堂记录第六组列两人的姓名和不同发言内容。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙大强化班《教务评论》试行第二期 · 第 11 页，管理沟通课各组发言及提案",
+        "url": "https://web.archive.org/web/20050530070004id_/http://ckc.zju.edu.cn:80/qhb/ases/doc/review/AprII2003/review2.pdf#page=11"
+      }
+    ]
+  },
+  {
+    "id": "2000-王东兴",
+    "other": "",
+    "date": "2006–2009",
+    "a": "王东兴",
+    "relation": "电磁材料论文合作",
+    "b": "冉立新、陈红胜等",
+    "text": "2009 年跨校合作论文保留作者的单位变化。",
+    "level": "直载",
+    "sources": [
+      {
+        "url": "https://doi.org/10.1063/1.2209030",
+        "title": "浙江大学电磁研究团队 · 2006 年材料参数测量，JAP 署名单位"
+      },
+      {
+        "url": "https://doi.org/10.1063/1.2964187",
+        "title": "应用物理快报 · 可调整工作频率的电磁结构"
+      },
+      {
+        "title": "arXiv · 2009 年稿件第 1 页，浙大原合作者与已转往哈佛的 Dongxing Wang",
+        "url": "https://arxiv.org/pdf/0901.1350#page=1"
+      },
+      {
+        "url": "https://doi.org/10.1063/1.3111437",
+        "title": "应用物理快报 · 主动非线性材料，署名单位含哈佛工学院"
+      }
+    ]
+  },
+  {
+    "id": "2000-王东兴",
+    "other": "",
+    "date": "2013-09",
+    "a": "Kenneth B. Crozier",
+    "relation": "博士论文指导",
+    "b": "王东兴",
+    "text": "先有 2011 年光学天线论文，博士论文摘要再确认导师姓名。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "Optics Express · 光学天线与同心环光栅",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21369032/"
+      },
+      {
+        "title": "哈佛大学 DASH · 学位论文导师与摘要",
+        "url": "https://dash.harvard.edu/bitstreams/01ebc46b-82f2-456a-b799-e3fe3edf1a48/download#page=4"
+      }
+    ]
+  },
+  {
+    "id": "2000-王东兴",
+    "other": "",
+    "date": "2020-03",
+    "a": "王东兴",
+    "relation": "数字生活战略合作总经理",
+    "b": "蚂蚁金服",
+    "text": "杭州消费券报道载明当时业务职务。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "人民网 · 2020-03-27 杭州首轮数字消费券，蚂蚁金服王东兴",
+        "url": "https://finance.people.com.cn/n1/2020/0327/c1004-31650633.html"
+      },
+      {
+        "title": "国际商报报道 · 2020-07-18 湖南数字乡村峰会杭州场",
+        "url": "https://www.sohu.com/a/408299639_402850"
+      }
+    ]
+  },
+  {
+    "id": "2000-王东兴",
+    "other": "",
+    "date": "2023-11",
+    "a": "王东兴",
+    "relation": "大型体育赛会项目组负责人",
+    "b": "蚂蚁集团",
+    "text": "同期另任数字文体事业部副总经理。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "南方网 · 2023-11-24 广东体育产业讨论，王东兴在蚂蚁的两项职务",
+        "url": "https://economy.southcn.com/node_b416e11004/04ba8b93f1.shtml"
+      }
+    ]
+  },
+  {
+    "id": "2000-王东兴",
+    "other": "",
+    "date": "2026-10",
+    "a": "王东兴",
+    "relation": "机构署名",
+    "b": "Ant International",
+    "text": "机构见国际清算银行论文的致谢，个人职业页亦有相同单位与哈佛年份。",
+    "level": "直载",
+    "sources": [
+      {
+        "url": "https://www.bis.org/publications/working-paper-1385-competing-rails-crossborder-payments-banks-fintechs-and-stablecoins.pdf#page=8",
+        "title": "国际清算银行 · 工作论文 PDF 第 8 页，致谢列 Dongxing Wang（Ant International）"
+      },
+      {
+        "title": "Dongxing Wang · 杭州、Ant International 及哈佛大学 2008–2013（职业页公开摘要）",
+        "url": "https://cn.linkedin.com/in/dongxing-wang-90ab1866"
+      }
+    ]
+  },
+  {
+    "id": "2000-王东兴",
+    "other": "",
+    "date": "时间未详",
+    "a": "Aaron Pan",
+    "relation": "回忆在其所在团队实习",
+    "b": "王东兴（Dongxing Wang）",
+    "text": "原文明确写到并购整合团队。只按回忆记录业务线。",
+    "level": "团队回忆",
+    "sources": [
+      {
+        "title": "Aaron Pan · 在蚂蚁国际并购整合团队的暑期实习回顾",
+        "url": "https://www.linkedin.com/posts/aaron-pan-mba_what-surprised-me-most-during-my-summer-at-activity-7499061156775358465-f7fY"
+      },
+      {
+        "title": "Dongxing Wang · 杭州、Ant International 及哈佛大学 2008–2013（职业页公开摘要）",
+        "url": "https://cn.linkedin.com/in/dongxing-wang-90ab1866"
+      }
+    ]
+  },
+  {
+    "id": "2000-赵信敏",
+    "other": "",
+    "date": "2015-11",
+    "a": "赵信敏",
+    "relation": "学术服务中心副主任兼学术运营办公室主任",
+    "b": "复旦发展研究院",
+    "text": "档案中的中文姓名和职务与后来的英文介绍相合。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "复旦发展研究院 · 2015 年与光明日报座谈，赵信敏的两项职务",
+        "url": "https://fddi.fudan.edu.cn/_t2515/d9/eb/c19132a186859/page.htm"
+      },
+      {
+        "title": "斯坦福大学 · 中国经济与制度研究中心 Xinmin Zhao 任职、教育与译作",
+        "url": "https://sccei.fsi.stanford.edu/people/xinmin-zhao"
+      },
+      {
+        "title": "上海论坛简报 · 2016 年 4 月，英文职衔及姓名",
+        "url": "https://shanghaiforum.fudan.edu.cn/_upload/article/files/c8/77/692621d9414daa2e7cbc9c30458f/057b4048-87fe-477e-a700-8b48d8c01d5b.pdf#page=3"
+      }
+    ]
+  },
+  {
+    "id": "2000-赵信敏",
+    "other": "",
+    "date": "2018-01 起",
+    "a": "赵信敏",
+    "relation": "行政工作",
+    "b": "斯坦福大学 King Center on Global Development",
+    "text": "起始时间来自她后来任职的中国经济与制度研究中心。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "斯坦福大学 · 中国经济与制度研究中心 Xinmin Zhao 任职、教育与译作",
+        "url": "https://sccei.fsi.stanford.edu/people/xinmin-zhao"
+      },
+      {
+        "title": "斯坦福大学 King Center · 2020–21 年报，封面照片署名",
+        "url": "https://kingcenter.stanford.edu/sites/g/files/sbiybj16611/files/media/file/stanford_kingcenter_annualreport_2021_digital_version.pdf#page=12"
+      }
+    ]
+  },
+  {
+    "id": "2000-赵信敏",
+    "other": "",
+    "date": "2024 年暑期",
+    "a": "赵信敏",
+    "relation": "参与组织",
+    "b": "斯坦福 SCCEI 首期中国暑期研学",
+    "text": "学生回顾点名致谢，学校报道交代参访内容和项目背景。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "斯坦福大学 · 2024 年首期中国暑期研学，16 名本科生参加",
+        "url": "https://fsi.stanford.edu/news/sccei-launches-inaugural-summer-study-program-aimed-understanding-chinas-economy"
+      },
+      {
+        "title": "项目参加者 Rahul Ajmera · 研学记录与组织人员致谢",
+        "url": "https://www.linkedin.com/posts/r-ajmera_this-summer-i-had-the-chance-to-visit-china-activity-7232791323299229696-BhjA"
+      }
+    ]
+  },
+  {
+    "id": "2000-赵信敏",
+    "other": "",
+    "date": "截至 2026-11",
+    "a": "赵信敏",
+    "relation": "项目经理",
+    "b": "斯坦福大学中国经济与制度研究中心",
+    "text": "个人页明确职务，年报与活动页确认工作场景。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "斯坦福大学 · 中国经济与制度研究中心 Xinmin Zhao 任职、教育与译作",
+        "url": "https://sccei.fsi.stanford.edu/people/xinmin-zhao"
+      },
+      {
+        "title": "斯坦福大学 SCCEI · 2022–23 年报，中心成员名单",
+        "url": "https://fsi9-prod.s3.us-west-1.amazonaws.com/s3fs-public/2023-11/2023-sccei-annual_report-web.pdf#page=17"
+      },
+      {
+        "title": "斯坦福大学 · Ming Li 研讨会活动页",
+        "url": "https://reap.fsi.stanford.edu/events/ming-li-sccei-seminar"
+      },
+      {
+        "title": "斯坦福大学 · Daniel Yi Xu 研讨会活动页",
+        "url": "https://fsi.stanford.edu/events/daniel-yi-xu-sccei-seminar"
+      }
+    ]
+  },
+  {
+    "id": "2000-俞青青",
+    "other": "",
+    "date": "2007、2023",
+    "a": "俞青青",
+    "relation": "两次共同撰文",
+    "b": "章银柯",
+    "text": "2007 年湿地公园植物景观，2023 年杭州植物园。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "《生态学报》2011 年第 17 期 · PDF 第 17 页，参考文献 51、52",
+        "url": "https://files.sciengine.com/pdfs/1000-0933/67466D8CCC8B409FA1784EC77D944852.pdf#page=17"
+      },
+      {
+        "title": "《风景园林》2023 年 30 卷第 2 期 · 杭州植物园的未来与四位作者",
+        "url": "https://www.lalavision.com/cn/article/id/20230207"
+      }
+    ]
+  },
+  {
+    "id": "2000-俞青青",
+    "other": "",
+    "date": "2022",
+    "a": "俞青青",
+    "relation": "《植物造景》课程负责人",
+    "b": "邵健、曾颖、沈实现、张敏敏",
+    "text": "省级课程名单中后四人列为课程团队的其他主要成员。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙江教育部门课程名单 · 中国美术学院第 9 项《植物造景》负责人和团队",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/175ea34603004a4f86f8637e223c3c1c.pdf#page=1"
+      },
+      {
+        "title": "中国美术学院 · 俞青青简历，七项代表论文、八项教学和科研工作",
+        "url": "https://www.caa.edu.cn/sz/zzfjs/yuqingqing/zyjl.htm"
+      }
+    ]
+  },
+  {
+    "id": "2000-俞青青",
+    "other": "",
+    "date": "2022—2023",
+    "a": "Qingqing Yu",
+    "relation": "两篇植物多样性研究的共同作者",
+    "b": "Yifan Yang",
+    "text": "2023 年生态公园论文把两人列为同等贡献者，2022 年的贡献声明另列。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "Forests 2022 · 四类湿地植物研究，正文末尾的调查分工",
+        "url": "https://www.mdpi.com/1999-4907/13/10/1678"
+      },
+      {
+        "title": "Forests 2023 · 生态公园植物研究，作者排序与贡献说明",
+        "url": "https://www.mdpi.com/1999-4907/14/5/946"
+      },
+      {
+        "title": "Forests 作者稿首页 · 杨、俞两位作者有同等贡献标记",
+        "url": "https://www.researchgate.net/publication/370574379_Diversity_of_Spontaneous_Plants_in_Eco-Parks_and_Its_Relationship_with_Environmental_Characteristics_of_Parks"
+      }
+    ]
+  },
+  {
+    "id": "2000-胡亦遂",
+    "other": "",
+    "date": "2008–2013",
+    "a": "Yisui Hu",
+    "relation": "共同发明",
+    "b": "EMC Corporation",
+    "text": "同一美国专利族两份授权文本，均列 11 人。源文件将 EMC 列为原受让人。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "美国专利 US8255550B1 · EMC 母案、11 位发明人和继续申请",
+        "url": "https://patents.google.com/patent/US8255550B1/en"
+      },
+      {
+        "title": "美国专利 US8527586B1 · 2012 年继续申请与 2013 年授权",
+        "url": "https://patents.google.com/patent/US8527586B1/en"
+      },
+      {
+        "title": "Yisui Hu 公开履历 · 浙大学年、MatriX OS 项目及美国专利号",
+        "url": "https://www.linkedin.com/in/yisuihu"
+      }
+    ]
+  },
+  {
+    "id": "2000-胡亦遂",
+    "other": "",
+    "date": "2026 年公司披露",
+    "a": "胡亦遂",
+    "relation": "共同创办",
+    "b": "Sumeet Vaidya",
+    "text": "Crafting 将胡亦遂列为 CTO，将 Vaidya 列为 CEO。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "Crafting · 两位联合创始人的分工和产品方向",
+        "url": "https://www.crafting.dev/about"
+      },
+      {
+        "title": "Engineering Leadership Community 嘉宾档案 · 早年工程岗位及创业职务",
+        "url": "https://sfelc.com/speaker/yisui-hu"
+      },
+      {
+        "title": "The New Stack · 采访 CEO Sumeet Vaidya 及 Faire 工程团队",
+        "url": "https://thenewstack.io/crafting-ai-agents-platform/?p=22816626"
+      }
+    ]
+  },
+  {
+    "id": "2000-胡亦遂",
+    "other": "",
+    "date": "2026-03-09",
+    "a": "Mischief",
+    "relation": "领投",
+    "b": "Crafting",
+    "text": "种子轮共 550 万美元。公告未公布本机构的具体金额及股份。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "Crafting 公告 · 2026 年 3 月 9 日产品发布和 550 万美元种子轮",
+        "url": "https://www.globenewswire.com/news-release/2026/03/09/3252022/0/en/Crafting-Announces-General-Availability-of-Crafting-for-Agents-and-5-5M-Seed-Round-to-Build-Infrastructure-for-AI-Driven-Engineering.html"
+      }
+    ]
+  },
+  {
+    "id": "2000-胡亦遂",
+    "other": "",
+    "date": "2026-03-09",
+    "a": "WndrCo",
+    "relation": "参投",
+    "b": "Crafting",
+    "text": "种子轮共 550 万美元。公告未公布本机构的具体金额及股份。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "Crafting 公告 · 2026 年 3 月 9 日产品发布和 550 万美元种子轮",
+        "url": "https://www.globenewswire.com/news-release/2026/03/09/3252022/0/en/Crafting-Announces-General-Availability-of-Crafting-for-Agents-and-5-5M-Seed-Round-to-Build-Infrastructure-for-AI-Driven-Engineering.html"
+      }
+    ]
+  },
+  {
+    "id": "2000-胡亦遂",
+    "other": "",
+    "date": "2026 年披露",
+    "a": "Faire",
+    "relation": "使用开发与测试环境",
+    "b": "Crafting",
+    "text": "客户团队的使用方式见采访和案例，未披露合同额。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "Crafting 客户案例 · Faire 如何为指定合并请求创建端到端测试环境",
+        "url": "https://www.crafting.dev/post/faire-case-study"
+      },
+      {
+        "title": "The New Stack · 采访 CEO Sumeet Vaidya 及 Faire 工程团队",
+        "url": "https://thenewstack.io/crafting-ai-agents-platform/?p=22816626"
+      },
+      {
+        "title": "Crafting 客户案例 · Faire 如何把开发环境延伸至智能体",
+        "url": "https://www.crafting.dev/post/faire-agentic-stack-case-study"
+      }
+    ]
+  },
+  {
+    "id": "2000-陈芳雪",
+    "other": "",
+    "date": "2018",
+    "a": "陈芳雪",
+    "relation": "项目负责人",
+    "b": "浙江大学医学院附属妇产科医院",
+    "text": "2018KY436 住院医师教学课题。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙江省 2018 年医药卫生科研面上项目 · 第 436 项及负责人栏",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3508/site/attach/0/435cec148dcb4d109b0e10e5a4f4457e.pdf#page=43"
+      }
+    ]
+  },
+  {
+    "id": "2000-刘亚楠",
+    "other": "",
+    "date": "2006–2020",
+    "a": "刘亚楠",
+    "relation": "共同研究与访问导师",
+    "b": "吴飞",
+    "text": "2006 年共同署名视频检索报告，后共同发表论文与申请专利。2020 年浙大访问公示列吴飞为接收导师。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "美国国家标准与技术研究院 · 浙江大学参加 TRECVID 2006 的原始报告",
+        "url": "https://www-nlpir.nist.gov/projects/tvpubs/tv6.papers/zhejiang.pdf#page=1"
+      },
+      {
+        "title": "浙江大学人力资源处 · 2020–2021 学年国内访问学者公示（二）第 16 项",
+        "url": "https://hr.zju.edu.cn/cn/2020/0716/c29598a2171618/page.htm"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN101299241B/zh",
+        "title": "视频语义概念检测方法 · 2010 年授权及后续年费记录"
+      }
+    ]
+  },
+  {
+    "id": "2000-刘亚楠",
+    "other": "",
+    "date": "2014–2022 年度",
+    "a": "刘亚楠",
+    "relation": "共同研究",
+    "b": "周志光",
+    "text": "从可视化论文到五人共同获奖，分工依文章作者及项目排名标识。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "《计算机辅助设计与图形学学报》2014 · 体数据可视化论文",
+        "url": "https://www.jcad.cn/cn/article/pdf/preview/f6a77794-ef80-42fa-8902-045086dbd716.pdf#page=1"
+      },
+      {
+        "title": "《计算机辅助设计与图形学学报》2018 · 地理空间数据综述及通讯作者",
+        "url": "https://www.jcad.cn/cn/article/pdf/preview/10.3724/SP.J.1089.2018.17127.pdf#page=1"
+      },
+      {
+        "title": "浙江省科技奖名单转载 · 获奖项目与五位完成人次序",
+        "url": "https://m.maigoo.com/news/688645.html"
+      }
+    ]
+  },
+  {
+    "id": "2000-杨波",
+    "other": "",
+    "date": "2008–2016",
+    "a": "杨波",
+    "relation": "研究团队与共同发明",
+    "b": "何湘宁",
+    "text": "国家自然科学奖同一项目完成人，五电平逆变器等成果共同署名。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "科技部 · 2016 年度国家自然科学奖二等奖名单，第 39 项",
+        "url": "https://www.most.cn/ztzl/gjkxjsjldh/jldh2016/jldh16jlgg/201701/t20170105_130201.html"
+      },
+      {
+        "title": "五电平逆变器 · 授权版发明人",
+        "url": "https://patents.google.com/patent/CN103326606B/en"
+      },
+      {
+        "title": "开关电容逆变器 · 授权版发明人",
+        "url": "https://patents.google.com/patent/CN102088252B/zh"
+      }
+    ]
+  },
+  {
+    "id": "2000-杨波",
+    "other": "",
+    "date": "2008–2016",
+    "a": "杨波",
+    "relation": "研究团队与共同发明",
+    "b": "李武华",
+    "text": "国家自然科学奖同一项目完成人，五电平逆变器等成果共同署名。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "科技部 · 2016 年度国家自然科学奖二等奖名单，第 39 项",
+        "url": "https://www.most.cn/ztzl/gjkxjsjldh/jldh2016/jldh16jlgg/201701/t20170105_130201.html"
+      },
+      {
+        "title": "五电平逆变器 · 授权版发明人",
+        "url": "https://patents.google.com/patent/CN103326606B/en"
+      },
+      {
+        "title": "开关电容逆变器 · 授权版发明人",
+        "url": "https://patents.google.com/patent/CN102088252B/zh"
+      }
+    ]
+  },
+  {
+    "id": "2000-杨波",
+    "other": "",
+    "date": "2008–2026",
+    "a": "杨波",
+    "relation": "共同研究、企业任职",
+    "b": "赵一",
+    "text": "曾共同署名光伏逆变器论文和专利，后来分别出任禾迈总经理、副总经理。2026 年 9 月同获续聘。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "五电平逆变器 · 授权版发明人",
+        "url": "https://patents.google.com/patent/CN103326606B/en"
+      },
+      {
+        "title": "开关电容逆变器 · 授权版发明人",
+        "url": "https://patents.google.com/patent/CN102088252B/zh"
+      },
+      {
+        "title": "禾迈上市首轮问询回复 · 杨波、赵一入股与入职的年月，PDF 第 132 页",
+        "url": "https://qccdata.qichacha.com/ReportData/PDF/9ee5c12891c468d02a1b193dd0bbc48c.pdf#page=132"
+      },
+      {
+        "title": "禾迈公告 2026-037 · 第三届董事会聘任经理，PDF 第 2 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-09-22/1225574153.PDF#page=2"
+      },
+      {
+        "title": "禾迈公告 2026-037 · 杨波履历和过户前持股，PDF 第 5 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-09-22/1225574153.PDF#page=5"
+      }
+    ]
+  },
+  {
+    "id": "2000-杨波",
+    "other": "",
+    "date": "2015–2026",
+    "a": "杨波",
+    "relation": "合伙企业出资人",
+    "b": "邵建雄",
+    "text": "共同出资设立信果投资，后来更名为海南信荷。二人也分别认购了正仁基金，认购份额待核。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "禾迈上市首轮问询回复 · 信果投资设立和合伙份额，PDF 第 97 页",
+        "url": "https://qccdata.qichacha.com/ReportData/PDF/9ee5c12891c468d02a1b193dd0bbc48c.pdf#page=97"
+      },
+      {
+        "title": "禾迈 2025 年报 · 海南信荷曾用名，PDF 第 5 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225266006.PDF#page=5"
+      },
+      {
+        "title": "禾迈简式权益变动报告书 · 海南信荷认缴出资人和出资额，PDF 第 5 页",
+        "url": "https://star.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-02-14/688032_20260214_91NN.pdf#page=5"
+      },
+      {
+        "title": "禾迈公告 2026-004 · 基金认购人与协议安排，PDF 第 3 页",
+        "url": "https://star.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-02-14/688032_20260214_D7U6.pdf#page=3"
+      }
+    ]
+  },
+  {
+    "id": "2000-杨波",
+    "other": "",
+    "date": "2017–2018",
+    "a": "浙江大学",
+    "relation": "专利挂牌转让",
+    "b": "禾迈股份",
+    "text": "九件以每件 10 万元受让。公司披露 2017 年 11 月签约，多份专利在次年才登记。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "禾迈上市首轮问询回复 · 公示期、挂牌与受让价格，PDF 第 152 页",
+        "url": "https://qccdata.qichacha.com/ReportData/PDF/9ee5c12891c468d02a1b193dd0bbc48c.pdf#page=152"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN101702578A/zh",
+        "title": "正反激隔离式升压型变换器 · 转让登记和年费终止公告"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN101383084A/zh",
+        "title": "总线供电通信系统 · 转让登记和年费终止公告"
+      }
+    ]
+  },
+  {
+    "id": "2000-杨波",
+    "other": "",
+    "date": "2026-09-24",
+    "a": "海南信荷",
+    "relation": "一致行动人内部协议转让",
+    "b": "正仁江海远山17期私募证券投资基金",
+    "text": "743.2 万股完成登记，股东合计持股未变。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "禾迈公告 2026-004 · 一致行动安排与转让对价，PDF 第 1 页",
+        "url": "https://star.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-02-14/688032_20260214_D7U6.pdf#page=1"
+      },
+      {
+        "title": "禾迈公告 2026-040 · 9 月 24 日过户登记、转让前后对比，PDF 第 2 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-09-29/1225584094.PDF#page=2"
+      },
+      {
+        "title": "禾迈 2026 年三季报 · 合伙人和一致行动关系，PDF 第 6 页",
+        "url": "https://dataclouds.cninfo.com.cn/shgonggao/hsomarket/2026/20261030/ec8b468f9ee145a5b4eb454f48b1a82e.PDF#page=6"
+      }
+    ]
+  },
+  {
+    "id": "2000-杨波",
+    "other": "",
+    "date": "2021 年 5 月",
+    "a": "浙江大学科技创业投资有限公司",
+    "relation": "持有普通合伙人部分股权",
+    "b": "浙大九智（杭州）投资管理有限公司",
+    "text": "问询回复披露当时股权比例为 10%。后者是港智投资普通合伙人。后续招股书显示的上层企业名称已有变化，不直接套用到上市后。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "禾迈上市首轮问询回复 · 港智投资、普通合伙人及上层出资人，PDF 第 114 页",
+        "url": "https://qccdata.qichacha.com/ReportData/PDF/9ee5c12891c468d02a1b193dd0bbc48c.pdf#page=114"
+      },
+      {
+        "title": "禾迈招股说明书 · 两位合伙人及港智投资出资人，PDF 第 71 页",
+        "url": "https://www.jjckb.cn/download/2021121524.pdf#page=71"
+      }
+    ]
+  },
+  {
+    "id": "2000-郑杭峰",
+    "other": "",
+    "date": "2005–2011",
+    "a": "郑杭峰",
+    "relation": "任职与实用新型署名",
+    "b": "杭州申龙杭重车桥有限公司",
+    "text": "回国后进入公司，后来出任董事长，亦为公司前轴方案发明人。持股情况待核。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "杭州侨联 · 郑杭峰访谈，2011 年 11 月 14 日（旧页暂未直达）",
+        "url": "https://ql.hangzhou.gov.cn/art/2011/11/14/art_1229597896_6807.html"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN201931939U/zh",
+        "title": "一种汽车前轴 · 郑杭峰的实用新型说明与授权日期"
+      }
+    ]
+  },
+  {
+    "id": "2000-郑杭峰",
+    "other": "",
+    "date": "改制时期",
+    "a": "杭州申龙杭重车桥有限公司",
+    "relation": "报道所述前身",
+    "b": "杭州重型机械厂",
+    "text": "杭州侨联记载企业改制后曾留用原管理团队。未据此推断法人主体完全延续。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "杭州侨联 · 郑杭峰访谈，2011 年 11 月 14 日（旧页暂未直达）",
+        "url": "https://ql.hangzhou.gov.cn/art/2011/11/14/art_1229597896_6807.html"
+      }
+    ]
+  },
+  {
+    "id": "2000-平关顺",
+    "other": "",
+    "date": "2010",
+    "a": "平关顺",
+    "relation": "与张琦共同参与",
+    "b": "浙江物产金属供应链集成服务案例",
+    "text": "通告列为参与人，未披露各自分工。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "中国物流与采购网 · 2010 年度中国物流管理优秀案例，物产金属条目（旧站存档）（旧页暂未直达）",
+        "url": "https://old.chinawuliu.com.cn/lhhkx/201010/26/128579.shtml"
+      }
+    ]
+  },
+  {
+    "id": "2000-宋玄壁",
+    "other": "",
+    "date": "2025-11-04",
+    "a": "Peak Three Holding Pte. Ltd.",
+    "relation": "唯一股东",
+    "b": "Peak3 Technology (Spain), SL",
+    "text": "原名 Vineland Invest SL。股东与受任管理人 Xuanbi Song 分列。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "西班牙商事登记公报｜马德里 495975，2025 年 11 月 12 日，第 19 页",
+        "url": "https://www.boe.es/borme/dias/2025/11/12/pdfs/BORME-A-2025-216-28.pdf#page=19"
+      }
+    ]
+  },
+  {
+    "id": "2000-宋玄壁",
+    "other": "",
+    "date": "2025-11-04",
+    "a": "宋玄壁（Xuanbi Song）",
+    "relation": "获任唯一管理人",
+    "b": "Peak3 Technology (Spain), SL",
+    "text": "按西班牙公报 495975 登记，次年另列获授权代理人。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "西班牙商事登记公报｜马德里 495975，2025 年 11 月 12 日，第 19 页",
+        "url": "https://www.boe.es/borme/dias/2025/11/12/pdfs/BORME-A-2025-216-28.pdf#page=19"
+      },
+      {
+        "title": "西班牙商事登记公报｜马德里 260153，2026 年 6 月 1 日，第 23 页",
+        "url": "https://www.boe.es/borme/dias/2026/06/01/pdfs/BORME-A-2026-102-28.pdf#page=23"
+      },
+      {
+        "title": "Peak3 团队｜CEO Bill (Xuanbi) Song 与董事会角色",
+        "url": "https://peak3.com/company/team/bill-song"
+      }
+    ]
+  },
+  {
+    "id": "2000-宋玄壁",
+    "other": "",
+    "date": "2026-05-01",
+    "a": "ZA Tech Global Holding Pte. Ltd.",
+    "relation": "网站条款列明更名为",
+    "b": "Peak Three Holding Pte. Ltd.",
+    "text": "日期为条款版本日，不作为注册更名日期。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "Peak3 网站条款｜2026 年 5 月 1 日，运营公司新旧全称",
+        "url": "https://peak3.com/legal/terms-of-services"
+      },
+      {
+        "title": "西班牙商事登记公报｜马德里 495975，2025 年 11 月 12 日，第 19 页",
+        "url": "https://www.boe.es/borme/dias/2025/11/12/pdfs/BORME-A-2025-216-28.pdf#page=19"
+      }
+    ]
+  },
+  {
+    "id": "2000-潘晓菡",
+    "other": "",
+    "date": "2026-10",
+    "a": "潘晓菡",
+    "relation": "支持暑期学生研究项目",
+    "b": "剑桥大学自闭症研究中心",
+    "text": "项目资助与之后的回访由两家机构记录。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "Gates Cambridge 官方动态｜潘晓菡的博士课题、交流项目及对暑期研究的支持",
+        "url": "https://www.linkedin.com/posts/gates-cambridge_xiaohan-pan-phd-cfa-mcsi-2005-did-her-activity-7511436338282266625-tJV8"
+      },
+      {
+        "title": "Ark 官方活动记录｜2024 年清华分享、2026 年 10 月剑桥访问",
+        "url": "https://www.arkim.co.uk/our-event"
+      }
+    ]
+  },
+  {
+    "id": "2000-求非曲",
+    "other": "",
+    "date": "2019-09",
+    "a": "求非曲",
+    "relation": "成立时列董事",
+    "b": "丰桔出行（北京）科技有限公司",
+    "text": "另两名董事为中野雅宏、松岡秀治，董事长为杨峻。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "每日经济新闻｜2019 年 9 月丰田、滴滴合资成立丰桔出行，列明两家股东和董事名单",
+        "url": "https://www.nbd.com.cn/articles/2019-09-17/1372231.html"
+      }
+    ]
+  },
+  {
+    "id": "2000-张新觉",
+    "other": "",
+    "date": "2024—2025",
+    "a": "张新觉",
+    "relation": "两项植物照明专利的申请单位",
+    "b": "杭州灿若星辰科技有限公司",
+    "text": "公司为外观设计和实用新型的申请人。张新觉和陈三强在两份名单中同时出现，且都曾在火丁申请中署名。无股权或管理职务判断。",
+    "level": "直载",
+    "sources": [
+      {
+        "url": "https://patents.google.com/patent/CN309038683S/zh",
+        "title": "CN309038683S · 植物生长调控灯"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN223049910U/zh",
+        "title": "CN223049910U · 应用于植物生长的光照设备"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN224215203U/zh",
+        "title": "CN224215203U · 补光灯、后视镜及车辆"
+      },
+      {
+        "title": "CN214500987U · 格栅灯（首页五位发明人）",
+        "url": "https://patentimages.storage.googleapis.com/19/15/d5/97a41baaec1380/CN214500987U.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "2000-陶泽",
+    "other": "",
+    "date": "2026-02-11",
+    "a": "陶泽",
+    "relation": "委员",
+    "b": "中国慈善联合会数字慈善工作委员会",
+    "text": "协会第一届第三次全体委员会议报道将其列为委员。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "中国慈善联合会｜数字慈善工作委员会第一届第三次全体委员会议",
+        "url": "https://www.charityalliance.org.cn/ds/26025a91fd.html"
       }
     ]
   }

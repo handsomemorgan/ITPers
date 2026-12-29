@@ -354,7 +354,7 @@
         "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/ed6b039b780f4bb28a891ce5880e8fd2.pdf#page=2"
       },
       {
-        "title": "浙江省第八届省赛获奖名单 · 明茂科技，序号 6",
+        "title": "浙江省第八届省赛获奖名单 · 明茂科技，序号 6（公开索引，旧页暂未直达）",
         "url": "https://jyt.zj.gov.cn/module/download/downfile.jsp?classid=0&filename=a846ed847f7f4fcd8aeed6077ecc3fb5.pdf#page=7"
       },
       {
@@ -564,8 +564,8 @@
     "title": "品牌、校外导师与公司股东是三个问题",
     "key": "家长讲座称他为“锐哥”，回校受聘时用的是锐意升学 CEO。两篇报道都写明了刘王锐的本名。",
     "story": "从高中升学路径到大学职业选择，他在两个阶段都参与了学生指导。中间还有一次创业赛评审。评委的身份本身不能证明他向比赛项目投资。",
-    "now": "官网把锐意升学指向杭州锐意非凡。公司的执行董事是刘王锐，但唯一直接股东是海口市茂晟科技有限公司。把品牌负责人和持股人分开后，才能看出有哪一层仍然空白。",
-    "question": "还缺海口公司同一时点的股东和出资资料。现有信息不能计算刘王锐本人对杭州公司的间接权益。",
+    "now": "官网把锐意升学指向杭州锐意非凡。公司的执行董事是刘王锐，但唯一直接股东是海口市茂晟科技有限公司。把品牌负责人和持股人分开后，才能看出有哪一层仍然空白。 另一路合作发生在 2023 年。锐意和保研岛两家官网均有记录，浙大历史学院在 2026 年介绍刘王锐为保研岛合伙人。",
+    "question": "还缺海口公司同一时点的股东和出资资料。现有信息不能计算刘王锐本人对杭州公司的间接权益。 还需确认保研岛所称权益落在哪一家公司，有无可核对的出资表。",
     "sources": [
       {
         "title": "锐哥说升学&杭州第二中学 | 浙江多元升学规划讲座圆满落幕|杭州第二中学|浙江省|高考",
@@ -586,6 +586,22 @@
       {
         "title": "水滴信用 · 杭州锐意非凡科技有限公司股东、主要成员",
         "url": "https://www.shuididp.cn/yp-1df12c5cb4c941afa9c0bced4622f101.html"
+      },
+      {
+        "title": "锐意升学官网｜陕西专场，2025 年 3 月 9 日，主讲人与保研岛的关系自述",
+        "url": "https://ruiyishengxue.com/news.html?id=2"
+      },
+      {
+        "url": "https://mp.weixin.qq.com/s/enj1dOpuyX390Xd-AL3dHw",
+        "title": "浙大历史学院｜锐意升学创始人刘王锐校友分享会，学院原文"
+      },
+      {
+        "title": "保研岛官网｜品牌运营主体及 2023 年与锐意团队的战略合作",
+        "url": "https://www.baoyandao.com/about-us/"
+      },
+      {
+        "title": "深圳保研岛信息科技有限公司｜官网服务协议，签约主体",
+        "url": "https://www.baoyandao.com/agreement"
       }
     ]
   },
@@ -704,6 +720,218 @@
       {
         "url": "https://doi.org/10.1109/iros58592.2024.10802166",
         "title": "A Robotic-centric Paradigm for 3D Human Tracking Under Complex Environments Using Multi-modal Adaptation"
+      }
+    ]
+  },
+  {
+    "id": "2018-郑杰平",
+    "title": "大二时研究防腐涂层，后来关注存储器怎样写入",
+    "key": "第一条有明确分工的记录来自一张中期答辩表。2019 年秋天，郑杰平得为本科创新项目讲清楚怎样开发磷酸镁盐防腐涂层。",
+    "story": "进入西湖大学固态离子学实验室后，他感兴趣的是固体氧化物器件。团队的论文里，可以追踪到氧交换、界面电荷转移和离子扩散等一系列研究。",
+    "now": "2026 年 9 月，郑杰平在一篇 Small 论文中排在第一位。论文将离子在材料中的行为与电化学存储器的写入过程联系在一起。",
+    "question": "这篇论文能确认学术研究和合作关系。公司转化、专利许可或量产安排尚无可靠证据。",
+    "sources": [
+      {
+        "title": "浙大材料学院 · 2019 年本科生创新项目中期答辩安排第一组第 3 项",
+        "url": "https://mse.zju.edu.cn/2019/1121/c50983a2047054/pagem.htm"
+      },
+      {
+        "title": "西湖大学固态离子学实验室 · 郑杰平的中英文介绍和本科学校",
+        "url": "https://ssi-westlake.com/team/"
+      },
+      {
+        "title": "西湖大学 · 陆启阳个人简历第 4 页，博士生及方向",
+        "url": "https://www.westlake.edu.cn/faculty/P020231213396506207061.pdf#page=4"
+      },
+      {
+        "title": "西湖大学陆启阳课题组 · 已发表论文清单",
+        "url": "https://ssi-westlake.com/publications/"
+      },
+      {
+        "title": "Small · 郑杰平等关于电化学存储器的论文",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/smll.75805"
+      },
+      {
+        "title": "西湖大学 · 陆启阳的合著论文",
+        "url": "https://rcif.westlake.edu.cn/rcdw/wlcls_2159/pi_2160/202503/t20250312_53429.shtml"
+      }
+    ]
+  },
+  {
+    "id": "2018-吴天昊",
+    "title": "两张名单上的重复搭档",
+    "key": "先从鹰诺的参赛表找到安韬，再用出版记录核对两人的研究方向。",
+    "story": "省赛列出了吴天昊的中文名，却没有院系。安韬也在同一份名单里，后来还作为负责人参加另一项科技比赛。两人共同出现，为核对姓名提供了第二条线索。",
+    "now": "一篇介绍科技成果交易系统的论文同时列出 Tianhao Wu 和 Tao An，前者写浙大工业工程，后者写浙大自动控制。第三位作者 Fan Jiang 也写自动控制。三人分别能和机械、控制两院强化班同学的姓名、在读时间对应。",
+    "question": "这是有条件的英文署名匹配。不能据论文把姜帆加进鹰诺，也不能把参加教育项目等同于成立公司。",
+    "sources": [
+      {
+        "url": "https://doi.org/10.1145/3512576.3512610",
+        "title": "ACM · 科技成果交易系统，八位作者的单位和顺序"
+      },
+      {
+        "url": "https://api.crossref.org/works/10.1145/3512576.3512610",
+        "title": "Crossref · ACM 登记的完整作者及研究方向"
+      },
+      {
+        "title": "浙江省教育厅 · 2021 年第七届省赛 · PDF 第 9 页，序号 12 鹰诺科技创新教育",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/ed6b039b780f4bb28a891ce5880e8fd2.pdf#page=9"
+      }
+    ]
+  },
+  {
+    "id": "2018-徐文彬",
+    "title": "一件获奖作品和一张专利首页，怎样与 LobeChat 连起来",
+    "key": "能对上身份的关键细节，是产品名称和十年前的完整专利申请号。",
+    "story": "浙大公布的 2015 年红点奖名单里，徐文彬参与设计 Linking green。次年，他成为一件打印机发明的第五位发明人。LobeHub 创始人的职业页同时列出同名作品与同一申请号，后来的大会简介又补上浙大工业设计工程硕士这段学历。",
+    "now": "2025 年，他分享两人团队开发开源产品时如何为不同语言的用户维护界面。11 月的项目公告里，团队决定重新设计产品，让人能调度多名智能体。到 2026 年的演讲，核心问题变成了当智能体交付代码，人怎样判断结果符合最初的意图。",
+    "question": "可以核实产品、团队角色和一项付费服务的合同主体。早年发明归浙大。未见可把该专利转到 LobeHub 名下的资料，也未见可以推算创始人持股、收入或付费客户数的财务披露。",
+    "sources": [
+      {
+        "title": "AICon 上海 2025 · 徐文彬，LobeHub 创始人、CEO 和 LobeChat 核心作者",
+        "url": "https://aicon.infoq.cn/2025/shanghai/speaker/9533"
+      },
+      {
+        "title": "浙江大学 2018 年研究生招生目录第 39 页 · 计算机学院工业设计工程",
+        "url": "https://www.phs.zju.edu.cn/_upload/article/files/2b/c9/18021c27403d848fa43437a34ff7/0204a76d-12b6-4dd9-a885-71c0401cff06.pdf#page=39"
+      },
+      {
+        "title": "浙江大学本科生院 · 2015 年红点设计概念奖，第四项 Linking green",
+        "url": "https://ugrs.zju.edu.cn/2015/0916/c1325a157376/page.htm"
+      },
+      {
+        "title": "徐文彬领英自述 · LobeHub、Linking Green 和打印机申请号",
+        "url": "https://cn.linkedin.com/in/arvinx/zh-cn"
+      },
+      {
+        "title": "国家知识产权局 · CN106493941B 授权公告第 1 页",
+        "url": "https://patentimages.storage.googleapis.com/86/08/c1/97dd0f54362404/CN106493941B.pdf#page=1"
+      },
+      {
+        "title": "LobeHub 官方仓库 · arvinxx 发布 2.0 方案，2025 年 11 月 3 日",
+        "url": "https://github.com/lobehub/lobehub/discussions/10007"
+      },
+      {
+        "title": "蚂蚁 SEE Conf 2026 大会 · 徐文彬（闻冰），LobeHub 创始人兼 CEO",
+        "url": "https://seeconf.antgroup.com/"
+      },
+      {
+        "title": "SEE Conf 2026 演讲材料 · How We Build Open Source with AI Agents",
+        "url": "https://tool.lu/index.php/ja_JP/deck/Xi/detail"
+      },
+      {
+        "title": "LobeHub Coding Plans Purchase Agreement · 服务合同相对方",
+        "url": "https://lobehub.com/coding-plan-terms"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN106493941A/zh",
+        "title": "浙江大学打印机专利 · 申请公开及法律事件"
+      }
+    ]
+  },
+  {
+    "id": "2018-李国耀",
+    "title": "搜索工程里的速度问题",
+    "key": "从浙大交流表到英文出版记录，可以看到计算机专业、语义搜索和生成式推荐这几条线。",
+    "story": "校内名单能核实李国耀读计算机并获选数据科学交流项目。海外作者资料列出相同的本科时间段。英文履历中的 Guoyao Li 在卡内基梅隆大学读完计算数据科学后进入 LinkedIn。",
+    "now": "给搜索结果重新排次序，模型通常要读很多重复文本。MixLM 团队用更短的表示减少请求开销。作者在预印本中分别报告了吞吐量和线上用户指标，两种数字各有比较口径。后来在职资料已转为 xAI，发表记录仍能看到昔日合作者。",
+    "question": "英文作者和论文可由 ORCID 串联，和中文名册的关联仍需双语证据。没有用 LinkedIn 的历史成果推测他在 xAI 的团队职责。",
+    "sources": [
+      {
+        "title": "浙江大学本科生院 · 2021 年寒假帝国理工学院数据科学在线交流录取，第 6 项",
+        "url": "https://ugrs.zju.edu.cn/dwjlfwpt/2021/0125/c42921a2247713/page.htm"
+      },
+      {
+        "title": "Lacuna · 2018–2022 浙江大学本科及后续工作时间线",
+        "url": "https://lacuna.tiptreesystems.com/author/guoyao-li"
+      },
+      {
+        "title": "Guoyao Li 的公开领英摘要 · xAI 和卡内基梅隆大学计算数据科学硕士",
+        "url": "https://www.linkedin.com/in/guoyaoli/zh-cn"
+      },
+      {
+        "url": "https://orcid.org/0009-0001-3593-8758",
+        "title": "ORCID · Guoyao Li，LinkedIn 与两篇论文"
+      },
+      {
+        "title": "ACL Anthology · 经 ORCID 核验的英文作者页",
+        "url": "https://aclanthology.org/people/guoyao-li/"
+      },
+      {
+        "title": "arXiv · MixLM 第一作者 Guoyao Li",
+        "url": "https://arxiv.org/abs/2512.07846"
+      },
+      {
+        "title": "arXiv · Semantic Search At LinkedIn 作者名单",
+        "url": "https://arxiv.org/abs/2602.07309"
+      },
+      {
+        "title": "ACL Anthology · EMNLP 2026 正式出版记录",
+        "url": "https://aclanthology.org/2026.emnlp-main.1737/"
+      }
+    ]
+  },
+  {
+    "id": "2018-江彤玲",
+    "title": "作者贡献声明比署名顺序多告诉了我们什么",
+    "key": "第三方可以核实她在一项研究中参与的方法设计、分析工作和文字写作。",
+    "story": "2023 年，Tongling Jiang 与 Minghao Wu 等合作发表磁共振影像研究。另一条线索是同年国际会议上的五人团队，他们尝试减少扫描所需的时间。次年的期刊工作保留了这个团队的五名成员。",
+    "now": "到了 2026 年的期刊卷期，Tongling Jiang 作为第一作者，与 Minghao Wu 等人共同研究原来的分类方法能否在不同中心保持表现。出版方列出了初稿、研究方法、调查和正式分析四项工作。这些都可直接查阅。",
+    "question": "作者贡献栏不能证明研究已成为临床产品。中英文身份经院系、拼音和年代匹配，尚缺完整双语教育履历。",
+    "sources": [
+      {
+        "title": "浙江大学 2019 年校运会田径秩序册 · PDF 第 57 页",
+        "url": "https://tyys.zju.edu.cn/attachments/2019-10/01-1571737498-164296.pdf#page=57"
+      },
+      {
+        "title": "国际医学磁共振学会第 2986 号摘要，浙大生物医学工程团队",
+        "url": "https://archive.ismrm.org/2023/2986.html"
+      },
+      {
+        "title": "European Radiology · 2023 年论文与浙大署名",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37855851/"
+      },
+      {
+        "title": "Magnetic Resonance in Medicine · 全脑 CEST 加速成像",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/mrm.30375"
+      },
+      {
+        "title": "Magnetic Resonance Imaging · 第一作者及 CRediT 贡献声明",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0730725X25002838"
+      },
+      {
+        "title": "PubMed · 三中心研究作者、单位及卷期",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41453459/"
+      }
+    ]
+  },
+  {
+    "id": "2018-蔡洲翔",
+    "title": "从安吉一县到长三角 71 个区县",
+    "key": "当一个县从采矿转向低碳经济，温室气体排放的结构会发生什么变化？蔡洲翔署名的第一篇安吉研究把观察期拉长到十四年。",
+    "story": "第一篇论文整理安吉在 2006 至 2019 年的变化。2024 年，浙江生态文明研究院的预验收报道记录蔡洲翔代表浙大环资学院汇报子课题。次年一篇新论文改用大气观测估计二氧化碳排放，将城市和区县放在一起比较。",
+    "now": "两篇论文作者表都以 Zhouxiang Cai 开头。省级项目的团队成果于 2025 年入选浙江双碳科技创新名单。",
+    "question": "省级成果报道未逐项列出个人贡献。论文署名和项目汇报可分别核对，尚不能把五篇论文都认定为该项目的验收成果。",
+    "sources": [
+      {
+        "title": "PubMed · 长三角城市及区县的二氧化碳排放估算，作者及单位",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40447030/"
+      },
+      {
+        "title": "PubMed · 安吉县温室气体排放的变化及驱动因素，作者及单位",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38331511/"
+      },
+      {
+        "title": "Journal of Environmental Sciences · 安吉县温室气体清单研究，2024 年 6 月",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S1001074223004825"
+      },
+      {
+        "title": "浙江生态文明研究院｜项目预验收交流会",
+        "url": "https://www.zeca.ac.cn/h-nd-384.html"
+      },
+      {
+        "url": "https://aec.zju.edu.cn/2026/0202/c76596a3132414/page.htm",
+        "title": "浙江大学 · 县域碳核算项目、安吉县应用及省科技计划编号，2025-12-05"
       }
     ]
   }

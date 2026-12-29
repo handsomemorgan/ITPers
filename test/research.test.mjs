@@ -25,6 +25,17 @@ test('人物专题、项目与论文都必须有可回溯的公开来源', () =>
   checkChanged('works', (a) => (a[0].position = a[0].total + 1), /署名顺序/);
   checkChanged('patents', (a) => a[0].events.push({ date: '?', event: '测试', code: 'A' }), /日期/);
 });
+test('同一申请的公开文本和授权公告只收一次相同事件', () => {
+  checkChanged(
+    'patents',
+    (entries) => {
+      const p = entries.find((t) => t.otherDocs.length && t.events.length);
+      const q = entries.find((t) => t.number === p.otherDocs[0]);
+      q.events.push({ ...p.events[0] });
+    },
+    /重复收录专利事件/,
+  );
+});
 test('跨档案跳转和研究数据不指向缺失档案及 2025 级', () => {
   const reserved = people.find((p) => p.year === 2025).id;
   checkChanged('relations', (a) => (a[0].other = reserved), /仅列名/);

@@ -124,5 +124,171 @@
         "title": "Efficient Design Optimization of Asymmetric V-Shaped IPMSM With Hybrid Permanent Magnets"
       }
     ]
+  },
+  {
+    "id": "2011-王越",
+    "title": "从点云里找邻居，到机器人遇到陌生环境时怎样应变",
+    "key": "一辆自动驾驶汽车来到从未训练过的城市，一个人形机器人第一次拿到形状陌生的物体。王越团队的两项新研究都在追问，怎样让机器用有限的经验处理没见过的情况？",
+    "story": "王越早期关注三维数据的表示。摄像头像素有固定坐标，激光扫描得到的点却没有天然顺序。DGCNN 允许网络随着学习进展重新选择每个点的邻居，让相似部件之间建立联系。在 NVIDIA 参与自动驾驶研究、到南加州大学指导学生后，他开始把问题拓展到训练数据从哪里来。学生 Jiawei Yang 研究重建动态场景，目标之一就是让车辆与机器人先在虚拟环境中接受测试。",
+    "now": "2026 年，南加大披露王越负责两个丰田研究院项目，分别研究自动驾驶的世界模型和人形机器人实时适应。12 月，他的团队又公布了生成模型及人形机器人相关论文的会议进展。",
+    "question": "两项课题的分项经费、产业化授权和产品落地尚无充分披露。浙大控制学院的同名教师具有不同教育经历，未合并。",
+    "sources": [
+      {
+        "title": "浙江大学 · 2013 年港澳台交流面试，香港大学项目与王越",
+        "url": "https://ugrs.zju.edu.cn/dwjlfwpt/2013/0327/c42992a1864646/page.htm"
+      },
+      {
+        "title": "Yue Wang 学术履历 · 浙大计算机 2011 至 2015、港大交流、UCSD、MIT 和 NVIDIA",
+        "url": "https://yuewang.xyz/assets/files/CV_YueWang.pdf#page=1"
+      },
+      {
+        "title": "南加州大学计算与人工智能学院 · Yue Wang，计算机科学助理教授",
+        "url": "https://stevens-computing-ai.usc.edu/directory/faculty/profile/?fname=Yue&lname=Wang"
+      },
+      {
+        "title": "机器之心等中文科技报道转载 · 王越与南加州大学 PSI 实验室",
+        "url": "https://finance.sina.com.cn/tech/roll/2026-06-09/doc-iniauvav5099141.shtml"
+      },
+      {
+        "title": "国立浙江大学校友资料 · 王越、计算机 2015 届、MIT 和 USC 主页",
+        "url": "https://ncku1897.cc/wiki/index.php?mobileaction=toggle_view_desktop&title=%E7%BE%8E%E5%9B%BD%E5%AD%A6%E6%9C%AF%E7%95%8C%E6%A0%A1%E5%8F%8B-%E7%BB%BC%E5%90%88%E6%80%A7%E5%A4%A7%E5%AD%A6"
+      },
+      {
+        "title": "MIT 学位库 · 2020 年 DGCNN 点云表示学习",
+        "url": "https://dspace.mit.edu/entities/publication/9149960b-bcfc-42ff-a217-cd6b967baf82"
+      },
+      {
+        "title": "MIT 学位库 · Learning 3D Representations from Data，2022 年博士论文",
+        "url": "https://dspace.mit.edu/entities/publication/07491b6a-ed1d-4eaf-bf24-b63aaa3720fc"
+      },
+      {
+        "title": "NVIDIA ASPIRE · 自动驾驶研究组、Marco Pavone 和研究者的教育经历",
+        "url": "https://research.nvidia.com/labs/aspire/author/yue-wang/"
+      },
+      {
+        "title": "斯坦福机器人中心 · 2026 年 2 月 20 日人形机器人讲座",
+        "url": "https://src.stanford.edu/src-events/bot4nbr3a8ykux3lkkyvea47c9dmt0-3r4ac-jymyn-yef4t-34mft-2m575-r7k3h-6lyd5-y3hln"
+      },
+      {
+        "title": "USC · 丰田研究院资助四项研究，王越牵头其中两项，2026 年 6 月 25 日",
+        "url": "https://www.isi.edu/news/85440/usc-studies-aim-to-advance-self-driving-cars-transform-robot-brains-and-understand-workplace-ai-use/"
+      },
+      {
+        "url": "https://yuewang.xyz/",
+        "title": "Yue Wang 个人研究主页 · 团队、论文、2026 年 12 月 8 日动态"
+      },
+      {
+        "title": "USC · 2025 年 NVIDIA 研究生奖学金、Jiawei Yang 的工作及导师",
+        "url": "https://viterbischool.usc.edu/news/2025/02/building-virtual-worlds-with-digital-twins/"
+      },
+      {
+        "title": "Physical Superintelligence Lab · 课题与项目列表",
+        "url": "https://psi-lab.ai/research.html"
+      },
+      {
+        "url": "https://yuewang.xyz/publications/",
+        "title": "Yue Wang 个人发表目录 · 2018 至 2026，题目、作者与会议版本"
+      },
+      {
+        "url": "https://openaccess.thecvf.com/content/CVPR2024/html/Weng_PARA-Drive_Parallelized_Architecture_for_Real-time_Autonomous_Driving_CVPR_2024_paper.html",
+        "title": "CVF · PARA-Drive，CVPR 2024 作者原表，第 15449 至 15458 页"
+      }
+    ]
+  },
+  {
+    "id": "2011-夏顺杰",
+    "title": "排在第二位的共同贡献者",
+    "key": "如果只看论文的作者顺序，就会漏掉夏顺杰在其中一项肝癌研究里的贡献说明。",
+    "story": "2020 年，Theranostics 把夏顺杰排在十三位作者中的第二位。排在最前面的三个人名同时带有标记，页脚明确三人贡献相同。论文末尾的个人介绍还交代了他从临床医学本科进入浙大博士阶段的经过。接下来的发表记录让人看到他参与的两个问题，一是肿瘤对药物的反应为什么有差异，二是不同术式的临床研究结果如何比较。",
+    "now": "论文中的几位合作者后来共同出现在浙江大学一件国际申请上。省级项目表中又出现夏顺杰与肝癌进展相关的研究。",
+    "question": "目前能核实的是论文、国际申请公开和项目列名。临床应用、最终授位、现职和专利转化均缺少直接材料。",
+    "sources": [
+      {
+        "title": "Theranostics · 论文首页共同贡献标记，文末 Shunjie Xia 教育背景与研究方向",
+        "url": "https://www.thno.org/v10p8834.htm"
+      },
+      {
+        "title": "浙江省 2024 年度基础公益研究计划公开项目表 · 第 617 项 Q24H160078",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3387/site/attach/0/f2b8d2ef28be4104998915c67d514403.pdf#page=43"
+      },
+      {
+        "title": "浙江大学 PCT 国际申请 · 五位发明人及 2024 年未进入欧洲阶段的事件",
+        "url": "https://patents.google.com/patent/WO2022156610A1/en"
+      },
+      {
+        "title": "浙江大学国际申请 · 中文题名、发明人和公开号 WO2022156610A1",
+        "url": "https://patents.google.com/patent/WO2022156610A1/zh"
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37349627/",
+        "title": "PubMed 37349627 · Activation of IGFBP4 via unconventional mechanism of miRNA attenuates metastasis of intrahepatic cholangiocarcinoma"
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34026628/",
+        "title": "PubMed 34026628 · Efficacy of Laparoscopic Hepatectomy versus Open Surgery for Hepatocellular Carcinoma With Cirrhosis: A Meta-analysis of Case-Matched Studies"
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34001851/",
+        "title": "PubMed 34001851 · UBQLN1 mediates sorafenib resistance through regulating mitochondrial biogenesis and ROS homeostasis by targeting PGC1β in hepatocellular carcinoma"
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33962073/",
+        "title": "PubMed 33962073 · TAK1 Is a Novel Target in Hepatocellular Carcinoma and Contributes to Sorafenib Resistance"
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33222692/",
+        "title": "PubMed 33222692 · N6-methyladenosine-modified CircRNA-SORE sustains sorafenib resistance in hepatocellular carcinoma by regulating β-catenin signaling"
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32754282/",
+        "title": "PubMed 32754282 · LXR activation potentiates sorafenib sensitivity in HCC by activating microRNA-378a transcription"
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32313144/",
+        "title": "PubMed 32313144 · miR-486-3p mediates hepatocellular carcinoma sorafenib resistance by targeting FGFR4 and EGFR"
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31918403/",
+        "title": "PubMed 31918403 · The microenvironmental and metabolic aspects of sorafenib resistance in hepatocellular carcinoma"
+      }
+    ]
+  },
+  {
+    "id": "2011-张瀚元",
+    "title": "传感器读到的电流从何而来",
+    "key": "器件本身的灵敏度、封装漏电和测量电路，分别出现在张瀚元的论文与发明中。",
+    "story": "2018 年的会议论文关心功率器件衬底的电势。之后，张瀚元的第一作者论文讨论了如何通过栅极形状改善传感器的响应。等到测量很小的信号，另一个具体问题浮现出来，封装会不会带来额外的漏电？2020 年那篇论文的贡献声明把相关实验、数据分析和写作落实到了他本人。",
+    "now": "张瀚元还与同一团队的杨树、盛况共同署名一件读出电路发明。到 2021 年，可以从期刊和专利两个方向核对这支团队的工作。",
+    "question": "未查到这一电路的量产、许可或本人后续任职记录。",
+    "sources": [
+      {
+        "title": "浙江大学 · 2015 年浙大与帝国理工联合培养研究生学位项目奖学金公示第 3 位",
+        "url": "https://www.zju.edu.cn/2015/0626/c33481a1512137/pagem.htm"
+      },
+      {
+        "title": "浙江大学 · 场效应传感器跨阻型读出方法及电路发明授权",
+        "url": "https://patents.google.com/patent/CN110865112B/zh"
+      },
+      {
+        "title": "IEEE ISPSD 2018 · 会议目录第 6 页，浙大三位作者与第 100 页论文",
+        "url": "https://www.proceedings.com/content/039/039818webtoc.pdf#page=6"
+      },
+      {
+        "url": "https://www.mdpi.com/1996-1944/13/8/1903",
+        "title": "Materials · 2020 年器件封装研究与逐人贡献声明"
+      },
+      {
+        "title": "国家自然科学基金项目 51807175 的公开成果索引 · 中文发明人和英文论文",
+        "url": "https://www.izaiwen.cn/detail.MzAyNDMw.html"
+      },
+      {
+        "url": "https://doi.org/10.1038/s41378-021-00278-7",
+        "title": "Microsystems & Nanoengineering · 栅极相关传感器检测限论文原文"
+      },
+      {
+        "url": "https://doi.org/10.1038/s41378-021-00283-w",
+        "title": "Microsystems & Nanoengineering · 同文更正说明"
+      }
+    ]
   }
 ]

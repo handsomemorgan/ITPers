@@ -50,5 +50,77 @@
         "url": "https://www.sse.com.cn/disclosure/announcement/listing/ipo/c/c_20260818_10829204.shtml"
       }
     ]
+  },
+  {
+    "id": "2012-许旸洋",
+    "other": "",
+    "date": "2021-09-18",
+    "a": "许旸洋",
+    "relation": "列为有限合伙人，认缴 30 万元",
+    "b": "杭州勿忘璞真股权投资基金管理合伙企业（有限合伙）",
+    "text": "据大连电瓷对外投资公告第 3 页。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "大连电瓷公告 2021-059｜第 3 页，两处许旸洋的出资记录",
+        "url": "https://static2.xunxiang.site/uploads/sites/90/2021/10/2f63309d721c34dbd4593281bb366b0a.pdf#page=3"
+      }
+    ]
+  },
+  {
+    "id": "2012-许旸洋",
+    "other": "",
+    "date": "2021-09-18",
+    "a": "许旸洋",
+    "relation": "当时持有 5%",
+    "b": "杭州初学者心投资管理有限公司",
+    "text": "据大连电瓷对外投资公告第 3 页。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "大连电瓷公告 2021-059｜第 3 页，两处许旸洋的出资记录",
+        "url": "https://static2.xunxiang.site/uploads/sites/90/2021/10/2f63309d721c34dbd4593281bb366b0a.pdf#page=3"
+      }
+    ]
+  },
+  {
+    "id": "2012-许旸洋",
+    "other": "",
+    "date": "2022-04-27",
+    "a": "嘉兴初者博通创业投资合伙企业（有限合伙）",
+    "relation": "有限合伙人，认缴 7,800 万元",
+    "b": "杭州初者之心股权投资合伙企业（有限合伙）",
+    "text": "十二名合伙人合计认缴三亿元，普通合伙人是北京勿忘初心。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "大连电瓷进展公告 2022-036｜初者之心工商变更后十二名合伙人及认缴额",
+        "url": "https://static.cninfo.com.cn/finalpage/2022-04-27/1213134836.PDF#page=2"
+      }
+    ]
+  },
+  {
+    "id": "2012-许旸洋",
+    "other": "",
+    "date": "2026-01-14 核准页",
+    "a": "许旸洋",
+    "relation": "认缴 228.2 万元",
+    "b": "海南初者之心企业管理咨询有限公司",
+    "text": "与更名前股东报道、招股书公司曾用名核对。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "水滴信用｜海南初者之心，核准日期、认缴资本和股东列表",
+        "url": "https://www.shuididp.cn/yp-199edd4826892c87d4b670f160119d91.html"
+      },
+      {
+        "title": "经济导报、界面新闻｜潍坊市初者之心的股东结构，2025-07-23",
+        "url": "https://www.jiemian.com/article/13071730.html"
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-14/1225472621.PDF#page=13",
+        "title": "宇树科技招股说明书｜8 月发行版，海南初心的曾用名"
+      }
+    ]
   }
 ]

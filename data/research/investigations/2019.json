@@ -100,7 +100,7 @@
         "url": "https://www.sohu.com/a/547229389_120116196"
       },
       {
-        "title": "浙江省教育厅 · 第八届省赛总表，微纳精光与视界科技队员",
+        "title": "浙江省教育厅 · 第八届省赛总表，微纳精光与视界科技队员（公开索引，旧页暂未直达）",
         "url": "https://jyt.zj.gov.cn/module/download/downfile.jsp?classid=0&filename=a846ed847f7f4fcd8aeed6077ecc3fb5.pdf#page=1"
       },
       {
@@ -134,7 +134,7 @@
     "question": "公开的国赛微型光谱仪队员表没有列姜雨彤，只把浙江省冠军记到她的档案中。同名研究生录取记录缺少本科衔接，不据此更新去向。",
     "sources": [
       {
-        "title": "浙江省教育厅 · 第八届省赛总表，微纳精光与视界科技队员",
+        "title": "浙江省教育厅 · 第八届省赛总表，微纳精光与视界科技队员（公开索引，旧页暂未直达）",
         "url": "https://jyt.zj.gov.cn/module/download/downfile.jsp?classid=0&filename=a846ed847f7f4fcd8aeed6077ecc3fb5.pdf#page=1"
       },
       {
@@ -159,7 +159,7 @@
     "id": "2019-郭文博",
     "title": "赛场上的指导教师，后来成为公司的首席科学家",
     "key": "追踪郭文博的团队，有一条比同名更可靠的线索。两届项目的指导教师和公司的首席科学家都指向范骁辉。",
-    "story": "2021 年郭文博与同届药学院的苏语嫣、沈心远做质检项目。2022 年他和俞昕旻都是队员，到 2024 年产业命题赛，郭文博已是浙大队负责人。范骁辉又在指导教师栏出现。",
+    "story": "2021 年郭文博与同届药学院的苏语嫣、沈心远做质检项目。2022 年他和俞昕旻都是队员，到 2024 年产业命题赛，郭文博已是浙大队负责人。范骁辉又在指导教师栏出现。 同一组人还出现在发明文件中。国赛队员王添灏、指导教师廖杰与郭文博共同署名两件不同机构的申请，第一件 2024 年底已经授权。",
     "now": "2025 年底成立的泽济智药由两名出资人认缴。浙大教师页分别确认郭文博与邵鑫的创始团队职务，官网另列范骁辉为首席科学家。回看上一年国赛，队员栏也出现“邵鑫”，这一重合尚不能证明就是后来的股东。",
     "question": "缺实缴与表决协议、公司技术许可文件、合同回款及 2024 年国赛同名队员的身份材料。没有将参赛同学视为员工或股东。",
     "sources": [
@@ -190,14 +190,22 @@
       {
         "title": "浙江省教育厅 · 2024 年省赛 · PDF 第 59 页，序号 319 药食同源功能性食品研发",
         "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/39a780eaf6d14b24ae23a57c3a1569c6.pdf#page=59"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN118658535B/zh",
+        "title": "CN118658535B · 基于脑组织空间转录组图谱的可视化方法"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN120452838A/zh",
+        "title": "CN120452838A · 一种基于单细胞、空间转录组数据评价中药治疗效果的方法及系统"
       }
     ]
   },
   {
     "id": "2019-俞昕旻",
-    "title": "把八个项目排成时间表，哪些队友反复出现",
+    "title": "俞昕旻的九个项目，哪些队友反复出现",
     "key": "同一名队员出现在多条赛道，名单之间的交集比单个姓名更有帮助。",
-    "story": "在 2022 年的 GluFree 和 2024 年的产业命题项目里，俞昕旻与郭文博都列名。另一路从 Easy cell 到易赛生物、GluEase，能看到史佳齐等队员再次出现。",
+    "story": "在 2022 年的 GluFree 和 2024 年的产业命题项目里，俞昕旻与郭文博都列名。另一路从 Easy cell 到易赛生物、GluEase，能看到史佳齐等队员再次出现。 2024 年 5 月，俞昕旻还出现在省挑战杯 X-Brain 团队中。上一年度同名项目的省级和全国创新大赛名单里都有黄睿哲、周婷怡等人，当时两份名单均未见俞昕旻。",
     "now": "2024 年 FlyDrug 到 2025 年积木生命也有两名队员重合。另有一位“饶佳蕊”连续出现在两届名单，但还缺院系证据，单独留待核查。",
     "question": "尚缺个人分工、后续职业、股东或劳动关系文件。项目表中的金银奖都属于相应团队，同一项目升级参赛只计一次。",
     "sources": [
@@ -234,8 +242,28 @@
         "url": "https://www.moe.gov.cn/srcsite/A08/s7056/202602/W020261215618052139487.pdf#page=63"
       },
       {
-        "title": "浙江省教育厅 · 第八届省赛第 8 页，第 9、12 项公开索引",
+        "title": "浙江省教育厅 · 第八届省赛第 8 页，第 9、12 项公开索引（旧页暂未直达）",
         "url": "https://jyt.zj.gov.cn/module/download/downfile.jsp?classid=0&filename=a846ed847f7f4fcd8aeed6077ecc3fb5.pdf#page=8"
+      },
+      {
+        "title": "浙江大学省挑战杯赛后回顾转载｜公开答辩及金奖队伍第 03 项，2024 年 5 月 20 日",
+        "url": "https://www.sohu.com/a/780121562_121117455"
+      },
+      {
+        "title": "浙江省教育厅｜第十四届挑战杯大学生创业计划竞赛金奖表第 1 页，检索索引可见，原链接不稳定",
+        "url": "https://jyt.zj.gov.cn/module/download/downfile.jsp?classid=0&filename=2ae2e999cbb54a98b8c4e0a49a6b04c2.pdf#page=1"
+      },
+      {
+        "title": "浙江省教育厅｜2023 年第九届省互联网＋获奖表第 43 项，核对上一届队员",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/b3eb0892477045789f80db524e3b5a7d.pdf#page=4"
+      },
+      {
+        "title": "教育部｜中国国际大学生创新大赛（2023）高教主赛道第 74 项，核对上一届队员",
+        "url": "https://hudong.moe.gov.cn/srcsite/A08/s5672/202404/W020240429313050982117.pdf#page=11"
+      },
+      {
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/ed6b039b780f4bb28a891ce5880e8fd2.pdf#page=18",
+        "title": "浙江省教育厅 · 2021 年第七届省赛 · PDF 第 18 页，序号 2 雄关科技"
       }
     ]
   },
@@ -264,7 +292,7 @@
         "url": "https://www.jienengjianpai.org/Editor/UploadFile/file/20220807/202208071829542665088.pdf#page=33"
       },
       {
-        "title": "浙江省教育厅 · 2022 年省赛金奖第 8 项及第 13 项，PDF 第 2 页",
+        "title": "浙江省教育厅 · 2022 年省赛金奖第 8 项及第 13 项，PDF 第 2 页（公开索引，旧页暂未直达）",
         "url": "https://jyt.zj.gov.cn/module/download/downfile.jsp?classid=0&filename=a846ed847f7f4fcd8aeed6077ecc3fb5.pdf#page=2"
       }
     ]
@@ -294,7 +322,7 @@
         "url": "https://www.jienengjianpai.org/Editor/UploadFile/file/20220807/202208071829542665088.pdf#page=33"
       },
       {
-        "title": "浙江省教育厅 · 2022 年省赛金奖第 8 项及第 13 项，PDF 第 2 页",
+        "title": "浙江省教育厅 · 2022 年省赛金奖第 8 项及第 13 项，PDF 第 2 页（公开索引，旧页暂未直达）",
         "url": "https://jyt.zj.gov.cn/module/download/downfile.jsp?classid=0&filename=a846ed847f7f4fcd8aeed6077ecc3fb5.pdf#page=2"
       },
       {
@@ -366,7 +394,7 @@
         "url": "https://jyt.shaanxi.gov.cn/gk/zc/gfxwj_20255/gfxwj_20254/202305/P020250122006958191849.pdf#page=4"
       },
       {
-        "title": "浙江省教育厅 · 2022 年省赛第 1 页，金奖第 1 项（公开索引）",
+        "title": "浙江省教育厅 · 2022 年省赛第 1 页，金奖第 1 项（公开索引，旧页暂未直达）",
         "url": "https://jyt.zj.gov.cn/module/download/downfile.jsp?classid=0&filename=a846ed847f7f4fcd8aeed6077ecc3fb5.pdf#page=1"
       },
       {
@@ -388,6 +416,162 @@
       {
         "title": "浙大本科招生办 · 2019 年三位一体录取名单，环境工程",
         "url": "https://zdzsc.zju.edu.cn/2019/0624/c87333a1272666/page.htm"
+      }
+    ]
+  },
+  {
+    "id": "2019-应夏寅",
+    "title": "同一个名字，出现在灯具、糕点和社群里",
+    "key": "2017 年的设计作品 Rotal 允许每位路人改变前一个人留下的灯光造型。下一年，应夏寅又和来自不同学校的同学一起重新设计糕点。",
+    "story": "浙大英文网保留了工业设计专业和英文署名，A’ Design Award 原页补齐十人团队。个人履历中列出的另一项金奖，则把他与夏乐怡、任亦心、马皓月接到同一个创业项目。",
+    "now": "除比赛之外，他也直接讲过自己发起的夸夸群从热闹到降温的过程。个人履历还列有互联网职业社群弦计划及字节跳动经历。",
+    "question": "社群使用的合伙人称谓和创业大赛的队员身份都缺少可用于推算股权的依据。尚未核实其在字节跳动的岗位。",
+    "sources": [
+      {
+        "url": "https://www.zju.edu.cn/english/_t874/2018/0117/c19573a811190/page.htm",
+        "title": "浙江大学英文网 · YING Xiayin，工业设计专业大二学生及设计署名"
+      },
+      {
+        "title": "浙江大学 Connection 2018 年 1 月刊 · 第 2 页设计署名",
+        "url": "https://www.zju.edu.cn/_upload/article/files/6c/91/d44d46a64b2ca561b073273c31bb/47dd331d-13a8-4928-83f4-80b6d69a3ecd.pdf#page=2"
+      },
+      {
+        "url": "https://competition.adesignaward.com/design.php?ID=62179",
+        "title": "A’ Design Award 作品 62179 · Rotal，六名学生与四位教师"
+      },
+      {
+        "title": "教育部 · 第五届全国互联网+大赛高教主赛道 · PDF 第 3 页，序号 24 木链科技",
+        "url": "https://www.moe.gov.cn/srcsite/A08/s5672/202001/W020260304374457774791.pdf#page=3"
+      },
+      {
+        "title": "浙江大学本科生院 · 芝加哥大学暑期项目面试通知第 21 项",
+        "url": "https://ugrs.zju.edu.cn/dwjlfwpt/2019/0301/c42921a1859796/page.htm"
+      },
+      {
+        "title": "Xiayin Ying 的个人公开职业页 · 弦计划、设计项目、奖项与教育经历",
+        "url": "https://cn.linkedin.com/in/xiayin-ying-820b70118"
+      },
+      {
+        "title": "Project String 弦计划 · 社群公开介绍",
+        "url": "https://cn.linkedin.com/company/projectstring"
+      },
+      {
+        "title": "光明校园传媒 · 第五届全国大赛木链科技队员及项目介绍",
+        "url": "https://www.sohu.com/a/393740173_654808"
+      },
+      {
+        "title": "澎湃新闻 · 高校“夸夸群”观察，应夏寅谈建群和参与变化",
+        "url": "https://m.thepaper.cn/newsDetail_forward_3166176"
+      },
+      {
+        "title": "新加坡新闻转载 · 浙江大学与新加坡国立大学设计课程作品集",
+        "url": "https://www.xinjiapo.news/index.php/news/129168/amp"
+      },
+      {
+        "title": "驱动中国 · 2017 年钛墨奖 14 强及同组设计者",
+        "url": "https://www.qudong.com/article/296363.html"
+      }
+    ]
+  },
+  {
+    "id": "2019-姚洁",
+    "title": "同一份读博履历里，出现了两种投研工作",
+    "key": "医疗投资、财务顾问与实验室研究在时间上有交集。",
+    "story": "姚洁 2020 年开始在浙大读博。其后她先进入线性资本医疗组实习，2023 年又担任生物信息学协会主席，三个月后到 WinX Capital 生命科学组做投研。个人主页把前一家标为 VC，后一家标为 FA。这一区别关系到她在交易中的可能角色。",
+    "now": "2024 年 5 月财务顾问团队的经历结束。同年 6 月，浙大公布水稻种胚研究，姚洁是共同第一作者之一。随后她赴美访学，在佐治亚大学开始博士后研究。她和 Robert Schmitz 的共同署名延续到 2026 年。",
+    "question": "目前能查到具体年份、课题组与署名。她有没有负责融资项目、是否参与投资决策，以及两段投研和当前课题是否相互影响，都缺少当事人或机构披露。",
+    "sources": [
+      {
+        "title": "姚洁 · 个人学术履历、14 项成果和投资研究经历",
+        "url": "https://yaoj-bioin.github.io/Jie_academic_homepage/"
+      },
+      {
+        "title": "佐治亚大学遗传学系 · Jie Yao 的学历与在站课题组",
+        "url": "https://genetics.uga.edu/directory/people/jie-yao"
+      },
+      {
+        "title": "浙江大学永平奖教金评选网 · 樊龙江学生的海外交流项目",
+        "url": "https://rsc.zju.edu.cn/ypjjj/redir.php?catalog_id=8&object_id=745698"
+      },
+      {
+        "title": "浙江大学农业与生物技术学院供稿 · 水稻种胚研究的共同第一作者",
+        "url": "https://www.ebiotrade.com/newsf/2024-6/20240608064135074.htm"
+      }
+    ]
+  },
+  {
+    "id": "2019-郑潜",
+    "title": "工业振荡、脑电节律和董事会职责",
+    "key": "两份授权公告、两组论文和一份董事履历，把三个看似不相干的身份连在一起。",
+    "story": "2017 年两份申请写的是如何检测工业设备的振荡。到 2024 年，问题变为如何从脑电中分离不同的节律。后一篇论文既有浙大合作多年的郎恂和谢磊，也有深圳博士后导师潘毅。这组署名让研究方向的变化有了可追溯的记录。",
+    "now": "公司这一端，华曦达重选董事的通函同时写明郑潜的研究方向、浙大博士学位和深圳大学任职。旧报告的任期到 2026 年 6 月为止，8 月的公告和 9 月的中报又列明其在审计委员会的职责。",
+    "question": "董事职位能说明他承担公司治理职责。2025 年半年报持股数为零，未查到以该身份认定其参与创办、出资或向上市公司转让科研成果的依据。",
+    "sources": [
+      {
+        "title": "深圳大学智能服务计算研究中心 · 郑潜及研究领域",
+        "url": "https://aisc.szu.edu.cn/info/1043/1378.htm"
+      },
+      {
+        "title": "香港交易所 · 2026 年 6 月 5 日通函，附录三第 23 页候选人简历",
+        "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0605/2026060502053_c.pdf#page=25"
+      },
+      {
+        "title": "华曦达 2026 年 8 月 20 日中期业绩公告 · 审计委员会",
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0820/2026082001328_c.pdf#page=1"
+      },
+      {
+        "title": "华曦达 2026 年 9 月 22 日中期报告 · 公司资料和审计委员会名单",
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0922/2026092200427_c.pdf#page=3"
+      },
+      {
+        "title": "华曦达 2025 半年报 · 董事任期和期末持股数，第 21–23 页",
+        "url": "https://qxb-pdf-osscache.qixin.com/AnBaseinfo/6d198b625ae6775156a754ff5a952fc5.pdf#page=21"
+      },
+      {
+        "title": "浙大 CN107368059B · 谢磊、张志铭、郎恂、郑潜、苏宏业",
+        "url": "https://patents.google.com/patent/CN107368059B/zh"
+      },
+      {
+        "title": "浙大 CN107436598B · 谢磊、郑潜、郎恂、张志铭、苏宏业",
+        "url": "https://patents.google.com/patent/CN107436598B/zh"
+      },
+      {
+        "title": "ADCHEM 2018 · 浙大工业控制技术国家重点实验室作者及单位",
+        "url": "https://skoge.folk.ntnu.no/prost/proceedings/ADCHEM-2018/media/files/0093.pdf#page=1"
+      },
+      {
+        "url": "https://doi.org/10.1007/s00422-024-00984-1",
+        "title": "Biological Cybernetics · Jiao、Zheng、Qiao、Lang、Xie、Pan 合著"
+      }
+    ]
+  },
+  {
+    "id": "2019-韩博文",
+    "title": "做得出一种材料后，怎样找到更好的组合",
+    "key": "专利记录了一种连续制备方法，后续两篇第一作者论文分别研究筛选和处理条件。",
+    "story": "2024 年，韩博文参与的研究尝试用多种常见金属组成的氧化物完成丙烷催化氧化。元素越多，值得比较的配方也越多。浙大同年提交的申请，研究的就是如何连续制备性质不同的样品。",
+    "now": "专利的四名发明人都出现在 2025 年筛选催化剂的论文中，韩博文是第一作者。2026 年，另一篇第一作者论文又回到丙烷氧化，研究材料处理方式为何带来不同表现。",
+    "question": "当前可以关联研究团队和技术问题。没有找到证明专利已经许可、作价入股或由某家企业量产的披露。",
+    "sources": [
+      {
+        "title": "国家知识产权局 CN118771313A · 原始申请、发明人及申请日",
+        "url": "https://patentimages.storage.googleapis.com/e0/e6/a9/b6a1e049873456/CN118771313A.pdf#page=1"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN118771313B/zh",
+        "title": "浙大高熵氧化物连续合成方法 · CN118771313B 授权文本"
+      },
+      {
+        "title": "ACS ES&T Engineering · 2026 年 Bowen Han 第一作者及作者信息",
+        "url": "https://pubs.acs.org/doi/10.1021/acsestengg.6c00461"
+      },
+      {
+        "url": "https://doi.org/10.1002/adfm.202518974",
+        "title": "Advanced Functional Materials · 快速筛选高熵氧化物催化剂"
+      },
+      {
+        "url": "https://doi.org/10.1021/acsami.4c14292",
+        "title": "ACS Applied Materials & Interfaces · 丙烷催化氧化研究"
       }
     ]
   }

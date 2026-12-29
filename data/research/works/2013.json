@@ -110,7 +110,7 @@
         "url": "https://www.sohu.com/a/240457944_133140"
       },
       {
-        "title": "浙江省经信厅公开名单 · 第 197 项，刘俊飙与工作单位",
+        "title": "浙江省经信厅公开名单 · 第 197 项，刘俊飙与工作单位（旧页暂未直达）",
         "url": "https://jxt.zj.gov.cn/module/download/downfile.jsp?classid=0&filename=2e22bfe8b02e45bba17b997038e2decd.pdf#page=9"
       }
     ]
@@ -136,7 +136,7 @@
         "url": "https://www.sohu.com/a/240457944_133140"
       },
       {
-        "title": "浙江省经信厅公开名单 · 第 197 项，刘俊飙与工作单位",
+        "title": "浙江省经信厅公开名单 · 第 197 项，刘俊飙与工作单位（旧页暂未直达）",
         "url": "https://jxt.zj.gov.cn/module/download/downfile.jsp?classid=0&filename=2e22bfe8b02e45bba17b997038e2decd.pdf#page=9"
       }
     ]
@@ -162,7 +162,7 @@
         "url": "https://www.sohu.com/a/240457944_133140"
       },
       {
-        "title": "浙江省经信厅公开名单 · 第 197 项，刘俊飙与工作单位",
+        "title": "浙江省经信厅公开名单 · 第 197 项，刘俊飙与工作单位（旧页暂未直达）",
         "url": "https://jxt.zj.gov.cn/module/download/downfile.jsp?classid=0&filename=2e22bfe8b02e45bba17b997038e2decd.pdf#page=9"
       }
     ]
@@ -266,6 +266,2050 @@
       {
         "title": "Nature Communications · 论文末页 Author contributions，Q.Q.",
         "url": "https://www.nature.com/articles/s41467-020-16913-2.pdf#page=9"
+      }
+    ]
+  },
+  {
+    "id": "2013-侯方迪",
+    "date": "2016-09",
+    "online": "",
+    "print": "2016-09",
+    "doi": "10.1109/isgt.2016.7781155",
+    "url": "https://doi.org/10.1109/isgt.2016.7781155",
+    "orcid": "",
+    "title": "Identification of network parameter and measurement errors based on a mixed integer quadratic programming model",
+    "author": "Fangdi Hou",
+    "position": 1,
+    "total": 4,
+    "journal": "2016 IEEE Power & Energy Society Innovative Smart Grid Technologies Conference (ISGT)",
+    "type": "会议论文",
+    "why": "与 2021 年论文有相同英文名、合作者和电网误差课题。",
+    "sources": [
+      {
+        "url": "https://doi.org/10.1109/ISGT.2016.7781155",
+        "title": "IEEE ISGT 2016 · 电网参数与量测误差辨识"
+      },
+      {
+        "title": "Energies · 2021 年共同署名及贡献分工",
+        "url": "https://www.mdpi.com/1996-1073/14/12/3390"
+      },
+      {
+        "title": "《浙江电力》2013 年第 12 期 · 侯方迪等",
+        "url": "https://zjdl.cbpt.cnki.net/portal/journal/portal/client/paper/ZJDL_4688181a-66ee-44af-80c4-3a8089fcd3f2"
+      }
+    ]
+  },
+  {
+    "id": "2013-侯方迪",
+    "date": "2026-06-19",
+    "online": "",
+    "print": "2026-06-19",
+    "doi": "10.3233/atde260431",
+    "url": "https://doi.org/10.3233/atde260431",
+    "orcid": "",
+    "title": "Human-Machine Collaborative Visual Orchestration Technology for AI-Assisted Dispatch Document Generation",
+    "author": "Fangdi Hou",
+    "position": 3,
+    "total": 5,
+    "journal": "Advances in Transdisciplinary Engineering Machine Intelligence and Digital Applications",
+    "type": "书籍章节",
+    "why": "出版页列中国南方电网电力调度控制中心，与知识抽取申请有共同作者。",
+    "sources": [
+      {
+        "title": "浙大新闻 · 爱迪生班校友回访，2018 年 11 月",
+        "url": "https://www.zju.edu.cn/2018/1123/c32985a1511248/pagem.htm"
+      },
+      {
+        "title": "Sage · 电力调度文书生成研究的作者与单位",
+        "url": "https://journals.sagepub.com/doi/10.3233/ATDE260431"
+      },
+      {
+        "title": "中国南方电网 · 电力调度知识抽取与管理发明申请",
+        "url": "https://patents.google.com/patent/CN121920855A/en"
+      }
+    ]
+  },
+  {
+    "id": "2013-侯方迪",
+    "date": "2021-06-08",
+    "online": "2021-06-08",
+    "print": "",
+    "doi": "10.3390/en14123390",
+    "url": "https://doi.org/10.3390/en14123390",
+    "orcid": "",
+    "title": "A Practical GERI-Based Method for Identifying Multiple Erroneous Parameters and Measurements Simultaneously",
+    "author": "Fangdi Hou",
+    "position": 4,
+    "total": 5,
+    "journal": "Energies",
+    "type": "期刊论文",
+    "why": "作者单位列浙江大学电气工程学院。与 2016 年会议论文同方向且有共同作者。",
+    "sources": [
+      {
+        "url": "https://doi.org/10.1109/ISGT.2016.7781155",
+        "title": "IEEE ISGT 2016 · 电网参数与量测误差辨识"
+      },
+      {
+        "title": "Energies · 2021 年共同署名及贡献分工",
+        "url": "https://www.mdpi.com/1996-1073/14/12/3390"
+      },
+      {
+        "title": "浙大本科生院 · 2014 届卓越工程师教育培养计划荣誉证书名单",
+        "url": "https://ugrs.zju.edu.cn/_upload/article/files/8c/d7/44a1019b48698f615a3c6aa2d3b3/f0518286-39c9-41ce-b2f4-17d14e443229.pdf#page=2"
+      }
+    ]
+  },
+  {
+    "id": "2013-侯方迪",
+    "date": "2026-12-04",
+    "online": "2026-12-04",
+    "print": "",
+    "doi": "10.3390/su182312402",
+    "url": "https://doi.org/10.3390/su182312402",
+    "orcid": "",
+    "title": "Bilevel Assessment of Grid-Forming Energy Storage Siting and Sizing in Multiple Markets",
+    "author": "Fangdi Hou",
+    "position": 8,
+    "total": 10,
+    "journal": "Sustainability",
+    "type": "期刊论文",
+    "why": "论文单位与 2018 年校方报道相同，与风险场景发明申请有多位共同署名。",
+    "sources": [
+      {
+        "title": "浙大新闻 · 爱迪生班校友回访，2018 年 11 月",
+        "url": "https://www.zju.edu.cn/2018/1123/c32985a1511248/pagem.htm"
+      },
+      {
+        "url": "https://www.mdpi.com/2071-1050/18/23/12402",
+        "title": "Sustainability · 2026 年储能论文及贡献说明"
+      },
+      {
+        "title": "南方电网 · 电力系统风险场景提取发明申请题录",
+        "url": "https://cnipa.ai/patent/CN122988716A"
+      }
+    ]
+  },
+  {
+    "id": "2013-侯方迪",
+    "date": "2013-12",
+    "online": "",
+    "print": "",
+    "doi": "10.19585/j.zjdl.2013.12.020",
+    "url": "https://zjdl.cbpt.cnki.net/portal/journal/portal/client/paper/ZJDL_4688181a-66ee-44af-80c4-3a8089fcd3f2",
+    "orcid": "",
+    "title": "调控一体化电网综合智能告警技术的应用",
+    "author": "侯方迪",
+    "position": 1,
+    "total": 4,
+    "journal": "浙江电力",
+    "type": "期刊论文",
+    "why": "中文姓名与浙江大学电气工程学院署名。",
+    "sources": [
+      {
+        "title": "浙大本科生院 · 2014 届卓越工程师教育培养计划荣誉证书名单",
+        "url": "https://ugrs.zju.edu.cn/_upload/article/files/8c/d7/44a1019b48698f615a3c6aa2d3b3/f0518286-39c9-41ce-b2f4-17d14e443229.pdf#page=2"
+      },
+      {
+        "title": "《浙江电力》2013 年第 12 期 · 侯方迪等",
+        "url": "https://zjdl.cbpt.cnki.net/portal/journal/portal/client/paper/ZJDL_4688181a-66ee-44af-80c4-3a8089fcd3f2"
+      }
+    ]
+  },
+  {
+    "id": "2013-侯方迪",
+    "date": "2015-12",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://zjdl.cbpt.cnki.net/portal/journal/portal//client/paper/preview?cache=false&filePath=history%2FEditor%2F2022%2F0531%2Fzjdl%2F618dea8f-007c-4ddc-b7b9-a8c768432ceb.pdf#page=1",
+    "orcid": "",
+    "title": "配电网风险防控分析及安全预警技术的应用",
+    "author": "侯方迪",
+    "position": 3,
+    "total": 3,
+    "journal": "浙江电力",
+    "type": "期刊论文",
+    "why": "中文姓名与浙江大学电气工程学院署名。",
+    "sources": [
+      {
+        "title": "浙大本科生院 · 2014 届卓越工程师教育培养计划荣誉证书名单",
+        "url": "https://ugrs.zju.edu.cn/_upload/article/files/8c/d7/44a1019b48698f615a3c6aa2d3b3/f0518286-39c9-41ce-b2f4-17d14e443229.pdf#page=2"
+      },
+      {
+        "title": "《浙江电力》2015 年第 12 期 · 配电网风险预警，论文全文",
+        "url": "https://zjdl.cbpt.cnki.net/portal/journal/portal//client/paper/preview?cache=false&filePath=history%2FEditor%2F2022%2F0531%2Fzjdl%2F618dea8f-007c-4ddc-b7b9-a8c768432ceb.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "2013-侯方迪",
+    "date": "2024-08-30",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://chinapower.org.cn/detail/432070.html",
+    "orcid": "",
+    "title": "中老电力系统首次开展继电保护技术交流会议",
+    "author": "侯方迪",
+    "position": 4,
+    "total": 4,
+    "journal": "电力工业网",
+    "type": "行业报道",
+    "why": "文末署名与南方电网电力调度控制中心工作背景相符，仅记文章署名。",
+    "sources": [
+      {
+        "title": "浙大新闻 · 爱迪生班校友回访，2018 年 11 月",
+        "url": "https://www.zju.edu.cn/2018/1123/c32985a1511248/pagem.htm"
+      },
+      {
+        "title": "电力工业网 · 中老电力系统继电保护交流",
+        "url": "https://chinapower.org.cn/detail/432070.html"
+      }
+    ]
+  },
+  {
+    "id": "2013-侯方迪",
+    "date": "2024-12-31",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://www.chinapower.org.cn/index.php/detail/440040.html",
+    "orcid": "",
+    "title": "第二届IPv6技术应用创新大赛全国总决赛圆满收官 南方电网公司斩获两项一等奖",
+    "author": "侯方迪",
+    "position": 3,
+    "total": 3,
+    "journal": "电力工业网",
+    "type": "行业报道",
+    "why": "文末署名与南方电网电力调度控制中心工作背景相符，仅记文章署名。",
+    "sources": [
+      {
+        "title": "浙大新闻 · 爱迪生班校友回访，2018 年 11 月",
+        "url": "https://www.zju.edu.cn/2018/1123/c32985a1511248/pagem.htm"
+      },
+      {
+        "title": "电力工业网 · IPv6 技术应用创新大赛总决赛",
+        "url": "https://www.chinapower.org.cn/index.php/detail/440040.html"
+      }
+    ]
+  },
+  {
+    "id": "2013-侯方迪",
+    "date": "2026-03-04",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://chinapower.org.cn/detail/455468.html",
+    "orcid": "",
+    "title": "中秘首个电力调度管理优化合作专班启动",
+    "author": "侯方迪",
+    "position": 1,
+    "total": 3,
+    "journal": "电力工业网",
+    "type": "行业报道",
+    "why": "文末署名与南方电网电力调度控制中心工作背景相符，仅记文章署名。",
+    "sources": [
+      {
+        "title": "浙大新闻 · 爱迪生班校友回访，2018 年 11 月",
+        "url": "https://www.zju.edu.cn/2018/1123/c32985a1511248/pagem.htm"
+      },
+      {
+        "title": "电力工业网 · 中秘电力调度管理优化合作",
+        "url": "https://chinapower.org.cn/detail/455468.html"
+      }
+    ]
+  },
+  {
+    "id": "2013-潘风山",
+    "date": "2014-02",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://html.rhhz.net/hjkxxb/html/20130621001.htm",
+    "orcid": "",
+    "title": "一株镉超积累植物东南景天特异内生细菌的筛选及鉴定",
+    "author": "潘风山",
+    "position": 1,
+    "total": 5,
+    "journal": "环境科学学报",
+    "type": "期刊论文",
+    "why": "中文署名、浙大环资学院与导师信息相符。",
+    "sources": [
+      {
+        "title": "环境科学学报 · 潘风山等，2014 年第 34 卷第 2 期，449 至 456 页",
+        "url": "https://html.rhhz.net/hjkxxb/html/20130621001.htm"
+      },
+      {
+        "title": "浙江大学污染环境修复与生态健康教育部重点实验室 · 2016 年博士生毕业名单第 19 项",
+        "url": "https://ereh.zju.edu.cn/2017/0109/c58352a2379114/page.htm"
+      }
+    ]
+  },
+  {
+    "id": "2013-潘风山",
+    "date": "2013-05-19",
+    "online": "2013-05-19",
+    "print": "2013-12",
+    "doi": "10.1007/s11356-013-1811-x",
+    "url": "https://doi.org/10.1007/s11356-013-1811-x",
+    "orcid": "",
+    "title": "Effect of silicate supplementation on the alleviation of arsenite toxicity in 93-11 (Oryza sativa L. indica)",
+    "author": "Fengshan Pan",
+    "position": 5,
+    "total": 9,
+    "journal": "Environmental Science and Pollution Research",
+    "type": "期刊论文",
+    "why": "与冯英、刘庆坡或杨肖娥等重复合作，分别与中文论文、专利发明人和博士导师对应。",
+    "sources": [
+      {
+        "title": "浙江大学污染环境修复与生态健康教育部重点实验室 · 2016 年博士生毕业名单第 19 项",
+        "url": "https://ereh.zju.edu.cn/2017/0109/c58352a2379114/page.htm"
+      },
+      {
+        "title": "浙江大学 · 冯英教师主页中的共同论文和专利申请号",
+        "url": "https://ereh.zju.edu.cn/2021/0527/c58348a2379038/page.htm"
+      },
+      {
+        "title": "环境科学学报 · 潘风山等，2014 年第 34 卷第 2 期，449 至 456 页",
+        "url": "https://html.rhhz.net/hjkxxb/html/20130621001.htm"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN103275891B/zh",
+        "title": "浙江大学 · 植物内生菌，CN103275891B，冯英等六人"
+      }
+    ]
+  },
+  {
+    "id": "2013-潘风山",
+    "date": "2019-12",
+    "online": "",
+    "print": "2019-12",
+    "doi": "10.1016/j.jes.2019.05.016",
+    "url": "https://doi.org/10.1016/j.jes.2019.05.016",
+    "orcid": "",
+    "title": "Chromosome doubling of Sedum alfredii Hance: A novel approach for improving phytoremediation efficiency",
+    "author": "Fengshan Pan",
+    "position": 5,
+    "total": 9,
+    "journal": "Journal of Environmental Sciences",
+    "type": "期刊论文",
+    "why": "与冯英、刘庆坡或杨肖娥等重复合作，分别与中文论文、专利发明人和博士导师对应。",
+    "sources": [
+      {
+        "title": "浙江大学污染环境修复与生态健康教育部重点实验室 · 2016 年博士生毕业名单第 19 项",
+        "url": "https://ereh.zju.edu.cn/2017/0109/c58352a2379114/page.htm"
+      },
+      {
+        "title": "浙江大学 · 冯英教师主页中的共同论文和专利申请号",
+        "url": "https://ereh.zju.edu.cn/2021/0527/c58348a2379038/page.htm"
+      },
+      {
+        "title": "环境科学学报 · 潘风山等，2014 年第 34 卷第 2 期，449 至 456 页",
+        "url": "https://html.rhhz.net/hjkxxb/html/20130621001.htm"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN103275891B/zh",
+        "title": "浙江大学 · 植物内生菌，CN103275891B，冯英等六人"
+      }
+    ]
+  },
+  {
+    "id": "2013-潘风山",
+    "date": "2016-08-05",
+    "online": "2016-08-05",
+    "print": "",
+    "doi": "10.5539/jas.v8n9p23",
+    "url": "https://doi.org/10.5539/jas.v8n9p23",
+    "orcid": "",
+    "title": "Effect of Biochar Amendment on Bioavailability and Accumulation of Cadmium and Trace Elements in Brassica chinensis L. (Chinese Cabbage)",
+    "author": "Fengshan Pan",
+    "position": 6,
+    "total": 8,
+    "journal": "Journal of Agricultural Science",
+    "type": "期刊论文",
+    "why": "与冯英、刘庆坡或杨肖娥等重复合作，分别与中文论文、专利发明人和博士导师对应。",
+    "sources": [
+      {
+        "title": "浙江大学污染环境修复与生态健康教育部重点实验室 · 2016 年博士生毕业名单第 19 项",
+        "url": "https://ereh.zju.edu.cn/2017/0109/c58352a2379114/page.htm"
+      },
+      {
+        "title": "浙江大学 · 冯英教师主页中的共同论文和专利申请号",
+        "url": "https://ereh.zju.edu.cn/2021/0527/c58348a2379038/page.htm"
+      },
+      {
+        "title": "环境科学学报 · 潘风山等，2014 年第 34 卷第 2 期，449 至 456 页",
+        "url": "https://html.rhhz.net/hjkxxb/html/20130621001.htm"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN103275891B/zh",
+        "title": "浙江大学 · 植物内生菌，CN103275891B，冯英等六人"
+      }
+    ]
+  },
+  {
+    "id": "2013-郎逸聪",
+    "date": "2018-07-05",
+    "online": "",
+    "print": "2018-07-05",
+    "doi": "10.1155/2018/9374039",
+    "url": "https://doi.org/10.1155/2018/9374039",
+    "orcid": "",
+    "title": "Epidemic Spreading in Interdependent Networks",
+    "author": "Yicong Lang",
+    "position": 4,
+    "total": 6,
+    "journal": "Mathematical Problems in Engineering",
+    "type": "期刊论文",
+    "why": "浙大中文证书名单与期刊的信电院系相合，三篇均署浙江大学，Bo Ouyang 在三篇中均有署名。",
+    "sources": [
+      {
+        "title": "浙江大学本科生院 · 浙大本发〔2014〕15 号，卓越工程师荣誉证书名单",
+        "url": "https://ugrs.zju.edu.cn/_upload/article/files/8c/d7/44a1019b48698f615a3c6aa2d3b3/f0518286-39c9-41ce-b2f4-17d14e443229.pdf#page=5"
+      },
+      {
+        "title": "高等学校化学研究 · 第 30 卷第 2 期，LANG Yicong 署浙大信电系",
+        "url": "https://crcu.jlu.edu.cn/CN/abstract/abstract3511.shtml"
+      },
+      {
+        "url": "https://doi.org/10.1155/2015/752893",
+        "title": "Mathematical Problems in Engineering · 级联失效阈值与作者单位"
+      },
+      {
+        "url": "https://doi.org/10.1155/2018/9374039",
+        "title": "Mathematical Problems in Engineering · 相互依赖网络中的传播与作者单位"
+      }
+    ]
+  },
+  {
+    "id": "2013-郎逸聪",
+    "date": "2015",
+    "online": "",
+    "print": "2015",
+    "doi": "10.1155/2015/752893",
+    "url": "https://doi.org/10.1155/2015/752893",
+    "orcid": "",
+    "title": "Threshold for the Outbreak of Cascading Failures in Degree-Degree Uncorrelated Networks",
+    "author": "Yicong Lang",
+    "position": 7,
+    "total": 8,
+    "journal": "Mathematical Problems in Engineering",
+    "type": "期刊论文",
+    "why": "浙大中文证书名单与期刊的信电院系相合，三篇均署浙江大学，Bo Ouyang 在三篇中均有署名。",
+    "sources": [
+      {
+        "title": "浙江大学本科生院 · 浙大本发〔2014〕15 号，卓越工程师荣誉证书名单",
+        "url": "https://ugrs.zju.edu.cn/_upload/article/files/8c/d7/44a1019b48698f615a3c6aa2d3b3/f0518286-39c9-41ce-b2f4-17d14e443229.pdf#page=5"
+      },
+      {
+        "title": "高等学校化学研究 · 第 30 卷第 2 期，LANG Yicong 署浙大信电系",
+        "url": "https://crcu.jlu.edu.cn/CN/abstract/abstract3511.shtml"
+      },
+      {
+        "url": "https://doi.org/10.1155/2015/752893",
+        "title": "Mathematical Problems in Engineering · 级联失效阈值与作者单位"
+      },
+      {
+        "url": "https://doi.org/10.1155/2018/9374039",
+        "title": "Mathematical Problems in Engineering · 相互依赖网络中的传播与作者单位"
+      }
+    ]
+  },
+  {
+    "id": "2013-郎逸聪",
+    "date": "2014-03-05",
+    "online": "2014-03-05",
+    "print": "2014-04",
+    "doi": "10.1007/s40242-014-3415-5",
+    "url": "https://doi.org/10.1007/s40242-014-3415-5",
+    "orcid": "",
+    "title": "Tumor cell detection device based on surface plasmon resonance imaging and image processing",
+    "author": "Yicong Lang",
+    "position": 5,
+    "total": 11,
+    "journal": "Chemical Research in Chinese Universities",
+    "type": "期刊论文",
+    "why": "浙大中文证书名单与期刊的信电院系相合，三篇均署浙江大学，Bo Ouyang 在三篇中均有署名。",
+    "sources": [
+      {
+        "title": "浙江大学本科生院 · 浙大本发〔2014〕15 号，卓越工程师荣誉证书名单",
+        "url": "https://ugrs.zju.edu.cn/_upload/article/files/8c/d7/44a1019b48698f615a3c6aa2d3b3/f0518286-39c9-41ce-b2f4-17d14e443229.pdf#page=5"
+      },
+      {
+        "title": "高等学校化学研究 · 第 30 卷第 2 期，LANG Yicong 署浙大信电系",
+        "url": "https://crcu.jlu.edu.cn/CN/abstract/abstract3511.shtml"
+      },
+      {
+        "url": "https://doi.org/10.1155/2015/752893",
+        "title": "Mathematical Problems in Engineering · 级联失效阈值与作者单位"
+      },
+      {
+        "url": "https://doi.org/10.1155/2018/9374039",
+        "title": "Mathematical Problems in Engineering · 相互依赖网络中的传播与作者单位"
+      }
+    ]
+  },
+  {
+    "id": "2013-顾凌竹",
+    "date": "2019-06-12",
+    "online": "2019-06-12",
+    "print": "",
+    "doi": "10.5755/j01.ms.25.3.21572",
+    "url": "https://doi.org/10.5755/j01.ms.25.3.21572",
+    "orcid": "",
+    "title": "Effect of Various Metal Hydroxide Flame Retardants on the Rheological Properties of Asphalt Binder",
+    "author": "Lingzhu GU",
+    "position": 1,
+    "total": 5,
+    "journal": "Materials Science",
+    "type": "期刊论文",
+    "why": "校方公示中的两所学校和院系与两篇论文署名单位一致。职业页再列出 2019 年首作论文全题、发表日期和 UIUC 统计学学位。",
+    "sources": [
+      {
+        "title": "浙江大学 · 2016 年留学基金委本科交流资助候选公示第 34 项",
+        "url": "https://ugrs.zju.edu.cn/dwjlfwpt/2016/0414/c42918a1856296/page.htm"
+      },
+      {
+        "title": "Journal of Chemistry · 沥青燃烧，两个学校的署名单位",
+        "url": "https://pdfs.semanticscholar.org/bfba/608555c90ac550692a06c0dd7713f535b1bb.pdf#page=1"
+      },
+      {
+        "title": "Materials Science · 第 25 卷第 3 期，首位作者的浙大与 UIUC 双署名",
+        "url": "https://www.matsc.ktu.lt/index.php/MatSc/article/download/21572/9962#page=1"
+      }
+    ]
+  },
+  {
+    "id": "2013-顾凌竹",
+    "date": "2018-09-26",
+    "online": "",
+    "print": "2018-09-26",
+    "doi": "10.1155/2018/9585728",
+    "url": "https://doi.org/10.1155/2018/9585728",
+    "orcid": "",
+    "title": "Investigation on Smoke Suppression Mechanism of Hydrated Lime in Asphalt Combustion",
+    "author": "Lingzhu Gu",
+    "position": 5,
+    "total": 6,
+    "journal": "Journal of Chemistry",
+    "type": "期刊论文",
+    "why": "校方公示中的两所学校和院系与两篇论文署名单位一致。职业页再列出 2019 年首作论文全题、发表日期和 UIUC 统计学学位。",
+    "sources": [
+      {
+        "title": "浙江大学 · 2016 年留学基金委本科交流资助候选公示第 34 项",
+        "url": "https://ugrs.zju.edu.cn/dwjlfwpt/2016/0414/c42918a1856296/page.htm"
+      },
+      {
+        "title": "Journal of Chemistry · 沥青燃烧，两个学校的署名单位",
+        "url": "https://pdfs.semanticscholar.org/bfba/608555c90ac550692a06c0dd7713f535b1bb.pdf#page=1"
+      },
+      {
+        "title": "Materials Science · 第 25 卷第 3 期，首位作者的浙大与 UIUC 双署名",
+        "url": "https://www.matsc.ktu.lt/index.php/MatSc/article/download/21572/9962#page=1"
+      }
+    ]
+  },
+  {
+    "id": "2013-倪王泽",
+    "date": "2022-05",
+    "online": "",
+    "print": "2022-05",
+    "doi": "10.1109/icde53745.2022.00240",
+    "url": "https://doi.org/10.1109/icde53745.2022.00240",
+    "orcid": "",
+    "title": "Mixing Transactions with Arbitrary Values on Blockchains",
+    "author": "Wangze Ni",
+    "position": 1,
+    "total": 3,
+    "journal": "2022 IEEE 38th International Conference on Data Engineering (ICDE)",
+    "type": "会议论文",
+    "why": "按香港科技大学署名、研究方向和 Lei Chen、Peng Cheng 等合作网络核对。每篇记录按所引 DOI 的作者次序。",
+    "sources": [
+      {
+        "url": "https://doi.org/10.1109/icde53745.2022.00240",
+        "title": "出版记录｜Mixing Transactions with Arbitrary Values on Blockchains"
+      },
+      {
+        "title": "香港科技大学｜博士报告日程、姓名和研究方向",
+        "url": "https://cse.hkust.edu.hk/pg/defenses/F23/wniab-15-12-2023.html"
+      },
+      {
+        "title": "香港科技大学｜移动众包任务分配，ICDE 2020",
+        "url": "https://researchportal.hkust.edu.hk/en/publications/task-allocation-in-dependency-aware-spatial-crowdsourcing/"
+      },
+      {
+        "title": "香港科技大学｜任务分配及合作作者，IEEE TKDE",
+        "url": "https://researchportal.hkust.edu.hk/en/publications/task-assignment-framework-for-online-car-hailing-systems-with-ele/"
+      },
+      {
+        "title": "香港科技大学｜稳定任务分配及共同署名，2024",
+        "url": "https://researchportal.hkust.edu.hk/en/publications/stable-task-assignment-with-range-partition-under-differential-pr/"
+      }
+    ]
+  },
+  {
+    "id": "2013-倪王泽",
+    "date": "2023-08",
+    "online": "2023-08",
+    "print": "2023-08",
+    "doi": "10.14778/3611540.3611585",
+    "url": "https://doi.org/10.14778/3611540.3611585",
+    "orcid": "",
+    "title": "PSFQ: A Blockchain-Based Privacy-Preserving and Verifiable Student Feedback Questionnaire Platform",
+    "author": "Wangze Ni",
+    "position": 1,
+    "total": 3,
+    "journal": "Proceedings of the VLDB Endowment",
+    "type": "期刊论文",
+    "why": "按香港科技大学署名、研究方向和 Lei Chen、Peng Cheng 等合作网络核对。每篇记录按所引 DOI 的作者次序。",
+    "sources": [
+      {
+        "url": "https://doi.org/10.14778/3611540.3611585",
+        "title": "出版记录｜PSFQ: A Blockchain-Based Privacy-Preserving and Verifiable Student Feedback Questionnaire Platform"
+      },
+      {
+        "title": "香港科技大学｜博士报告日程、姓名和研究方向",
+        "url": "https://cse.hkust.edu.hk/pg/defenses/F23/wniab-15-12-2023.html"
+      },
+      {
+        "title": "香港科技大学｜移动众包任务分配，ICDE 2020",
+        "url": "https://researchportal.hkust.edu.hk/en/publications/task-allocation-in-dependency-aware-spatial-crowdsourcing/"
+      },
+      {
+        "title": "香港科技大学｜任务分配及合作作者，IEEE TKDE",
+        "url": "https://researchportal.hkust.edu.hk/en/publications/task-assignment-framework-for-online-car-hailing-systems-with-ele/"
+      },
+      {
+        "title": "香港科技大学｜稳定任务分配及共同署名，2024",
+        "url": "https://researchportal.hkust.edu.hk/en/publications/stable-task-assignment-with-range-partition-under-differential-pr/"
+      }
+    ]
+  },
+  {
+    "id": "2013-倪王泽",
+    "date": "2024-12",
+    "online": "",
+    "print": "2024-12",
+    "doi": "10.1109/tkde.2024.3434567",
+    "url": "https://doi.org/10.1109/tkde.2024.3434567",
+    "orcid": "",
+    "title": "Task Assignment Framework for Online Car-Hailing Systems With Electric Vehicles",
+    "author": "Wangze Ni",
+    "position": 1,
+    "total": 4,
+    "journal": "IEEE Transactions on Knowledge and Data Engineering",
+    "type": "期刊论文",
+    "why": "按香港科技大学署名、研究方向和 Lei Chen、Peng Cheng 等合作网络核对。每篇记录按所引 DOI 的作者次序。",
+    "sources": [
+      {
+        "url": "https://doi.org/10.1109/tkde.2024.3434567",
+        "title": "出版记录｜Task Assignment Framework for Online Car-Hailing Systems With Electric Vehicles"
+      },
+      {
+        "title": "香港科技大学｜博士报告日程、姓名和研究方向",
+        "url": "https://cse.hkust.edu.hk/pg/defenses/F23/wniab-15-12-2023.html"
+      },
+      {
+        "title": "香港科技大学｜移动众包任务分配，ICDE 2020",
+        "url": "https://researchportal.hkust.edu.hk/en/publications/task-allocation-in-dependency-aware-spatial-crowdsourcing/"
+      },
+      {
+        "title": "香港科技大学｜任务分配及合作作者，IEEE TKDE",
+        "url": "https://researchportal.hkust.edu.hk/en/publications/task-assignment-framework-for-online-car-hailing-systems-with-ele/"
+      },
+      {
+        "title": "香港科技大学｜稳定任务分配及共同署名，2024",
+        "url": "https://researchportal.hkust.edu.hk/en/publications/stable-task-assignment-with-range-partition-under-differential-pr/"
+      }
+    ]
+  },
+  {
+    "id": "2013-倪王泽",
+    "date": "2020-04",
+    "online": "",
+    "print": "2020-04",
+    "doi": "10.1109/icde48307.2020.00090",
+    "url": "https://doi.org/10.1109/icde48307.2020.00090",
+    "orcid": "",
+    "title": "Task Allocation in Dependency-aware Spatial Crowdsourcing",
+    "author": "Wangze Ni",
+    "position": 1,
+    "total": 4,
+    "journal": "2020 IEEE 36th International Conference on Data Engineering (ICDE)",
+    "type": "会议论文",
+    "why": "按香港科技大学署名、研究方向和 Lei Chen、Peng Cheng 等合作网络核对。每篇记录按所引 DOI 的作者次序。",
+    "sources": [
+      {
+        "url": "https://doi.org/10.1109/icde48307.2020.00090",
+        "title": "出版记录｜Task Allocation in Dependency-aware Spatial Crowdsourcing"
+      },
+      {
+        "title": "香港科技大学｜博士报告日程、姓名和研究方向",
+        "url": "https://cse.hkust.edu.hk/pg/defenses/F23/wniab-15-12-2023.html"
+      },
+      {
+        "title": "香港科技大学｜移动众包任务分配，ICDE 2020",
+        "url": "https://researchportal.hkust.edu.hk/en/publications/task-allocation-in-dependency-aware-spatial-crowdsourcing/"
+      },
+      {
+        "title": "香港科技大学｜任务分配及合作作者，IEEE TKDE",
+        "url": "https://researchportal.hkust.edu.hk/en/publications/task-assignment-framework-for-online-car-hailing-systems-with-ele/"
+      },
+      {
+        "title": "香港科技大学｜稳定任务分配及共同署名，2024",
+        "url": "https://researchportal.hkust.edu.hk/en/publications/stable-task-assignment-with-range-partition-under-differential-pr/"
+      }
+    ]
+  },
+  {
+    "id": "2013-倪王泽",
+    "date": "2021-06-09",
+    "online": "2021-06-18",
+    "print": "2021-06-09",
+    "doi": "10.1145/3448016.3452825",
+    "url": "https://doi.org/10.1145/3448016.3452825",
+    "orcid": "",
+    "title": "When the Recursive Diversity Anonymity Meets the Ring Signature",
+    "author": "Wangze Ni",
+    "position": 1,
+    "total": 4,
+    "journal": "Proceedings of the 2021 International Conference on Management of Data",
+    "type": "会议论文",
+    "why": "按香港科技大学署名、研究方向和 Lei Chen、Peng Cheng 等合作网络核对。每篇记录按所引 DOI 的作者次序。",
+    "sources": [
+      {
+        "url": "https://doi.org/10.1145/3448016.3452825",
+        "title": "出版记录｜When the Recursive Diversity Anonymity Meets the Ring Signature"
+      },
+      {
+        "title": "香港科技大学｜博士报告日程、姓名和研究方向",
+        "url": "https://cse.hkust.edu.hk/pg/defenses/F23/wniab-15-12-2023.html"
+      },
+      {
+        "title": "香港科技大学｜移动众包任务分配，ICDE 2020",
+        "url": "https://researchportal.hkust.edu.hk/en/publications/task-allocation-in-dependency-aware-spatial-crowdsourcing/"
+      },
+      {
+        "title": "香港科技大学｜任务分配及合作作者，IEEE TKDE",
+        "url": "https://researchportal.hkust.edu.hk/en/publications/task-assignment-framework-for-online-car-hailing-systems-with-ele/"
+      },
+      {
+        "title": "香港科技大学｜稳定任务分配及共同署名，2024",
+        "url": "https://researchportal.hkust.edu.hk/en/publications/stable-task-assignment-with-range-partition-under-differential-pr/"
+      }
+    ]
+  },
+  {
+    "id": "2013-倪王泽",
+    "date": "2021-04",
+    "online": "",
+    "print": "2021-04",
+    "doi": "10.1109/icde51399.2021.00234",
+    "url": "https://doi.org/10.1109/icde51399.2021.00234",
+    "orcid": "",
+    "title": "Crowdrebate: An Effective Platform to Get more Rebate for Customers",
+    "author": "Wangze Ni",
+    "position": 1,
+    "total": 5,
+    "journal": "2021 IEEE 37th International Conference on Data Engineering (ICDE)",
+    "type": "会议论文",
+    "why": "按香港科技大学署名、研究方向和 Lei Chen、Peng Cheng 等合作网络核对。每篇记录按所引 DOI 的作者次序。",
+    "sources": [
+      {
+        "url": "https://doi.org/10.1109/icde51399.2021.00234",
+        "title": "出版记录｜Crowdrebate: An Effective Platform to Get more Rebate for Customers"
+      },
+      {
+        "title": "香港科技大学｜博士报告日程、姓名和研究方向",
+        "url": "https://cse.hkust.edu.hk/pg/defenses/F23/wniab-15-12-2023.html"
+      },
+      {
+        "title": "香港科技大学｜移动众包任务分配，ICDE 2020",
+        "url": "https://researchportal.hkust.edu.hk/en/publications/task-allocation-in-dependency-aware-spatial-crowdsourcing/"
+      },
+      {
+        "title": "香港科技大学｜任务分配及合作作者，IEEE TKDE",
+        "url": "https://researchportal.hkust.edu.hk/en/publications/task-assignment-framework-for-online-car-hailing-systems-with-ele/"
+      },
+      {
+        "title": "香港科技大学｜稳定任务分配及共同署名，2024",
+        "url": "https://researchportal.hkust.edu.hk/en/publications/stable-task-assignment-with-range-partition-under-differential-pr/"
+      }
+    ]
+  },
+  {
+    "id": "2013-倪王泽",
+    "date": "2024",
+    "online": "2024-10-27",
+    "print": "2024",
+    "doi": "10.1007/978-981-97-5562-2_16",
+    "url": "https://doi.org/10.1007/978-981-97-5562-2_16",
+    "orcid": "",
+    "title": "Stable Task Assignment with Range Partition under Differential Privacy",
+    "author": "Wangze Ni",
+    "position": 4,
+    "total": 6,
+    "journal": "Lecture Notes in Computer Science Database Systems for Advanced Applications",
+    "type": "书籍章节",
+    "why": "按香港科技大学署名、研究方向和 Lei Chen、Peng Cheng 等合作网络核对。每篇记录按所引 DOI 的作者次序。",
+    "sources": [
+      {
+        "url": "https://doi.org/10.1007/978-981-97-5562-2_16",
+        "title": "出版记录｜Stable Task Assignment with Range Partition under Differential Privacy"
+      },
+      {
+        "title": "香港科技大学｜博士报告日程、姓名和研究方向",
+        "url": "https://cse.hkust.edu.hk/pg/defenses/F23/wniab-15-12-2023.html"
+      },
+      {
+        "title": "香港科技大学｜移动众包任务分配，ICDE 2020",
+        "url": "https://researchportal.hkust.edu.hk/en/publications/task-allocation-in-dependency-aware-spatial-crowdsourcing/"
+      },
+      {
+        "title": "香港科技大学｜任务分配及合作作者，IEEE TKDE",
+        "url": "https://researchportal.hkust.edu.hk/en/publications/task-assignment-framework-for-online-car-hailing-systems-with-ele/"
+      },
+      {
+        "title": "香港科技大学｜稳定任务分配及共同署名，2024",
+        "url": "https://researchportal.hkust.edu.hk/en/publications/stable-task-assignment-with-range-partition-under-differential-pr/"
+      }
+    ]
+  },
+  {
+    "id": "2013-倪王泽",
+    "date": "2024-08",
+    "online": "2024-11-08",
+    "print": "2024-08",
+    "doi": "10.14778/3685800.3685886",
+    "url": "https://doi.org/10.14778/3685800.3685886",
+    "orcid": "",
+    "title": "CMixing: An Efficient Coin Mixing Platform to Enhance Anonymity in Cryptocurrency Transactions",
+    "author": "Wangze Ni",
+    "position": 1,
+    "total": 6,
+    "journal": "Proceedings of the VLDB Endowment",
+    "type": "期刊论文",
+    "why": "按香港科技大学署名、研究方向和 Lei Chen、Peng Cheng 等合作网络核对。每篇记录按所引 DOI 的作者次序。",
+    "sources": [
+      {
+        "url": "https://doi.org/10.14778/3685800.3685886",
+        "title": "出版记录｜CMixing: An Efficient Coin Mixing Platform to Enhance Anonymity in Cryptocurrency Transactions"
+      },
+      {
+        "title": "香港科技大学｜博士报告日程、姓名和研究方向",
+        "url": "https://cse.hkust.edu.hk/pg/defenses/F23/wniab-15-12-2023.html"
+      },
+      {
+        "title": "香港科技大学｜移动众包任务分配，ICDE 2020",
+        "url": "https://researchportal.hkust.edu.hk/en/publications/task-allocation-in-dependency-aware-spatial-crowdsourcing/"
+      },
+      {
+        "title": "香港科技大学｜任务分配及合作作者，IEEE TKDE",
+        "url": "https://researchportal.hkust.edu.hk/en/publications/task-assignment-framework-for-online-car-hailing-systems-with-ele/"
+      },
+      {
+        "title": "香港科技大学｜稳定任务分配及共同署名，2024",
+        "url": "https://researchportal.hkust.edu.hk/en/publications/stable-task-assignment-with-range-partition-under-differential-pr/"
+      }
+    ]
+  },
+  {
+    "id": "2013-倪王泽",
+    "date": "2023-10",
+    "online": "2023-10",
+    "print": "2023-10",
+    "doi": "10.14778/3626292.3626301",
+    "url": "https://doi.org/10.14778/3626292.3626301",
+    "orcid": "",
+    "title": "Utility-Aware Payment Channel Network Rebalance",
+    "author": "Wangze Ni",
+    "position": 1,
+    "total": 6,
+    "journal": "Proceedings of the VLDB Endowment",
+    "type": "期刊论文",
+    "why": "按香港科技大学署名、研究方向和 Lei Chen、Peng Cheng 等合作网络核对。每篇记录按所引 DOI 的作者次序。",
+    "sources": [
+      {
+        "url": "https://doi.org/10.14778/3626292.3626301",
+        "title": "出版记录｜Utility-Aware Payment Channel Network Rebalance"
+      },
+      {
+        "title": "香港科技大学｜博士报告日程、姓名和研究方向",
+        "url": "https://cse.hkust.edu.hk/pg/defenses/F23/wniab-15-12-2023.html"
+      },
+      {
+        "title": "香港科技大学｜移动众包任务分配，ICDE 2020",
+        "url": "https://researchportal.hkust.edu.hk/en/publications/task-allocation-in-dependency-aware-spatial-crowdsourcing/"
+      },
+      {
+        "title": "香港科技大学｜任务分配及合作作者，IEEE TKDE",
+        "url": "https://researchportal.hkust.edu.hk/en/publications/task-assignment-framework-for-online-car-hailing-systems-with-ele/"
+      },
+      {
+        "title": "香港科技大学｜稳定任务分配及共同署名，2024",
+        "url": "https://researchportal.hkust.edu.hk/en/publications/stable-task-assignment-with-range-partition-under-differential-pr/"
+      }
+    ]
+  },
+  {
+    "id": "2013-倪王泽",
+    "date": "2024-05-13",
+    "online": "",
+    "print": "2024-05-13",
+    "doi": "10.1109/icde60146.2024.00034",
+    "url": "https://doi.org/10.1109/icde60146.2024.00034",
+    "orcid": "",
+    "title": "Wait to be Faster: A Smart Pooling Framework for Dynamic Ridesharing",
+    "author": "Wangze Ni",
+    "position": 4,
+    "total": 7,
+    "journal": "2024 IEEE 40th International Conference on Data Engineering (ICDE)",
+    "type": "会议论文",
+    "why": "按香港科技大学署名、研究方向和 Lei Chen、Peng Cheng 等合作网络核对。每篇记录按所引 DOI 的作者次序。",
+    "sources": [
+      {
+        "url": "https://doi.org/10.1109/icde60146.2024.00034",
+        "title": "出版记录｜Wait to be Faster: A Smart Pooling Framework for Dynamic Ridesharing"
+      },
+      {
+        "title": "香港科技大学｜博士报告日程、姓名和研究方向",
+        "url": "https://cse.hkust.edu.hk/pg/defenses/F23/wniab-15-12-2023.html"
+      },
+      {
+        "title": "香港科技大学｜移动众包任务分配，ICDE 2020",
+        "url": "https://researchportal.hkust.edu.hk/en/publications/task-allocation-in-dependency-aware-spatial-crowdsourcing/"
+      },
+      {
+        "title": "香港科技大学｜任务分配及合作作者，IEEE TKDE",
+        "url": "https://researchportal.hkust.edu.hk/en/publications/task-assignment-framework-for-online-car-hailing-systems-with-ele/"
+      },
+      {
+        "title": "香港科技大学｜稳定任务分配及共同署名，2024",
+        "url": "https://researchportal.hkust.edu.hk/en/publications/stable-task-assignment-with-range-partition-under-differential-pr/"
+      }
+    ]
+  },
+  {
+    "id": "2013-倪王泽",
+    "date": "2025-02-10",
+    "online": "2025-02-11",
+    "print": "2025-02-10",
+    "doi": "10.1145/3709740",
+    "url": "https://doi.org/10.1145/3709740",
+    "orcid": "0000-0003-1438-1345",
+    "title": "InTime: Towards Performance Predictability In Byzantine Fault Tolerant Proof-of-Stake Consensus",
+    "author": "Wangze Ni",
+    "position": 3,
+    "total": 4,
+    "journal": "Proceedings of the ACM on Management of Data",
+    "type": "期刊论文",
+    "why": "出版记录含同一学者标识 0000-0003-1438-1345，进一步核对了院系和合作作者。",
+    "sources": [
+      {
+        "url": "https://doi.org/10.1145/3709740",
+        "title": "出版记录｜InTime: Towards Performance Predictability In Byzantine Fault Tolerant Proof-of-Stake Consensus"
+      },
+      {
+        "title": "浙江大学研究人员主页｜倪王泽",
+        "url": "https://person.zju.edu.cn/niwangze"
+      }
+    ]
+  },
+  {
+    "id": "2013-倪王泽",
+    "date": "2024-12-02",
+    "online": "2024-12-09",
+    "print": "2024-12-02",
+    "doi": "10.1145/3658644.3670398",
+    "url": "https://doi.org/10.1145/3658644.3670398",
+    "orcid": "0000-0003-1438-1345",
+    "title": "ERASER: Machine Unlearning in MLaaS via an Inference Serving-Aware Approach",
+    "author": "Wangze Ni",
+    "position": 4,
+    "total": 7,
+    "journal": "Proceedings of the 2024 on ACM SIGSAC Conference on Computer and Communications Security",
+    "type": "会议论文",
+    "why": "出版记录含同一学者标识 0000-0003-1438-1345，进一步核对了院系和合作作者。",
+    "sources": [
+      {
+        "url": "https://doi.org/10.1145/3658644.3670398",
+        "title": "出版记录｜ERASER: Machine Unlearning in MLaaS via an Inference Serving-Aware Approach"
+      },
+      {
+        "title": "浙江大学研究人员主页｜倪王泽",
+        "url": "https://person.zju.edu.cn/niwangze"
+      },
+      {
+        "url": "https://doi.org/10.1145/3709740",
+        "title": "ACM 出版元数据｜Wangze Ni、浙大与学者标识"
+      }
+    ]
+  },
+  {
+    "id": "2013-倪王泽",
+    "date": "2026-05-28",
+    "online": "2026-05-28",
+    "print": "2026-06-29",
+    "doi": "10.1145/3774905.3793138",
+    "url": "https://doi.org/10.1145/3774905.3793138",
+    "orcid": "0000-0003-1438-1345",
+    "title": "RobustReviewAI: A Robustness Evaluation System for AI-Powered Peer Review",
+    "author": "Wangze Ni",
+    "position": 4,
+    "total": 7,
+    "journal": "Companion Proceedings of the ACM Web Conference 2026",
+    "type": "会议扩展摘要／附刊",
+    "why": "出版记录含同一学者标识 0000-0003-1438-1345，进一步核对了院系和合作作者。",
+    "sources": [
+      {
+        "url": "https://doi.org/10.1145/3774905.3793138",
+        "title": "出版记录｜RobustReviewAI: A Robustness Evaluation System for AI-Powered Peer Review"
+      },
+      {
+        "title": "浙江大学研究人员主页｜倪王泽",
+        "url": "https://person.zju.edu.cn/niwangze"
+      },
+      {
+        "url": "https://doi.org/10.1145/3709740",
+        "title": "ACM 出版元数据｜Wangze Ni、浙大与学者标识"
+      }
+    ]
+  },
+  {
+    "id": "2013-倪王泽",
+    "date": "2024-08-24",
+    "online": "2024-08-24",
+    "print": "2024-08-25",
+    "doi": "10.1145/3637528.3671942",
+    "url": "https://doi.org/10.1145/3637528.3671942",
+    "orcid": "0000-0003-1438-1345",
+    "title": "Money Never Sleeps: Maximizing Liquidity Mining Yields in Decentralized Finance",
+    "author": "Wangze Ni",
+    "position": 1,
+    "total": 7,
+    "journal": "Proceedings of the 30th ACM SIGKDD Conference on Knowledge Discovery and Data Mining",
+    "type": "会议论文",
+    "why": "出版记录含同一学者标识 0000-0003-1438-1345，进一步核对了院系和合作作者。",
+    "sources": [
+      {
+        "url": "https://doi.org/10.1145/3637528.3671942",
+        "title": "出版记录｜Money Never Sleeps: Maximizing Liquidity Mining Yields in Decentralized Finance"
+      },
+      {
+        "title": "浙江大学研究人员主页｜倪王泽",
+        "url": "https://person.zju.edu.cn/niwangze"
+      },
+      {
+        "url": "https://doi.org/10.1145/3709740",
+        "title": "ACM 出版元数据｜Wangze Ni、浙大与学者标识"
+      }
+    ]
+  },
+  {
+    "id": "2013-倪王泽",
+    "date": "2026-08-08",
+    "online": "2026-08-08",
+    "print": "2026-08-09",
+    "doi": "10.1145/3770855.3817533",
+    "url": "https://doi.org/10.1145/3770855.3817533",
+    "orcid": "0000-0003-1438-1345",
+    "title": "TravelEval: A Comprehensive Benchmarking Framework for Evaluating LLM-Powered Travel Planning Agents",
+    "author": "Wangze Ni",
+    "position": 5,
+    "total": 8,
+    "journal": "Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.2",
+    "type": "会议论文",
+    "why": "出版记录含同一学者标识 0000-0003-1438-1345，进一步核对了院系和合作作者。",
+    "sources": [
+      {
+        "url": "https://doi.org/10.1145/3770855.3817533",
+        "title": "出版记录｜TravelEval: A Comprehensive Benchmarking Framework for Evaluating LLM-Powered Travel Planning Agents"
+      },
+      {
+        "title": "浙江大学研究人员主页｜倪王泽",
+        "url": "https://person.zju.edu.cn/niwangze"
+      },
+      {
+        "url": "https://doi.org/10.1145/3709740",
+        "title": "ACM 出版元数据｜Wangze Ni、浙大与学者标识"
+      }
+    ]
+  },
+  {
+    "id": "2013-倪王泽",
+    "date": "2025-05-19",
+    "online": "",
+    "print": "2025-05-19",
+    "doi": "10.1109/icde65448.2025.00059",
+    "url": "https://doi.org/10.1109/icde65448.2025.00059",
+    "orcid": "",
+    "title": "Most Probable Maximum Weighted Butterfly Search",
+    "author": "Wangze Ni",
+    "position": 5,
+    "total": 6,
+    "journal": "2025 IEEE 41st International Conference on Data Engineering (ICDE)",
+    "type": "会议论文",
+    "why": "浙大署名及 Peng Cheng 等原有合作作者交叉吻合，排除同名材料、气敏器件领域记录。",
+    "sources": [
+      {
+        "url": "https://doi.org/10.1109/icde65448.2025.00059",
+        "title": "出版记录｜Most Probable Maximum Weighted Butterfly Search"
+      },
+      {
+        "title": "浙江大学研究人员主页｜倪王泽",
+        "url": "https://person.zju.edu.cn/niwangze"
+      },
+      {
+        "title": "香港科技大学｜任务分配及合作作者，IEEE TKDE",
+        "url": "https://researchportal.hkust.edu.hk/en/publications/task-assignment-framework-for-online-car-hailing-systems-with-ele/"
+      }
+    ]
+  },
+  {
+    "id": "2013-倪王泽",
+    "date": "2025-05-19",
+    "online": "",
+    "print": "2025-05-19",
+    "doi": "10.1109/icde65448.2025.00055",
+    "url": "https://doi.org/10.1109/icde65448.2025.00055",
+    "orcid": "",
+    "title": "StructRide: A Framework to Exploit the Structure Information of Shareability Graph in Ridesharing",
+    "author": "Wangze Ni",
+    "position": 5,
+    "total": 6,
+    "journal": "2025 IEEE 41st International Conference on Data Engineering (ICDE)",
+    "type": "会议论文",
+    "why": "浙大署名及 Peng Cheng 等原有合作作者交叉吻合，排除同名材料、气敏器件领域记录。",
+    "sources": [
+      {
+        "url": "https://doi.org/10.1109/icde65448.2025.00055",
+        "title": "出版记录｜StructRide: A Framework to Exploit the Structure Information of Shareability Graph in Ridesharing"
+      },
+      {
+        "title": "浙江大学研究人员主页｜倪王泽",
+        "url": "https://person.zju.edu.cn/niwangze"
+      },
+      {
+        "title": "香港科技大学｜任务分配及合作作者，IEEE TKDE",
+        "url": "https://researchportal.hkust.edu.hk/en/publications/task-assignment-framework-for-online-car-hailing-systems-with-ele/"
+      }
+    ]
+  },
+  {
+    "id": "2013-倪王泽",
+    "date": "2025-06",
+    "online": "2025-09-04",
+    "print": "2025-06",
+    "doi": "10.14778/3748191.3748219",
+    "url": "https://doi.org/10.14778/3748191.3748219",
+    "orcid": "",
+    "title": "Authenticated Aggregate Queries with Boolean Range Predicates on Blockchains",
+    "author": "Wangze Ni",
+    "position": 3,
+    "total": 6,
+    "journal": "Proceedings of the VLDB Endowment",
+    "type": "期刊论文",
+    "why": "浙大署名及 Peng Cheng 等原有合作作者交叉吻合，排除同名材料、气敏器件领域记录。",
+    "sources": [
+      {
+        "url": "https://doi.org/10.14778/3748191.3748219",
+        "title": "出版记录｜Authenticated Aggregate Queries with Boolean Range Predicates on Blockchains"
+      },
+      {
+        "title": "浙江大学研究人员主页｜倪王泽",
+        "url": "https://person.zju.edu.cn/niwangze"
+      },
+      {
+        "title": "香港科技大学｜任务分配及合作作者，IEEE TKDE",
+        "url": "https://researchportal.hkust.edu.hk/en/publications/task-assignment-framework-for-online-car-hailing-systems-with-ele/"
+      }
+    ]
+  },
+  {
+    "id": "2013-倪王泽",
+    "date": "2025-05-19",
+    "online": "",
+    "print": "2025-05-19",
+    "doi": "10.1109/icde65448.2025.00057",
+    "url": "https://doi.org/10.1109/icde65448.2025.00057",
+    "orcid": "",
+    "title": "Numerical Estimation of Spatial Distributions Under Differential Privacy",
+    "author": "Wangze Ni",
+    "position": 7,
+    "total": 7,
+    "journal": "2025 IEEE 41st International Conference on Data Engineering (ICDE)",
+    "type": "会议论文",
+    "why": "浙大署名及 Peng Cheng 等原有合作作者交叉吻合，排除同名材料、气敏器件领域记录。",
+    "sources": [
+      {
+        "url": "https://doi.org/10.1109/icde65448.2025.00057",
+        "title": "出版记录｜Numerical Estimation of Spatial Distributions Under Differential Privacy"
+      },
+      {
+        "title": "浙江大学研究人员主页｜倪王泽",
+        "url": "https://person.zju.edu.cn/niwangze"
+      },
+      {
+        "title": "香港科技大学｜任务分配及合作作者，IEEE TKDE",
+        "url": "https://researchportal.hkust.edu.hk/en/publications/task-assignment-framework-for-online-car-hailing-systems-with-ele/"
+      }
+    ]
+  },
+  {
+    "id": "2013-倪王泽",
+    "date": "2025-08",
+    "online": "2025-09-16",
+    "print": "2025-08",
+    "doi": "10.14778/3750601.3750679",
+    "url": "https://doi.org/10.14778/3750601.3750679",
+    "orcid": "",
+    "title": "ContextCache: Context-Aware Semantic Cache for Multi-Turn Queries in Large Language Models",
+    "author": "Wangze Ni",
+    "position": 2,
+    "total": 7,
+    "journal": "Proceedings of the VLDB Endowment",
+    "type": "期刊论文",
+    "why": "浙大署名及 Peng Cheng 等原有合作作者交叉吻合，排除同名材料、气敏器件领域记录。",
+    "sources": [
+      {
+        "url": "https://doi.org/10.14778/3750601.3750679",
+        "title": "出版记录｜ContextCache: Context-Aware Semantic Cache for Multi-Turn Queries in Large Language Models"
+      },
+      {
+        "title": "浙江大学研究人员主页｜倪王泽",
+        "url": "https://person.zju.edu.cn/niwangze"
+      },
+      {
+        "title": "香港科技大学｜任务分配及合作作者，IEEE TKDE",
+        "url": "https://researchportal.hkust.edu.hk/en/publications/task-assignment-framework-for-online-car-hailing-systems-with-ele/"
+      }
+    ]
+  },
+  {
+    "id": "2013-倪王泽",
+    "date": "2026",
+    "online": "",
+    "print": "2026",
+    "doi": "10.18653/2026.findings-emnlp.2452",
+    "url": "https://doi.org/10.18653/2026.findings-emnlp.2452",
+    "orcid": "",
+    "title": "Don’t Start from Scratch: Memory-Informed Detoxification for Safer LLM Responses",
+    "author": "Wangze Ni",
+    "position": 4,
+    "total": 5,
+    "journal": "Findings of the Association for Computational Linguistics: EMNLP 2026",
+    "type": "会议论文",
+    "why": "ACL 正式书目列 Pengze Chen、Weijie Sun、Wangze Ni 和 Lei Chen 等人，与港科大、浙大合作序列吻合。",
+    "sources": [
+      {
+        "url": "https://doi.org/10.18653/2026.findings-emnlp.2452",
+        "title": "出版记录｜Don’t Start from Scratch: Memory-Informed Detoxification for Safer LLM Responses"
+      },
+      {
+        "title": "ACL Anthology｜Pengze Chen、Wangze Ni 等，Findings of EMNLP 2026",
+        "url": "https://aclanthology.org/2026.findings-emnlp.2452/"
+      },
+      {
+        "title": "浙江大学研究人员主页｜倪王泽",
+        "url": "https://person.zju.edu.cn/niwangze"
+      }
+    ]
+  },
+  {
+    "id": "2013-倪王泽",
+    "date": "2026-09-23",
+    "online": "2026-09-23",
+    "print": "",
+    "doi": "10.3389/fvets.2026.1968632",
+    "url": "https://doi.org/10.3389/fvets.2026.1968632",
+    "orcid": "",
+    "title": "Closed-loop artificial intelligence agents for animal epidemic prediction and decision support in livestock farming: a review",
+    "author": "Wangze Ni",
+    "position": 5,
+    "total": 6,
+    "journal": "Frontiers in Veterinary Science",
+    "type": "期刊论文",
+    "why": "跨学科综述，按文献通讯署名、浙江大学计算机科学与技术学院及研究人员主页交叉核对。",
+    "sources": [
+      {
+        "url": "https://doi.org/10.3389/fvets.2026.1968632",
+        "title": "出版记录｜Closed-loop artificial intelligence agents for animal epidemic prediction and decision support in livestock farming: a review"
+      },
+      {
+        "title": "Frontiers 期刊首页｜通讯作者及浙江大学计算机学院署名",
+        "url": "https://www.frontiersin.org/journals/veterinary-science/articles/10.3389/fvets.2026.1968632/pdf#page=1"
+      },
+      {
+        "title": "浙江大学研究人员主页｜倪王泽",
+        "url": "https://person.zju.edu.cn/niwangze"
+      }
+    ]
+  },
+  {
+    "id": "2013-倪王泽",
+    "date": "2026-11-01",
+    "online": "2026-12-08",
+    "print": "2026-11-01",
+    "doi": "10.14778/3860016.3860032",
+    "url": "https://doi.org/10.14778/3860016.3860032",
+    "orcid": "",
+    "title": "QCFuse: Query-Aware Cache Fusion via Compressed View for Efficient RAG Serving",
+    "author": "Wangze Ni",
+    "position": 2,
+    "total": 11,
+    "journal": "Proceedings of the VLDB Endowment",
+    "type": "期刊论文",
+    "why": "论文首页明确标注通讯作者，早期手稿不另计。",
+    "sources": [
+      {
+        "title": "PVLDB 第 20 卷第 3 期，第 677 页｜QCFuse 论文与通讯作者标注",
+        "url": "https://www.vldb.org/pvldb/vol20/p677-ni.pdf#page=1"
+      },
+      {
+        "title": "浙江大学研究人员主页｜倪王泽",
+        "url": "https://person.zju.edu.cn/niwangze"
+      }
+    ]
+  },
+  {
+    "id": "2013-倪王泽",
+    "date": "2026-10",
+    "online": "",
+    "print": "",
+    "doi": "10.18653/2026.emnlp-industry.228",
+    "url": "https://aclanthology.org/2026.emnlp-industry.228/",
+    "orcid": "",
+    "title": "ExhibitionBench: A Multi-Source, Multi-Task Benchmark for Evaluating LLMs as Exhibition Curation Assistants",
+    "author": "Wangze Ni",
+    "position": 10,
+    "total": 15,
+    "journal": "EMNLP 2026 · Industry Track",
+    "type": "会议论文",
+    "why": "按 ACL 正式会议录列出英文姓名、署名位置和页码。此后与同一批合作者再次署名。",
+    "sources": [
+      {
+        "title": "ACL Anthology｜2026 年 EMNLP Industry Track 正式论文，第 3814–3825 页",
+        "url": "https://aclanthology.org/2026.emnlp-industry.228/"
+      },
+      {
+        "title": "DBLP｜Enhao Huang 会议书目及共同署名",
+        "url": "https://dblp.org/pid/397/3475.html"
+      },
+      {
+        "title": "浙江大学研究人员主页｜倪王泽",
+        "url": "https://person.zju.edu.cn/niwangze"
+      }
+    ]
+  },
+  {
+    "id": "2013-倪王泽",
+    "date": "2026-12-15",
+    "online": "2026-12-15",
+    "print": "",
+    "doi": "10.48550/arxiv.2612.24625",
+    "url": "https://arxiv.org/abs/2612.24625",
+    "orcid": "",
+    "title": "CertMem: Towards Reliable Long-Term Memory for LLM Agents via Certain Answers",
+    "author": "Wangze Ni",
+    "position": 6,
+    "total": 8,
+    "journal": "arXiv 2612.24625",
+    "type": "预印本",
+    "why": "与 10 月会议论文对读，两项工作都有 Mengze Hong、Di Jiang、Wangze Ni 和 Enhao Huang 署名。署名及时间取自首次提交页。",
+    "sources": [
+      {
+        "title": "arXiv｜CertMem 首次提交与八人署名，2026-12-15",
+        "url": "https://arxiv.org/abs/2612.24625"
+      },
+      {
+        "title": "ACL Anthology｜2026 年 EMNLP Industry Track 正式论文，第 3814–3825 页",
+        "url": "https://aclanthology.org/2026.emnlp-industry.228/"
+      },
+      {
+        "title": "浙江大学研究人员主页｜倪王泽",
+        "url": "https://person.zju.edu.cn/niwangze"
+      }
+    ]
+  },
+  {
+    "id": "2013-苏凯麒",
+    "date": "2018-07",
+    "online": "",
+    "print": "",
+    "doi": "10.3785/j.issn.1008-973X.2018.07.023",
+    "url": "https://www.zjujournals.com/eng/CN/10.3785/j.issn.1008-973X.2018.07.023",
+    "orcid": "",
+    "title": "结合组织工程支架的三维心肌细胞传感器",
+    "author": "苏凯麒",
+    "position": 3,
+    "total": 7,
+    "journal": "浙江大学学报（工学版）",
+    "type": "期刊论文",
+    "why": "学报原始书目中英文署名相对，署名单位为浙江大学。",
+    "sources": [
+      {
+        "url": "https://www.zjujournals.com/eng/CN/10.3785/j.issn.1008-973X.2018.07.023",
+        "title": "浙江大学学报（工学版）｜2018 年第 52 卷第 7 期，1415–1422 页"
+      },
+      {
+        "url": "https://www.zju.edu.cn/2018/0419/c33095a1513298/pagem.htm",
+        "title": "浙江大学｜十年浙大人，一份家国情，2018 年 4 月 19 日"
+      }
+    ]
+  },
+  {
+    "id": "2013-苏凯麒",
+    "date": "2016-06",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://www.zjujournals.com/eng/CN/10.3785/j.issn.1008%EE%80%91973X.2016.06.028",
+    "orcid": "",
+    "title": "心肌细胞传感器优化设计及其药物分析",
+    "author": "苏凯麒",
+    "position": 5,
+    "total": 7,
+    "journal": "浙江大学学报（工学版）",
+    "type": "期刊论文",
+    "why": "按期刊原文的七人及次序核对。相关文献栏另有同题的 2015 年条目，打开却指向另一篇文章，未作第二篇计算。",
+    "sources": [
+      {
+        "url": "https://www.zjujournals.com/eng/CN/10.3785/j.issn.1008%EE%80%91973X.2016.06.028",
+        "title": "浙江大学学报（工学版）｜2016 年第 50 卷第 6 期，1214–1220 页"
+      },
+      {
+        "title": "浙江大学学报（工学版）｜同一组合作人的中文、英文姓名及文献互引",
+        "url": "https://www.zjujournals.com/eng/CN/abstract/abstract46961.shtml"
+      },
+      {
+        "url": "https://www.zju.edu.cn/2018/0419/c33095a1513298/pagem.htm",
+        "title": "浙江大学｜十年浙大人，一份家国情，2018 年 4 月 19 日"
+      }
+    ]
+  },
+  {
+    "id": "2013-苏凯麒",
+    "date": "2019",
+    "online": "",
+    "print": "2019",
+    "doi": "10.2116/analsci.18p184",
+    "url": "https://doi.org/10.2116/analsci.18p184",
+    "orcid": "",
+    "title": "Portable Smartphone-based Colorimetric Analyzer with Enhanced Gold Nanoparticles for On-site Tests of Seafood Safety",
+    "author": "Kaiqi Su",
+    "position": 7,
+    "total": 8,
+    "journal": "Analytical sciences : the international journal of the Japan Society for Analytical Chemistry",
+    "type": "期刊论文",
+    "why": "PubMed 全名为 Kaiqi Su，王平共同署名。作者单位含浙江大学。中文期刊可交叉核对专业、合作人和英文拼写。",
+    "sources": [
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30745510/",
+        "title": "PubMed 30745510｜出版日期与全体作者"
+      },
+      {
+        "url": "https://www.zjujournals.com/eng/CN/10.3785/j.issn.1008-973X.2018.07.023",
+        "title": "浙江大学学报（工学版）｜2018 年第 52 卷第 7 期，1415–1422 页"
+      },
+      {
+        "url": "https://www.zjujournals.com/eng/CN/10.3785/j.issn.1008%EE%80%91973X.2016.06.028",
+        "title": "浙江大学学报（工学版）｜2016 年第 50 卷第 6 期，1214–1220 页"
+      }
+    ]
+  },
+  {
+    "id": "2013-苏凯麒",
+    "date": "2018",
+    "online": "",
+    "print": "2018",
+    "doi": "10.2116/analsci.18p029",
+    "url": "https://doi.org/10.2116/analsci.18p029",
+    "orcid": "",
+    "title": "A Dual Functional Cardiomyocyte-based Hybrid-biosensor for the Detection of Diarrhetic Shellfish Poisoning and Paralytic Shellfish Poisoning Toxins",
+    "author": "Kaiqi Su",
+    "position": 4,
+    "total": 7,
+    "journal": "Analytical sciences : the international journal of the Japan Society for Analytical Chemistry",
+    "type": "期刊论文",
+    "why": "PubMed 全名为 Kaiqi Su，王平共同署名。作者单位含浙江大学。中文期刊可交叉核对专业、合作人和英文拼写。",
+    "sources": [
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30101883/",
+        "title": "PubMed 30101883｜出版日期与全体作者"
+      },
+      {
+        "url": "https://www.zjujournals.com/eng/CN/10.3785/j.issn.1008-973X.2018.07.023",
+        "title": "浙江大学学报（工学版）｜2018 年第 52 卷第 7 期，1415–1422 页"
+      },
+      {
+        "url": "https://www.zjujournals.com/eng/CN/10.3785/j.issn.1008%EE%80%91973X.2016.06.028",
+        "title": "浙江大学学报（工学版）｜2016 年第 50 卷第 6 期，1214–1220 页"
+      }
+    ]
+  },
+  {
+    "id": "2013-苏凯麒",
+    "date": "2017",
+    "online": "",
+    "print": "2017",
+    "doi": "10.2116/analsci.33.1291",
+    "url": "https://doi.org/10.2116/analsci.33.1291",
+    "orcid": "",
+    "title": "Portable Microplate Analyzer with a Thermostatic Chamber Based on a Smartphone for On-site Rapid Detection",
+    "author": "Kaiqi Su",
+    "position": 6,
+    "total": 7,
+    "journal": "Analytical sciences : the international journal of the Japan Society for Analytical Chemistry",
+    "type": "期刊论文",
+    "why": "PubMed 全名为 Kaiqi Su，王平共同署名。作者单位含浙江大学。中文期刊可交叉核对专业、合作人和英文拼写。",
+    "sources": [
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29129870/",
+        "title": "PubMed 29129870｜出版日期与全体作者"
+      },
+      {
+        "url": "https://www.zjujournals.com/eng/CN/10.3785/j.issn.1008-973X.2018.07.023",
+        "title": "浙江大学学报（工学版）｜2018 年第 52 卷第 7 期，1415–1422 页"
+      },
+      {
+        "url": "https://www.zjujournals.com/eng/CN/10.3785/j.issn.1008%EE%80%91973X.2016.06.028",
+        "title": "浙江大学学报（工学版）｜2016 年第 50 卷第 6 期，1214–1220 页"
+      }
+    ]
+  },
+  {
+    "id": "2013-苏凯麒",
+    "date": "2016-10",
+    "online": "",
+    "print": "2016-10",
+    "doi": "10.1007/s10544-016-0118-3",
+    "url": "https://doi.org/10.1007/s10544-016-0118-3",
+    "orcid": "",
+    "title": "High-efficient and high-content cytotoxic recording via dynamic and continuous cell-based impedance biosensor technology",
+    "author": "Kaiqi Su",
+    "position": 6,
+    "total": 8,
+    "journal": "Biomedical microdevices",
+    "type": "期刊论文",
+    "why": "PubMed 全名为 Kaiqi Su，王平共同署名。作者单位含浙江大学。中文期刊可交叉核对专业、合作人和英文拼写。",
+    "sources": [
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27647147/",
+        "title": "PubMed 27647147｜出版日期与全体作者"
+      },
+      {
+        "url": "https://www.zjujournals.com/eng/CN/10.3785/j.issn.1008-973X.2018.07.023",
+        "title": "浙江大学学报（工学版）｜2018 年第 52 卷第 7 期，1415–1422 页"
+      },
+      {
+        "url": "https://www.zjujournals.com/eng/CN/10.3785/j.issn.1008%EE%80%91973X.2016.06.028",
+        "title": "浙江大学学报（工学版）｜2016 年第 50 卷第 6 期，1214–1220 页"
+      }
+    ]
+  },
+  {
+    "id": "2013-苏凯麒",
+    "date": "2015-04-13",
+    "online": "2015-04-13",
+    "print": "2015-10-15",
+    "doi": "10.1016/j.bios.2015.04.028",
+    "url": "https://doi.org/10.1016/j.bios.2015.04.028",
+    "orcid": "",
+    "title": "An improved functional assay for rapid detection of marine toxins, saxitoxin and brevetoxin using a portable cardiomyocyte-based potential biosensor",
+    "author": "Kaiqi Su",
+    "position": 5,
+    "total": 7,
+    "journal": "Biosensors & bioelectronics",
+    "type": "期刊论文",
+    "why": "PubMed 全名为 Kaiqi Su，王平共同署名。作者单位含浙江大学。中文期刊可交叉核对专业、合作人和英文拼写。",
+    "sources": [
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25951085/",
+        "title": "PubMed 25951085｜出版日期与全体作者"
+      },
+      {
+        "url": "https://www.zjujournals.com/eng/CN/10.3785/j.issn.1008-973X.2018.07.023",
+        "title": "浙江大学学报（工学版）｜2018 年第 52 卷第 7 期，1415–1422 页"
+      },
+      {
+        "url": "https://www.zjujournals.com/eng/CN/10.3785/j.issn.1008%EE%80%91973X.2016.06.028",
+        "title": "浙江大学学报（工学版）｜2016 年第 50 卷第 6 期，1214–1220 页"
+      }
+    ]
+  },
+  {
+    "id": "2013-苏凯麒",
+    "date": "2014-12-08",
+    "online": "2014-12-08",
+    "print": "2015-04-15",
+    "doi": "10.1016/j.bios.2014.12.019",
+    "url": "https://doi.org/10.1016/j.bios.2014.12.019",
+    "orcid": "",
+    "title": "Detection of 5-hydroxytryptamine (5-HT) in vitro using a hippocampal neuronal network-based biosensor with extracellular potential analysis of neurons",
+    "author": "Kaiqi Su",
+    "position": 4,
+    "total": 7,
+    "journal": "Biosensors & bioelectronics",
+    "type": "期刊论文",
+    "why": "PubMed 全名为 Kaiqi Su，王平共同署名。作者单位含浙江大学。中文期刊可交叉核对专业、合作人和英文拼写。",
+    "sources": [
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25530536/",
+        "title": "PubMed 25530536｜出版日期与全体作者"
+      },
+      {
+        "url": "https://www.zjujournals.com/eng/CN/10.3785/j.issn.1008-973X.2018.07.023",
+        "title": "浙江大学学报（工学版）｜2018 年第 52 卷第 7 期，1415–1422 页"
+      },
+      {
+        "url": "https://www.zjujournals.com/eng/CN/10.3785/j.issn.1008%EE%80%91973X.2016.06.028",
+        "title": "浙江大学学报（工学版）｜2016 年第 50 卷第 6 期，1214–1220 页"
+      }
+    ]
+  },
+  {
+    "id": "2013-苏凯麒",
+    "date": "2014-10-28",
+    "online": "2014-10-28",
+    "print": "2015-05-15",
+    "doi": "10.1016/j.bios.2014.09.102",
+    "url": "https://doi.org/10.1016/j.bios.2014.09.102",
+    "orcid": "",
+    "title": "Detection and classification of natural odors with an in vivo bioelectronic nose",
+    "author": "Kaiqi Su",
+    "position": 5,
+    "total": 7,
+    "journal": "Biosensors & bioelectronics",
+    "type": "期刊论文",
+    "why": "PubMed 全名为 Kaiqi Su，王平共同署名。作者单位含浙江大学。中文期刊可交叉核对专业、合作人和英文拼写。",
+    "sources": [
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25459058/",
+        "title": "PubMed 25459058｜出版日期与全体作者"
+      },
+      {
+        "url": "https://www.zjujournals.com/eng/CN/10.3785/j.issn.1008-973X.2018.07.023",
+        "title": "浙江大学学报（工学版）｜2018 年第 52 卷第 7 期，1415–1422 页"
+      },
+      {
+        "url": "https://www.zjujournals.com/eng/CN/10.3785/j.issn.1008%EE%80%91973X.2016.06.028",
+        "title": "浙江大学学报（工学版）｜2016 年第 50 卷第 6 期，1214–1220 页"
+      }
+    ]
+  },
+  {
+    "id": "2013-苏凯麒",
+    "date": "2014-09-06",
+    "online": "2014-09-06",
+    "print": "2015-05-15",
+    "doi": "10.1016/j.bios.2014.09.005",
+    "url": "https://doi.org/10.1016/j.bios.2014.09.005",
+    "orcid": "",
+    "title": "An improved sensitive assay for the detection of PSP toxins with neuroblastoma cell-based impedance biosensor",
+    "author": "Kaiqi Su",
+    "position": 5,
+    "total": 8,
+    "journal": "Biosensors & bioelectronics",
+    "type": "期刊论文",
+    "why": "PubMed 全名为 Kaiqi Su，王平共同署名。作者单位含浙江大学。中文期刊可交叉核对专业、合作人和英文拼写。",
+    "sources": [
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25223551/",
+        "title": "PubMed 25223551｜出版日期与全体作者"
+      },
+      {
+        "url": "https://www.zjujournals.com/eng/CN/10.3785/j.issn.1008-973X.2018.07.023",
+        "title": "浙江大学学报（工学版）｜2018 年第 52 卷第 7 期，1415–1422 页"
+      },
+      {
+        "url": "https://www.zjujournals.com/eng/CN/10.3785/j.issn.1008%EE%80%91973X.2016.06.028",
+        "title": "浙江大学学报（工学版）｜2016 年第 50 卷第 6 期，1214–1220 页"
+      }
+    ]
+  },
+  {
+    "id": "2013-苏凯麒",
+    "date": "2014-08-12",
+    "online": "2014-08-12",
+    "print": "2015-05-15",
+    "doi": "10.1016/j.bios.2014.07.080",
+    "url": "https://doi.org/10.1016/j.bios.2014.07.080",
+    "orcid": "",
+    "title": "High-performance beating pattern function of human induced pluripotent stem cell-derived cardiomyocyte-based biosensors for hERG inhibition recognition",
+    "author": "Kaiqi Su",
+    "position": 6,
+    "total": 8,
+    "journal": "Biosensors & bioelectronics",
+    "type": "期刊论文",
+    "why": "PubMed 全名为 Kaiqi Su，王平共同署名。作者单位含浙江大学。中文期刊可交叉核对专业、合作人和英文拼写。",
+    "sources": [
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25153933/",
+        "title": "PubMed 25153933｜出版日期与全体作者"
+      },
+      {
+        "url": "https://www.zjujournals.com/eng/CN/10.3785/j.issn.1008-973X.2018.07.023",
+        "title": "浙江大学学报（工学版）｜2018 年第 52 卷第 7 期，1415–1422 页"
+      },
+      {
+        "url": "https://www.zjujournals.com/eng/CN/10.3785/j.issn.1008%EE%80%91973X.2016.06.028",
+        "title": "浙江大学学报（工学版）｜2016 年第 50 卷第 6 期，1214–1220 页"
+      }
+    ]
+  },
+  {
+    "id": "2013-苏凯麒",
+    "date": "2013-05-03",
+    "online": "2013-05-03",
+    "print": "2013-11-15",
+    "doi": "10.1016/j.bios.2013.04.039",
+    "url": "https://doi.org/10.1016/j.bios.2013.04.039",
+    "orcid": "",
+    "title": "A cardiomyocyte-based biosensor for antiarrhythmic drug evaluation by simultaneously monitoring cell growth and beating",
+    "author": "Kaiqi Su",
+    "position": 5,
+    "total": 6,
+    "journal": "Biosensors & bioelectronics",
+    "type": "期刊论文",
+    "why": "PubMed 全名为 Kaiqi Su，王平共同署名。另有在同批多篇论文中署名的 Ning Hu。中文期刊可交叉核对专业、合作人和英文拼写。",
+    "sources": [
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23708811/",
+        "title": "PubMed 23708811｜出版日期与全体作者"
+      },
+      {
+        "url": "https://www.zjujournals.com/eng/CN/10.3785/j.issn.1008-973X.2018.07.023",
+        "title": "浙江大学学报（工学版）｜2018 年第 52 卷第 7 期，1415–1422 页"
+      },
+      {
+        "url": "https://www.zjujournals.com/eng/CN/10.3785/j.issn.1008%EE%80%91973X.2016.06.028",
+        "title": "浙江大学学报（工学版）｜2016 年第 50 卷第 6 期，1214–1220 页"
+      }
+    ]
+  },
+  {
+    "id": "2013-苏凯麒",
+    "date": "2013-06",
+    "online": "",
+    "print": "2013-06",
+    "doi": "10.1007/s10544-013-9747-y",
+    "url": "https://doi.org/10.1007/s10544-013-9747-y",
+    "orcid": "",
+    "title": "An integrated label-free cell-based biosensor for simultaneously monitoring of cellular physiology multiparameter in vitro",
+    "author": "Kaiqi Su",
+    "position": 3,
+    "total": 7,
+    "journal": "Biomedical microdevices",
+    "type": "期刊论文",
+    "why": "PubMed 全名为 Kaiqi Su，王平共同署名。另有在同批多篇论文中署名的 Ning Hu。中文期刊可交叉核对专业、合作人和英文拼写。",
+    "sources": [
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23430190/",
+        "title": "PubMed 23430190｜出版日期与全体作者"
+      },
+      {
+        "url": "https://www.zjujournals.com/eng/CN/10.3785/j.issn.1008-973X.2018.07.023",
+        "title": "浙江大学学报（工学版）｜2018 年第 52 卷第 7 期，1415–1422 页"
+      },
+      {
+        "url": "https://www.zjujournals.com/eng/CN/10.3785/j.issn.1008%EE%80%91973X.2016.06.028",
+        "title": "浙江大学学报（工学版）｜2016 年第 50 卷第 6 期，1214–1220 页"
+      }
+    ]
+  },
+  {
+    "id": "2013-苏凯麒",
+    "date": "2015",
+    "online": "",
+    "print": "2015",
+    "doi": "10.1109/embc.2015.7320181",
+    "url": "https://doi.org/10.1109/embc.2015.7320181",
+    "orcid": "",
+    "title": "High-sensitive and high-efficient biochemical analysis method using a bionic electronic eye in combination with a smartphone-based colorimetric reader system",
+    "author": "Kaiqi Su",
+    "position": 1,
+    "total": 4,
+    "journal": "Annual International Conference of the IEEE Engineering in Medicine and Biology Society. IEEE Engineering in Medicine and Biology Society. Annual International Conference",
+    "type": "会议论文",
+    "why": "PubMed 全名为 Kaiqi Su，王平共同署名。另有在同批多篇论文中署名的 Ning Hu。中文期刊可交叉核对专业、合作人和英文拼写。",
+    "sources": [
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26738081/",
+        "title": "PubMed 26738081｜出版日期与全体作者"
+      },
+      {
+        "url": "https://www.zjujournals.com/eng/CN/10.3785/j.issn.1008-973X.2018.07.023",
+        "title": "浙江大学学报（工学版）｜2018 年第 52 卷第 7 期，1415–1422 页"
+      },
+      {
+        "url": "https://www.zjujournals.com/eng/CN/10.3785/j.issn.1008%EE%80%91973X.2016.06.028",
+        "title": "浙江大学学报（工学版）｜2016 年第 50 卷第 6 期，1214–1220 页"
+      }
+    ]
+  },
+  {
+    "id": "2013-苏凯麒",
+    "date": "2015-01-01",
+    "online": "",
+    "print": "2015-01-01",
+    "doi": "10.1166/sl.2015.3401",
+    "url": "https://doi.org/10.1166/sl.2015.3401",
+    "orcid": "",
+    "title": "Recent Achievements in Cellular Behavior Investigation Using Cell-Based Impedance Biosensors",
+    "author": "Kaiqi Su",
+    "position": 2,
+    "total": 6,
+    "journal": "Sensor Letters",
+    "type": "期刊论文",
+    "why": "与浙大校刊署名及王平团队核对，另有 Jie Zhou、Ning Hu 或 Quchao Zou 等在多篇中重复出现的合作作者。",
+    "sources": [
+      {
+        "url": "https://doi.org/10.1166/sl.2015.3401",
+        "title": "出版记录｜Recent Achievements in Cellular Behavior Investigation Using Cell-Based Impedance Biosensors"
+      },
+      {
+        "url": "https://www.zjujournals.com/eng/CN/10.3785/j.issn.1008-973X.2018.07.023",
+        "title": "浙江大学学报（工学版）｜2018 年第 52 卷第 7 期，1415–1422 页"
+      },
+      {
+        "url": "https://www.zjujournals.com/eng/CN/10.3785/j.issn.1008%EE%80%91973X.2016.06.028",
+        "title": "浙江大学学报（工学版）｜2016 年第 50 卷第 6 期，1214–1220 页"
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26738081/",
+        "title": "PubMed 26738081｜出版日期与全体作者"
+      }
+    ]
+  },
+  {
+    "id": "2013-苏凯麒",
+    "date": "2017",
+    "online": "",
+    "print": "2017",
+    "doi": "10.1016/j.protcy.2017.04.090",
+    "url": "https://doi.org/10.1016/j.protcy.2017.04.090",
+    "orcid": "",
+    "title": "A Novel Quantum Dot Fluorescence Immunosensor Based on Magnetic Beads and Portable Flow Cytometry for Detection of Okadaic Acid",
+    "author": "Kaiqi Su",
+    "position": 3,
+    "total": 5,
+    "journal": "Procedia Technology",
+    "type": "期刊论文",
+    "why": "与浙大校刊署名及王平团队核对，另有 Jie Zhou、Ning Hu 或 Quchao Zou 等在多篇中重复出现的合作作者。",
+    "sources": [
+      {
+        "url": "https://doi.org/10.1016/j.protcy.2017.04.090",
+        "title": "出版记录｜A Novel Quantum Dot Fluorescence Immunosensor Based on Magnetic Beads and Portable Flow Cytometry for Detection of Okadaic Acid"
+      },
+      {
+        "url": "https://www.zjujournals.com/eng/CN/10.3785/j.issn.1008-973X.2018.07.023",
+        "title": "浙江大学学报（工学版）｜2018 年第 52 卷第 7 期，1415–1422 页"
+      },
+      {
+        "url": "https://www.zjujournals.com/eng/CN/10.3785/j.issn.1008%EE%80%91973X.2016.06.028",
+        "title": "浙江大学学报（工学版）｜2016 年第 50 卷第 6 期，1214–1220 页"
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26738081/",
+        "title": "PubMed 26738081｜出版日期与全体作者"
+      }
+    ]
+  },
+  {
+    "id": "2013-苏凯麒",
+    "date": "2016-11",
+    "online": "",
+    "print": "2016-11",
+    "doi": "10.1016/j.snb.2016.05.067",
+    "url": "https://doi.org/10.1016/j.snb.2016.05.067",
+    "orcid": "",
+    "title": "Disposable poly (o-aminophenol)-carbon nanotubes modified screen print electrode-based enzyme sensor for electrochemical detection of marine toxin okadaic acid",
+    "author": "Kaiqi Su",
+    "position": 3,
+    "total": 5,
+    "journal": "Sensors and Actuators B: Chemical",
+    "type": "期刊论文",
+    "why": "与浙大校刊署名及王平团队核对，另有 Jie Zhou、Ning Hu 或 Quchao Zou 等在多篇中重复出现的合作作者。",
+    "sources": [
+      {
+        "url": "https://doi.org/10.1016/j.snb.2016.05.067",
+        "title": "出版记录｜Disposable poly (o-aminophenol)-carbon nanotubes modified screen print electrode-based enzyme sensor for electrochemical detection of marine toxin okadaic acid"
+      },
+      {
+        "url": "https://www.zjujournals.com/eng/CN/10.3785/j.issn.1008-973X.2018.07.023",
+        "title": "浙江大学学报（工学版）｜2018 年第 52 卷第 7 期，1415–1422 页"
+      },
+      {
+        "url": "https://www.zjujournals.com/eng/CN/10.3785/j.issn.1008%EE%80%91973X.2016.06.028",
+        "title": "浙江大学学报（工学版）｜2016 年第 50 卷第 6 期，1214–1220 页"
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26738081/",
+        "title": "PubMed 26738081｜出版日期与全体作者"
+      }
+    ]
+  },
+  {
+    "id": "2013-苏凯麒",
+    "date": "2017-01",
+    "online": "",
+    "print": "2017-01",
+    "doi": "10.1016/j.snb.2016.02.092",
+    "url": "https://doi.org/10.1016/j.snb.2016.02.092",
+    "orcid": "",
+    "title": "An improved efficient biochemical detection method to marine toxins with a smartphone-based portable system—Bionic e-Eye",
+    "author": "Kaiqi Su",
+    "position": 1,
+    "total": 5,
+    "journal": "Sensors and Actuators B: Chemical",
+    "type": "期刊论文",
+    "why": "与浙大校刊署名及王平团队核对，另有 Jie Zhou、Ning Hu 或 Quchao Zou 等在多篇中重复出现的合作作者。",
+    "sources": [
+      {
+        "url": "https://doi.org/10.1016/j.snb.2016.02.092",
+        "title": "出版记录｜An improved efficient biochemical detection method to marine toxins with a smartphone-based portable system—Bionic e-Eye"
+      },
+      {
+        "url": "https://www.zjujournals.com/eng/CN/10.3785/j.issn.1008-973X.2018.07.023",
+        "title": "浙江大学学报（工学版）｜2018 年第 52 卷第 7 期，1415–1422 页"
+      },
+      {
+        "url": "https://www.zjujournals.com/eng/CN/10.3785/j.issn.1008%EE%80%91973X.2016.06.028",
+        "title": "浙江大学学报（工学版）｜2016 年第 50 卷第 6 期，1214–1220 页"
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26738081/",
+        "title": "PubMed 26738081｜出版日期与全体作者"
+      }
+    ]
+  },
+  {
+    "id": "2013-苏凯麒",
+    "date": "2014-12",
+    "online": "",
+    "print": "2014-12",
+    "doi": "10.1016/j.sna.2014.10.005",
+    "url": "https://doi.org/10.1016/j.sna.2014.10.005",
+    "orcid": "",
+    "title": "Integrated multifunctional cell-based biosensor system for monitoring extracellular acidification and cellular growth",
+    "author": "Kaiqi Su",
+    "position": 1,
+    "total": 7,
+    "journal": "Sensors and Actuators A: Physical",
+    "type": "期刊论文",
+    "why": "此前持续合作的 Jie Zhou、Tianxing Wang、Ning Hu 和 Ping Wang 均在作者表。",
+    "sources": [
+      {
+        "url": "https://doi.org/10.1016/j.sna.2014.10.005",
+        "title": "Sensors and Actuators A｜Kaiqi Su 首位署名，2014 年论文 DOI"
+      },
+      {
+        "url": "https://www.zjujournals.com/eng/CN/10.3785/j.issn.1008%EE%80%91973X.2016.06.028",
+        "title": "浙江大学学报（工学版）｜2016 年第 50 卷第 6 期，1214–1220 页"
+      }
+    ]
+  },
+  {
+    "id": "2013-邱钦怡",
+    "date": "2019",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://www.european-mrs.com/sites/default/files/pdf/full_program_-_sp19.pdf#page=106",
+    "orcid": "",
+    "title": "Grain boundary scattering of charge transport in n-type (Hf,Zr)CoSb half-Heusler thermoelectric materials",
+    "author": "Qinyi Qiu",
+    "position": 1,
+    "total": 7,
+    "journal": "E-MRS 2019 Spring Meeting",
+    "type": "会议摘要",
+    "why": "日程中署名第一，合作者含 Yintu Liu、Kaiyang Xia、Tiejun Zhu。与既有论文课题相关，按会议资料单列。",
+    "sources": [
+      {
+        "title": "欧洲材料研究学会｜2019 春季会议日程，第 106 页，Qinyi Qiu 等（检索摘要）",
+        "url": "https://www.european-mrs.com/sites/default/files/pdf/full_program_-_sp19.pdf#page=106"
+      },
+      {
+        "title": "VCT 2020 会议摘要集｜第 152 页，AS-O.6-23，浙江大学六人署名",
+        "url": "https://conferences.mines.edu/vct2020/wp-content/uploads/sites/5/2020/07/VCT2020-abstract-book.pdf#page=152"
+      }
+    ]
+  },
+  {
+    "id": "2013-邱钦怡",
+    "date": "2020-07",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://conferences.mines.edu/vct2020/wp-content/uploads/sites/5/2020/07/VCT2020-abstract-book.pdf#page=152",
+    "orcid": "",
+    "title": "Carrier Grain Boundary Scattering in Thermoelectric Materials",
+    "author": "Qinyi Qiu",
+    "position": 3,
+    "total": 6,
+    "journal": "Virtual Conference on Thermoelectrics 2020 · AS-O.6-23",
+    "type": "会议摘要",
+    "why": "作者单位为浙大，2019 年日程中的 Kaiyang Xia、Junjie Yu、Xinbing Zhao、Tiejun Zhu 在此再次署名。",
+    "sources": [
+      {
+        "title": "VCT 2020 会议摘要集｜第 152 页，AS-O.6-23，浙江大学六人署名",
+        "url": "https://conferences.mines.edu/vct2020/wp-content/uploads/sites/5/2020/07/VCT2020-abstract-book.pdf#page=152"
+      },
+      {
+        "title": "欧洲材料研究学会｜2019 春季会议日程，第 106 页，Qinyi Qiu 等（检索摘要）",
+        "url": "https://www.european-mrs.com/sites/default/files/pdf/full_program_-_sp19.pdf#page=106"
+      }
+    ]
+  },
+  {
+    "id": "2013-郑家齐",
+    "date": "2019",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://www.kth.se/social/files/5ce3c70e56be5b18b6f25164/MediaTechnologyMasterProjects.pdf#page=20",
+    "orcid": "",
+    "title": "Interactive Visual Analytics for Agent-Based Simulation: Pedestrian Behavior at Signalized Pedestrian Crossing",
+    "author": "Jiaqi Zheng",
+    "position": 1,
+    "total": 1,
+    "journal": "KTH · Media Technology Master Projects",
+    "type": "硕士项目",
+    "why": "该页只列一名学生，另列 Christopher Peters 为指导教师。英文姓名、项目和学校与个人履历相符，未据此推定正式学位论文的题名。",
+    "sources": [
+      {
+        "title": "瑞典皇家理工学院｜媒体技术硕士项目集，第 20 页",
+        "url": "https://www.kth.se/social/files/5ce3c70e56be5b18b6f25164/MediaTechnologyMasterProjects.pdf#page=20"
+      }
+    ]
+  },
+  {
+    "id": "2013-刘俊飙",
+    "date": "2026-11-28",
+    "online": "2026-09-17",
+    "print": "2026-11-28",
+    "doi": "10.12179/1672-4550.20250273",
+    "url": "https://www.sy.uestc.edu.cn/article/doi/10.12179/1672-4550.20250273?viewType=HTML",
+    "orcid": "",
+    "title": "基于机器学习的癫痫发作智能检测仿真实验设计",
+    "author": "刘俊飙",
+    "position": 6,
+    "total": 6,
+    "journal": "实验科学与技术 · 24(6)",
+    "type": "期刊论文",
+    "why": "六位署名依次为董芳、蒋路茸、陈恒亮、吴端坡、邹玉涛、刘俊飙。与专利及标准编制材料中多位合作者吻合。按期刊网页题录日期记载。",
+    "sources": [
+      {
+        "title": "实验科学与技术｜第 24 卷第 6 期，作者表和发表信息",
+        "url": "https://www.sy.uestc.edu.cn/article/doi/10.12179/1672-4550.20250273?viewType=HTML"
+      },
+      {
+        "title": "全国团体标准信息平台｜标准编制说明，第 4 页的分工",
+        "url": "https://www.ttbz.org.cn/upload/file/20250813/6389069117430922657623610.pdf#page=4"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN115886735B/zh",
+        "title": "CN115886735B · 发明人、申请单位和日期"
       }
     ]
   }

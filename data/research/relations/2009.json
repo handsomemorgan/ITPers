@@ -282,5 +282,41 @@
         "url": "https://tidenews.com.cn/news.html?id=3565785"
       }
     ]
+  },
+  {
+    "id": "2009-唐资仪",
+    "other": "",
+    "date": "2023 年报道",
+    "a": "唐资仪",
+    "relation": "创始人",
+    "b": "初宸文化",
+    "text": "两个不同活动均列该身份，机构名按公开简称。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "深圳市政府｜第十届中国慈展会、青少年成长圆桌与嘉宾",
+        "url": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/post_10839342.html"
+      },
+      {
+        "title": "胡润百富｜2023 年深圳论坛圆桌的嘉宾姓名及双重身份",
+        "url": "https://k.sina.cn/article_2380399342_8de202ee019013jps.html"
+      }
+    ]
+  },
+  {
+    "id": "2009-邹霖",
+    "other": "",
+    "date": "2026-11-03",
+    "a": "邹霖",
+    "relation": "共同参与硬件创业访谈",
+    "b": "Tina（青蓝图众筹负责人）",
+    "text": "按节目所列英文工作名与角色，不推断股东关系。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "TNT 第 10 期｜邹霖和 Tina 谈硬件创业的分工，2026-11-03",
+        "url": "https://www.xiaoyuzhoufm.com/episode/6ae9790a97726cd4675bfc1f"
+      }
+    ]
   }
 ]

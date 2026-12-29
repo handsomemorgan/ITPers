@@ -104,8 +104,8 @@
     "title": "为何股数不变，王敕的间接权益和公司利润却同时变了",
     "key": "2019 年末，王敕直接持有 3,395,039 股，平台常熟汇力仍是 769,500 股。看发行人股东表，两个数字都没有动。真正的变化发生在持股平台内部。",
     "story": "2017 年的穿透表逐人列明出资，其中王敕占平台 10%。2019 年 11 月丁学慧单独认缴新增份额，平台的分母从 76.95 万元增至 118.9423 万元。年报股东页仍写 10%，但财务附注明确记录了增资。次年一份专利质押及担保公告写明王敕出资 6.47%，与增资后的复算结果一致。按出资比例折算，王敕直接及经平台的合计由约 57.51% 变为 57.06%。同一项增资在公司账上形成了 1,245 万元股份支付。",
-    "now": "随后，债权认购又改变发行人的股本。2022 年辅导备案列出 46.3727%。到 2026 年，公开资料中可以核实的是他作为第一完成人参与封装设备项目申报，关蕊以公司总经理身份接待院校团队。",
-    "question": "还需要辅导备案以后的完整股东名册、常熟汇力最新合伙协议和历次股本变动。分红权、表决权及今天的穿透权益不能用当年数字直接替代。",
+    "now": "随后，债权认购又改变发行人的股本。2022 年辅导备案列出 46.3727%。到 2026 年，公开资料中可以核实的是他作为第一完成人参与封装设备项目申报，关蕊以公司总经理身份接待院校团队。 另外，16 个有王敕署名的申请号在 2025 年 5 月转向诺合键维。次年北方华创全资子公司向装备二期基金买下诺合键维全部股权，两笔交易的卖家不同。",
+    "question": "还需要辅导备案以后的完整股东名册、常熟汇力最新合伙协议和历次股本变动。分红权、表决权及今天的穿透权益不能用当年数字直接替代。 尚未核到艾科瑞思向诺合键维转让资产的原始协议、单项定价或人员去向。",
     "sources": [
       {
         "title": "强化班官网存档 · 招聘会企业介绍，艾科瑞思、游戏多、有数金服及杭州方格科技",
@@ -162,6 +162,26 @@
       {
         "title": "计算科学与人工智能学院赴苏州艾科瑞思智能装备股份有限公司访企拓岗",
         "url": "https://www.szcu.edu.cn/2026/0410/c3942a86800/page.htm"
+      },
+      {
+        "title": "国家知识产权局 CN114267613B 首页｜王敕、尚明伟与专利权人艾科瑞思",
+        "url": "https://patentimages.storage.googleapis.com/84/96/14/bdaf15ffd1f145/CN114267613B.pdf#page=1"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN114267613B/zh",
+        "title": "CN114267613B · 一种三维异质异构集成芯片微组装机"
+      },
+      {
+        "title": "北方华创 2026-055 · 标的取得业务的方式、股东及财务数据，第 3 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-10-16/1225607509.PDF#page=3"
+      },
+      {
+        "title": "北方华创 2026-055 · 估值结果和转让价格，第 5 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-10-16/1225607509.PDF#page=5"
+      },
+      {
+        "title": "北方华创 2026-063｜股权收购完成工商变更，2026 年 10 月 30 日",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225641392.PDF#page=1"
       }
     ]
   },
@@ -192,6 +212,96 @@
       {
         "title": "强化班校友会｜组织机构与五周年工作委员会",
         "url": "https://web.archive.org/web/20050418202849id_/http://ckc.zju.edu.cn:80/qhb/alumni/organization.htm"
+      }
+    ]
+  },
+  {
+    "id": "1997-郑泳凌",
+    "title": "从给车队选路到给矿区车队排班",
+    "key": "2006 年郑泳凌和导师的会议论文里，车队要在离散的空间中选路。到 2019 年，他在台上讲的是一个司机可以亲身遇到的选择，看到下一个路口的灯色之前，要不要减速。",
+    "story": "沿着他参与创办的华砺智行往下查，能辨认出不同角色。北美投资协议与中文报道的投资人重合。武汉公司至少有 17 件专利指向同一个质押登记号，其中 15 件都出现了何书贤的名字。2025 年，经开产投集团又明确把它列入参投企业。",
+    "now": "到 2026 年，车路协同被用来调度矿区车队，电价也会影响路线选择。对外讲解这一业务的是执行总裁任学锋。6 月签署的基金协议还在拟投口径。",
+    "question": "从 2019 年公开职务到 2026 年公司业务之间仍缺个人履历。暂未查到郑泳凌的个人出资、加拿大与武汉两家企业的完整资本关系，以及最近一次拟投的交割文件。",
+    "sources": [
+      {
+        "title": "俄亥俄州立大学 2006 年春季毕业典礼册 · Yongling Zheng，印刷页 41",
+        "url": "https://registrar.osu.edu/media/1777/sp2006_commence.pdf#page=43"
+      },
+      {
+        "title": "俄亥俄州立大学毕业典礼册 · Master of Science 名单起页",
+        "url": "https://registrar.osu.edu/media/1777/sp2006_commence.pdf#page=37"
+      },
+      {
+        "title": "俄亥俄州立大学电气与计算机工程系年报 · 2005–06 学年硕士名单及指导教师",
+        "url": "https://ece.osu.edu/sites/default/files/uploads/ece/annual_06.pdf#page=27"
+      },
+      {
+        "title": "《系统工程理论与实践》2002 年 12 期 · 郑泳凌、马龙华、钱积新，33–38 页",
+        "url": "https://sysengi.cjoe.ac.cn/CN/Y2002/V22/I12"
+      },
+      {
+        "url": "https://doi.org/10.1109/isic.2003.1254769",
+        "title": "IEEE · 2003 年四人共同署名的控制器设计会议论文"
+      },
+      {
+        "url": "https://doi.org/10.1115/1.2764506",
+        "title": "ASME · 2007 年车队与路径选择论文"
+      },
+      {
+        "title": "广州国际汽车零部件及售后市场展览会 · 中英文议程，车联网分享嘉宾",
+        "url": "https://www.aag.org.cn/attached/2018-8/20188229111242737.pdf#page=15"
+      },
+      {
+        "title": "武汉市发展改革委转载《长江日报》 · 郑泳凌谈加拿大无人驾驶巴士项目",
+        "url": "https://fgw.wuhan.gov.cn/xwzx/mtgz/202001/t20200116_864805.html"
+      },
+      {
+        "title": "华砺智行官网 · 2019 智能驾驶峰会发言与车载、路侧终端",
+        "url": "https://www.huali-tec.com/news_page.php?cid=24&id=154"
+      },
+      {
+        "title": "武汉经开区转载《长江日报》 · 邱志军、任学锋回忆五人团队的第一间办公室",
+        "url": "https://www.whkfq.gov.cn/xwzx/yw/kfqyw/qnxw/202309/t20230911_2261660.html"
+      },
+      {
+        "title": "武汉经开产业投资集团 · 明确列为参投企业，2025-10-17",
+        "url": "https://whjkct.com/view/2460.html"
+      },
+      {
+        "title": "湖北省经济和信息化厅 · 车谷科创基金和 10 家企业签署拟投协议",
+        "url": "https://jxt.hubei.gov.cn/bmdt/rdjj/202607/t20260702_5969361.shtml"
+      },
+      {
+        "title": "36氪 · 信中利和上汽资本参投华砺智行 Pre-A 轮",
+        "url": "https://36kr.com/p/1725261955073"
+      },
+      {
+        "title": "iSmartWays 在 GlobeNewswire 发布的 Pre-A 轮投资协议消息",
+        "url": "https://www.globenewswire.com/news-release/2020/04/07/2012775/0/en/iSmartWays-Raises-Multi-Million-Pre-Series-A-Funding-for-V2X-based-Smart-Mobility-and-Logistics-Solutions.html"
+      },
+      {
+        "title": "武汉经开区 · 执行总裁任学锋介绍车路协同进入矿区调度现场",
+        "url": "https://www.whkfq.gov.cn/xwzx/yw/kfqyw/qnxw/202605/t20260518_2765806.html"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN110097786B/zh",
+        "title": "CN110097786B · 华砺智行武汉主体，发明人和质押登记 Y2023980060478"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN113870569B/zh",
+        "title": "CN113870569B · 华砺智行武汉主体，发明人和质押登记 Y2023980060478"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN114399912B/zh",
+        "title": "CN114399912B · 华砺智行武汉主体，发明人和质押登记 Y2023980060478"
+      },
+      {
+        "title": "湖北省知识产权局 · 第二批知识产权质押融资授信企业白名单第 87 项",
+        "url": "https://zscqj.hubei.gov.cn/fbjd/zc/qtzdgkwj/202311/t20231102_4923836.shtml"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN119624703A/zh",
+        "title": "CN119624703A · 武汉公司的商用车补能申请及 2026 年法律事件"
       }
     ]
   }

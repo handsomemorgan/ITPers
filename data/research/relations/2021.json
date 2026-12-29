@@ -774,7 +774,7 @@
     "level": "直载",
     "sources": [
       {
-        "title": "浙江省教育厅 · 第八届省赛第 15 项卓感科技，PDF 第 2 页（检索摘录）",
+        "title": "浙江省教育厅 · 第八届省赛第 15 项卓感科技，PDF 第 2 页（检索摘录）（公开索引，旧页暂未直达）",
         "url": "https://jyt.zj.gov.cn/module/download/downfile.jsp?classid=0&filename=a846ed847f7f4fcd8aeed6077ecc3fb5.pdf#page=2"
       },
       {
@@ -844,6 +844,510 @@
       {
         "title": "PIER 169 · Li、Xu、He 等六人的署名与 DOI",
         "url": "https://www.jpier.org/issues/volume.html?paper=20120701"
+      }
+    ]
+  },
+  {
+    "id": "2021-蔡博程",
+    "other": "",
+    "date": "录用稿，卷期待核",
+    "a": "蔡博程",
+    "relation": "共同署名论文",
+    "b": "姜旭",
+    "text": "两位作者单位均为浙江大学电气工程学院。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "《电工技术》网站录用稿 · 高温下的 GaN 器件研究，首页署名与中英文题名",
+        "url": "https://zazhi.chinaet.net/cn/article/pdf/preview/05cfdbf4-58c5-43f0-9a11-19bd64012def.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "2021-詹含蓓",
+    "other": "",
+    "date": "2026",
+    "a": "詹含蓓",
+    "relation": "连续合作署名",
+    "b": "Di Weng",
+    "text": "KEditVis、GeoAuthor 与 Veriscope。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "IEEE PacificVis 2026 · 4 月 23 日日程与署名",
+        "url": "https://pacificvis2026.github.io/full-program.html"
+      },
+      {
+        "title": "GeoAuthor · 期刊作者及 DOI",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42189689/"
+      },
+      {
+        "title": "UIST 2026 论文页 · Veriscope 题目及作者",
+        "url": "https://hcirxiv.org/2026.uist.124/"
+      }
+    ]
+  },
+  {
+    "id": "2021-詹含蓓",
+    "other": "",
+    "date": "2026",
+    "a": "詹含蓓",
+    "relation": "连续合作署名",
+    "b": "Yingcai Wu",
+    "text": "KEditVis、GeoAuthor 与 Veriscope。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "IEEE PacificVis 2026 · 4 月 23 日日程与署名",
+        "url": "https://pacificvis2026.github.io/full-program.html"
+      },
+      {
+        "title": "GeoAuthor · 期刊作者及 DOI",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42189689/"
+      },
+      {
+        "title": "UIST 2026 论文页 · Veriscope 题目及作者",
+        "url": "https://hcirxiv.org/2026.uist.124/"
+      }
+    ]
+  },
+  {
+    "id": "2021-沈跃然",
+    "other": "",
+    "date": "2023",
+    "a": "沈跃然",
+    "relation": "副队长",
+    "b": "ZJU-China",
+    "text": "2023 年国际基因工程机器大赛参赛团队，成员页自述。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "ZJU-China · 2023 年成员页，Yueran Shen 自述与头像",
+        "url": "https://2023.igem.wiki/zju-china/team"
+      },
+      {
+        "title": "浙江大学生物学国家级实验教学示范中心 · iGEM 团队成绩及项目背景",
+        "url": "https://zjubiolab.zju.edu.cn/page/article/show/77496cbed8a84e698cbbd2b1460d745d"
+      },
+      {
+        "title": "2023 年 ZJU-China 项目主页 · Flora Sentinel 和团队获奖项目",
+        "url": "https://2023.igem.wiki/zju-china/"
+      }
+    ]
+  },
+  {
+    "id": "2021-廖芷怡",
+    "other": "2021-刘毅泽",
+    "date": "2023",
+    "a": "廖芷怡",
+    "relation": "羿彀科技省赛同队",
+    "b": "刘毅泽",
+    "text": "浙江大学城市无人机智能安防项目省赛名单。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙江省教育厅 · 2023 年第九届省赛 · PDF 第 1 页，序号 1 羿彀科技",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/b3eb0892477045789f80db524e3b5a7d.pdf#page=1"
+      },
+      {
+        "title": "浙大本科生院 · 2023 年暑期在线交流推荐第 38 项",
+        "url": "https://ugrs.zju.edu.cn/dwjlfwpt/2023/0523/c42842a2761035/page.htm"
+      }
+    ]
+  },
+  {
+    "id": "2021-廖芷怡",
+    "other": "2021-周榆钧",
+    "date": "2023",
+    "a": "廖芷怡",
+    "relation": "羿彀科技省赛同队",
+    "b": "周榆钧",
+    "text": "浙江大学城市无人机智能安防项目省赛名单。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙江省教育厅 · 2023 年第九届省赛 · PDF 第 1 页，序号 1 羿彀科技",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/b3eb0892477045789f80db524e3b5a7d.pdf#page=1"
+      },
+      {
+        "title": "浙大本科生院 · 2023 年暑期在线交流推荐第 38 项",
+        "url": "https://ugrs.zju.edu.cn/dwjlfwpt/2023/0523/c42842a2761035/page.htm"
+      }
+    ]
+  },
+  {
+    "id": "2021-廖芷怡",
+    "other": "2021-卢煜祺",
+    "date": "2023",
+    "a": "廖芷怡",
+    "relation": "羿彀科技省赛同队",
+    "b": "卢煜祺",
+    "text": "浙江大学城市无人机智能安防项目省赛名单。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙江省教育厅 · 2023 年第九届省赛 · PDF 第 1 页，序号 1 羿彀科技",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/b3eb0892477045789f80db524e3b5a7d.pdf#page=1"
+      },
+      {
+        "title": "浙大本科生院 · 2023 年暑期在线交流推荐第 38 项",
+        "url": "https://ugrs.zju.edu.cn/dwjlfwpt/2023/0523/c42842a2761035/page.htm"
+      }
+    ]
+  },
+  {
+    "id": "2021-廖芷怡",
+    "other": "2021-王剑男",
+    "date": "2023",
+    "a": "廖芷怡",
+    "relation": "羿彀科技省赛同队",
+    "b": "王剑男",
+    "text": "浙江大学城市无人机智能安防项目省赛名单。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙江省教育厅 · 2023 年第九届省赛 · PDF 第 1 页，序号 1 羿彀科技",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/b3eb0892477045789f80db524e3b5a7d.pdf#page=1"
+      },
+      {
+        "title": "浙大本科生院 · 2023 年暑期在线交流推荐第 38 项",
+        "url": "https://ugrs.zju.edu.cn/dwjlfwpt/2023/0523/c42842a2761035/page.htm"
+      }
+    ]
+  },
+  {
+    "id": "2021-谢智鑫",
+    "other": "",
+    "date": "2026-12-09",
+    "a": "星识（宁波）科技有限公司",
+    "relation": "以英文名称列为应用开发者",
+    "b": "QIVIKA",
+    "text": "安卓商店登记的产品与开发者，未推断谢智鑫本人负责软件开发。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "Google Play｜QIVIKA，开发者 Xingshi (Ningbo) Technology Co., Ltd，2026-12-09 更新",
+        "url": "https://play.google.com/store/apps/details?id=com.xingshi.qivikapro"
+      },
+      {
+        "title": "投资界｜星识科技，成立日期与智能望远镜业务",
+        "url": "https://m.pedaily.cn/vc/company/698105.html"
+      },
+      {
+        "title": "QIVIKA 官网｜观测与手机远摄产品",
+        "url": "https://qivika.com/"
+      }
+    ]
+  },
+  {
+    "id": "2021-刘毅泽",
+    "other": "",
+    "date": "2026-09 至 11",
+    "a": "刘毅泽",
+    "relation": "两次共同署名",
+    "b": "Yining Hong、Zhi Cao",
+    "text": "9 月的 T²Mem 和 11 月的 RoboVerify 都有这三人。后者另列 Jacky Kwok 为共同贡献者。",
+    "level": "直载",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2609.36720",
+        "title": "arXiv 2609.36720｜作者次序和版本历史"
+      },
+      {
+        "url": "https://arxiv.org/abs/2611.40769",
+        "title": "arXiv 2611.40769｜作者次序和版本历史"
+      },
+      {
+        "url": "https://yzliu84.github.io/",
+        "title": "刘毅泽个人主页｜学习经历、研究团队、作品和贡献说明"
+      }
+    ]
+  },
+  {
+    "id": "2021-朱雯",
+    "other": "",
+    "date": "2024—2025",
+    "a": "朱雯",
+    "relation": "会议摘要与期刊论文两度同署名",
+    "b": "Huaijin Gao、Rui Qian、Dan Wu、Zhiyong Zhao",
+    "text": "两份均为六人，第四位作者分别为 Chengjiaao Liao 和 Yihan Ma。",
+    "level": "直载",
+    "sources": [
+      {
+        "url": "https://archive.ismrm.org/2024/1114.html",
+        "title": "国际磁共振医学学会 2024｜摘要 1114，署名与浙大单位"
+      },
+      {
+        "url": "https://doi.org/10.1155/da/3864020",
+        "title": "Depression and Anxiety｜2025 年，3864020"
+      }
+    ]
+  },
+  {
+    "id": "2021-陈雅琪",
+    "other": "2020-汪若瑜",
+    "date": "2023",
+    "a": "陈雅琪",
+    "relation": "同一省赛项目成员",
+    "b": "汪若瑜",
+    "text": "Swarm 团队的第 4 名为汪若瑜，第 6 名为陈雅琪。 仅记录这次赛事。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙江省教育厅｜2023 年省赛，Swarm 项目第 118 项，第 28 页",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/b3eb0892477045789f80db524e3b5a7d.pdf#page=28"
+      }
+    ]
+  },
+  {
+    "id": "2021-陈雅琪",
+    "other": "2019-陈航宇",
+    "date": "2023",
+    "a": "陈雅琪",
+    "relation": "同一省赛项目成员",
+    "b": "陈航宇",
+    "text": "陈雅琪和陈航宇均在 Swarm 的省赛名单中。 仅记录这次赛事。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙江省教育厅｜2023 年省赛，Swarm 项目第 118 项，第 28 页",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/b3eb0892477045789f80db524e3b5a7d.pdf#page=28"
+      }
+    ]
+  },
+  {
+    "id": "2021-陈雅琪",
+    "other": "2021-刘毅泽",
+    "date": "2023",
+    "a": "陈雅琪",
+    "relation": "国赛项目队员和负责人",
+    "b": "刘毅泽",
+    "text": "刘毅泽为羿彀科技项目负责人，陈雅琪列在项目成员栏。 仅记录这次赛事。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "2023 年国赛名单转载｜羿彀科技第 2401 项，第 306 页",
+        "url": "https://www.mve.cn/uploadfile/video/2024/5yue/1.%E4%B8%AD%E5%9B%BD%E5%9B%BD%E9%99%85%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%88%9B%E6%96%B0%E5%A4%A7%E8%B5%9B%EF%BC%882023%EF%BC%89%E9%AB%98%E6%95%99%E4%B8%BB%E8%B5%9B%E9%81%93%E8%8E%B7%E5%A5%96%E5%90%8D%E5%8D%95.pdf#page=306"
+      }
+    ]
+  },
+  {
+    "id": "2021-陈雅琪",
+    "other": "2021-董冬",
+    "date": "2023",
+    "a": "陈雅琪",
+    "relation": "同一国赛项目成员",
+    "b": "董冬",
+    "text": "董冬和陈雅琪列在同一支羿彀科技国赛队的成员栏。 仅记录这次赛事。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "2023 年国赛名单转载｜羿彀科技第 2401 项，第 306 页",
+        "url": "https://www.mve.cn/uploadfile/video/2024/5yue/1.%E4%B8%AD%E5%9B%BD%E5%9B%BD%E9%99%85%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%88%9B%E6%96%B0%E5%A4%A7%E8%B5%9B%EF%BC%882023%EF%BC%89%E9%AB%98%E6%95%99%E4%B8%BB%E8%B5%9B%E9%81%93%E8%8E%B7%E5%A5%96%E5%90%8D%E5%8D%95.pdf#page=306"
+      }
+    ]
+  },
+  {
+    "id": "2021-李广琳",
+    "other": "2021-卢煜祺",
+    "date": "2024",
+    "a": "李广琳",
+    "relation": "两个电池项目同队",
+    "b": "卢煜祺",
+    "text": "精材能源在研究生创意组，低温汽车动力电池在产教协同创新组。按同场赛事两份表记录，同队不代表企业职务。",
+    "level": "直载",
+    "sources": [
+      {
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/39a780eaf6d14b24ae23a57c3a1569c6.pdf#page=38",
+        "title": "浙江省教育厅 · 2024 年省赛 · PDF 第 38 页，序号 136 精材能源"
+      },
+      {
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/39a780eaf6d14b24ae23a57c3a1569c6.pdf#page=58",
+        "title": "浙江省教育厅 · 2024 年省赛 · PDF 第 58 页，序号 316 低温极端环境下新型汽车动"
+      }
+    ]
+  },
+  {
+    "id": "2021-季嘉珉",
+    "other": "2021-王剑男",
+    "date": "2024",
+    "a": "季嘉珉",
+    "relation": "光热炫变共同设计者",
+    "b": "王剑男",
+    "text": "七名设计者中，王剑男和季嘉珉分别来自能源工程学院和地球科学学院。项目为全天候自供电电致变色玻璃系统，获全国一等奖。",
+    "level": "直载",
+    "sources": [
+      {
+        "url": "https://www.jienengjianpai.org/Editor/UploadFile/file/20240812/20240812123446856601.pdf#page=2",
+        "title": "全国大学生节能减排竞赛 · 第十七届获奖名单，PDF 第 2 页"
+      },
+      {
+        "url": "https://www.yuejiaxmz.com/news/view/295337",
+        "title": "浙大第十七届节能减排竞赛成绩及参赛院系列表（转载）· 第 2 项"
+      }
+    ]
+  },
+  {
+    "id": "2021-吴鸿",
+    "other": "2021-王思瑾",
+    "date": "2023",
+    "a": "吴鸿",
+    "relation": "省赛同组参赛",
+    "b": "王思瑾",
+    "text": "同届同院学生在第九届浙江省“互联网+”青年红色筑梦之旅赛道同队。仅确认 2023 年参加。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙江省教育厅｜2023 年第九届省赛，第 31 页第 181 项，点桔成金",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/b3eb0892477045789f80db524e3b5a7d.pdf#page=31"
+      }
+    ]
+  },
+  {
+    "id": "2021-王思瑾",
+    "other": "2021-陈吾昂",
+    "date": "2023",
+    "a": "王思瑾",
+    "relation": "省赛同组参赛",
+    "b": "陈吾昂",
+    "text": "同届同院学生在第九届浙江省“互联网+”青年红色筑梦之旅赛道同队。仅确认 2023 年参加。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙江省教育厅｜2023 年第九届省赛，第 31 页第 181 项，点桔成金",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/b3eb0892477045789f80db524e3b5a7d.pdf#page=31"
+      }
+    ]
+  },
+  {
+    "id": "2021-张乐萌",
+    "other": "2021-卢煜祺",
+    "date": "2024",
+    "a": "张乐萌",
+    "relation": "中科华煜全国赛同队",
+    "b": "卢煜祺",
+    "text": "全国赛主赛道第 96 项，负责人黄超煜。张乐萌和卢煜祺均列队员。",
+    "level": "直载",
+    "sources": [
+      {
+        "url": "https://www.moe.gov.cn/srcsite/A08/s7056/202504/W020250902544273269100.pdf#page=11",
+        "title": "教育部 · 全国大学生创新大赛（2024）高教主赛道 · PDF 第 11 页，序号 96 中科华煜"
+      }
+    ]
+  },
+  {
+    "id": "2021-王剑男",
+    "other": "2021-刘毅泽",
+    "date": "2023",
+    "a": "王剑男",
+    "relation": "羿彀科技省赛同队",
+    "b": "刘毅泽",
+    "text": "在省赛第 1 项中与刘毅泽同列。国赛第 2401 项队员表有调整，本人仅按本届省赛登记。",
+    "level": "直载",
+    "sources": [
+      {
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/b3eb0892477045789f80db524e3b5a7d.pdf#page=1",
+        "title": "浙江省教育厅 · 2023 年第九届省赛 · PDF 第 1 页，序号 1 羿彀科技"
+      },
+      {
+        "url": "https://hudong.moe.gov.cn/srcsite/A08/s5672/202404/W020240429313050982117.pdf#page=306",
+        "title": "教育部 · 全国大学生创新大赛（2023）高教主赛道 · PDF 第 306 页，序号 2401 羿彀科技"
+      }
+    ]
+  },
+  {
+    "id": "2021-卢煜祺",
+    "other": "2021-刘毅泽",
+    "date": "2023",
+    "a": "卢煜祺",
+    "relation": "羿彀科技省赛同队",
+    "b": "刘毅泽",
+    "text": "在省赛第 1 项中与刘毅泽同列。国赛第 2401 项队员表有调整，本人仅按本届省赛登记。",
+    "level": "直载",
+    "sources": [
+      {
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/b3eb0892477045789f80db524e3b5a7d.pdf#page=1",
+        "title": "浙江省教育厅 · 2023 年第九届省赛 · PDF 第 1 页，序号 1 羿彀科技"
+      },
+      {
+        "url": "https://hudong.moe.gov.cn/srcsite/A08/s5672/202404/W020240429313050982117.pdf#page=306",
+        "title": "教育部 · 全国大学生创新大赛（2023）高教主赛道 · PDF 第 306 页，序号 2401 羿彀科技"
+      }
+    ]
+  },
+  {
+    "id": "2021-王剑男",
+    "other": "2021-卢煜祺",
+    "date": "2023",
+    "a": "王剑男",
+    "relation": "羿彀科技省赛同队",
+    "b": "卢煜祺",
+    "text": "王剑男、卢煜祺和廖芷怡均列省赛队员。国赛表未见这三人。",
+    "level": "直载",
+    "sources": [
+      {
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/b3eb0892477045789f80db524e3b5a7d.pdf#page=1",
+        "title": "浙江省教育厅 · 2023 年第九届省赛 · PDF 第 1 页，序号 1 羿彀科技"
+      },
+      {
+        "url": "https://hudong.moe.gov.cn/srcsite/A08/s5672/202404/W020240429313050982117.pdf#page=306",
+        "title": "教育部 · 全国大学生创新大赛（2023）高教主赛道 · PDF 第 306 页，序号 2401 羿彀科技"
+      }
+    ]
+  },
+  {
+    "id": "2021-包佳仪",
+    "other": "2021-刘毅泽",
+    "date": "2023",
+    "a": "包佳仪",
+    "relation": "羿彀科技全国赛队员和负责人",
+    "b": "刘毅泽",
+    "text": "全国铜奖表列刘毅泽为负责人，包佳仪、董冬、钱成铭等列队员。包佳仪未见于该项目的省赛表。",
+    "level": "直载",
+    "sources": [
+      {
+        "url": "https://hudong.moe.gov.cn/srcsite/A08/s5672/202404/W020240429313050982117.pdf#page=306",
+        "title": "教育部 · 全国大学生创新大赛（2023）高教主赛道 · PDF 第 306 页，序号 2401 羿彀科技"
+      },
+      {
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/b3eb0892477045789f80db524e3b5a7d.pdf#page=1",
+        "title": "浙江省教育厅 · 2023 年第九届省赛 · PDF 第 1 页，序号 1 羿彀科技"
+      }
+    ]
+  },
+  {
+    "id": "2021-李广琳",
+    "other": "2021-陈景致",
+    "date": "2023",
+    "a": "李广琳",
+    "relation": "深镜科技同队",
+    "b": "陈景致",
+    "text": "2023 年省赛第 2 项同时列有李广琳与陈景致。陈景致在前一届也参赛，未把前一届经历延伸到李广琳。",
+    "level": "直载",
+    "sources": [
+      {
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/b3eb0892477045789f80db524e3b5a7d.pdf#page=1",
+        "title": "浙江省教育厅 · 2023 年第九届省赛 · PDF 第 1 页，序号 2 深镜科技"
+      }
+    ]
+  },
+  {
+    "id": "2021-李广琳",
+    "other": "2021-卢煜祺",
+    "date": "2024",
+    "a": "李广琳",
+    "relation": "中科华煜省赛同队",
+    "b": "卢煜祺",
+    "text": "两人另在本届两个电池项目中同队。中科华煜全国赛第 96 项名单有卢煜祺，李广琳只按省赛记录。",
+    "level": "直载",
+    "sources": [
+      {
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/39a780eaf6d14b24ae23a57c3a1569c6.pdf#page=2",
+        "title": "浙江省教育厅 · 2024 年省赛 · PDF 第 2 页，序号 7 中科华煜"
+      },
+      {
+        "url": "https://www.moe.gov.cn/srcsite/A08/s7056/202504/W020250902544273269100.pdf#page=11",
+        "title": "教育部 · 全国大学生创新大赛（2024）高教主赛道 · PDF 第 11 页，序号 96 中科华煜"
       }
     ]
   }

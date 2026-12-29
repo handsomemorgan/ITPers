@@ -51,6 +51,39 @@ test('人物经历应有核验依据，事件需有可复查的来源', () => {
     assert.throws(() => validateCohort(y));
   }
 });
+test('名单记录可补有出处的学业信息，职业和企业另按人物资料核验', () => {
+  const y = get(2024);
+  const p = {
+    name: y.people[0].name,
+    kind: '拟录取',
+    status: '名单记录',
+    summary: '仅按公开信息核对教育经历。',
+    enroll: y.people[0].enroll,
+    education: '在读专业示例',
+  };
+  y.people[0] = p;
+  assert.throws(() => validateCohort(y), /状态和出处/);
+  const sources = [{ title: '院系公示', url: 'https://example.org/awards' }];
+  p.sources = sources;
+  validateCohort(y);
+  delete p.sources;
+  p.updates = [
+    {
+      kind: '学业荣誉',
+      date: '2026',
+      title: '学期奖项',
+      text: '院系列出获奖记录。',
+      match: '学校、姓名、入学年及专业一致。',
+      sources,
+    },
+  ];
+  validateCohort(y);
+  p.org = '某公司';
+  assert.throws(() => validateCohort(y), /状态和出处/);
+  delete p.org;
+  p.updates[0].kind = '企业任职';
+  assert.throws(() => validateCohort(y), /状态和出处/);
+});
 test('拦截同名待核、联系方式、无效链接和本地文件', () => {
   for (const k of ['pending', 'clue', 'phone', 'portrait', 'email', 'uncertain']) {
     const y = get(2021);

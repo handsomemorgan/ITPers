@@ -70,10 +70,6 @@
         "url": "https://patents.google.com/patent/CN116931581B/zh"
       },
       {
-        "title": "一种局部导航避障方法及机器人",
-        "url": "https://patents.google.com/patent/CN115167434B/zh"
-      },
-      {
         "url": "https://doi.org/10.1049/csy2.12099",
         "title": "IET Cyber-Systems and Robotics · 球形机器人综述，2023-10-27"
       }
@@ -816,6 +812,730 @@
       {
         "title": "浙大就业指导中心 · 第五届校赛三组获奖学生名单，2017-06-12",
         "url": "https://www.career.zju.edu.cn/jyxt/jygz/new/newsDetail.zf?lmtype=2&xwid=78D172513E5C13CCE055000000000001"
+      }
+    ]
+  },
+  {
+    "id": "2016-王镇海龙",
+    "other": "",
+    "date": "2026",
+    "a": "王镇海龙",
+    "relation": "博士导师",
+    "b": "Heng Ji",
+    "text": "UIUC 博士答辩日程列 Heng Ji 为研究指导。多篇 ACL、NAACL 和 NeurIPS 论文也有两人共同署名。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "伊利诺伊大学厄巴纳－香槟分校 · 2026 年 3 月 16 日博士答辩日程",
+        "url": "https://calendars.illinois.edu/detail/6927/33544286"
+      },
+      {
+        "title": "ACL Anthology · Zhenhailong Wang 的作者页与会议论文",
+        "url": "https://aclanthology.org/people/zhenhailong-wang/"
+      }
+    ]
+  },
+  {
+    "id": "2016-王镇海龙",
+    "other": "",
+    "date": "2026",
+    "a": "王镇海龙",
+    "relation": "共同第一作者",
+    "b": "Xuehang Guo",
+    "text": "PAPO 论文首页给两人相同的贡献标记。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "ICLR 2026 · PAPO 的作者顺序、单位和同等贡献脚注",
+        "url": "https://openreview.net/pdf/a56ca82b40764d1a837f5c327fedc25b48808cfe.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "2016-王镇海龙",
+    "other": "",
+    "date": "2026",
+    "a": "王镇海龙",
+    "relation": "全职研究",
+    "b": "Apodex",
+    "text": "AI Scientist。西湖大学的任教安排另列。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "西湖大学工学院 · 四段学位、Apodex 及拟于 2027 年到校的说明",
+        "url": "https://en.westlake.edu.cn/faculty/zhenhailong-wang.html"
+      },
+      {
+        "title": "拟建实验室主页 · 研究方向、实习经历与 2027 年招生安排",
+        "url": "https://mikewangwzhl.github.io/lab/"
+      }
+    ]
+  },
+  {
+    "id": "2016-刘子岩",
+    "other": "",
+    "date": "2020–2026",
+    "a": "刘子岩",
+    "relation": "竞赛指导教师、论文合作者",
+    "b": "蒋祖华",
+    "text": "2020 年指导涂装排程项目，2023 年及 2026 年刊期的论文继续合作。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "上海交大工业工程与管理系 · 第四届上海市工程管理创新大赛一等奖及项目简介",
+        "url": "https://ieem.sjtu.edu.cn/sd/3115.html"
+      },
+      {
+        "title": "上海交通大学学报英文版 · 舾装托盘配送，2026 年第 2 期，440–457 页",
+        "url": "https://xuebao.sjtu.edu.cn/sjtu_en/EN/10.1007/s12204-024-2719-y"
+      },
+      {
+        "url": "https://doi.org/10.1145/3613347.3613369",
+        "title": "ACM 会议题录 · 船舶舾装托盘分拣作业重新调度"
+      }
+    ]
+  },
+  {
+    "id": "2016-应哲敏",
+    "other": "",
+    "date": "2014–2015 学年",
+    "a": "应哲敏",
+    "relation": "数学建模队友",
+    "b": "王鑫涛、李俊英",
+    "text": "两张表均按王鑫涛、应哲敏、李俊英的次序列名。队友班籍、谁任队长及具体分工待核。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙大 2014–2015 学年学科竞赛获奖汇编 · 数学建模两张表（公开转载）",
+        "url": "https://www.renrendoc.com/paper/214512927.html"
+      }
+    ]
+  },
+  {
+    "id": "2016-张润辉",
+    "other": "",
+    "date": "2021–2024",
+    "a": "张润辉",
+    "relation": "共同发明与文章署名",
+    "b": "库晓珂",
+    "text": "综述、专题序及热解仿真发明共现。",
+    "level": "直载",
+    "sources": [
+      {
+        "url": "https://orcid.org/0000-0002-5990-0631",
+        "title": "Runhui Zhang · ORCID 浙大能源本科、工程力学硕士记录"
+      },
+      {
+        "title": "《力学与实践》· 2021 年中英文署名对照",
+        "url": "https://pubs.cstam.org.cn/article/doi/10.6052/1000-0879-20-475"
+      },
+      {
+        "title": "国家知识产权局 · 热解仿真发明的授权扉页",
+        "url": "https://patentimages.storage.googleapis.com/ee/6f/21/c8f29a7de8e931/CN114781285B.pdf#page=1"
+      },
+      {
+        "title": "《力学与实践》· 2022 年第 4 期专题序全文",
+        "url": "https://lxsj.cstam.org.cn/cn/article/pdf/preview/10.6052/1000-0879-22-433.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "2016-张润辉",
+    "other": "",
+    "date": "2021–2024",
+    "a": "张润辉",
+    "relation": "共同发明与文章署名",
+    "b": "王金",
+    "text": "综述、专题序及热解仿真发明共现。",
+    "level": "直载",
+    "sources": [
+      {
+        "url": "https://orcid.org/0000-0002-5990-0631",
+        "title": "Runhui Zhang · ORCID 浙大能源本科、工程力学硕士记录"
+      },
+      {
+        "title": "《力学与实践》· 2021 年中英文署名对照",
+        "url": "https://pubs.cstam.org.cn/article/doi/10.6052/1000-0879-20-475"
+      },
+      {
+        "title": "国家知识产权局 · 热解仿真发明的授权扉页",
+        "url": "https://patentimages.storage.googleapis.com/ee/6f/21/c8f29a7de8e931/CN114781285B.pdf#page=1"
+      },
+      {
+        "title": "《力学与实践》· 2022 年第 4 期专题序全文",
+        "url": "https://lxsj.cstam.org.cn/cn/article/pdf/preview/10.6052/1000-0879-22-433.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "2016-张润辉",
+    "other": "",
+    "date": "2025–2026",
+    "a": "张润辉",
+    "relation": "合作署名",
+    "b": "Jens P. Metzger",
+    "text": "苏黎世联邦理工学院的可变形颗粒建模工作。",
+    "level": "直载",
+    "sources": [
+      {
+        "url": "https://orcid.org/0000-0002-5990-0631",
+        "title": "Runhui Zhang · ORCID 浙大能源本科、工程力学硕士记录"
+      },
+      {
+        "title": "苏黎世联邦理工学院 · 能源科学与工程实验室博士生名单",
+        "url": "https://lese.mavt.ethz.ch/the-group/team.html"
+      },
+      {
+        "title": "AIChE Journal · Runhui Zhang 的 ETH Zürich 单位与作者研究编号",
+        "url": "https://aiche.onlinelibrary.wiley.com/doi/abs/10.1002/aic.70129"
+      },
+      {
+        "title": "ETH 研究成果库 · Runhui Zhang 与同组作者的颗粒力学研究",
+        "url": "https://www.research-collection.ethz.ch/entities/publication/dd57bb59-373e-4d64-b0d2-e20d015d9975"
+      }
+    ]
+  },
+  {
+    "id": "2016-张润辉",
+    "other": "",
+    "date": "2025–2026",
+    "a": "张润辉",
+    "relation": "合作署名",
+    "b": "Christoph R. Müller",
+    "text": "苏黎世联邦理工学院的可变形颗粒建模工作。",
+    "level": "直载",
+    "sources": [
+      {
+        "url": "https://orcid.org/0000-0002-5990-0631",
+        "title": "Runhui Zhang · ORCID 浙大能源本科、工程力学硕士记录"
+      },
+      {
+        "title": "苏黎世联邦理工学院 · 能源科学与工程实验室博士生名单",
+        "url": "https://lese.mavt.ethz.ch/the-group/team.html"
+      },
+      {
+        "title": "AIChE Journal · Runhui Zhang 的 ETH Zürich 单位与作者研究编号",
+        "url": "https://aiche.onlinelibrary.wiley.com/doi/abs/10.1002/aic.70129"
+      },
+      {
+        "title": "ETH 研究成果库 · Runhui Zhang 与同组作者的颗粒力学研究",
+        "url": "https://www.research-collection.ethz.ch/entities/publication/dd57bb59-373e-4d64-b0d2-e20d015d9975"
+      }
+    ]
+  },
+  {
+    "id": "2016-汪焰韬",
+    "other": "",
+    "date": "2018–2019",
+    "a": "汪焰韬",
+    "relation": "两项共同发明",
+    "b": "李德骏",
+    "text": "浙江大学申请的水下机器人导航及导引发明。",
+    "level": "直载",
+    "sources": [
+      {
+        "url": "https://patents.google.com/patent/CN108318034B/zh",
+        "title": "浙江大学 · 2018 年申请的 AUV 导航发明，授权公告与后续事件"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN110282105A/zh",
+        "title": "浙江大学 · 2019 年申请的 AUV 视觉导引发明及授权记录"
+      },
+      {
+        "title": "国家知识产权局 · 2019 年申请公布首页，第二项发明署名",
+        "url": "https://patentimages.storage.googleapis.com/f7/fa/fb/dbc6cf9aeeb813/CN110282105A.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "2016-汪焰韬",
+    "other": "",
+    "date": "2018–2019",
+    "a": "汪焰韬",
+    "relation": "两项共同发明",
+    "b": "林鸣威",
+    "text": "浙江大学申请的水下机器人导航及导引发明。",
+    "level": "直载",
+    "sources": [
+      {
+        "url": "https://patents.google.com/patent/CN108318034B/zh",
+        "title": "浙江大学 · 2018 年申请的 AUV 导航发明，授权公告与后续事件"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN110282105A/zh",
+        "title": "浙江大学 · 2019 年申请的 AUV 视觉导引发明及授权记录"
+      },
+      {
+        "title": "国家知识产权局 · 2019 年申请公布首页，第二项发明署名",
+        "url": "https://patentimages.storage.googleapis.com/f7/fa/fb/dbc6cf9aeeb813/CN110282105A.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "2016-汪焰韬",
+    "other": "",
+    "date": "2018–2019",
+    "a": "汪焰韬",
+    "relation": "两项共同发明",
+    "b": "林日",
+    "text": "浙江大学申请的水下机器人导航及导引发明。",
+    "level": "直载",
+    "sources": [
+      {
+        "url": "https://patents.google.com/patent/CN108318034B/zh",
+        "title": "浙江大学 · 2018 年申请的 AUV 导航发明，授权公告与后续事件"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN110282105A/zh",
+        "title": "浙江大学 · 2019 年申请的 AUV 视觉导引发明及授权记录"
+      },
+      {
+        "title": "国家知识产权局 · 2019 年申请公布首页，第二项发明署名",
+        "url": "https://patentimages.storage.googleapis.com/f7/fa/fb/dbc6cf9aeeb813/CN110282105A.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "2016-汪焰韬",
+    "other": "",
+    "date": "2018–2019",
+    "a": "汪焰韬",
+    "relation": "两项共同发明",
+    "b": "周耿力",
+    "text": "浙江大学申请的水下机器人导航及导引发明。",
+    "level": "直载",
+    "sources": [
+      {
+        "url": "https://patents.google.com/patent/CN108318034B/zh",
+        "title": "浙江大学 · 2018 年申请的 AUV 导航发明，授权公告与后续事件"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN110282105A/zh",
+        "title": "浙江大学 · 2019 年申请的 AUV 视觉导引发明及授权记录"
+      },
+      {
+        "title": "国家知识产权局 · 2019 年申请公布首页，第二项发明署名",
+        "url": "https://patentimages.storage.googleapis.com/f7/fa/fb/dbc6cf9aeeb813/CN110282105A.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "2016-刘冠辰",
+    "other": "",
+    "date": "2021–2025",
+    "a": "Guanchen Liu",
+    "relation": "多次合著",
+    "b": "Jianping Yuan",
+    "text": "从智能电子设备的电磁防护到区域能源调度、构网型电池储能。",
+    "level": "直载",
+    "sources": [
+      {
+        "url": "https://doi.org/10.3390/electronics9081293",
+        "title": "Electronics · Guanchen Liu 等，五位作者的浙江大学电气学院署名"
+      },
+      {
+        "url": "https://doi.org/10.1109/ei252483.2021.9713149",
+        "title": "IEEE · 浙江大学与华东院联合培养阶段的第一作者论文"
+      },
+      {
+        "title": "Sensors and Materials · 2023 年第 35 卷，刘冠辰作者简历见第 4456 至 4457 页",
+        "url": "https://sensors.myu-group.co.jp/sm_pdf/SM3490.pdf#page=18"
+      },
+      {
+        "title": "Sensors and Materials · 低碳调度研究，文末作者简历",
+        "url": "https://sensors.myu-group.co.jp/sm_pdf/SM3489.pdf#page=21"
+      },
+      {
+        "url": "https://doi.org/10.1007/978-981-96-1868-2_69",
+        "title": "Springer · 构网型储能章节及六名作者"
+      }
+    ]
+  },
+  {
+    "id": "2016-胡春永",
+    "other": "",
+    "date": "2019",
+    "a": "胡春永",
+    "relation": "作品集共同署名",
+    "b": "李强",
+    "text": "家用麻将陪伴机器人，浙江大学机械工程学院。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙江大学 · 第二届高校智能机器人创意大赛回顾，家用麻将陪伴机器人",
+        "url": "https://rob.zju.edu.cn/2019/0508/c61561a2394944/page.htm"
+      },
+      {
+        "title": "陆国栋编 · 第二届中国高校智能机器人创意大赛获奖作品精选，目录中三名作者",
+        "url": "https://diary.schoolbus.jp/frelax/dml/566/DEJZ930566d1.html"
+      }
+    ]
+  },
+  {
+    "id": "2016-胡春永",
+    "other": "",
+    "date": "2019",
+    "a": "胡春永",
+    "relation": "作品集共同署名",
+    "b": "李钰尧",
+    "text": "家用麻将陪伴机器人，浙江大学机械工程学院。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙江大学 · 第二届高校智能机器人创意大赛回顾，家用麻将陪伴机器人",
+        "url": "https://rob.zju.edu.cn/2019/0508/c61561a2394944/page.htm"
+      },
+      {
+        "title": "陆国栋编 · 第二届中国高校智能机器人创意大赛获奖作品精选，目录中三名作者",
+        "url": "https://diary.schoolbus.jp/frelax/dml/566/DEJZ930566d1.html"
+      }
+    ]
+  },
+  {
+    "id": "2016-胡春永",
+    "other": "",
+    "date": "2025–2026",
+    "a": "Chunyong Hu",
+    "relation": "连续合著",
+    "b": "Jianyun Xu",
+    "text": "ICCV 的 SAM4D 和 AAAI 的 GUIDE。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "ICCV 2025 正文 · SAM4D 作者单位与共同贡献脚注",
+        "url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Xu_SAM4D_Segment_Anything_in_Camera_and_LiDAR_Streams_ICCV_2025_paper.pdf#page=11"
+      },
+      {
+        "url": "https://doi.org/10.1609/aaai.v40i6.42484",
+        "title": "AAAI 2026 · GUIDE，第 4816 至 4824 页"
+      },
+      {
+        "title": "计算机文献库 DBLP · Chunyong Hu 及多篇共同署名",
+        "url": "https://dblp.org/pid/288/2242.html"
+      }
+    ]
+  },
+  {
+    "id": "2016-胡春永",
+    "other": "",
+    "date": "2025–2026",
+    "a": "Chunyong Hu",
+    "relation": "连续合著",
+    "b": "Song Wang",
+    "text": "ICCV 的 SAM4D 和 AAAI 的 GUIDE。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "ICCV 2025 正文 · SAM4D 作者单位与共同贡献脚注",
+        "url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Xu_SAM4D_Segment_Anything_in_Camera_and_LiDAR_Streams_ICCV_2025_paper.pdf#page=11"
+      },
+      {
+        "url": "https://doi.org/10.1609/aaai.v40i6.42484",
+        "title": "AAAI 2026 · GUIDE，第 4816 至 4824 页"
+      },
+      {
+        "title": "计算机文献库 DBLP · Chunyong Hu 及多篇共同署名",
+        "url": "https://dblp.org/pid/288/2242.html"
+      }
+    ]
+  },
+  {
+    "id": "2016-胡春永",
+    "other": "",
+    "date": "2025–2026",
+    "a": "Chunyong Hu",
+    "relation": "连续合著",
+    "b": "Qiang Li",
+    "text": "ICCV 的 SAM4D 和 AAAI 的 GUIDE。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "ICCV 2025 正文 · SAM4D 作者单位与共同贡献脚注",
+        "url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Xu_SAM4D_Segment_Anything_in_Camera_and_LiDAR_Streams_ICCV_2025_paper.pdf#page=11"
+      },
+      {
+        "url": "https://doi.org/10.1609/aaai.v40i6.42484",
+        "title": "AAAI 2026 · GUIDE，第 4816 至 4824 页"
+      },
+      {
+        "title": "计算机文献库 DBLP · Chunyong Hu 及多篇共同署名",
+        "url": "https://dblp.org/pid/288/2242.html"
+      }
+    ]
+  },
+  {
+    "id": "2016-胡春永",
+    "other": "",
+    "date": "2025–2026",
+    "a": "Chunyong Hu",
+    "relation": "连续合著",
+    "b": "Sheng Yang",
+    "text": "ICCV 的 SAM4D 和 AAAI 的 GUIDE。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "ICCV 2025 正文 · SAM4D 作者单位与共同贡献脚注",
+        "url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Xu_SAM4D_Segment_Anything_in_Camera_and_LiDAR_Streams_ICCV_2025_paper.pdf#page=11"
+      },
+      {
+        "url": "https://doi.org/10.1609/aaai.v40i6.42484",
+        "title": "AAAI 2026 · GUIDE，第 4816 至 4824 页"
+      },
+      {
+        "title": "计算机文献库 DBLP · Chunyong Hu 及多篇共同署名",
+        "url": "https://dblp.org/pid/288/2242.html"
+      }
+    ]
+  },
+  {
+    "id": "2016-林新迪",
+    "other": "",
+    "date": "2024–2026",
+    "a": "Xindi Lin",
+    "relation": "共同研究",
+    "b": "Christopher Zahasky",
+    "text": "空间点过程与地下水硝酸盐分布的合著研究。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙大竺院人｜林新迪的竞赛、剧社和科研经历，2020-06-26",
+        "url": "https://www.sohu.com/a/404263078_281584"
+      },
+      {
+        "title": "Xindi Lin 本人 · 学位、工作和奖项更新至 2026 年",
+        "url": "https://xindilin.github.io/"
+      },
+      {
+        "url": "https://xindilin.github.io/research/",
+        "title": "林新迪自列研究进度、演讲及开源实现"
+      },
+      {
+        "title": "Fan Li 研究组｜Xindi Lin 的博士后职务、合作者及个人主页",
+        "url": "https://lifan90.com/team/"
+      },
+      {
+        "title": "Biometrics 待刊目录 · 空间点过程和 PFAS 分布，四位作者",
+        "url": "https://biometrics.biometricsociety.org/home/papers-to-appear"
+      },
+      {
+        "url": "https://arxiv.org/abs/2410.04359",
+        "title": "arXiv · 空间点过程 2024 年 10 月初版至 2025 年 9 月三版"
+      },
+      {
+        "title": "林新迪、Zahasky 与 Kang · 地下水硝酸盐三维制图工作论文",
+        "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7466581"
+      },
+      {
+        "title": "美国统计协会 JSM 2025 · 空间相依条件下的决策问题",
+        "url": "https://ww2.amstat.org/meetings/jsm/2025/onlineprogram/abstract.cfm?sid=2823&tid=3868"
+      }
+    ]
+  },
+  {
+    "id": "2016-林新迪",
+    "other": "",
+    "date": "2026",
+    "a": "Xindi Lin",
+    "relation": "博士后合作导师",
+    "b": "Laura Forastiere",
+    "text": "耶鲁生物统计系，双方研究主页交叉核对。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "Fan Li 研究组｜Xindi Lin 的博士后职务、合作者及个人主页",
+        "url": "https://lifan90.com/team/"
+      },
+      {
+        "title": "Xindi Lin 本人 · 学位、工作和奖项更新至 2026 年",
+        "url": "https://xindilin.github.io/"
+      }
+    ]
+  },
+  {
+    "id": "2016-戴思杰",
+    "other": "",
+    "date": "2018",
+    "a": "戴思杰",
+    "relation": "参赛指导教师",
+    "b": "张翔南",
+    "text": "药苑论坛，赛后继续留在相关课题组学习。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙江大学 · 张翔南人物专访，2018 年药苑论坛备赛和获奖过程",
+        "url": "https://www.peopleapp.com/rmharticle/30026013173"
+      }
+    ]
+  },
+  {
+    "id": "2016-于红运",
+    "other": "",
+    "date": "2026–2028",
+    "a": "于红运",
+    "relation": "研究生代表",
+    "b": "Association for Political and Legal Anthropology",
+    "text": "协会公布的任期。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "政治与法律人类学协会 APLA｜当选职务与 2026–28 年研究生代表名单",
+        "url": "https://politicalandlegalanthro.org/about/apla-officers/"
+      }
+    ]
+  },
+  {
+    "id": "2016-符浩栾",
+    "other": "",
+    "date": "2020-09",
+    "a": "符浩栾",
+    "relation": "担任负责人",
+    "b": "浙江大学心理帮扶团",
+    "text": "在心理与行为科学系的研究生新生教育中介绍团队与培训。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙江大学心理与行为科学系｜研究生新生始业教育，2020 年 9 月 14 日",
+        "url": "https://psymap.zju.edu.cn/2020/0914/c63184a2427613/page.htm"
+      }
+    ]
+  },
+  {
+    "id": "2016-符浩栾",
+    "other": "",
+    "date": "2022、2025",
+    "a": "Haoluan Fu",
+    "relation": "共同署名",
+    "b": "Zhongming Wang",
+    "text": "两人在领导力与员工主动担责、权力层级与追随行为两项研究中合作。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "IJERPH 19, 5492｜心理与行为科学系和全球创业研究中心署名，PDF 第 1 页",
+        "url": "https://pdfs.semanticscholar.org/4716/8d042dbc8041a327050bb4d900e224f94773.pdf#page=1"
+      },
+      {
+        "title": "ScienceDirect｜Power hierarchy and followership behavior，三名作者、日期和页码",
+        "url": "https://www.sciencedirect.com/org/science/article/abs/pii/S1746526525000081"
+      }
+    ]
+  },
+  {
+    "id": "2016-符浩栾",
+    "other": "",
+    "date": "2025、2026",
+    "a": "Haoluan Fu",
+    "relation": "共同署名",
+    "b": "Honghao Hu",
+    "text": "两人分别研究过团队权力层级和大学生创新团队。2026 年 Hu 位列第一，Fu 为通讯作者。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "ScienceDirect｜Power hierarchy and followership behavior，三名作者、日期和页码",
+        "url": "https://www.sciencedirect.com/org/science/article/abs/pii/S1746526525000081"
+      },
+      {
+        "title": "BMC Psychology｜大学生创新团队研究，作者分工与项目资助",
+        "url": "https://link.springer.com/article/10.1186/s40359-026-04688-y"
+      },
+      {
+        "title": "BMC Psychology 14, 897｜论文首页通讯作者与单位，检索摘要",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13281651/pdf/#page=1"
+      }
+    ]
+  },
+  {
+    "id": "2016-郑炎钊",
+    "other": "",
+    "date": "2022 年毕业回顾",
+    "a": "郑炎钊",
+    "relation": "硕士导师",
+    "b": "郭斌",
+    "text": "据本人致谢，郭斌也曾在 ITP 教过他。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙江大学管理学院官方澎湃号｜2022 年 6 月 15 日毕业季，郑炎钊的硕士论文致谢",
+        "url": "https://m.thepaper.cn/newsDetail_forward_18595290"
+      }
+    ]
+  },
+  {
+    "id": "2016-孔唯洁",
+    "other": "2016-李泺秋",
+    "date": "2019-09-06",
+    "a": "孔唯洁",
+    "relation": "同列发明人",
+    "b": "李泺秋",
+    "text": "浙大护眼系统申请 CN110213568A。按公布文本列名记录，不推定发明人个人权益。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "国家知识产权局｜CN110213568A 发明专利申请公布，首页，2019 年 9 月 6 日",
+        "url": "https://patentimages.storage.googleapis.com/de/6f/25/af515ca64787b2/CN110213568A.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "2016-孔唯洁",
+    "other": "2017-杨怿恒",
+    "date": "2019-09-06",
+    "a": "孔唯洁",
+    "relation": "同列发明人",
+    "b": "杨怿恒",
+    "text": "浙大护眼系统申请 CN110213568A。按公布文本列名记录，不推定发明人个人权益。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "国家知识产权局｜CN110213568A 发明专利申请公布，首页，2019 年 9 月 6 日",
+        "url": "https://patentimages.storage.googleapis.com/de/6f/25/af515ca64787b2/CN110213568A.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "2016-李泺秋",
+    "other": "2017-杨怿恒",
+    "date": "2019-09-06",
+    "a": "李泺秋",
+    "relation": "同列发明人",
+    "b": "杨怿恒",
+    "text": "浙大护眼系统申请 CN110213568A。按公布文本列名记录，不推定发明人个人权益。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "国家知识产权局｜CN110213568A 发明专利申请公布，首页，2019 年 9 月 6 日",
+        "url": "https://patentimages.storage.googleapis.com/de/6f/25/af515ca64787b2/CN110213568A.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "2016-郭佩锟",
+    "other": "",
+    "date": "2020—2022",
+    "a": "郭佩锟",
+    "relation": "课程合作与共同署名",
+    "b": "吴柯嫘",
+    "text": "从浙大建筑课的同一组作业，到紫金港校园空间研究的论文，两位均在署名表上。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "建筑学院 · 浙大《建筑设计理论名著导读》课程作品及访谈，2020-07-06",
+        "url": "https://www.archcollege.com/47722.html"
+      },
+      {
+        "title": "SAGE Open · 校园空间组织与跨学科创新，题录、摘要与紫金港问卷",
+        "url": "https://journals.sagepub.com/doi/10.1177/21582440221079929"
+      },
+      {
+        "title": "SAGE Open · 论文首页作者顺序及单位编号",
+        "url": "https://journals.sagepub.com/doi/pdf/10.1177/21582440221079929#page=1"
+      },
+      {
+        "title": "SAGE Open · Peikun Guo 的论文署名单位",
+        "url": "https://journals.sagepub.com/doi/abs/10.1177/21582440221079929"
+      },
+      {
+        "title": "浙江大学建筑系2021毕业设计展_浙大西溪校区",
+        "url": "https://www.sohu.com/a/481088982_676093"
       }
     ]
   }

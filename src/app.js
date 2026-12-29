@@ -86,6 +86,11 @@ const textOf = (t) =>
     t.author,
     t.doi,
     t.number,
+    t.application,
+    t.inventors,
+    t.filing,
+    t.otherDocs,
+    t.credit,
     t.key,
     t.story,
     t.now,
@@ -140,6 +145,12 @@ const verifiedProjects = (data.projects || []).filter((t) => t.members.length);
 for (const p of P) {
   const x = p.idx;
   p.case = x.investigations[0];
+  x.patents.sort(
+    (a, b) =>
+      b.filing.localeCompare(a.filing) ||
+      a.application.localeCompare(b.application) ||
+      a.number.localeCompare(b.number),
+  );
   x.works.sort((a, b) => b.date.localeCompare(a.date));
   x.projects.sort((a, b) => b.year - a.year);
   p.network = x.projects.length + x.circles.length + x.relations.length;
@@ -955,6 +966,22 @@ function bibliography(p, term = '', type = '') {
         '</details></article>',
     )
     .join('');
+  function describe(t) {
+    const ap = [t.application && '申请号 ' + t.application, t.filing && '申请于 ' + t.filing]
+      .filter(Boolean)
+      .join('　');
+    const credits = t.inventors.length
+      ? '<p><strong>' +
+        (t.number.endsWith('S') ? '设计人' : '发明人') +
+        '</strong>　' +
+        t.inventors.map((s) => (s === p.name ? '<strong>' + E(s) + '</strong>' : E(s))).join('、') +
+        '</p>'
+      : '';
+    const rel = t.otherDocs.length
+      ? '<p>本库同一申请另有 ' + E(t.otherDocs.join('、')) + '</p>'
+      : '';
+    return (ap ? '<p>' + E(ap) + '</p>' : '') + credits + rel + (t.credit ? note(t.credit) : '');
+  }
   let rights = patents
     .map(
       (t) =>
@@ -963,6 +990,7 @@ function bibliography(p, term = '', type = '') {
         '</div><h4>' +
         E(t.title) +
         '</h4>' +
+        describe(t) +
         (t.events.length
           ? '<details class="rate"><summary>查阅已摘录的 ' +
             t.events.length +
@@ -980,7 +1008,11 @@ function bibliography(p, term = '', type = '') {
               )
               .join('') +
             '</tbody></table></details>'
-          : note('只列文献，未摘录法律事件。')) +
+          : note(
+              t.otherDocs.some((n) => p.idx.patents.some((v) => v.number === n && v.events.length))
+                ? '法律事件见同一申请的其他文献。'
+                : '只列文献，未摘录法律事件。',
+            )) +
         (t.ids.length > 1
           ? '<div class="other">同一文件还见于 ' +
             t.ids
@@ -999,7 +1031,7 @@ function bibliography(p, term = '', type = '') {
       '专利文件引用　' + patents.length,
       rights
         ? note(
-            '档案引用文件不等于本人是发明人或权利人。不同文献可能源自同一项申请。事件摘自 Google Patents，具体状态请复核原登记。',
+            '文献可用于核对本人署名、团队或公司业务。引文不代表个人发明或持有专利。同一申请的多份文献都保留，日期、代码与摘要相同的事件只列一次。事件摘自 Google Patents。',
           ) + rights
         : '',
     ) +
@@ -1244,7 +1276,7 @@ function openProfile(p, part = 'intro') {
       type = m === 16 ? 'patent' : m === 18 ? 'work' : '';
     body =
       '<div class="folder"><div class="titleRow"><h3>作品与专利引用</h3><select id="worktype" aria-label="选择作品类型"><option value="">全部类型</option><option value="work">论文与作品</option><option value="patent">专利文件</option></select></div>' +
-      filterInput('查题名、期刊、专利号或 DOI', term) +
+      filterInput('查题名、期刊、DOI、发明人或申请号', term) +
       '</div><div id="entries">' +
       bibliography(p, term, type) +
       '</div>';

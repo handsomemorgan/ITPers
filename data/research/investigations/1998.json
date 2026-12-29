@@ -420,5 +420,113 @@
         "url": "https://projects.propublica.org/nonprofits/organizations/992785246/202601209349200515/full"
       }
     ]
+  },
+  {
+    "id": "1998-黄梓牮",
+    "title": "旧同事的第一笔投资，和孩子手里的一支画笔",
+    "key": "从土豆网到腾讯再到墨齐，黄梓牮遇到一个难以从下载量里回答的问题。家长为学习付钱，孩子却喜欢画画、写信、拍小电影。怎样看出他们在学东西？",
+    "story": "团队为此发生过分歧。最终《汉字王国》保留了孩子下笔的过程，另一个孩子能跟着轨迹学。这个选择也让人重新理解墨齐早期的资金来源。按 2016 年的采访，王微在看见成品之前就投了钱，后来美元基金也进来，但继续融资时市场规模和产品寿命都受到了质疑。",
+    "now": "十年后，黄梓牮又在讨论创作工具。他的职业页出现了 Alici AI，产品从用户的照片和想法开始规划视频。两段经历在创作这个主题上有连续性，运营公司的名字却要分别核实。",
+    "question": "墨齐的深圳项目公司、香港应用提供者与用户签约方之间的关系待查。Alici 的平台条款也无法证明黄梓牮的个人持股。",
+    "sources": [
+      {
+        "title": "品玩 · 2015-12-19 蒋鸿昌对话《数学王国》缔造者黄梓牮",
+        "url": "https://www.pingwest.com/a/64015"
+      },
+      {
+        "title": "好奇心日报存档 · 2016-10-12 晏文静采访黄梓牮，产品分歧和天使投资",
+        "url": "https://www.qdaily.org/articles/32602/"
+      },
+      {
+        "title": "36 氪项目库 · 墨齐科技的中英文团队名、工商全称与融资标签",
+        "url": "https://pitchhub.36kr.com/project/2144544333825283"
+      },
+      {
+        "title": "Hans Huang 本人公开职业页 · 浙大起止年、产品经历、Alici AI 和即刻 AI 探索站",
+        "url": "https://cn.linkedin.com/in/hamlet"
+      },
+      {
+        "title": "香港公司注册处 · 2012-07-23 当周新设及更名公司，第 199 页第 2150 项",
+        "url": "https://www.cr.gov.hk/docs/wrpt/wk_new%26changednamecoys_20120723.pdf#page=199"
+      },
+      {
+        "title": "苹果 App Store · 汉字王国，开发者、提供者和用户协议",
+        "url": "https://apps.apple.com/cn/app/%E6%B1%89%E5%AD%97%E7%8E%8B%E5%9B%BD-%E5%84%BF%E7%AB%A5%E5%90%AF%E8%92%99%E9%98%85%E8%AF%BB%E4%B9%90%E5%9B%AD/id777540764?platform=ipad"
+      },
+      {
+        "url": "https://morechinese.cc/hanziwangguo-terms-of-use-cn",
+        "title": "MoreChinese · 汉字王国用户使用协议，首段的签约主体"
+      },
+      {
+        "title": "动点科技 · 2017-02-21 采访墨齐创始人乔梁，编程产品与融资",
+        "url": "https://cn.technode.com/post/2017-02-21/more-chinese/"
+      },
+      {
+        "title": "即刻 · Szhans《时之寓言》，与 Hans Huang 公开职业页同文",
+        "url": "https://m.okjike.com/originalPosts/6a29520b4eabc800c143d81e"
+      },
+      {
+        "title": "Alici AI 官网 · 视频制作产品与镜头规划",
+        "url": "https://alici.ai/"
+      },
+      {
+        "title": "Alici 使用条款 · 2026-12-10 更新的运营主体",
+        "url": "https://alici.ai/terms-of-use"
+      },
+      {
+        "title": "Alici 隐私政策 · 2026-12-10 更新的数据控制者",
+        "url": "https://alici.ai/privacy"
+      },
+      {
+        "url": "https://morechinese.cc/policy",
+        "title": "MoreChinese · 心智探奇隐私权政策，页面标注 2018-12-05 生效"
+      },
+      {
+        "title": "苹果 App Store · 编程王国之米亚夺宝，提供者和版本历史",
+        "url": "https://apps.apple.com/cn/app/%E7%BC%96%E7%A8%8B%E7%8E%8B%E5%9B%BD-%E7%B1%B3%E4%BA%9A%E5%A4%BA%E5%AE%9D/id1178961848"
+      }
+    ]
+  },
+  {
+    "id": "1998-曹智清",
+    "title": "从一个消失点出发，能不能走进一张照片",
+    "key": "拍完一栋建筑的正面，照片能告诉观察者哪里近、哪里远。要想换个角度继续看，程序还得知道这些东西在三维空间里怎么摆。",
+    "story": "曹智清在浙大参与了两类工作。一类从一张照片内的透视关系恢复场景，另一类把多张照片里已经恢复出来的局部结构拼起来。2004 年的国际会议论文、中文期刊和发明申请里都能看到他与石教英的名字。",
+    "now": "从论文走到专利授权用了几年。2007 年的授权文件保留了最初的申请日期，也把两位发明人与大学的权属区分开。",
+    "question": "后续最有用的补证是学位论文原始题录、毕业去向和明确标明浙大学习经历的职业简介。",
+    "sources": [
+      {
+        "title": "浙江大学报 · 第 155 期第 2 版，计算机学院学生获奖名单",
+        "url": "https://zdjy.zju.edu.cn/review/toReview?dbID=23&dbName=ZHEJIANGDAXUEBAO&sysID=32196"
+      },
+      {
+        "title": "《计算机研究与发展》· 以一组建筑影像合并多视图模型",
+        "url": "https://crad.ict.ac.cn/cn/article/pdf/preview/286.pdf#page=1"
+      },
+      {
+        "title": "同篇论文末页 · 曹智清的硕士研究生身份及研究方向",
+        "url": "https://crad.ict.ac.cn/cn/article/pdf/preview/286.pdf#page=7"
+      },
+      {
+        "title": "《计算机辅助设计与图形学学报》· 赵侃、曹智清、石教英合著的图像漫游研究",
+        "url": "https://www.jcad.cn/article/id/34873555-475d-4d4f-a91f-82174e72fd2d"
+      },
+      {
+        "title": "DBLP · VRCAI 2004 论文集第 38–44 页",
+        "url": "https://dblp.dagstuhl.de/pid/23/2553.html"
+      },
+      {
+        "title": "ICAT 2008 论文参考文献第 17 项 · 2005 年浙江大学硕士论文引文",
+        "url": "https://icat.vrsj.org/ICAT2008_Proceedings/Papers/PS6_3.pdf#page=6"
+      },
+      {
+        "title": "申请公开 CN1588453A · 基于相对深度计算的画中游方法",
+        "url": "https://patents.google.com/patent/CN1588453A/zh-CN"
+      },
+      {
+        "title": "授权文献 CN1296873C · 发明人、申请日期与专利权人原件",
+        "url": "https://patentimages.storage.googleapis.com/fb/cc/cc/d5c345337c91c8/CN1296873C.pdf#page=1"
+      }
+    ]
   }
 ]

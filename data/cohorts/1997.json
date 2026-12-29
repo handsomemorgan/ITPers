@@ -62,6 +62,44 @@
           ]
         },
         {
+          "date": "2025-03-05",
+          "kind": "合作论文",
+          "title": "同一组作者连续研究网络讨论如何变化",
+          "text": "2021、2022 和 2025 年，《医学互联网研究杂志》先后刊发三篇由 Chunyan Zhang 领衔、徐颂华参与的论文。研究从不同群体的网络讨论，延伸到长期态度变化和慢性病相关讨论。",
+          "match": "按出版方题录记录研究对象和署名。与同题预印本合并保留期刊版。",
+          "sources": [
+            {
+              "url": "https://doi.org/10.2196/26482",
+              "title": "出版记录｜Understanding Concerns, Sentiments, and Disparities Among Populat"
+            },
+            {
+              "url": "https://doi.org/10.2196/32394",
+              "title": "出版记录｜The Evolution and Disparities of Online Attitudes Toward COVID-19"
+            },
+            {
+              "url": "https://doi.org/10.2196/54543",
+              "title": "出版记录｜Exploring Psychological Trends in Populations With Chronic Obstru"
+            }
+          ]
+        },
+        {
+          "date": "2024-10-08",
+          "kind": "校院合作",
+          "title": "从医院申请的发明查到徐颂华与两名合作者",
+          "text": "西安交通大学医学院第二附属医院 6 月 6 日提交《基于交互反馈的诊疗大模型决策优化方法》，10 月 8 日公布。发明人栏依次是徐颂华、代笃伟、李宗芳。",
+          "match": "按申请公开著录。次年在医学部的报告能说明研究方向延续，不能证明申请已授权或已经投入临床。",
+          "sources": [
+            {
+              "title": "CN118748075A｜徐颂华、代笃伟、李宗芳，西安交大二附院申请",
+              "url": "https://patentimages.storage.googleapis.com/2b/7e/47/413fd469ee71ed/CN118748075A.pdf#page=1"
+            },
+            {
+              "title": "西安交大教师页｜徐颂华与医学人工智能研究院",
+              "url": "https://www.xjtu.edu.cn/jsnr.jsp?urltype=tree.TreeTempUrl&wbtreeid=1632&wbwbxjtuteacherid=1957"
+            }
+          ]
+        },
+        {
           "date": "2021-01",
           "kind": "课题",
           "title": "在两笔不同性质的项目中分别列第一、第三",
@@ -382,6 +420,19 @@
           ]
         },
         {
+          "date": "2018-10-15",
+          "kind": "客户项目",
+          "title": "在创办工业数据公司之前，已代表七牛云签下工厂项目",
+          "text": "在杭州，七牛云执行副总裁杜江华与晶盛集团副总裁傅林坚代表双方签约。晶创自动化的单连涛和七牛云数据科学与产品团队的陈超出席。合作方案把设备和工艺数据采集、时序数据存储、分析与可视化放在同一个平台上。",
+          "match": "这份签约稿把杜江华接触工厂数据的时间提前到七牛云时期。未据此认定晶盛后来成为牛利或艾想的客户。",
+          "sources": [
+            {
+              "title": "美通社｜晶盛机电和七牛云签约工业大数据合作项目，2018-10-16",
+              "url": "https://www.prnasia.com/story/225844-1.shtml"
+            }
+          ]
+        },
+        {
           "date": "2015—2016",
           "kind": "产品决策",
           "title": "从存照片到处理视频，这个转向是怎样发生的",
@@ -542,6 +593,23 @@
           ]
         },
         {
+          "date": "2008",
+          "kind": "博士论文",
+          "title": "自适应学习系统的研究怎样延续到期刊文章",
+          "text": "学位论文目录把《教育语义网中基于本体的自适应学习系统建模》列为 2008 年浙江大学计算机应用技术博士论文，导师朱淼良。次年发表的领域本体建模论文中，欧阳杨与朱淼良分别列第一和第四作者。",
+          "match": "与浙大校报中的专业及参与访谈时所述研究相合。论文目录为二次索引，按题录年份收录，未以此证明具体学位授予日期。",
+          "sources": [
+            {
+              "title": "学位论文目录索引｜欧阳杨，浙江大学计算机应用技术，导师朱淼良（2008），检索摘要",
+              "url": "https://www.xueweilunwen.com/doc/1552506"
+            },
+            {
+              "title": "浙江大学学报（工学版）｜欧阳杨、陈宇峰、陈溪源、朱淼良，2009",
+              "url": "https://www.zjujournals.com/eng/CN/10.3785/j.issn.1008%EE%80%91973X.2009.09.008"
+            }
+          ]
+        },
+        {
           "date": "2005—2009",
           "kind": "学术合作",
           "title": "怎样让学习者看懂知识之间的关系",
@@ -657,45 +725,573 @@
     {
       "name": "陆震",
       "kind": "校友名册",
-      "status": "历史去向",
+      "status": "项目报道",
       "history": "上海华为",
       "note": "2005年存档，名册所列单位记载“上海华为”。仅代表当时记录。",
-      "summary": "2005 年校友会存档记载的去向为上海华为。后续经历待核。",
-      "rank": 85,
+      "summary": "陆震的早期去向为上海华为。华为的一项桥接设备专利把陆震列为五名发明人之一。华为公开的园区网络方案也有同名署名。",
+      "category": "企业技术/网络通信",
+      "org": "华为技术有限公司（专利权人）",
+      "role": "企业网络方案署名及共同发明",
+      "asof": "2003 年申请，2010 年授权",
+      "caution": "早期去向表列上海华为。申请时间与该段经历相近，两份华为文件姓名相同，园区网络和桥接设备的研究方向相符。材料没有列出地域或具体团队的连续任期。 另有同名基金创始人的线索，尚未证实两段履历相连。",
+      "revision": "补充核对",
+      "rank": 61,
       "enroll": [
         {
           "url": "https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm",
           "title": "浙江大学强化班校友会｜1997级校友名册（2005年存档，链接至去向统计页）"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2003-03-04",
+          "kind": "专利申请",
+          "title": "参与解决桥接设备传递认证报文的问题",
+          "text": "华为的发明专利《一种桥接设备透传 802.1X 认证报文的方法》列金涛、沈宁国、张雪江、陆震、龚钧。2010 年 2 月 17 日授权公告。",
+          "match": "早期去向表列上海华为。申请时间与该段经历相近，两份华为文件姓名相同，园区网络和桥接设备的研究方向相符。材料没有列出地域或具体团队的连续任期。",
+          "sources": [
+            {
+              "title": "国家知识产权局 · CN100591068C，华为技术有限公司、申请日期与五名发明人",
+              "url": "https://patentimages.storage.googleapis.com/db/c4/bc/f56e1c93d717bc/CN100591068C.pdf#page=1"
+            }
+          ]
+        },
+        {
+          "date": "日期未标",
+          "kind": "技术方案",
+          "title": "企业园区网解决方案的署名",
+          "text": "华为企业业务公开的园区网材料封面将陆震列为作者，部门为大企业 SDT。",
+          "match": "按材料封面记录，未据此推断后续管理岗位或任职时间。",
+          "sources": [
+            {
+              "title": "华为 · 大企业基础网络解决方案（园区网），封面作者",
+              "url": "https://enterprise.huawei.com/ucmf/groups/entpublic/documents/enterprise_webasset/hw_199568.pdf#page=1"
+            }
+          ]
         }
       ]
     },
     {
       "name": "鲍可捷",
       "kind": "校友名册",
-      "status": "历史去向",
+      "status": "项目报道",
       "history": "University of Toronto（原表英文拼写有误，待核）",
       "note": "2005年存档，名册所列单位记载“University of Toronto（原表英文拼写有误，待核）”。仅代表当时记录。",
-      "summary": "2005 年校友会存档记载的去向为University of Toronto（原表英文拼写有误，待核）。后续经历待核。",
-      "rank": 85,
+      "summary": "鲍可捷早期参与研究如何用图像和文字检索音乐。2003 年以 Kejie Bao 署名会议论文，次年在多伦多大学与同一组研究者改进在线学习算法。其同名职业页还列出雅虎的搜索与旅行应用。",
+      "category": "科研/机器学习与多媒体检索",
+      "org": "多伦多大学计算机系（报告署名）",
+      "role": "机器学习论文及技术报告作者",
+      "asof": "研究记录至 2004 年，职业页项目至 2012 年",
+      "education": "英属哥伦比亚大学计算机系将 Bao, Kejie (Betty) 列入 2003 年 11 月理学硕士毕业名录。2004 年技术报告列多伦多大学计算机系。",
+      "caution": "校友会去向表列多伦多大学。Kejie Bao 的拼音及 2004 年计算机系署名吻合。此前硕士学校和此后的研究单位不同，两篇作品的三位作者及排序完全一致，硕士目录还列相同的导师。 雅虎项目来自同名同校的自述，未核当前任职。中文专利另列待核。",
+      "aliases": [
+        "Kejie Bao"
+      ],
+      "revision": "补充核对",
+      "rank": 43,
       "enroll": [
         {
           "url": "https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm",
           "title": "浙江大学强化班校友会｜1997级校友名册（2005年存档，链接至去向统计页）"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2010–2012",
+          "kind": "产品项目",
+          "title": "职业页列出雅虎移动端项目",
+          "text": "Kejie Bao 的项目栏列有 2010 年冬奥会移动站、2011 年 Yahoo! Search iPhone 应用和 2012 年 TimeTraveler。后者面向时间有限的旅行者，帮用户安排行程。",
+          "match": "同名公开履历列 2003 至 2006 年多伦多大学经历。产品报道只能核实当年功能，未据此扩写其个人职责。",
+          "sources": [
+            {
+              "title": "Kejie Bao 公开职业页 · 多伦多大学、Yahoo! 及移动端项目（部分内容可能需登录）",
+              "url": "https://www.linkedin.com/in/baokejie"
+            },
+            {
+              "title": "2012 年产品报道 · 雅虎 TimeTraveler 的短途旅行路线规划",
+              "url": "https://www.cnbeta.com.tw/articles/tech/189184.htm"
+            }
+          ]
+        },
+        {
+          "date": "2004-09-11",
+          "kind": "技术报告",
+          "title": "在多伦多继续与原团队合作",
+          "text": "多伦多大学计算机系的 Kejie Bao 同两位英属哥伦比亚大学作者合作，研究怎样让模型接收新数据时自适应地调整学习速率，减少手动调参。",
+          "match": "校友会去向表列多伦多大学。Kejie Bao 的拼音及 2004 年计算机系署名吻合。此前硕士学校和此后的研究单位不同，两篇作品的三位作者及排序完全一致，硕士目录还列相同的导师。",
+          "sources": [
+            {
+              "title": "英属哥伦比亚大学技术报告 TR-2004-08 · Kejie Bao 署名多伦多大学计算机系",
+              "url": "https://www.cs.ubc.ca/~nando/papers/oem.pdf#page=1"
+            },
+            {
+              "title": "论文原文 · 封面题名、三位作者与英属哥伦比亚大学计算机系",
+              "url": "https://proceedings.mlr.press/r4/brochu03a/brochu03a.pdf#page=1"
+            }
+          ]
+        },
+        {
+          "date": "2003-11",
+          "kind": "学位",
+          "title": "在线学习与随机逼近方向的理学硕士",
+          "text": "学校目录列硕士毕业年月与导师 Dr. de Freitas，导师个人页也列出 Kejie Bao 和这篇论文。",
+          "match": "校友会去向表列多伦多大学。Kejie Bao 的拼音及 2004 年计算机系署名吻合。此前硕士学校和此后的研究单位不同，两篇作品的三位作者及排序完全一致，硕士目录还列相同的导师。",
+          "sources": [
+            {
+              "title": "英属哥伦比亚大学计算机系 · 2003 届硕士论文目录，Bao, Kejie (Betty)",
+              "url": "https://www.cs.ubc.ca/cs-theses/cs-theses-2003"
+            },
+            {
+              "title": "Nando de Freitas 历届学生页 · Kejie Bao 的硕士论文",
+              "url": "https://www.cs.ubc.ca/~nando/alumni.html"
+            }
+          ]
+        },
+        {
+          "date": "2003",
+          "kind": "会议论文",
+          "title": "能否从一张封面找到音乐",
+          "text": "Eric Brochu、Nando de Freitas、Kejie Bao 把音乐、图像和文本放入同一个统计模型，让用户用不同类型的材料组合检索。原文中三人均署名英属哥伦比亚大学计算机系。",
+          "match": "原文与论文集网页副标题略有不同，作者和所链接的全文一致。作品表按论文封面登记一次。",
+          "sources": [
+            {
+              "title": "PMLR · 2003 年人工智能与统计国际研讨会论文集，R4 卷 49–56 页",
+              "url": "https://proceedings.mlr.press/r4/brochu03a.html"
+            },
+            {
+              "title": "论文原文 · 封面题名、三位作者与英属哥伦比亚大学计算机系",
+              "url": "https://proceedings.mlr.press/r4/brochu03a/brochu03a.pdf#page=1"
+            }
+          ]
         }
       ]
     },
     {
       "name": "郑泳凌",
       "kind": "校友名册",
-      "status": "历史去向",
+      "status": "人物资料",
       "history": "Ohio State University",
       "note": "2005年存档，名册所列单位记载“Ohio State University”。仅代表当时记录。",
-      "summary": "2005 年校友会存档记载的去向为Ohio State University。后续经历待核。",
-      "rank": 85,
+      "summary": "郑泳凌在浙大研究控制与优化，赴俄亥俄州立大学后与导师一起写车队和路径选择论文。后来成为华砺智行联合创始人，在公开演讲中解释车辆怎样提前读到路口的红绿灯，给救护车等紧急车辆让路。",
+      "category": "创业/智能交通",
+      "org": "华砺智行",
+      "role": "联合创始人、时任副总裁",
+      "asof": "个人职务核至 2019 年，企业记录至 2026 年",
+      "education": "浙大工学学士、硕士。美国俄亥俄州立大学 2006 年春季理学硕士名单列电气工程方向，系年报另列指导教师 Ümit Özgüner。",
+      "career": "2018 年汽车行业会刊中英文并列其为联合创始人、副总裁。2019 年介绍加拿大无人驾驶巴士项目和车路协同产品。公司后续进入矿区运输调度，后期进展按公司记录。",
+      "caution": "班级名册所记留学院校、美国典礼册的浙大前置学位与系年报名单一致。中英文会议议程及车辆研究方向相互印证。尚未查得个人持股比例和近期职务。",
+      "tag": "国际业务",
+      "aliases": [
+        "Yongling Zheng",
+        "Zheng Yongling"
+      ],
+      "revision": "补充核对",
+      "rank": 15,
       "enroll": [
         {
           "url": "https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm",
           "title": "浙江大学强化班校友会｜1997级校友名册（2005年存档，链接至去向统计页）"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-09-01",
+          "kind": "研发进展",
+          "title": "补能规划这件申请有了后续记录",
+          "text": "武汉公司在 2024 年 11 月申请一项固定路线物流新能源商用车的补能规划方法。发明人包括邱志军、任学锋等六人。公开事件依次列 2025 年公布和实审、2026 年 9 月 1 日申请公布后驳回。",
+          "match": "这是一份另行跟踪的申请，未计入 17 件授权质押文献。单项申请的进度不足以评价整个产品或其市场表现。",
+          "sources": [
+            {
+              "url": "https://patents.google.com/patent/CN119624703A/zh",
+              "title": "CN119624703A · 武汉公司的商用车补能申请及 2026 年法律事件"
+            },
+            {
+              "title": "武汉经开区 · 执行总裁任学锋介绍车路协同进入矿区调度现场",
+              "url": "https://www.whkfq.gov.cn/xwzx/yw/kfqyw/qnxw/202605/t20260518_2765806.html"
+            }
+          ]
+        },
+        {
+          "date": "2026-06-30",
+          "kind": "拟投协议",
+          "title": "区级基金拟投名单里的十家公司之一",
+          "text": "湖北省经信厅的消息列出车谷科创基金与华砺智行等十家企业签署拟投协议。同一篇报道还介绍新揭牌的子基金和个别企业已取得的资金。",
+          "match": "5 亿元为子基金规模，文中的千万级到账案例另属武汉超导智能装备。两者均未记到华砺智行名下。",
+          "sources": [
+            {
+              "title": "湖北省经济和信息化厅 · 车谷科创基金和 10 家企业签署拟投协议",
+              "url": "https://jxt.hubei.gov.cn/bmdt/rdjj/202607/t20260702_5969361.shtml"
+            }
+          ]
+        },
+        {
+          "date": "2026-05-18",
+          "kind": "经营方向",
+          "title": "车辆等红灯的问题，变成了矿区车队何时出发和补能",
+          "text": "任学锋介绍，华砺智行在新疆、内蒙古、山西等地拓展运输业务，调度平台匹配订单和车辆，将交通、天气与电价纳入路径规划。5 月报道提及年内发布物流智能体的计划。",
+          "match": "业务来自执行总裁受访。发布计划与已落地业务分开记录，未确认郑泳凌仍参与该项目。",
+          "sources": [
+            {
+              "title": "武汉经开区 · 执行总裁任学锋介绍车路协同进入矿区调度现场",
+              "url": "https://www.whkfq.gov.cn/xwzx/yw/kfqyw/qnxw/202605/t20260518_2765806.html"
+            }
+          ]
+        },
+        {
+          "date": "2025-10-17",
+          "kind": "机构投资",
+          "title": "在国资投资人的披露里核到参投关系",
+          "text": "武汉经开产业投资集团 6 月的报道把华砺智行列为“投担”联动的受益企业，10 月又明确把武汉公司称为集团参投企业。",
+          "match": "两次披露证明不同事项。投资层级、具体出资主体、份额以及担保额尚未披露。",
+          "sources": [
+            {
+              "title": "武汉经开产业投资集团 · 华砺智行与集团投担联动",
+              "url": "https://www.whjkct.com/view/2350.html"
+            },
+            {
+              "title": "武汉经开产业投资集团 · 明确列为参投企业，2025-10-17",
+              "url": "https://whjkct.com/view/2460.html"
+            }
+          ]
+        },
+        {
+          "date": "2024-09-04",
+          "kind": "金融合作",
+          "title": "4.8 亿元是整场活动的授信意向",
+          "text": "《湖北日报》记录了武汉人工智能专场的多对签约方。华砺智行对应中信银行，方式为投贷联动。",
+          "match": "活动的授信意向合计涵盖多家企业，未将合计金额列作本公司融资。",
+          "sources": [
+            {
+              "title": "《湖北日报》 · 武汉产融对接人工智能专场的签约对象与活动合计金额",
+              "url": "https://news.cnhubei.com/content/2024-09/04/content_18368226.html"
+            }
+          ]
+        },
+        {
+          "date": "2023-11-02",
+          "kind": "融资资格",
+          "title": "从湖北省拟授信名单核到正式名单",
+          "text": "湖北省知识产权局在 10 月公布第二批拟授信企业，11 月 2 日发布正式名单。两份表的第 87 项均为华砺智行（武汉）科技有限公司。",
+          "match": "名单提供企业与融资政策的关联，没有披露具体银行批复额度。名单时间晚于上述登记，无法据此判定是同一项目。",
+          "sources": [
+            {
+              "title": "湖北省知识产权局 · 第二批拟授信企业白名单公示第 87 项",
+              "url": "https://zscqj.hubei.gov.cn/fbjd/zc/qtzdgkwj/202310/t20231017_4896870.shtml"
+            },
+            {
+              "title": "湖北省知识产权局 · 第二批知识产权质押融资授信企业白名单第 87 项",
+              "url": "https://zscqj.hubei.gov.cn/fbjd/zc/qtzdgkwj/202311/t20231102_4923836.shtml"
+            }
+          ]
+        },
+        {
+          "date": "2023-10-27",
+          "kind": "研发团队",
+          "title": "从公交优先到路口控制，哪几个人反复共同署名",
+          "text": "同一质押登记下另有六份文献，涉及协同定位、公交效率评价、行人碰撞预警、多源交通数据融合、预留车道和多个路口的联动。对全部 17 份文献按中文发明人署名统计，何书贤出现 15 次、邱志军 8 次、任学锋 6 次。任学锋在 2026 年又以执行总裁身份接受采访。",
+          "match": "只统计该组公开文献，不合并同名异人的其他作品。未见郑泳凌署名。这里记录的是其参与创办的公司的研发团队。",
+          "sources": [
+            {
+              "url": "https://patents.google.com/patent/CN112629553B/zh",
+              "title": "CN112629553B · 华砺智行武汉主体，发明人和质押登记 Y2023980060478"
+            },
+            {
+              "url": "https://patents.google.com/patent/CN116189438B/zh",
+              "title": "CN116189438B · 华砺智行武汉主体，发明人和质押登记 Y2023980060478"
+            },
+            {
+              "url": "https://patents.google.com/patent/CN114639245B/zh",
+              "title": "CN114639245B · 华砺智行武汉主体，发明人和质押登记 Y2023980060478"
+            },
+            {
+              "url": "https://patents.google.com/patent/CN113259900B/zh",
+              "title": "CN113259900B · 华砺智行武汉主体，发明人和质押登记 Y2023980060478"
+            },
+            {
+              "url": "https://patents.google.com/patent/CN113487892B/zh",
+              "title": "CN113487892B · 华砺智行武汉主体，发明人和质押登记 Y2023980060478"
+            },
+            {
+              "url": "https://patents.google.com/patent/CN113140118B/zh",
+              "title": "CN113140118B · 华砺智行武汉主体，发明人和质押登记 Y2023980060478"
+            },
+            {
+              "title": "武汉经开区转载《长江日报》 · 邱志军、任学锋回忆五人团队的第一间办公室",
+              "url": "https://www.whkfq.gov.cn/xwzx/yw/kfqyw/qnxw/202309/t20230911_2261660.html"
+            },
+            {
+              "title": "武汉经开区 · 执行总裁任学锋介绍车路协同进入矿区调度现场",
+              "url": "https://www.whkfq.gov.cn/xwzx/yw/kfqyw/qnxw/202605/t20260518_2765806.html"
+            }
+          ]
+        },
+        {
+          "date": "2023-10-27",
+          "kind": "企业研发",
+          "title": "五件授权文件还能看出量产测试和感知能力",
+          "text": "同号的另外五件涉及 C-V2X 设备量产测试、视频和轨迹结合的检测评价、路侧多传感器融合、目标跟踪与路侧感知精度。量产测试项目署名李小倩、邓稳、李小刚和杨浩，研究分工并不完全重合。",
+          "match": "条目对应公司专利和质押文件，用于说明业务投入。未将授权直接等同于已有量产收入。",
+          "sources": [
+            {
+              "url": "https://patents.google.com/patent/CN116192690B/zh",
+              "title": "CN116192690B · 华砺智行武汉主体，发明人和质押登记 Y2023980060478"
+            },
+            {
+              "url": "https://patents.google.com/patent/CN113850237B/zh",
+              "title": "CN113850237B · 华砺智行武汉主体，发明人和质押登记 Y2023980060478"
+            },
+            {
+              "url": "https://patents.google.com/patent/CN114065876B/zh",
+              "title": "CN114065876B · 华砺智行武汉主体，发明人和质押登记 Y2023980060478"
+            },
+            {
+              "url": "https://patents.google.com/patent/CN114049382B/zh",
+              "title": "CN114049382B · 华砺智行武汉主体，发明人和质押登记 Y2023980060478"
+            },
+            {
+              "url": "https://patents.google.com/patent/CN113779174B/zh",
+              "title": "CN113779174B · 华砺智行武汉主体，发明人和质押登记 Y2023980060478"
+            }
+          ]
+        },
+        {
+          "date": "2023-10-10",
+          "kind": "专利质押",
+          "title": "一份登记把至少 17 件公司专利连在一起",
+          "text": "逐件对照车车碰撞检测、无信号路口通行、交通信号自适应、协作换道、轨迹控制和公交优先这六件授权文献，它们的质押登记号都是 Y2023980060478。出质方为华砺智行武汉公司，质权方为中国银行武汉经济技术开发区支行，登记生效日为 10 月 10 日，事件公布日为 10 月 27 日。",
+          "match": "这里和另两条记录合计 17 件，逐件按公告号去重。同一登记只计一次，未据此推算借款额、期限或当前担保余额。",
+          "sources": [
+            {
+              "title": "外企查 · 华砺智行（武汉）科技有限公司成立日期及公司登记摘要",
+              "url": "https://www.waiqicha.com/ds/d_1180716083914974473.html"
+            },
+            {
+              "url": "https://patents.google.com/patent/CN110097786B/zh",
+              "title": "CN110097786B · 华砺智行武汉主体，发明人和质押登记 Y2023980060478"
+            },
+            {
+              "url": "https://patents.google.com/patent/CN113870569B/zh",
+              "title": "CN113870569B · 华砺智行武汉主体，发明人和质押登记 Y2023980060478"
+            },
+            {
+              "url": "https://patents.google.com/patent/CN114399912B/zh",
+              "title": "CN114399912B · 华砺智行武汉主体，发明人和质押登记 Y2023980060478"
+            },
+            {
+              "url": "https://patents.google.com/patent/CN113110486B/zh",
+              "title": "CN113110486B · 华砺智行武汉主体，发明人和质押登记 Y2023980060478"
+            },
+            {
+              "url": "https://patents.google.com/patent/CN114387787B/zh",
+              "title": "CN114387787B · 华砺智行武汉主体，发明人和质押登记 Y2023980060478"
+            },
+            {
+              "url": "https://patents.google.com/patent/CN113506453B/zh",
+              "title": "CN113506453B · 华砺智行武汉主体，发明人和质押登记 Y2023980060478"
+            }
+          ]
+        },
+        {
+          "date": "2020-04",
+          "kind": "融资报道",
+          "title": "武汉和埃德蒙顿发布的两份消息指向同一对投资方",
+          "text": "36氪报道华砺智行获得数千万元人民币 Pre-A 轮融资，投资方为信中利和上汽资本。加拿大的 iSmartWays Technologies Inc. 4 月 7 日亦宣布与 SAIC Capital、ChinaEquity Group 达成 Pre-A 轮协议。行业报道把两种名称并列。",
+          "match": "按同一轮相关披露处理，未重复累计。英文稿写协议，中文报道写完成。两地法人的直接持股、认购路径、币种及交割金额待查原始文件。",
+          "sources": [
+            {
+              "title": "36氪 · 信中利和上汽资本参投华砺智行 Pre-A 轮",
+              "url": "https://36kr.com/p/1725261955073"
+            },
+            {
+              "title": "iSmartWays 在 GlobeNewswire 发布的 Pre-A 轮投资协议消息",
+              "url": "https://www.globenewswire.com/news-release/2020/04/07/2012775/0/en/iSmartWays-Raises-Multi-Million-Pre-Series-A-Funding-for-V2X-based-Smart-Mobility-and-Logistics-Solutions.html"
+            },
+            {
+              "title": "盖世汽车 · 华砺智行与 iSmartWays 的中英文称谓及产品",
+              "url": "https://i.gasgoo.com/news/70171180.html"
+            }
+          ]
+        },
+        {
+          "date": "2019-06",
+          "kind": "产品演示",
+          "title": "司机还看不到红绿灯，汽车先收到信号",
+          "text": "在智能驾驶峰会上，郑泳凌以路口为例讲解车与路的通信。车载设备接收路侧终端的信号，驾驶员可以提前调整车速，紧急车辆也有机会优先通行。公司展示了 MOCAR-OBE 车载终端和 RSE 路侧终端。",
+          "match": "企业官网的现场记录将演讲者、产品和应用场景列在一起。",
+          "sources": [
+            {
+              "title": "华砺智行官网 · 2019 智能驾驶峰会发言与车载、路侧终端",
+              "url": "https://www.huali-tec.com/news_page.php?cid=24&id=154"
+            }
+          ]
+        },
+        {
+          "date": "2019-04-17",
+          "kind": "海外项目",
+          "title": "加拿大接驳巴士如何提前知道路口状况",
+          "text": "郑泳凌在《长江日报》的采访中说，2018 年 9 月在加拿大两个景点间接驳乘客的无人驾驶巴士使用了华砺智行提供的车联网技术。车辆可以收到路况和信号灯状态，也能了解车内传感器的工作情况。",
+          "match": "按受访者对公司供货范围的介绍记录。报道未列加拿大运营主体、合同额及本人项目职务。",
+          "sources": [
+            {
+              "title": "武汉市发展改革委转载《长江日报》 · 郑泳凌谈加拿大无人驾驶巴士项目",
+              "url": "https://fgw.wuhan.gov.cn/xwzx/mtgz/202001/t20200116_864805.html"
+            },
+            {
+              "title": "广州国际汽车零部件及售后市场展览会 · 中英文议程，车联网分享嘉宾",
+              "url": "https://www.aag.org.cn/attached/2018-8/20188229111242737.pdf#page=15"
+            }
+          ]
+        },
+        {
+          "date": "2018",
+          "kind": "创业身份",
+          "title": "会刊把两种语言的名字和职务并列",
+          "text": "广州国际汽车零部件及售后市场展览会的同期活动表将 15 时至 15 时 20 分安排给郑泳凌，题为《V2X 助力未来出行》。郑泳凌与 Zheng Yongling、联合创始人和副总裁同时出现，青岛的会议报道亦列出联合创始人身份。",
+          "match": "议程用于核验署名与当时头衔，现场发言另据公司次年的报道。",
+          "sources": [
+            {
+              "title": "广州国际汽车零部件及售后市场展览会 · 中英文议程，车联网分享嘉宾",
+              "url": "https://www.aag.org.cn/attached/2018-8/20188229111242737.pdf#page=15"
+            },
+            {
+              "title": "青岛智能产业峰会报道 · 副总兼联合创始人",
+              "url": "https://zhidx.com/p/139505.html"
+            }
+          ]
+        },
+        {
+          "date": "2017-08",
+          "kind": "创办企业",
+          "title": "五位海归挤在武汉的小办公室里",
+          "text": "据邱志军与任学锋的创业回顾，团队在武汉经开区落脚时仅有五人。他们要回答的第一个问题是，哪些在北美积累的经验可以用在中国道路上。后来武汉国家智能网联汽车测试示范区建设时，华砺智行承担了车联网通信设备和相关软件平台的工作。",
+          "match": "公司登记摘要列 8 月 17 日成立。五人规模来自回访。郑泳凌的联合创始人身份另有会刊，未补齐五人的姓名和持股。",
+          "sources": [
+            {
+              "title": "外企查 · 华砺智行（武汉）科技有限公司成立日期及公司登记摘要",
+              "url": "https://www.waiqicha.com/ds/d_1180716083914974473.html"
+            },
+            {
+              "title": "武汉经开区转载《长江日报》 · 邱志军、任学锋回忆五人团队的第一间办公室",
+              "url": "https://www.whkfq.gov.cn/xwzx/yw/kfqyw/qnxw/202309/t20230911_2261660.html"
+            },
+            {
+              "title": "广州国际汽车零部件及售后市场展览会 · 中英文议程，车联网分享嘉宾",
+              "url": "https://www.aag.org.cn/attached/2018-8/20188229111242737.pdf#page=15"
+            },
+            {
+              "title": "武汉市发展改革委转载《经济日报》 · 2019 年武汉测试示范区分工回顾",
+              "url": "https://fgw.wuhan.gov.cn/xwzx/mtgz/202511/t20251103_2671795.html"
+            }
+          ]
+        },
+        {
+          "date": "2007",
+          "kind": "合著章节",
+          "title": "从同组研究者的博士论文查到另一篇合著",
+          "text": "第一作者 Yongjie Zhu 在博士论文前附书目中列出一章有关车辆协同和路径点选择的研究。Springer 目录也列三位作者，郑泳凌署名第二，导师 Ümit Özgüner 署名第三。",
+          "match": "收录在第 369 卷的第 191 至 202 页，和已列的期刊、会议文章各有独立出版记录。博士论文归第一作者所有。",
+          "sources": [
+            {
+              "title": "俄亥俄州立大学｜Yongjie Zhu 博士论文所附合著书目",
+              "url": "https://etd.ohiolink.edu/acprod/odb_etd/ws/send_file/send?accession=osu1222177849&disposition=inline#page=8"
+            },
+            {
+              "url": "https://doi.org/10.1007/978-3-540-74356-9_12",
+              "title": "Springer｜Waypoint Selection in Constrained Domains (for Cooperative Systems)"
+            },
+            {
+              "title": "Springer 专著目录｜三名合著者及章节名",
+              "url": "https://link.springer.com/book/10.1007/978-3-540-74356-9"
+            },
+            {
+              "title": "SciX 学术索引｜2007 年、卷 369、页 191–202",
+              "url": "https://scixplorer.org/abs/2007LNCIS.369..191Z/abstract?ads_compat=1&fromADS=true"
+            }
+          ]
+        },
+        {
+          "date": "2006–2007",
+          "kind": "学术研究",
+          "title": "把车队的队形和行驶路径放进同一张地图",
+          "text": "两篇 2006 年会议论文分别研究怎样表示一组车辆，以及自动驾驶车辆如何规划路径、避免来回折返。2007 年的期刊论文把车队与选路放在同一个网格模型里研究，作者为郑泳凌和他的硕士导师。",
+          "match": "同一机构、同一导师、相邻年份及研究主题交叉确认。未把学校研究视作后来的公司技术转让。",
+          "sources": [
+            {
+              "title": "俄亥俄州立大学电气与计算机工程系年报 · 2005–06 学年硕士名单及指导教师",
+              "url": "https://ece.osu.edu/sites/default/files/uploads/ece/annual_06.pdf#page=27"
+            },
+            {
+              "url": "https://doi.org/10.1109/acc.2006.1657505",
+              "title": "IEEE · 2006 年美国控制会议，车组建模"
+            },
+            {
+              "url": "https://doi.org/10.1109/cdc.2006.376958",
+              "title": "IEEE · 2006 年决策与控制会议，车辆路径选择"
+            },
+            {
+              "url": "https://doi.org/10.1115/1.2764506",
+              "title": "ASME · 2007 年车队与路径选择论文"
+            }
+          ]
+        },
+        {
+          "date": "2005–2006",
+          "kind": "留学经历",
+          "title": "从一行去向到三份互相补足的学校记录",
+          "text": "旧名册只写 Ohio State University。该校电气与计算机工程系的奖学金页把 Yongling Zheng 列在 UF 项下，系里的缩写表解释为一年期 University Fellowship。硕士表又列出指导教师 Ü. Özgüner，毕业册最后补上了浙大两段工学学位。",
+          "match": "比对毕业册下的 Master of Science 分组、前置院校和系年报。系里将其列入 non-Thesis 组，未补写学位论文题名。",
+          "sources": [
+            {
+              "title": "俄亥俄州立大学 2006 年春季毕业典礼册 · Yongling Zheng，印刷页 41",
+              "url": "https://registrar.osu.edu/media/1777/sp2006_commence.pdf#page=43"
+            },
+            {
+              "title": "俄亥俄州立大学毕业典礼册 · Master of Science 名单起页",
+              "url": "https://registrar.osu.edu/media/1777/sp2006_commence.pdf#page=37"
+            },
+            {
+              "title": "俄亥俄州立大学电气与计算机工程系年报 · 2005–06 学年硕士名单及指导教师",
+              "url": "https://ece.osu.edu/sites/default/files/uploads/ece/annual_06.pdf#page=27"
+            },
+            {
+              "title": "俄亥俄州立大学电气与计算机工程系年报 · Fellowships，Yongling Zheng, UF",
+              "url": "https://ece.osu.edu/sites/default/files/uploads/ece/annual_06.pdf#page=24"
+            }
+          ]
+        },
+        {
+          "date": "2003",
+          "kind": "会议论文",
+          "title": "同一批合著者在英文论文里出现",
+          "text": "一篇研究鲁棒 PID 控制器设计的 IEEE 论文把 Yongling Zheng 列为第一作者，后面依次为 Longhua Ma、Liyan Zhang 和 Jixin Qian。其中文姓名可由前一年期刊上的三人组合复核。",
+          "match": "以两位重复合著者和研究方向核对，未采用只凭英文拼写检出的海洋学成果。",
+          "sources": [
+            {
+              "url": "https://doi.org/10.1109/isic.2003.1254769",
+              "title": "IEEE · 2003 年四人共同署名的控制器设计会议论文"
+            },
+            {
+              "title": "《系统工程理论与实践》2002 年 12 期 · 郑泳凌、马龙华、钱积新，33–38 页",
+              "url": "https://sysengi.cjoe.ac.cn/CN/Y2002/V22/I12"
+            }
+          ]
+        },
+        {
+          "date": "2002-12",
+          "kind": "在校研究",
+          "title": "从求解极小极大问题的通用算法开始",
+          "text": "郑泳凌、马龙华、钱积新在《系统工程理论与实践》发表有关 Minimax 问题的文章。另有学术文献第 16 条参考文献把郑泳凌列在马龙华、叶正波之后，指向同年《浙江大学学报（工学版）》第 486–489 页的鲁棒 PID 研究。",
+          "match": "期刊目录直接列出第一篇的三位作者。第二篇暂据参考文献，未能由该条恢复完整署名，未计入逐篇作品表。",
+          "sources": [
+            {
+              "title": "《系统工程理论与实践》2002 年 12 期 · 郑泳凌、马龙华、钱积新，33–38 页",
+              "url": "https://sysengi.cjoe.ac.cn/CN/Y2002/V22/I12"
+            },
+            {
+              "title": "《中国管理科学》参考文献第 16 项 · 浙大学报中的鲁棒 PID 论文",
+              "url": "https://www.zgglkx.com/CN/Y2013/V21/I6/185"
+            }
+          ]
         }
       ]
     },
@@ -705,6 +1301,7 @@
       "status": "名单记录",
       "note": "据2005年存档的强化班校友名册。",
       "summary": "见强化班校友会历史名册，毕业去向待核。",
+      "revision": "补充核对",
       "enroll": [
         {
           "url": "https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm",
@@ -757,6 +1354,7 @@
       "status": "名单记录",
       "note": "据2005年存档的强化班校友名册。",
       "summary": "见强化班校友会历史名册，毕业去向待核。",
+      "revision": "补充核对",
       "enroll": [
         {
           "url": "https://web.archive.org/web/20050418202801id_/http://ckc.zju.edu.cn:80/qhb/alumni/netbook.htm",
@@ -878,7 +1476,7 @@
       "category": "半导体设备／先进封装",
       "org": "苏州艾科瑞思智能装备股份有限公司",
       "role": "创始人、董事长，先进封装装备研发",
-      "asof": "2026-07-03 项目申报，另核 2026 年半年报",
+      "asof": "2026-10-30 技术受让方股东变更，7 月项目申报",
       "education": "浙江大学机械工程背景。苏州市政府创业周资料载香港科技大学、香港浸会大学双硕士。",
       "career": "2006 年 8 月至 2009 年 6 月在 ASM Assembly Automation 做产品研发。2010 年 9 月起任艾科瑞思有限董事长兼总经理，2017 年改制后任董事长。2025 年获聘兰州理工大学客座教授。",
       "caution": "董事长职衔见股转文件及苏州市政府资料。2026 年学校文件确认的是项目身份。股权有多个时点，2019 年的平台比例采用财务附注并由次年公告复核。",
@@ -896,6 +1494,60 @@
         }
       ],
       "updates": [
+        {
+          "date": "2026-10-30",
+          "kind": "工商变更",
+          "title": "谁卖出了诺合键维，谁收取股权转让款",
+          "text": "北京北方华创微电子装备有限公司向装备二期基金购买诺合键维 100% 股权。北方华创董事长赵晋荣在该基金投委会任职，审议时回避，余下 10 票同意。协议约定在交割前提满足或书面豁免后 20 个工作日内付 95%，余款在取得交割审计账目后 20 个工作日内支付。10 月 30 日公告确认工商变更已完成。",
+          "match": "公告确认股东变更，未以此推定已付清。对价归属以协议列名的转让方为准，不能把 4.05 亿元列成王敕个人所得、艾科瑞思被收购的价格或这批专利的售价。",
+          "sources": [
+            {
+              "title": "北方华创 2026-063｜股权收购完成工商变更，2026 年 10 月 30 日",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225641392.PDF#page=1"
+            },
+            {
+              "title": "北方华创 2026-055 · 收购双方、金额与董事回避表决，第 1 页",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-16/1225607509.PDF#page=1"
+            },
+            {
+              "title": "北方华创 2026-055 · 装备二期基金出资人与关联原因，第 2 页",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-16/1225607509.PDF#page=2"
+            },
+            {
+              "title": "北方华创 2026-055 · 估值结果和转让价格，第 5 页",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-16/1225607509.PDF#page=5"
+            },
+            {
+              "title": "北方华创 2026-055 · 交割条件和两次付款，第 6 页",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-16/1225607509.PDF#page=6"
+            }
+          ]
+        },
+        {
+          "date": "2026-10-15",
+          "kind": "后续收购",
+          "title": "接收专利的公司后来以 40,456.07 万元作价",
+          "text": "北京诺合键维于 2025 年 4 月 22 日成立。北方华创称，它通过收购取得混合键合相关实物资产、无形资产、业务和研发团队。2025 年经审计营收 1,917.68 万元，净亏损 2,987.61 万元。以 2026 年 1 月 31 日为基准，所有者权益账面价值 31,844.82 万元，收益法估值 40,456.07 万元，公告增值率为 27.04%。",
+          "match": "这是受让方公司整体的估值。公告没有逐一列出前期各项资产卖家，以上专利记录只能证明特定技术权利的转移，不能证明艾科瑞思整体出售或王敕随团队转任。",
+          "sources": [
+            {
+              "title": "北方华创 2026-055 · 标的取得业务的方式、股东及财务数据，第 3 页",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-16/1225607509.PDF#page=3"
+            },
+            {
+              "title": "北方华创 2026-055 · 估值基准日与技术进展，第 4 页",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-16/1225607509.PDF#page=4"
+            },
+            {
+              "title": "北方华创 2026-055 · 估值结果和转让价格，第 5 页",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-16/1225607509.PDF#page=5"
+            },
+            {
+              "url": "https://patents.google.com/patent/CN114267613B/zh",
+              "title": "CN114267613B · 一种三维异质异构集成芯片微组装机"
+            }
+          ]
+        },
         {
           "date": "2026-07-03",
           "kind": "产学研",
@@ -944,6 +1596,87 @@
           ]
         },
         {
+          "date": "2025-06-13",
+          "kind": "技术资产转移",
+          "title": "16 个不同申请号从艾科瑞思转向诺合键维",
+          "text": "逐份对照发明人、申请号与权利人变更，找到 16 个王敕署名、转出方为苏州艾科瑞思的申请号。其中 13 件转移专利权，3 件转移申请权。登记生效横跨 5 月 16 日至 27 日，变更记录在 6 月 3 日至 13 日公布。例如，王敕与尚明伟共同署名的三维异质异构集成芯片微组装机 CN114267613B，5 月 21 日登记，6 月 6 日公告。",
+          "match": "同一申请的公开、授权文本只计一次。Google Patents 转移记录的受让方为 Beijing Nuohe Jianwei Equipment Co.,Ltd.，结合上市公司全称及业务核对。仅统计本次核到的王敕署名部分，不把整个技术团队或公司资产打包计入。",
+          "sources": [
+            {
+              "title": "国家知识产权局 CN114267613B 首页｜王敕、尚明伟与专利权人艾科瑞思",
+              "url": "https://patentimages.storage.googleapis.com/84/96/14/bdaf15ffd1f145/CN114267613B.pdf#page=1"
+            },
+            {
+              "title": "北方华创 2026-055 · 标的取得业务的方式、股东及财务数据，第 3 页",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-16/1225607509.PDF#page=3"
+            },
+            {
+              "url": "https://patents.google.com/patent/CN108565241B/zh",
+              "title": "CN108565241B · 一种芯片倒装式微组装机"
+            },
+            {
+              "url": "https://patents.google.com/patent/CN111415895A/zh",
+              "title": "CN111415895A · 一种取片和装片装置以及装片机"
+            },
+            {
+              "url": "https://patents.google.com/patent/CN115410939A/zh",
+              "title": "CN115410939A · 一种高速高精度倒装机"
+            },
+            {
+              "url": "https://patents.google.com/patent/CN102299220B/zh",
+              "title": "CN102299220B · 直驱式固晶机的摆臂机构"
+            },
+            {
+              "url": "https://patents.google.com/patent/CN103159167B/zh",
+              "title": "CN103159167B · 传感器封装设备"
+            },
+            {
+              "url": "https://patents.google.com/patent/CN103177984B/zh",
+              "title": "CN103177984B · 封装全过程视觉监控方法"
+            },
+            {
+              "url": "https://patents.google.com/patent/CN105428259B/zh",
+              "title": "CN105428259B · 一种ic装片机"
+            },
+            {
+              "url": "https://patents.google.com/patent/CN112289712B/zh",
+              "title": "CN112289712B · 一种具有快速矫正功能的晶圆片转料装置及装片机"
+            },
+            {
+              "url": "https://patents.google.com/patent/CN114267613B/zh",
+              "title": "CN114267613B · 一种三维异质异构集成芯片微组装机"
+            },
+            {
+              "url": "https://patents.google.com/patent/CN103400784B/zh",
+              "title": "CN103400784B · 多用途封装设备"
+            },
+            {
+              "url": "https://patents.google.com/patent/CN112024318A/zh",
+              "title": "CN112024318A · 一种2d和3d视觉整合化的自主化点胶方法"
+            },
+            {
+              "url": "https://patents.google.com/patent/CN206961803U/zh",
+              "title": "CN206961803U · 一种接力式快速取片、装片装置及其采用它的装片机"
+            },
+            {
+              "url": "https://patents.google.com/patent/CN111933563A/zh",
+              "title": "CN111933563A · 立式自动上下晶圆装置"
+            },
+            {
+              "url": "https://patents.google.com/patent/CN212230403U/zh",
+              "title": "CN212230403U · 多工位上下料系统"
+            },
+            {
+              "url": "https://patents.google.com/patent/CN103762192B/zh",
+              "title": "CN103762192B · 高精度装片机"
+            },
+            {
+              "url": "https://patents.google.com/patent/CN107248501B/zh",
+              "title": "CN107248501B · 一种接力式快速取片、装片装置及其采用它的装片机"
+            }
+          ]
+        },
+        {
           "date": "2021-03-09 至 2022-02",
           "kind": "资本市场",
           "title": "终止新三板挂牌后进入上市辅导",
@@ -957,6 +1690,40 @@
             {
               "title": "东吴证券 · 2022 年辅导备案报告，股东及协议日期",
               "url": "https://np-info.eastmoney.com/wap/notice/?infocode=AN202202211548335231"
+            }
+          ]
+        },
+        {
+          "date": "2021-02-18",
+          "kind": "国际申请",
+          "title": "装片设备的两份国际公开文本",
+          "text": "高精度大板级微组装设备 WO2021026957A1 于 2021 年 2 月公开，王敕单独署名。立式自动上下晶圆装置 WO2022048023A1 在次年 3 月公开，发明人列王敕、尚明伟与郭平。后一项目另有中国申请。",
+          "match": "按 PCT 国际公开记录和本国申请分别著录，未额外计算为两项国际授权。",
+          "sources": [
+            {
+              "url": "https://patents.google.com/patent/WO2021026957A1/zh",
+              "title": "WO2021026957A1 · 高精度大板级微组装设备"
+            },
+            {
+              "url": "https://patents.google.com/patent/WO2022048023A1/zh",
+              "title": "WO2022048023A1 · 立式自动上下晶圆装置"
+            },
+            {
+              "url": "https://patents.google.com/patent/CN111933563A/zh",
+              "title": "CN111933563A · 立式自动上下晶圆装置"
+            }
+          ]
+        },
+        {
+          "date": "2020-10-02",
+          "kind": "专利质押",
+          "title": "二极管封装专利曾办理质押登记，次年注销",
+          "text": "CN103151272B 的记录显示，艾科瑞思将这件专利质押给浦发银行常熟支行，2020 年 9 月 9 日登记生效，10 月 2 日公告。相同登记号下的质押在 2021 年 11 月 12 日注销，11 月 30 日公告。",
+          "match": "登记可以确认专利、出质人及质权人。不能仅凭时间相近就把这件专利等同于董事会此前讨论的贷款，也未将注销写成专利终止。",
+          "sources": [
+            {
+              "url": "https://patents.google.com/patent/CN103151272B/zh",
+              "title": "CN103151272B · 一种二极管封装设备"
             }
           ]
         },
@@ -1061,6 +1828,23 @@
             {
               "title": "艾科瑞思 2020-033 · 关蕊的平台份额及担保条款",
               "url": "https://file.finance.sina.com.cn/211.154.219.97%3A9494/MRGG/SBGG/2020/2020-8/2020-08-21/6525504.PDF#page=2"
+            }
+          ]
+        },
+        {
+          "date": "2018-05-11",
+          "kind": "专利权属",
+          "title": "两件早期专利先由王敕转给企业，数年后再次转移",
+          "text": "多用途封装设备 CN103400784B 及 IC 装片机 CN105428259B 登记中的原权利人为 Wang Chi。两次转让的登记生效日分别为 2017 年 4 月 10 日和 2018 年 4 月 20 日。2025 年两件文献再次出现转移记录，这次的转出方已是苏州艾科瑞思。",
+          "match": "按转让前后主体与生效日追踪。事件日期为第二件较早一次转移的公告日。未查到单件转让对价。",
+          "sources": [
+            {
+              "url": "https://patents.google.com/patent/CN103400784B/zh",
+              "title": "CN103400784B · 多用途封装设备"
+            },
+            {
+              "url": "https://patents.google.com/patent/CN105428259B/zh",
+              "title": "CN105428259B · 一种ic装片机"
             }
           ]
         },
@@ -1174,6 +1958,10 @@
         {
           "title": "艾科瑞思 - 专注先进封装微组装设备 | 装片机·固晶机·分选机",
           "url": "https://www.aaa-equip.com/"
+        },
+        {
+          "title": "艾科瑞思官网｜装片设备、封装产品和核心技术",
+          "url": "https://www.aaa-equip.com/index.html"
         }
       ]
     },

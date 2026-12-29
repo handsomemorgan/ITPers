@@ -448,7 +448,7 @@
         "url": "https://www.zju.edu.cn/2020/1124/c33482a2220193/page.htm"
       },
       {
-        "title": "浙江省教育厅 · 第八届互联网+省赛第 8 页，球视、欣心三维的队员（公开索引）",
+        "title": "浙江省教育厅 · 第八届互联网+省赛第 8 页，球视、欣心三维的队员（公开索引，旧页暂未直达）",
         "url": "https://jyt.zj.gov.cn/module/download/downfile.jsp?classid=0&filename=a846ed847f7f4fcd8aeed6077ecc3fb5.pdf#page=8"
       },
       {
@@ -466,6 +466,120 @@
       {
         "title": "浙江大学公共体育与艺术部 · 2026 年体育教师教学技能比赛，6 月 29 日",
         "url": "https://www.tyys.zju.edu.cn/redir.php?catalog_id=172451&object_id=220772"
+      }
+    ]
+  },
+  {
+    "id": "2020-吴航宇",
+    "title": "从办公室送件到一台温室机器人",
+    "key": "实验室确认了创业，工商和外观设计文件提供了一个可能的公司名称。",
+    "story": "读本科时，吴航宇和颜灵强同在一支家庭机器人队。他们和指导教师朱威又共同署名了一项送件机器人发明。后来吴航宇在浙大研究机器人怎样借助环境中的平面定位和建图。实验室在他 2023 年的毕业去向处写了自主创业。",
+    "now": "当年 9 月，杭州华毅机器人成立。任国强和吴航宇两个姓名同时出现在股东表和次年的温室机器人外观设计里。2026 年 7 月，这项设计出现未缴年费终止记录。企业登记聚合页另列注销，两件事的因果关系不明。",
+    "question": "没有校方或本人直接点明创业主体。两家企业合计认缴 93%，上层出资构成仍缺材料，不能把这部分计入吴航宇名下。是否另有经营主体、客户或在售产品仍待核查。",
+    "sources": [
+      {
+        "title": "浙江大学 APRIL 实验室 · 中文毕业去向，吴航宇一栏",
+        "url": "https://april.zju.edu.cn/our-team/"
+      },
+      {
+        "title": "浙江大学 APRIL 实验室 · Hangyu Wu 的本科学校、方向与论文",
+        "url": "https://april.zju.edu.cn/team/hangyu-wu/"
+      },
+      {
+        "title": "浙江工业大学信息学院 · 机器人竞赛银江家庭机器人二队第 13 项",
+        "url": "https://www.ehome.zjut.edu.cn/index.php/detail/Station/52"
+      },
+      {
+        "title": "CN110216688B · 浙江工业大学办公区送件机器人授权记录",
+        "url": "https://patents.google.com/patent/CN110216688B/zh"
+      },
+      {
+        "title": "水滴点评 · 杭州华毅机器人有限责任公司登记状态、直接股东和认缴情况",
+        "url": "https://www.shuididp.cn/yp-7ca903d38bd470a56d50b1cb0ee88f01.html"
+      },
+      {
+        "title": "CN309188926S · 机器人外观设计的署名与法律事件",
+        "url": "https://patents.google.com/patent/CN309188926S/zh"
+      },
+      {
+        "title": "APRIL 实验室 · 2023 年 IROS 论文存档",
+        "url": "https://april.zju.edu.cn/core/papercite-data/pdf/chen2023lidar.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "2020-潘泽城",
+    "title": "看清柔性芯片论文里的个人贡献",
+    "key": "沿着同一组作者，查到两篇潘泽城排在首位的论文。",
+    "story": "浙江大学的国家奖学金名单把潘泽城和 2020 级生物医学工程联系在一起。作者资料后来转向清华。Nature 用中英文同时署名，能把这个名字同团队里的李鼎、杨轶和任天令联系起来。",
+    "now": "Nature 文章讨论一块能弯曲并在本地计算的芯片，潘泽城在 19 人中列第 10。更能看出其个人研究重点的，是前后两场 IEEE 会议。两篇论文他都排在首位，研究如何把模型放到存储器阵列里，以及怎样同时顾及计算稳定性和占用面积。",
+    "question": "首位署名可以核实，具体到芯片流片、硬件测试或算法实现的分工仍需作者贡献声明。尚未核得成果转让或商业化信息。",
+    "sources": [
+      {
+        "title": "教育部 2022 至 2023 学年度本专科生国家奖学金浙江大学段落 · 高考直通车转载",
+        "url": "https://app.gaokaozhitongche.com/news/h/pzMmaEBz"
+      },
+      {
+        "title": "Lacuna 作者履历 · 2020 至 2024 浙大本科、2024 起清华硕士，关联 OpenReview",
+        "url": "https://lacuna.tiptreesystems.com/author/zecheng-pan/aut_bc1bf77ce94147a1b95d7f91e153d254"
+      },
+      {
+        "title": "Nature · 中英文对照作者表、单位和发表日期",
+        "url": "https://www.nature.com/articles/s41586-025-09931-x"
+      },
+      {
+        "title": "清华大学 · 任天令团队介绍 FLEXI 和边缘智能应用",
+        "url": "https://www.tsinghua.edu.cn/info/1175/124208.htm"
+      },
+      {
+        "title": "arXiv 2511.19561 · 模型持续融合的预印本",
+        "url": "https://arxiv.org/abs/2511.19561"
+      },
+      {
+        "url": "https://doi.org/10.1109/ICTA68203.2025.11329921",
+        "title": "ICTA 论文出版记录 · 第一作者及机构"
+      },
+      {
+        "url": "https://doi.org/10.1109/EDTM65772.2026.11496803",
+        "title": "EDTM 论文出版记录 · 完整作者及页次"
+      }
+    ]
+  },
+  {
+    "id": "2020-王子骏",
+    "title": "从选训练数据，到选下一次实验",
+    "key": "按英文履历追踪，贯穿三段研究的问题是怎样把有限的训练资源用在更值得试的方案上。",
+    "story": "英文主页列出浙大图学习研究经历。KDD 论文首页保留了浙大署名和导师的名字。后来在字节跳动实习时，作者把问题收窄到如何为一个明确的目标挑选训练样本，NAG 由他排在首位。",
+    "now": "在亚马逊实习期间，两篇新预印本把问题往前推进一步。假如一次实验要跑许多小时，能否先借助已有实验记录预估结果，排出优先级，再生成下一轮建议？两项工作分别尝试预测和提出方案。",
+    "question": "全部英文项目共享同一个身份匹配前提。还需要中文主页或本人确认。实习单位与共同作者关系不能证明后续任职，也没有据此判断研究是否已投入商业使用。",
+    "sources": [
+      {
+        "title": "浙江大学 · 计算机学院大二王子骏第一个挑战高空断桥",
+        "url": "https://www.zju.edu.cn/2022/0701/c69261a2600306/pagem.htm"
+      },
+      {
+        "title": "Zijun Wang 学术主页 · 浙大计算机 2020.09 至 2024.06，研究及实习经历",
+        "url": "https://asillycat.github.io/"
+      },
+      {
+        "title": "KDD 2025 · 杨洋团队图学习论文，首页列明作者和机构",
+        "url": "https://yangy.org/works/gnn/KDD25_GraphPatches.pdf#page=1"
+      },
+      {
+        "title": "ICML 2026 正式论文集 · NAG",
+        "url": "https://proceedings.mlr.press/v306/wang26hk.html"
+      },
+      {
+        "title": "ICML 2026 正式论文集 · InfoLaw",
+        "url": "https://proceedings.mlr.press/v306/zhou26af.html"
+      },
+      {
+        "url": "https://arxiv.org/abs/2610.12235",
+        "title": "arXiv 2610.12235 · Language Models as AI Research World Models"
+      },
+      {
+        "url": "https://arxiv.org/abs/2610.23344",
+        "title": "arXiv 2610.23344 · Language Models Learn to Improve Language Models"
       }
     ]
   }
