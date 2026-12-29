@@ -1697,7 +1697,7 @@
     "contest": "中国国际大学生创新大赛（2025） · 高教主赛道、浙江省赛",
     "award": "浙江省金奖、全国银奖",
     "text": "倪学彬负责的柔性触觉传感器项目。与卫穹灵瞳的国赛名单都列有陈琪瑶、刘毅泽。",
-    "note": "",
+    "note": "教育部第 456 项列出倪学彬、陈琪瑶、毛润佳、刘毅泽等人。另一次“挑战杯”的拟授奖表同样出现 MagFlex，但没有列出学生姓名。两场比赛分别计算。 浙大专利申请 CN120560501A 的发明人表中，倪学彬、刘侃、赵朋、张承谦四个姓名也见于国赛名单。个人发明人身份以专利原文为准。",
     "members": [
       {
         "id": "2023-陈琪瑶",
@@ -1727,6 +1727,30 @@
       {
         "title": "教育部 · 全国大学生创新大赛（2025）高教主赛道 · PDF 第 17 页，序号 131 卫穹灵瞳",
         "url": "https://www.moe.gov.cn/srcsite/A08/s7056/202602/W020261215618052139487.pdf#page=17"
+      },
+      {
+        "title": "第十九届挑战杯｜主体赛拟授奖名单第 1 页，浙江大学 MagFlex 作品行",
+        "url": "https://www.wenda.edu.cn/wy/upload/file/20261027/20261027130804_40638.pdf#page=1"
+      },
+      {
+        "title": "浙大挑战杯参赛回顾（转载）｜机械工程学院推荐的 MagFlex 作品",
+        "url": "https://www.sohu.com/a/952612684_121117455"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN120560501A/zh",
+        "title": "浙江大学发明申请 CN120560501A｜申请日、公布日及八名发明人"
+      },
+      {
+        "url": "https://doi.org/10.1002/advs.202524321",
+        "title": "Advanced Science｜三维微型磁力传感器，作者及机构信息"
+      },
+      {
+        "title": "PubMed PMID 41891420｜三维微型磁力传感器论文的 11 人署名表",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41891420/"
+      },
+      {
+        "title": "2026 年 10 月 17 日｜浙大机械工程学院博士生倪学彬介绍机器人触觉识别",
+        "url": "https://szb.ycfbapp.com/ycrb/pc/att/202610/17/971dc3c4-844c-43d4-b3e2-067184a7676b.pdf#page=1"
       }
     ],
     "stages": [
@@ -5225,7 +5249,7 @@
     "contest": "中国国际大学生创新大赛（2025） · 产业赛道",
     "award": "全国银奖（成果转化组）",
     "text": "潘嘉栋负责的脑机接口应用项目，周晓馨、余正楷列在指导教师栏。",
-    "note": "",
+    "note": "教育部第 198 项由潘嘉栋负责，董树荣和张韶岷也在队员栏。潘嘉栋在 2024 年代表杭州荣脑路演，董树荣在上市公司文件中披露其担任荣脑董事长。两人另有企业职务，其余队员按赛事名单记录。 麦澜德在企业登记中占 3%，其 2025 年 12 月的交流记录将排他合作限定在医疗端。潘嘉栋直接持有 1.7%，沿荣脑智寻、荣脑寰辰和寰辰经智寻三条路径另折算约 21.2899%。这些是企业背景资料，伊然、贾盛翔未列在公司及两家平台的出资名单中。",
     "members": [
       {
         "id": "2023-伊然",
@@ -5250,6 +5274,86 @@
       {
         "title": "竺可桢学院 · 2025 年省赛十项金奖及 ITP 成员名单",
         "url": "https://www.sohu.com/a/914486193_121124334"
+      },
+      {
+        "url": "https://www.tianyancha.com/company/5981419373",
+        "title": "天眼查｜杭州荣脑科技有限公司，注册日期、主要人员及出资表"
+      },
+      {
+        "title": "浙江省西溪谷项目路演报道｜杭州荣脑 CEO 潘嘉栋与项目主题，2024 年第 5 期",
+        "url": "https://v3.zjol.com.cn/doc/003/011/942/00301194277_a89d702a.pdf#page=34"
+      },
+      {
+        "title": "深圳证券交易所披露｜浙江洁美电子科技股份有限公司 2025 年度独立董事述职报告，董树荣的兼职信息",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-04-21/0f79a6d9-049d-48ab-92bf-20bbccdc76f1.PDF#page=1"
+      },
+      {
+        "title": "西湖大学光电研究院｜杭州荣脑创始人、研发方向和孵化项目介绍",
+        "url": "https://www.wioe.edu.cn/xwhd/art/2025/art_35596efcde1249bc930d9eedf5264e33.html"
+      },
+      {
+        "title": "杭州网｜2026 年 9 月 23 日，杭州拱墅区企业路演中的荣脑创始人及平台",
+        "url": "https://ori.hangzhou.com.cn/ornews/content/2026-09/23/content_9314598.htm"
+      },
+      {
+        "url": "https://std.samr.gov.cn/gb/search/gbDetailed?id=BAZIIlDBTJU%3D&mode=p",
+        "title": "全国标准信息公共服务平台｜GB/T 47127-2026，起草人、起草单位和生效日期"
+      },
+      {
+        "url": "https://std.samr.gov.cn/gb/search/gbDetailed?id=BAZIIlDBTJU%3D&mode=plan",
+        "title": "全国标准信息公共服务平台｜计划 20240869-T-469，计划下达和标准发布"
+      },
+      {
+        "title": "中证网｜麦澜德战略合作会，2025 年 10 月 17 日",
+        "url": "https://www.cs.com.cn/ssgs/gsxw/202510/t20251018_6518086.html"
+      },
+      {
+        "title": "麦澜德 2025 年 12 月 11 日投资者关系记录｜问题一，合作分工",
+        "url": "https://pdf.dfcfw.com/pdf/H22_AN202512121799041043_1.pdf#page=1"
+      },
+      {
+        "title": "麦澜德 2025 年 12 月 22 至 23 日投资者关系记录｜问题一至二，合作范围与产品进度",
+        "url": "https://pdf.dfcfw.com/pdf/H22_AN202512241807228939_1.pdf#page=2"
+      },
+      {
+        "title": "巨潮资讯｜麦澜德 2026 年 1 月 22 日投资者交流记录，问题一",
+        "url": "https://dataclouds.cninfo.com.cn/shgonggao/investor/2026/20260123/b8e797a1672b4688866162fb3f467802.PDF#page=1"
+      },
+      {
+        "title": "巨潮资讯｜麦澜德 2025 年年报第 31 页，产品注册和销售状态",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-04-16/1225108068.PDF#page=31"
+      },
+      {
+        "title": "巨潮资讯｜麦澜德 2026 年半年报第 25 页，产品上市状态",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225532093.PDF#page=25"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN112641448A/zh",
+        "title": "CN112641448A／B 书目记录｜浙江大学、之江实验室，五名发明人与授权日期"
+      },
+      {
+        "title": "投资界｜荣脑科技的出资结构摘要，页面注明来源为天眼查",
+        "url": "https://vc.pedaily.cn/company/904441.html"
+      },
+      {
+        "title": "证券之星｜麦澜德对杭州荣脑的投资，2025 年 11 月 22 日",
+        "url": "https://4g.stockstar.com/detail/RB2025112200001965"
+      },
+      {
+        "title": "西湖大学光电研究院｜2026 年介绍西富芯科创产业发展平台的直接投资",
+        "url": "https://wioe.edu.cn/xwhd/art/2026/art_3e77fecd4f4f49deaf69624c6cc113f8.html"
+      },
+      {
+        "title": "西湖大学光电研究院｜成果转化服务平台及孵化企业名录",
+        "url": "https://wioe.edu.cn/xwhd/art/2025/art_2dba60cc3cc7422ba1700f9c36adfa8d.html"
+      },
+      {
+        "url": "https://www.tianyancha.com/company/7505886221",
+        "title": "天眼查｜杭州荣脑智寻管理咨询合伙企业（有限合伙），五名合伙人的出资及对外投资"
+      },
+      {
+        "url": "https://www.tianyancha.com/company/7492017780",
+        "title": "天眼查｜杭州荣脑寰辰科技有限公司，股东与两条对外投资记录"
       }
     ],
     "stages": [
