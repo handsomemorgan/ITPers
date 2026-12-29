@@ -1158,5 +1158,61 @@
         "url": "https://cae.nuaa.edu.cn/2020/0908/c13665a214978/page.htm"
       }
     ]
+  },
+  {
+    "id": "2013-孙云云",
+    "other": "",
+    "date": "2020 至 2026",
+    "a": "孙云云与任军军",
+    "relation": "共同起草标准并署名多件发明",
+    "b": "艾力特音频技术和艾力特数字科技",
+    "text": "标准、中文专利首页与任军军两次公开活动各保留企业全名。技术协作能交叉核实，公司的股权或更名情况尚需工商资料。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "全国标准信息公共服务平台 · 安防拾音器通用技术要求，GA/T 1758—2020，起草单位与起草人",
+        "url": "https://std.samr.gov.cn/hb/search/stdHBDetailed?id=BC2064DD224FF6BCE05397BE0A0ADC11"
+      },
+      {
+        "title": "国家知识产权局 · 无线麦拾音距离发明申请首页，申请人与发明人",
+        "url": "https://patentimages.storage.googleapis.com/6c/f2/01/f9b4b256399e96/CN114679647A.pdf#page=1"
+      },
+      {
+        "title": "国家知识产权局 · 温湿度显示屏授权公告首页，专利权人与发明人",
+        "url": "https://patentimages.storage.googleapis.com/78/a4/f6/d9b0c28a855cb1/CN221802963U.pdf#page=1"
+      },
+      {
+        "title": "安防知识网 · 2014 年北京安博会专访杭州艾力特音频技术总经理任军军",
+        "url": "https://space.asmag.com.cn/space-news/76400.html"
+      },
+      {
+        "title": "行业会议 · 专业扬声器声学数据库筹备组扩大会议，杭州艾力特数字科技代表任军军",
+        "url": "https://www.elite-audio.com/news/zhuan-ye-yang-sheng-qi-sheng-xue-shu-ju-ku-chou-bei-zu-kuo-da-hui-yi-ji-di-yi-ci-gong-zuo-hui-yi1.html"
+      }
+    ]
+  },
+  {
+    "id": "2013-丁严华",
+    "other": "2013-丁越",
+    "date": "2017-03-31",
+    "a": "丁严华",
+    "relation": "同一创始团队",
+    "b": "丁越",
+    "text": "猴小胖 · 求否科技。计算机专业的丁严华和读金融的丁越面向中小企业做设计服务。2017 年榜单将两人分别列为创始人兼 CEO、联合创始人。",
+    "level": "直载",
+    "sources": [
+      {
+        "url": "http://www.som.zju.edu.cn/2017/0331/c63482a2000428/page.htm",
+        "title": "浙江大学管理学院 · ITP 创业琅琊榜，2017 年 3 月 31 日（统计至 3 月 29 日）"
+      },
+      {
+        "url": "http://www.som.zju.edu.cn/_upload/article/images/4a/51/9a8bd3cf48598d476404375f85c7/e32b6144-4773-4198-ae44-e0d7d5b82bf7.jpg",
+        "title": "浙大管理学院 · 2017 年创业琅琊榜原图 20 / 21"
+      },
+      {
+        "title": "浙江大学 · 许下一个未来 30 年的约定，2017 年优秀毕业生代表座谈，6 月 24 日",
+        "url": "https://www.zju.edu.cn/2017/0623/c32859a522530/pagem.htm"
+      }
+    ]
   }
 ]

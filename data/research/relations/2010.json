@@ -184,6 +184,98 @@
     ]
   },
   {
+    "id": "2010-林高健",
+    "other": "",
+    "date": "2022-04",
+    "a": "林高健",
+    "relation": "共同创业",
+    "b": "王之源",
+    "text": "两位合伙人在安吉开展咖啡业务，报道未披露持股比例。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "咖啡馆南迁记 · 林高健、王之源访谈，2025-01-05",
+        "url": "https://finance.sina.com.cn/wm/2025-01-05/doc-inecxiyt2662902.shtml"
+      }
+    ]
+  },
+  {
+    "id": "2010-林高健",
+    "other": "2010-杨世远",
+    "date": "2024-04-23",
+    "a": "林高健",
+    "relation": "ITP 同学、访谈",
+    "b": "杨世远",
+    "text": "《创业播客》第 15 期。没有据此推定两人存在投资关系。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "《创业播客》Vol.15 · 主播与杨世远的 ITP 同学经历，2024-04-23",
+        "url": "https://podimo.com/en/shows/chuang-ye-bo-ke/episode/29a29239-1806-4f3d-a43a-e96a2db89768"
+      },
+      {
+        "title": "Apple 播客 · 《创业播客》节目目录及主播署名",
+        "url": "https://podcasts.apple.com/cn/podcast/%E5%88%9B%E4%B8%9A%E6%92%AD%E5%AE%A2/id1524315888"
+      }
+    ]
+  },
+  {
+    "id": "2010-王卓",
+    "other": "",
+    "date": "2019-04-16",
+    "a": "藕舫天使、金娱投资",
+    "relation": "融资记录",
+    "b": "铂年学堂",
+    "text": "投资界项目库记录。无法由机构名称确定经办合伙人或出资比例。",
+    "level": "二手记录",
+    "sources": [
+      {
+        "title": "投资界 · 铂年学堂项目、融资及企业登记摘要",
+        "url": "https://vc.pedaily.cn/company/662254.html"
+      },
+      {
+        "title": "每日商报 · 老年大学一座难求，2020-06-25",
+        "url": "https://hznews.hangzhou.com.cn/jingji/content/2020-06/25/content_7762735_0.htm"
+      }
+    ]
+  },
+  {
+    "id": "2010-王卓",
+    "other": "2010-林高健",
+    "date": "2023-10-22",
+    "a": "王卓",
+    "relation": "ITP 同学、产品合作",
+    "b": "林高健",
+    "text": "联名饮品“大碗美式”出现在第 12 期节目。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "《创业播客》Vol.12 · 创业班同学王卓与联名咖啡，2023-10-22",
+        "url": "https://podcasts.apple.com/hk/podcast/vol-12-%E4%BB%8E%E6%B5%99%E5%A4%A7%E5%88%9B%E4%B8%9A%E7%8F%AD%E7%8F%AD%E8%8A%B1%E5%88%B0%E7%9B%8A%E7%94%9F%E8%8F%8C%E5%A5%B3%E6%80%BB%E8%A3%81-%E8%81%8A%E8%81%8A%E8%82%A0%E9%81%93%E6%8A%97%E8%80%81%E5%92%8C%E4%BE%BF%E4%BE%BF%E5%BD%A2%E7%8A%B6/id1524315888?i=1000632153135"
+      },
+      {
+        "title": "Apple 播客 · 《创业播客》节目目录及主播署名",
+        "url": "https://podcasts.apple.com/cn/podcast/%E5%88%9B%E4%B8%9A%E6%92%AD%E5%AE%A2/id1524315888"
+      }
+    ]
+  },
+  {
+    "id": "2010-王卓",
+    "other": "",
+    "date": "2024",
+    "a": "科拓生物",
+    "relation": "旗下品牌",
+    "b": "MBB",
+    "text": "报告将王卓列为品牌 CEO，未据此推断个人持股。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "科拓生物 2024 年度 ESG 报告 · 品牌活动（PDF 第 18 页）",
+        "url": "https://static.cninfo.com.cn/finalpage/2025-04-23/1223215834.PDF#page=18"
+      }
+    ]
+  },
+  {
     "id": "2010-王云帆",
     "other": "",
     "date": "2014 至 2026",
@@ -660,6 +752,22 @@
     ]
   },
   {
+    "id": "2010-林高健",
+    "other": "",
+    "date": "2023-06-29",
+    "a": "林高健",
+    "relation": "时任执行董事兼总经理",
+    "b": "趣朴食品科技（湖州）有限公司",
+    "text": "县政企恳谈会的公开身份，未推断为当前职位或控股人。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "潮新闻 · 安吉县第四十四期政企恳谈会的企业职务，2023 年 6 月 29 日",
+        "url": "https://tidenews.com.cn/news.html?id=2510305"
+      }
+    ]
+  },
+  {
     "id": "2010-杨世远",
     "other": "",
     "date": "2025-09-17",
@@ -728,6 +836,38 @@
       {
         "title": "杭州回车电子科技有限公司｜CN115005803A，发明人栏和申请日",
         "url": "https://patentimages.storage.googleapis.com/02/5f/79/3d076623b7f235/CN115005803A.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "2010-张抒",
+    "other": "2011-蒋晓莹",
+    "date": "2017-03-31",
+    "a": "张抒",
+    "relation": "同一创始团队",
+    "b": "蒋晓莹",
+    "text": "易露营。2010 级张抒与 2011 级蒋晓莹都在团队中做面向个人用户的露营旅行服务。36氪将易露营与沈爱翔、杭州全都来了联系起来。",
+    "level": "直载",
+    "sources": [
+      {
+        "url": "http://www.som.zju.edu.cn/2017/0331/c63482a2000428/page.htm",
+        "title": "浙江大学管理学院 · ITP 创业琅琊榜，2017 年 3 月 31 日（统计至 3 月 29 日）"
+      },
+      {
+        "url": "http://www.som.zju.edu.cn/_upload/article/images/4a/51/9a8bd3cf48598d476404375f85c7/fdf4f741-1a03-4a30-a143-fc86834f2987.jpg",
+        "title": "浙大管理学院 · 2017 年创业琅琊榜原图 17 / 21"
+      },
+      {
+        "title": "36氪项目库 · 团建来了、易露营和杭州全都来了的项目介绍",
+        "url": "https://pitchhub.36kr.com/project/1678356134736896"
+      },
+      {
+        "title": "香飘飘 2017 年申报稿｜第 209 页，旅居星球主体、信用代码及股权表",
+        "url": "https://spdf.askci.com/pdf/%E9%A6%99%E9%A3%98%E9%A3%98%E9%A3%9F%E5%93%81%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8.pdf#page=209"
+      },
+      {
+        "title": "香飘飘 2017 年申报稿｜第 210 页，旅居星球业务及蒋晓莹任职",
+        "url": "https://spdf.askci.com/pdf/%E9%A6%99%E9%A3%98%E9%A3%98%E9%A3%9F%E5%93%81%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8.pdf#page=210"
       }
     ]
   }

@@ -798,5 +798,53 @@
         "url": "https://web.archive.org/web/20050426063811id_/http://ckc.zju.edu.cn:80/qhb/showdetail.asp?id=29"
       }
     ]
+  },
+  {
+    "id": "2001-张吉",
+    "other": "",
+    "date": "登记资料",
+    "a": "张吉",
+    "relation": "法定代表人、执行董事兼总经理",
+    "b": "浙江爬爬婴幼儿用品有限公司",
+    "text": "管理学院把张吉与 papa 品牌对应。股东与职务按登记摘要区分。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "水滴点评 · 浙江爬爬婴幼儿用品有限公司，股东、主要成员与核准日",
+        "url": "https://www.shuididp.cn/yp-1b448f77456df5b52ad10b12a7545935.html"
+      },
+      {
+        "title": "品牌网 · papa 爬爬的品牌历史和企业名称",
+        "url": "https://m.chinapp.com/pinpai/206199.html"
+      }
+    ]
+  },
+  {
+    "id": "2001-欧阳菡",
+    "other": "2014-李颖翀",
+    "date": "2017-03-31",
+    "a": "欧阳菡",
+    "relation": "同一创始团队",
+    "b": "李颖翀",
+    "text": "邻汇吧。2001 级欧阳菡负责技术方向，2014 级李颖翀创办项目。品牌方可以通过平台找有空档的场地，场地方可以把短期使用权交给品牌方。",
+    "level": "直载",
+    "sources": [
+      {
+        "url": "http://www.som.zju.edu.cn/2017/0331/c63482a2000428/page.htm",
+        "title": "浙江大学管理学院 · ITP 创业琅琊榜，2017 年 3 月 31 日（统计至 3 月 29 日）"
+      },
+      {
+        "url": "http://www.som.zju.edu.cn/_upload/article/images/4a/51/9a8bd3cf48598d476404375f85c7/bdd204ce-7001-4285-babf-f7dd36466a24.jpg",
+        "title": "浙大管理学院 · 2017 年创业琅琊榜原图 2 / 21"
+      },
+      {
+        "url": "http://www.som.zju.edu.cn/_upload/article/images/4a/51/9a8bd3cf48598d476404375f85c7/7bcfa760-b636-43f9-9ce1-7852241c18b5.jpg",
+        "title": "浙大管理学院 · 2017 年创业琅琊榜原图 21 / 21"
+      },
+      {
+        "title": "投资界 · 杭州邻汇网络科技有限公司团队，研究院负责人欧阳菡",
+        "url": "https://m.pedaily.cn/vc/company/35171.html"
+      }
+    ]
   }
 ]

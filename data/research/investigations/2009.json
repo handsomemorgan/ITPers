@@ -200,5 +200,43 @@
         "title": "The Impact of Heat Hazard on Gig Economy Workers: Evidence from An On-demand Food Delivery Platform"
       }
     ]
+  },
+  {
+    "id": "2009-汤乔丹",
+    "title": "补光灯的两位发明人，后来怎样一起出资",
+    "key": "补光灯专利把汤乔丹、陈泓静连到宗匠科技。两人的下一次合作，出现在三份倍美企业登记中。",
+    "story": "北京倍美生活的股东表列出四项认缴。汤乔丹直接认缴 100 万元，占约 59.2%。北京倍美电子商务中心持有约 20.8%，另两家机构分别约占 15% 和 5%。",
+    "now": "再看持股平台，汤乔丹只认缴 1%。按认缴比例相乘，经过平台折算约 0.208%，连同直接出资合计约 59.408%。陈泓静在平台认缴 99%，折算后约 20.592%。",
+    "question": "这三家企业已在 2023 年先后注销。未看到完整的合伙协议、清算分配文件或两人此后继续合作的证明。",
+    "sources": [
+      {
+        "url": "https://www.tianyancha.com/company/3430588623",
+        "title": "天眼查 · 北京倍美生活电子商务有限公司，注销状态、认缴表及主要人员，2026 年 12 月 30 日查阅"
+      },
+      {
+        "url": "https://www.tianyancha.com/company/3417574579",
+        "title": "天眼查 · 北京倍美电子商务中心（有限合伙），注销状态、认缴表及主要人员，2026 年 12 月 30 日查阅"
+      },
+      {
+        "url": "https://www.tianyancha.com/company/3276581784",
+        "title": "天眼查 · 杭州倍美宜颜电子商务有限公司，注销状态、认缴表及主要人员，2026 年 12 月 30 日查阅"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN105938288B/zh",
+        "title": "Google Patents · 一种补光灯 · CN105938288B"
+      },
+      {
+        "title": "36氪项目库 · AMIRO、深圳市宗匠科技中英文全称及法定代表人",
+        "url": "https://pitchhub.36kr.com/project/1713139815295493"
+      },
+      {
+        "url": "http://www.som.zju.edu.cn/2017/0331/c63482a2000428/page.htm",
+        "title": "浙江大学管理学院 · ITP 创业琅琊榜，2017 年 3 月 31 日（统计至 3 月 29 日）"
+      },
+      {
+        "url": "http://www.som.zju.edu.cn/_upload/article/images/4a/51/9a8bd3cf48598d476404375f85c7/e4df4adf-d067-44e6-93ed-51c5b8c24826.jpg",
+        "title": "浙大管理学院 · 2017 年创业琅琊榜原图 15 / 21"
+      }
+    ]
   }
 ]

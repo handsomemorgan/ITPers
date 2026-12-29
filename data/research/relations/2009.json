@@ -318,5 +318,105 @@
         "url": "https://www.xiaoyuzhoufm.com/episode/6ae9790a97726cd4675bfc1f"
       }
     ]
+  },
+  {
+    "id": "2009-汤乔丹",
+    "other": "",
+    "date": "2016-01-16",
+    "a": "汤乔丹、王念欧等六人",
+    "relation": "共同署名补光灯发明",
+    "b": "深圳市宗匠科技有限公司",
+    "text": "公司为申请人，浙大创业榜和品牌资料分别列出两人的角色。",
+    "level": "直载",
+    "sources": [
+      {
+        "url": "http://www.som.zju.edu.cn/2017/0331/c63482a2000428/page.htm",
+        "title": "浙江大学管理学院 · ITP 创业琅琊榜，2017 年 3 月 31 日（统计至 3 月 29 日）"
+      },
+      {
+        "url": "http://www.som.zju.edu.cn/_upload/article/images/4a/51/9a8bd3cf48598d476404375f85c7/e4df4adf-d067-44e6-93ed-51c5b8c24826.jpg",
+        "title": "浙大管理学院 · 2017 年创业琅琊榜原图 15 / 21"
+      },
+      {
+        "title": "浙江大学本科生院 · 2014 届百篇特优本科毕业设计（论文），第 5 页第 43 项",
+        "url": "https://bksy.zju.edu.cn/_upload/article/files/d1/64/0aa5b91242b699ea4856d0272fdb/3a450d9f-5c2b-4680-ae66-250843c4e452.pdf#page=5"
+      },
+      {
+        "title": "36氪项目库 · AMIRO、深圳市宗匠科技中英文全称及法定代表人",
+        "url": "https://pitchhub.36kr.com/project/1713139815295493"
+      },
+      {
+        "title": "AMIRO 觅光 · 品牌介绍，第 4 页团队分工",
+        "url": "https://image.pinguan.com/upload/20230208/56e85e5525bfb06cd803314e9a15244c.pdf#page=10"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN105938288A/zh",
+        "title": "Google Patents · 一种补光灯 · CN105938288A"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN105938288B/zh",
+        "title": "Google Patents · 一种补光灯 · CN105938288B"
+      }
+    ]
+  },
+  {
+    "id": "2009-汤乔丹",
+    "other": "",
+    "date": "2020 至 2023",
+    "a": "汤乔丹、陈泓静",
+    "relation": "董事长兼经理、董事",
+    "b": "北京倍美生活电子商务有限公司",
+    "text": "两人均在北京倍美生活董事名单中。两名个人和公司持股平台的折算仅对应历史认缴。",
+    "level": "直载",
+    "sources": [
+      {
+        "url": "https://www.tianyancha.com/company/3430588623",
+        "title": "天眼查 · 北京倍美生活电子商务有限公司，注销状态、认缴表及主要人员，2026 年 12 月 30 日查阅"
+      },
+      {
+        "url": "https://www.tianyancha.com/company/3417574579",
+        "title": "天眼查 · 北京倍美电子商务中心（有限合伙），注销状态、认缴表及主要人员，2026 年 12 月 30 日查阅"
+      }
+    ]
+  },
+  {
+    "id": "2009-汤乔丹",
+    "other": "",
+    "date": "2020 至 2023",
+    "a": "汤乔丹",
+    "relation": "执行事务合伙人",
+    "b": "北京倍美电子商务中心（有限合伙）",
+    "text": "汤乔丹认缴 1%，陈泓静认缴 99%。合伙企业对外投资记录列出北京倍美生活。",
+    "level": "直载",
+    "sources": [
+      {
+        "url": "https://www.tianyancha.com/company/3417574579",
+        "title": "天眼查 · 北京倍美电子商务中心（有限合伙），注销状态、认缴表及主要人员，2026 年 12 月 30 日查阅"
+      },
+      {
+        "url": "https://www.tianyancha.com/company/3430588623",
+        "title": "天眼查 · 北京倍美生活电子商务有限公司，注销状态、认缴表及主要人员，2026 年 12 月 30 日查阅"
+      }
+    ]
+  },
+  {
+    "id": "2009-汤乔丹",
+    "other": "",
+    "date": "2020 至 2023",
+    "a": "汤乔丹、陈泓静",
+    "relation": "执行董事兼经理、监事",
+    "b": "杭州倍美宜颜电子商务有限公司",
+    "text": "2020 年 7 月曾披露两人同时成为股东。杭州公司的股比与北京合伙企业正好相反。",
+    "level": "直载",
+    "sources": [
+      {
+        "url": "https://www.tianyancha.com/company/3276581784",
+        "title": "天眼查 · 杭州倍美宜颜电子商务有限公司，注销状态、认缴表及主要人员，2026 年 12 月 30 日查阅"
+      },
+      {
+        "url": "https://www.tianyancha.com/company/3417574579",
+        "title": "天眼查 · 北京倍美电子商务中心（有限合伙），注销状态、认缴表及主要人员，2026 年 12 月 30 日查阅"
+      }
+    ]
   }
 ]

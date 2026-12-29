@@ -134,5 +134,225 @@
         "url": "https://hzdaily.hangzhou.com.cn/mrsb/2026/09/16/article_detail_3_20260916A072.html"
       }
     ]
+  },
+  {
+    "id": "2023-伊然",
+    "title": "一块能擦写的薄膜，和一次跨学院的再合作",
+    "key": "2025 年，伊然带着“光印万物”参加大学生创新大赛。几个月后，伊然与队友和指导老师再次出现在同一份署名里，这回研究的是无线通信。",
+    "story": "省赛报道介绍了一种可以用光写入、擦除、再写入的液晶薄膜，也提到配套的数字应用和与得力集团的合作。伊然负责的团队从省赛金奖走到国赛产业赛道银奖。教育部附件第 195 项列有队员赵冬姝和指导教师杨照辉。",
+    "now": "2026 年 4 月，三人共同署名 WirelessAgent 预印本。伊然列第一作者。论文讨论在无线信道信息不完整时，如何按运营者的要求分配资源。例如，同一套网络可以优先考虑把频谱用足，也可以更重视省电。团队让运营者用自然语言表达这种选择，再用仿真检验效果。",
+    "question": "论文与比赛能确认三人的两次合作。薄膜是否已量产、由谁运营，以及通信方案是否在真实网络使用，均需独立的业务或部署材料。",
+    "sources": [
+      {
+        "title": "强化班省赛回顾转载 · 按年级列出的十项金奖团队及分工，2025-07-16",
+        "url": "https://www.sohu.com/a/914486193_121124334"
+      },
+      {
+        "title": "浙大省赛获奖回顾转载 · 32 支金奖队伍及推荐院系，2025-07-13",
+        "url": "https://www.sohu.com/a/914229497_121117455"
+      },
+      {
+        "url": "https://www.moe.gov.cn/srcsite/A08/s7056/202602/W020260804327237681876.pdf#page=22",
+        "title": "教育部 · 中国国际大学生创新大赛（2025）产业赛道第 195 项，光印万物"
+      },
+      {
+        "title": "浙江大学伊利诺伊大学厄巴纳香槟校区联合学院 · 光印万物团队与项目介绍",
+        "url": "https://zjui.intl.zju.edu.cn/news/3377"
+      },
+      {
+        "title": "大学生创新大赛官网 · 2025 产业赛道第 195 项，PDF 第 22 页",
+        "url": "https://cy.ncss.cn/picture?name=%E9%99%84%E4%BB%B64+%E4%B8%AD%E5%9B%BD%E5%9B%BD%E9%99%85%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%88%9B%E6%96%B0%E5%A4%A7%E8%B5%9B%EF%BC%882025%EF%BC%89%E4%BA%A7%E4%B8%9A%E8%B5%9B%E9%81%93%E8%8E%B7%E5%A5%96%E5%90%8D%E5%8D%95.pdf&path=9jjwzwa3641n33y3#page=22"
+      },
+      {
+        "title": "青岛日报 · 2023 年 8 月 21 日第十版，青岛十七中学生录取去向",
+        "url": "https://epaper.guanhai.com.cn/conpaper/qdrb/resfile/2023-08-21/10/qdrb2023082110.pdf#page=1"
+      },
+      {
+        "title": "教育部 · 全国大学生创新大赛（2025）产业赛道 · PDF 第 23 页，序号 198 智脑共联",
+        "url": "https://www.moe.gov.cn/srcsite/A08/s7056/202602/W020260804327237681876.pdf#page=23"
+      },
+      {
+        "title": "浙大求是学院云峰学园 · 2023 至 2024 学年调研结题结果，第 3 页「亚运璀璨」",
+        "url": "https://yunfeng.zju.edu.cn/_upload/article/files/02/9b/9d95f1f745bda0e800e0713a5e9a/73c4a869-5019-454b-93cc-27cdc9c2751b.pdf#page=3"
+      },
+      {
+        "title": "浙大信息与电子工程学院｜2025 年 4 月 14 日立项通知",
+        "url": "http://www.isee.zju.edu.cn/2025/0414/c51217a3037605/page.htm"
+      },
+      {
+        "title": "信电学院立项结果｜国创及院级两张表的负责学生、导师和团队成员",
+        "url": "http://www.isee.zju.edu.cn/_upload/article/files/29/3b/eaa8fb274485abb55845af5d5ce5/0a51ebe1-49e4-4606-82e1-99d4df9981fb.xlsx"
+      },
+      {
+        "title": "信电学院 2025 年 12 月中期答辩分组｜国创、院级",
+        "url": "http://www.isee.zju.edu.cn/_upload/article/files/56/2e/5653086d4a178db34ff8881e7ea4/1802d01d-0f01-47a8-b4c4-1de72483a93a.xlsx"
+      },
+      {
+        "title": "信电学院｜2026 年 5 月 15 日结题答辩安排",
+        "url": "http://www.isee.zju.edu.cn/2026/0515/c51217a3163058/page.htm"
+      },
+      {
+        "title": "信电学院 2026 年 5 月结题答辩分组｜国家级、院级",
+        "url": "http://www.isee.zju.edu.cn/_upload/article/files/52/ab/9cff0a6947869ed0f206a06f2003/7962e81c-6ef9-468f-970f-3445715bd4a0.xlsx"
+      },
+      {
+        "title": "Inria｜3D Gaussian Splatting 原论文与视角演示，供了解方法",
+        "url": "https://repo-sam.inria.fr/fungraph/3d-gaussian-splatting/"
+      },
+      {
+        "title": "浙大信电学院｜课题导师廖依伊的研究方向",
+        "url": "https://person.zju.edu.cn/yiyiliao"
+      },
+      {
+        "title": "arXiv｜WirelessAgent 预印本、八位作者和首次提交日期",
+        "url": "https://arxiv.org/abs/2604.17440"
+      },
+      {
+        "title": "论文第 1 版｜作者单位、摘要与仿真结果",
+        "url": "https://arxiv.org/html/2604.17440v1"
+      },
+      {
+        "title": "浙江大学信电学院｜杨照辉教师主页",
+        "url": "https://person.zju.edu.cn/0022072"
+      },
+      {
+        "title": "Zhejiang University｜Zhaohui Yang, College of Information Science and Electronic Engineering",
+        "url": "https://person.zju.edu.cn/en/yangzhaohui"
+      }
+    ]
+  },
+  {
+    "id": "2023-赵冬姝",
+    "title": "两份名单里的三位合作者",
+    "key": "赵冬姝以艺术与考古学院为单位署名一篇无线通信预印本。把作者表和此前的国赛名单放在一起，可以看清这次跨学院合作。",
+    "story": "2025 年，赵冬姝参加的“光印万物”研究如何让书写材料反复擦写。国赛名单把伊然列在负责人栏，把赵冬姝列在队员栏，杨照辉是指导教师之一。到 2026 年 4 月，三个人又共同署名 WirelessAgent。",
+    "now": "预印本中，赵冬姝以 Dongshu Zhao 署名，排在八位作者的第三位。论文把运营者对能耗与频谱利用的要求转换成资源分配问题，并在缺少完整信道数据的条件下做仿真。",
+    "question": "现有论文未逐人说明研究分工。不能从学院名称或署名顺序推定赵冬姝负责界面设计、算法或写作中的哪一项。",
+    "sources": [
+      {
+        "title": "教育部 · 全国大学生创新大赛（2025）产业赛道 · PDF 第 22 页，序号 195 光印万物",
+        "url": "https://www.moe.gov.cn/srcsite/A08/s7056/202602/W020260804327237681876.pdf#page=22"
+      },
+      {
+        "title": "竺可桢学院 · 2025 年省赛十项金奖及 ITP 成员名单",
+        "url": "https://www.sohu.com/a/914486193_121124334"
+      },
+      {
+        "title": "浙大伊利诺伊大学联合学院 · 光印万物、项目成员与应用方向",
+        "url": "https://zjui.intl.zju.edu.cn/news/3377"
+      },
+      {
+        "title": "大学生创新大赛官网 · 2025 产业赛道第 195 项，PDF 第 22 页",
+        "url": "https://cy.ncss.cn/picture?name=%E9%99%84%E4%BB%B64+%E4%B8%AD%E5%9B%BD%E5%9B%BD%E9%99%85%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%88%9B%E6%96%B0%E5%A4%A7%E8%B5%9B%EF%BC%882025%EF%BC%89%E4%BA%A7%E4%B8%9A%E8%B5%9B%E9%81%93%E8%8E%B7%E5%A5%96%E5%90%8D%E5%8D%95.pdf&path=9jjwzwa3641n33y3#page=22"
+      },
+      {
+        "title": "青岛日报 · 2023 年 8 月 21 日第十版，青岛十七中学生录取去向",
+        "url": "https://epaper.guanhai.com.cn/conpaper/qdrb/resfile/2023-08-21/10/qdrb2023082110.pdf#page=1"
+      },
+      {
+        "title": "arXiv｜WirelessAgent 预印本、八位作者和首次提交日期",
+        "url": "https://arxiv.org/abs/2604.17440"
+      },
+      {
+        "title": "论文第 1 版｜作者单位、摘要与仿真结果",
+        "url": "https://arxiv.org/html/2604.17440v1"
+      },
+      {
+        "title": "浙江大学信电学院｜杨照辉教师主页",
+        "url": "https://person.zju.edu.cn/0022072"
+      },
+      {
+        "title": "Zhejiang University｜Zhaohui Yang, College of Information Science and Electronic Engineering",
+        "url": "https://person.zju.edu.cn/en/yangzhaohui"
+      },
+      {
+        "title": "浙江大学信电学院｜伊然 2025 年国创立项名单",
+        "url": "http://www.isee.zju.edu.cn/_upload/article/files/29/3b/eaa8fb274485abb55845af5d5ce5/0a51ebe1-49e4-4606-82e1-99d4df9981fb.xlsx"
+      }
+    ]
+  },
+  {
+    "id": "2023-蔡陈烨阳",
+    "title": "机器人关抽屉之前，先得学会纠错",
+    "key": "把玩具放进抽屉，再把它取出、关上抽屉。RoboEvo² 把这些日常动作拆成了可反复测试的任务，观察机器人能否记住上一次成功的改法。",
+    "story": "第一次没有完成动作，系统会调整执行办法。真正有用的部分发生在第二次练习之前。研究团队把从相同起点出发、结果不同的动作放在一起，让机器人从中学习，下一次优先选择已经验证有效的做法。项目页还展示了叠碗和移动积木。",
+    "now": "2026 年 11 月，蔡陈烨阳以 Chenyeyang Cai 署名这份预印本，与 Haoyuan Li 同列浙江大学。教育部连续两个学年的国家奖学金名单中都能查到蔡陈烨阳，专业是信息工程。",
+    "question": "项目展示了四项实物任务。论文和演示页没有说明每项任务由哪位作者完成，也未给出产品交付信息。",
+    "sources": [
+      {
+        "title": "教育部 · 2024—2025 学年度本专科生国家奖学金获奖学生名单，附件「全部中央高校」，2025-12-25",
+        "url": "https://www.moe.gov.cn/srcsite/A05/s7505/202512/t20251225_1424488.html"
+      },
+      {
+        "url": "http://office.ckc.zju.edu.cn/2024/1030/c54306a2981689/page.htm",
+        "title": "浙江大学竺可桢学院 · 2024 年强化班拟录取公示"
+      },
+      {
+        "title": "教育部 · 2025—2026 学年度本专科生国家奖学金获奖学生名单，附件「中央高校」，2026-12-18",
+        "url": "https://hudong.moe.gov.cn/srcsite/A05/s7505/202612/t20261218_1462974.html"
+      },
+      {
+        "url": "https://arxiv.org/abs/2611.34675",
+        "title": "arXiv｜RoboEvo² 预印本及提交日期"
+      },
+      {
+        "title": "RoboEvo² 论文首页｜Chenyeyang Cai 所属单位为浙江大学",
+        "url": "https://arxiv.org/pdf/2611.34675#page=1"
+      },
+      {
+        "url": "https://kaiknower.github.io/RoboEvo2/",
+        "title": "RoboEvo² 项目主页｜作者单位、实物演示与失败后的调整案例"
+      }
+    ]
+  },
+  {
+    "id": "2023-吴贝蓓",
+    "title": "一处共享资源，为什么会长出规矩",
+    "key": "一处资源向很多人开放，每个人都有理由多用一点。什么情况下，大家会主动订规则？规则又会在什么时候改变？吴贝蓓把这个公共管理问题带进了计算机模拟。",
+    "story": "浙大公共管理学院 2025 年 4 月公布的科研训练材料中，吴贝蓓负责研究公共池塘资源的治理，邢锦涛和李安璟参加。课题计划用大语言模型模拟参与者之间的互动，观察共同规则怎样出现和演变。",
+    "now": "后来，蒋卓人负责的 PiLab 把吴贝蓓列在研究助理中，研究方向为计算社会科学。2026 年 12 月，学院还将吴贝蓓列入数字公共治理专业的本科毕业论文开题安排。",
+    "question": "课题是否形成论文、毕业论文是否延续这一问题仍待查。实验室列出的博士去向和学院的推免资格公示均未写明正式入学时间。",
+    "sources": [
+      {
+        "title": "教育部 · 2024—2025 学年度本专科生国家奖学金获奖学生名单，附件「全部中央高校」，2025-12-25",
+        "url": "https://www.moe.gov.cn/srcsite/A05/s7505/202512/t20251225_1424488.html"
+      },
+      {
+        "url": "http://office.ckc.zju.edu.cn/2024/1030/c54306a2981689/page.htm",
+        "title": "浙江大学竺可桢学院 · 2024 年强化班拟录取公示"
+      },
+      {
+        "title": "浙大本科生院 · 香港中文大学内地高校暑期学院校内推荐公示，2025-04-18",
+        "url": "https://ugrs.zju.edu.cn/dwjlfwpt/2025/0418/c42842a3039618/page.htm"
+      },
+      {
+        "title": "PiLab 团队｜科研伙伴栏列吴贝蓓为研究助理",
+        "url": "https://pilab-zju.github.io/team/"
+      },
+      {
+        "url": "https://pilab-zju.github.io/",
+        "title": "浙江大学公共管理学院信息资源管理系｜PiLab 实验室介绍"
+      },
+      {
+        "title": "竺可桢学院｜2023 级辅修班本科生推荐免试研究生资格公示，2026 年 9 月 8 日",
+        "url": "http://office.ckc.zju.edu.cn/2026/0908/c54306a3200092/page.htm"
+      },
+      {
+        "title": "竺可桢学院公示附表｜辅修班学生姓名、所在学院及候补标注",
+        "url": "http://office.ckc.zju.edu.cn/_upload/article/files/e0/06/f17d5ac2495199abbcc4acdbbee1/4b14ff6e-3f6b-498c-9af0-4ea3f6f521ae.xls"
+      },
+      {
+        "title": "竺可桢学院｜面向 2023 级本科生的强化班选拔通知",
+        "url": "http://office.ckc.zju.edu.cn/2024/0910/c54306a2960490/page.htm"
+      },
+      {
+        "url": "http://www.spa.zju.edu.cn/spaoffice/2026/1223/c13933a3244444/page.htm",
+        "title": "浙大公共管理学院｜数字公共治理专业 2027 届本科毕业论文开题答辩通知"
+      },
+      {
+        "title": "浙大公管学院｜2025 年国创、省创和 SRTP 立项结果，第 4 项与第 13 项",
+        "url": "http://www.spa.zju.edu.cn/spaoffice/2025/0414/c15599a3037687/page.htm"
+      }
+    ]
   }
 ]

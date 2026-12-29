@@ -48,6 +48,7 @@ const baseline = 240;
 const scale = (n) => (n * 150) / top;
 const colors = {
   校友名册: '#587785',
+  班级名册: '#675C8C',
   部分实名: '#BD782D',
   录取名单: '#236555',
   录取名册: '#236555',
@@ -70,8 +71,8 @@ const svg = [
   '<text x="30" y="39" font-weight="700" font-size="20">历届收录情况</text>',
   '<text x="30" y="62" fill="#58646B" font-size="13">各届现有记录数，含补录。点击下方年级索引查看出处。</text>',
 ];
-for (const [i, t] of ['校友名册', '部分实名', '录取名单', '拟录取公示'].entries()) {
-  const x = width - 473 + i * 112;
+for (const [i, t] of ['校友名册', '班级名册', '部分实名', '录取名单', '拟录取公示'].entries()) {
+  const x = width - 585 + i * 112;
   svg.push(
     '<rect x="' +
       x +

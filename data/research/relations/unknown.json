@@ -20,42 +20,6 @@
     ]
   },
   {
-    "id": "0-支东兴",
-    "other": "",
-    "date": "2015-07",
-    "a": "支东兴等五名 ITP 学员",
-    "relation": "创业实习指导",
-    "b": "沈赐恩／Ufrate",
-    "text": "在硅谷创业训练营做功能性餐饮需求研究。未获知另外四人的完整名单。",
-    "level": "直载",
-    "sources": [
-      {
-        "title": "MBA 智库商学院｜浙大管院硅谷创业实习生支东兴自述，2015-08-07",
-        "url": "https://mba.mbalib.com/news/9087.html"
-      }
-    ]
-  },
-  {
-    "id": "0-支东兴",
-    "other": "",
-    "date": "2022-01 起",
-    "a": "支东兴",
-    "relation": "合伙人、基金经理",
-    "b": "海南大椿私募",
-    "text": "任职资料不能推导基金出资比例或个人投资收益。",
-    "level": "直载",
-    "sources": [
-      {
-        "title": "私募排排网｜支东兴任职机构与时间表",
-        "url": "https://dc.simuwang.com/manager/PL00001X23.html"
-      },
-      {
-        "title": "格上基金｜海南大椿私募基金管理合伙企业（有限合伙）",
-        "url": "https://mobile.licai.com/simu/company/C00061992"
-      }
-    ]
-  },
-  {
     "id": "0-李浩川",
     "other": "",
     "date": "2026-05",
@@ -128,98 +92,6 @@
     ]
   },
   {
-    "id": "0-林高健",
-    "other": "",
-    "date": "2022-04",
-    "a": "林高健",
-    "relation": "共同创业",
-    "b": "王之源",
-    "text": "两位合伙人在安吉开展咖啡业务，报道未披露持股比例。",
-    "level": "直载",
-    "sources": [
-      {
-        "title": "咖啡馆南迁记 · 林高健、王之源访谈，2025-01-05",
-        "url": "https://finance.sina.com.cn/wm/2025-01-05/doc-inecxiyt2662902.shtml"
-      }
-    ]
-  },
-  {
-    "id": "0-林高健",
-    "other": "2010-杨世远",
-    "date": "2024-04-23",
-    "a": "林高健",
-    "relation": "ITP 同学、访谈",
-    "b": "杨世远",
-    "text": "《创业播客》第 15 期。没有据此推定两人存在投资关系。",
-    "level": "直载",
-    "sources": [
-      {
-        "title": "《创业播客》Vol.15 · 主播与杨世远的 ITP 同学经历，2024-04-23",
-        "url": "https://podimo.com/en/shows/chuang-ye-bo-ke/episode/29a29239-1806-4f3d-a43a-e96a2db89768"
-      },
-      {
-        "title": "Apple 播客 · 《创业播客》节目目录及主播署名",
-        "url": "https://podcasts.apple.com/cn/podcast/%E5%88%9B%E4%B8%9A%E6%92%AD%E5%AE%A2/id1524315888"
-      }
-    ]
-  },
-  {
-    "id": "0-王卓",
-    "other": "",
-    "date": "2019-04-16",
-    "a": "藕舫天使、金娱投资",
-    "relation": "融资记录",
-    "b": "铂年学堂",
-    "text": "投资界项目库记录。无法由机构名称确定经办合伙人或出资比例。",
-    "level": "二手记录",
-    "sources": [
-      {
-        "title": "投资界 · 铂年学堂项目、融资及企业登记摘要",
-        "url": "https://vc.pedaily.cn/company/662254.html"
-      },
-      {
-        "title": "每日商报 · 老年大学一座难求，2020-06-25",
-        "url": "https://hznews.hangzhou.com.cn/jingji/content/2020-06/25/content_7762735_0.htm"
-      }
-    ]
-  },
-  {
-    "id": "0-王卓",
-    "other": "0-林高健",
-    "date": "2023-10-22",
-    "a": "王卓",
-    "relation": "ITP 同学、产品合作",
-    "b": "林高健",
-    "text": "联名饮品“大碗美式”出现在第 12 期节目。",
-    "level": "直载",
-    "sources": [
-      {
-        "title": "《创业播客》Vol.12 · 创业班同学王卓与联名咖啡，2023-10-22",
-        "url": "https://podcasts.apple.com/hk/podcast/vol-12-%E4%BB%8E%E6%B5%99%E5%A4%A7%E5%88%9B%E4%B8%9A%E7%8F%AD%E7%8F%AD%E8%8A%B1%E5%88%B0%E7%9B%8A%E7%94%9F%E8%8F%8C%E5%A5%B3%E6%80%BB%E8%A3%81-%E8%81%8A%E8%81%8A%E8%82%A0%E9%81%93%E6%8A%97%E8%80%81%E5%92%8C%E4%BE%BF%E4%BE%BF%E5%BD%A2%E7%8A%B6/id1524315888?i=1000632153135"
-      },
-      {
-        "title": "Apple 播客 · 《创业播客》节目目录及主播署名",
-        "url": "https://podcasts.apple.com/cn/podcast/%E5%88%9B%E4%B8%9A%E6%92%AD%E5%AE%A2/id1524315888"
-      }
-    ]
-  },
-  {
-    "id": "0-王卓",
-    "other": "",
-    "date": "2024",
-    "a": "科拓生物",
-    "relation": "旗下品牌",
-    "b": "MBB",
-    "text": "报告将王卓列为品牌 CEO，未据此推断个人持股。",
-    "level": "直载",
-    "sources": [
-      {
-        "title": "科拓生物 2024 年度 ESG 报告 · 品牌活动（PDF 第 18 页）",
-        "url": "https://static.cninfo.com.cn/finalpage/2025-04-23/1223215834.PDF#page=18"
-      }
-    ]
-  },
-  {
     "id": "0-纪盈如",
     "other": "",
     "date": "2021-12",
@@ -268,58 +140,6 @@
     ]
   },
   {
-    "id": "0-支东兴",
-    "other": "",
-    "date": "2021-03 起有记录",
-    "a": "支东兴",
-    "relation": "总经理、执行董事、法定代表人",
-    "b": "深圳市顺势而为投资咨询有限公司",
-    "text": "经理履历列明，未确认当前在任。",
-    "level": "直载",
-    "sources": [
-      {
-        "title": "格上基金 · 管理人登记编号、历任职务和合规风控岗位",
-        "url": "https://mobile.licai.com/simu/company/C00061992"
-      }
-    ]
-  },
-  {
-    "id": "0-支东兴",
-    "other": "",
-    "date": "2022-03-07",
-    "a": "海南顺势而为私募基金管理合伙企业（有限合伙）",
-    "relation": "更名为",
-    "b": "海南大椿私募基金管理合伙企业（有限合伙）",
-    "text": "新浪财经机构简介记载。",
-    "level": "直载",
-    "sources": [
-      {
-        "title": "新浪财经机构概况 · 海南合伙企业的前身与更名日",
-        "url": "https://stock.finance.sina.com.cn/xintuo/view/vTrustInfo.php?comid=82735640"
-      }
-    ]
-  },
-  {
-    "id": "0-支东兴",
-    "other": "",
-    "date": "2026-12 查阅",
-    "a": "支东兴",
-    "relation": "实际控制人栏列名",
-    "b": "海南大椿私募基金管理合伙企业（有限合伙）",
-    "text": "期友会列名，另以格上校验机构编号和任职记录。未取得出资表。",
-    "level": "平台资料",
-    "sources": [
-      {
-        "title": "期友会 · 海南大椿管理人 P1073158 机构档案及实际控制人栏",
-        "url": "https://www.juniutang.com/fund/companyDetail/6224e98f5d64e2485c654d04.html"
-      },
-      {
-        "title": "格上基金 · 管理人登记编号、历任职务和合规风控岗位",
-        "url": "https://mobile.licai.com/simu/company/C00061992"
-      }
-    ]
-  },
-  {
     "id": "0-Min Zhao",
     "other": "",
     "date": "2011—2012",
@@ -340,46 +160,6 @@
       {
         "title": "PubMed · 2012 年 Vision Research，PMID 22809798",
         "url": "https://pubmed.ncbi.nlm.nih.gov/22809798/"
-      }
-    ]
-  },
-  {
-    "id": "0-Wen Wang",
-    "other": "",
-    "date": "2018—2025",
-    "a": "Wen Wang",
-    "relation": "创意原型团队负责人",
-    "b": "Nestlé R&D Singapore",
-    "text": "任职起止年取自新加坡理工大学。",
-    "level": "直载",
-    "sources": [
-      {
-        "title": "新加坡理工大学｜Wen Wang",
-        "url": "https://www.singaporetech.edu.sg/directory/faculty/wen-wang"
-      }
-    ]
-  },
-  {
-    "id": "0-Wen Wang",
-    "other": "",
-    "date": "2017—2021",
-    "a": "Wen Wang",
-    "relation": "共同发表食品设计研究",
-    "b": "Lining Yao",
-    "text": "两人合作覆盖 CHI 2017、UIST 2019 和 Science Advances 2021。",
-    "level": "直载",
-    "sources": [
-      {
-        "title": "ACM CHI 2017 · Transformative Appetite 论文",
-        "url": "https://doi.org/10.1145/3025453.3026019"
-      },
-      {
-        "title": "Morphlour",
-        "url": "https://cir.nii.ac.jp/crid/1360868449270749056"
-      },
-      {
-        "title": "Morphing pasta and beyond.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/33952522/"
       }
     ]
   },
@@ -424,22 +204,6 @@
     ]
   },
   {
-    "id": "0-林高健",
-    "other": "",
-    "date": "2023-06-29",
-    "a": "林高健",
-    "relation": "时任执行董事兼总经理",
-    "b": "趣朴食品科技（湖州）有限公司",
-    "text": "县政企恳谈会的公开身份，未推断为当前职位或控股人。",
-    "level": "直载",
-    "sources": [
-      {
-        "title": "潮新闻 · 安吉县第四十四期政企恳谈会的企业职务，2023 年 6 月 29 日",
-        "url": "https://tidenews.com.cn/news.html?id=2510305"
-      }
-    ]
-  },
-  {
     "id": "0-Min Zhao",
     "other": "",
     "date": "2012-12",
@@ -452,30 +216,6 @@
       {
         "title": "加州大学欧文分校研究组存档 · Vision Research 原文，作者、单位与三项实验",
         "url": "https://sites.socsci.uci.edu/~maplab/webdocs/ZhaoGerschDosherKowlerVR2012.pdf#page=1"
-      }
-    ]
-  },
-  {
-    "id": "0-Wen Wang",
-    "other": "",
-    "date": "2022–2024",
-    "a": "Wen Wang",
-    "relation": "与两位同事反复共同署名",
-    "b": "Ching Theng Tan、Seinn Lae Waing",
-    "text": "三份雀巢国际申请可对照。合作按各自文件记录，没有证据表明三人共同创办公司。",
-    "level": "直载",
-    "sources": [
-      {
-        "url": "https://patents.google.com/patent/WO2022253662A1/en",
-        "title": "WO2022253662A1 · Food or beverage ingredient composition"
-      },
-      {
-        "url": "https://patents.google.com/patent/WO2024084055A1/en",
-        "title": "WO2024084055A1 · LIQUID FOODSTUFF COMPRISING β-GLUCAN; HYDROLYSATE FROM AN OAT-BASED MATERIAL; AND RELATED METHODS"
-      },
-      {
-        "url": "https://patents.google.com/patent/WO2024213529A1/en",
-        "title": "WO2024213529A1 · Ready-to-drink plant-based beverages with improved stability"
       }
     ]
   }

@@ -13,12 +13,21 @@ export const fields =
   );
 const metaFields = 'year title source expected status note recruit recruitTitle people'.split(' ');
 const eventFields = 'date kind title text match sources'.split(' ');
-const statuses = ['名单记录', '人物资料', '项目报道', '历史去向', '校友记录', '姓名缺字'];
+const statuses = [
+  '学业记录',
+  '名单记录',
+  '人物资料',
+  '项目报道',
+  '历史去向',
+  '校友记录',
+  '姓名缺字',
+];
 const kinds = [
   ...rosterKinds,
   '校园报道',
   '荣誉名单',
   '校友名册',
+  '班级名册',
   '校友会记录',
   '校友报道',
   '校友活动',
@@ -51,12 +60,11 @@ export function validateCohort(y) {
   const seen = new Set();
   for (const p of y.people) {
     const where = label + ' / ' + p.name;
-    shape(p, y.year === 2025 ? ['name'] : fields, where);
+    shape(p, fields, where);
     text(p.name, where + ' name');
     const norm = p.name.normalize('NFKC').toLowerCase().replace(/\s+/g, '');
     ok(!seen.has(norm), where + ' 同一级姓名重复，请核对后再提交');
     seen.add(norm);
-    if (y.year === 2025) continue;
     ok(kinds.includes(p.kind), where + ' 名单类型不正确');
     ok(statuses.includes(p.status), where + ' 状态不正确');
     if (y.status === '拟录取公示') ok(p.kind === '拟录取', where + ' 目前仅有拟录取公示');
@@ -89,6 +97,12 @@ export function validateCohort(y) {
       }
     }
     ok(p.enroll || p.sources || p.updates, where + ' 缺少收录依据');
+    if (p.status === '学业记录')
+      ok(
+        p.updates?.length &&
+          p.updates.every((u) => ['学业安排', '学业荣誉', '学业项目'].includes(u.kind)),
+        where + ' 学业记录需要有依据的学业事件',
+      );
     if (hasBio(p)) {
       ok(p.sources || p.updates, where + ' 人物经历需有出处');
       text(p.asof, where + ' asof');
@@ -100,9 +114,12 @@ export function validateCohort(y) {
           'org',
           'role',
           'career',
-          ...(p.status === '名单记录' &&
-          (p.sources?.some((s) => s.url) ||
-            p.updates?.some((e) => ['学业安排', '学业荣誉', '班级记忆'].includes(e.kind)))
+          ...(p.kind === '班级名册' ||
+          (['名单记录', '学业记录'].includes(p.status) &&
+            (p.sources?.some((s) => s.url) ||
+              p.updates?.some((e) =>
+                ['学业安排', '学业荣誉', '学业项目', '班级记忆'].includes(e.kind),
+              )))
             ? []
             : ['education']),
           ...(p.updates || p.sources ? [] : ['life']),
@@ -114,15 +131,17 @@ export function validateCohort(y) {
       );
     }
   }
-  const n =
-    y.year === 2025 ? y.people.length : y.people.filter((p) => rosterKinds.includes(p.kind)).length;
+  const n = y.people.filter((p) => rosterKinds.includes(p.kind)).length;
   if (y.expected !== null)
     ok(
       Number.isInteger(y.expected) && n === y.expected,
       label + ' 名单记录数与原名单不符，请检查补录分类',
     );
-  if (y.year === 2025)
-    ok(y.status === '拟录取公示' && y.expected === 50, '2025 级仅列 50 条拟录取记录');
+  if (y.year >= 2023 && y.year <= 2025)
+    ok(
+      y.status === '拟录取公示' && y.expected === 50 && y.people.length === 50,
+      label + ' 级公示 50 条拟录取记录',
+    );
 }
 export function readCohorts() {
   const dir = join(root, 'data/cohorts');
@@ -146,7 +165,60 @@ function unique(refs) {
   return [...new Map(refs.map((s) => [s.url || s.title, s])).values()];
 }
 // When given a subset, callers can supply matching research explicitly.
+export function verifyArchive(archive, people) {
+  shape(archive, ['alumni2017', 'redirects'], '创业榜');
+  const { alumni2017, redirects } = archive;
+  const index = new Map(people.map((p) => [p.id, p]));
+  const prior = new Set();
+  ok(Array.isArray(alumni2017) && alumni2017.length === 107, '管理学院原图共 107 项');
+  let image = 1,
+    row = 1;
+  for (const [i, t] of alumni2017.entries()) {
+    const label = '创业榜第 ' + (i + 1) + ' 项';
+    shape(t, 'no image row year name org role focus id action note sources'.split(' '), label);
+    ok(t.no === i + 1 && t.row === row && t.image === image, label + ' 原图位置错误');
+    if (++row > ([12, 16].includes(image) ? 6 : 5)) {
+      row = 1;
+      image++;
+    }
+    ok(Number.isInteger(t.year) && t.year >= 1999 && t.year <= 2014, label + ' 年级有误');
+    for (const key of ['name', 'org', 'role', 'focus', 'action', 'note'])
+      text(t[key], label + ' ' + key);
+    checkSources(t.sources, label, false);
+    ok(
+      t.sources.length >= 2 &&
+        t.sources.slice(0, 2).every((s) => new URL(s.url).hostname === 'www.som.zju.edu.cn'),
+      label + ' 须保留学院文章和原图',
+    );
+    if (!t.id) {
+      ok(t.id === '' && t.action === '异字待核', label + ' 缺少核对状态');
+      continue;
+    }
+    const p = index.get(t.id);
+    ok(p && p.year !== 2025 && !prior.has(t.id), label + ' 未知或重复的档案');
+    prior.add(t.id);
+    ok(p.name === t.name || p.aliases?.includes(t.name), label + ' 姓名与档案不符');
+    ok(p.year === t.year || t.action === '年级异文', label + ' 年级差异须说明');
+    ok(
+      p.updates?.some(
+        (a) => a.kind === '2017 创业榜' && a.sources.some((s) => s.url === t.sources[1].url),
+      ),
+      label + ' 档案中缺少对应原图',
+    );
+  }
+  ok(redirects && typeof redirects === 'object' && !Array.isArray(redirects), '档案链接表错误');
+  for (const [old, now] of Object.entries(redirects)) {
+    text(old, '旧档案');
+    text(now, '新档案');
+    const current = index.get(now);
+    ok(!index.has(old) && current && current.year !== 2025, '无效的旧档案指向');
+    const n = old.slice(old.indexOf('-') + 1);
+    ok(n === current.name || current.aliases?.includes(n), '旧地址与档案姓名不符');
+  }
+  return archive;
+}
 export function compile(cohorts, research = cohorts ? null : readResearch()) {
+  const complete = cohorts == null;
   cohorts ??= readCohorts();
   const people = [],
     years = [];
@@ -161,14 +233,6 @@ export function compile(cohorts, research = cohorts ? null : readResearch()) {
         year: y.year,
         id: y.year + '-' + r.name,
       };
-      if (y.year === 2025)
-        Object.assign(p, {
-          kind: '拟录取',
-          status: '名单记录',
-          group: '本科生',
-          summary: '列入浙江大学竺可桢学院 2025 级创新与创业管理强化班本科生拟录取名单。',
-          enroll: [{ url: y.source, title: y.title }],
-        });
       p.refs = unique([...p.enroll, ...p.sources, ...(p.updates || []).flatMap((t) => t.sources)]);
       if (!p.aliases) delete p.aliases;
       if (!p.revision) delete p.revision;
@@ -185,5 +249,8 @@ export function compile(cohorts, research = cohorts ? null : readResearch()) {
     people.push(...group);
   }
   people.sort((a, b) => a.rank - b.rank || b.year - a.year);
-  return { people, years, ...(research ? compileResearch(people, research) : {}) };
+  const archive = complete
+    ? verifyArchive(JSON.parse(readFileSync(join(root, 'data/2017.json'), 'utf8')), people)
+    : {};
+  return { people, years, ...archive, ...(research ? compileResearch(people, research) : {}) };
 }

@@ -1,5 +1,95 @@
 [
   {
+    "id": "2002-王文",
+    "date": "2017-05-02",
+    "online": "2017-05-02",
+    "print": "2017-05-02",
+    "doi": "10.1145/3025453.3026019",
+    "url": "https://doi.org/10.1145/3025453.3026019",
+    "orcid": "",
+    "title": "Transformative Appetite",
+    "author": "Wen Wang",
+    "position": 1,
+    "total": 6,
+    "journal": "Proceedings of the 2017 CHI Conference on Human Factors in Computing Systems",
+    "type": "会议论文",
+    "why": "SIT 的出版目录和 NUS 讲座均点名该项目，作者表第一位为 Wen Wang。",
+    "sources": [
+      {
+        "title": "新加坡理工大学｜Wen Wang",
+        "url": "https://www.singaporetech.edu.sg/directory/faculty/wen-wang"
+      },
+      {
+        "title": "新加坡国立大学 · 2017 年 2 月 3 日讲座与主讲人经历",
+        "url": "https://www.fst.nus.edu.sg/wp-content/uploads/sites/9/2020/06/2017_3FebSeminar.pdf#page=1"
+      },
+      {
+        "title": "卡内基梅隆大学 · 变形意面研究、合作团队与 Wen Wang 访谈",
+        "url": "https://www.cmu.edu/news/stories/archives/2021/may/morphing-pasta.html"
+      }
+    ]
+  },
+  {
+    "id": "2002-王文",
+    "date": "2019-10-17",
+    "online": "2019-10-17",
+    "print": "2019-10-17",
+    "doi": "10.1145/3332165.3347949",
+    "url": "https://doi.org/10.1145/3332165.3347949",
+    "orcid": "",
+    "title": "Morphlour",
+    "author": "Wen Wang",
+    "position": 8,
+    "total": 9,
+    "journal": "Proceedings of the 32nd Annual ACM Symposium on User Interface Software and Technology",
+    "type": "会议论文",
+    "why": "SIT 教师论文目录列出项目及合作者，按出版记录核对署名和 DOI。与同篇出现的 Guanyun Wang 分列。",
+    "sources": [
+      {
+        "title": "新加坡理工大学｜Wen Wang",
+        "url": "https://www.singaporetech.edu.sg/directory/faculty/wen-wang"
+      },
+      {
+        "title": "新加坡国立大学 · 2017 年 2 月 3 日讲座与主讲人经历",
+        "url": "https://www.fst.nus.edu.sg/wp-content/uploads/sites/9/2020/06/2017_3FebSeminar.pdf#page=1"
+      },
+      {
+        "title": "卡内基梅隆大学 · 变形意面研究、合作团队与 Wen Wang 访谈",
+        "url": "https://www.cmu.edu/news/stories/archives/2021/may/morphing-pasta.html"
+      }
+    ]
+  },
+  {
+    "id": "2002-王文",
+    "date": "2021-05-07",
+    "online": "",
+    "print": "2021-05-07",
+    "doi": "10.1126/sciadv.abf4098",
+    "url": "https://doi.org/10.1126/sciadv.abf4098",
+    "orcid": "0000-0002-9303-516X",
+    "title": "Morphing pasta and beyond",
+    "author": "Wen Wang",
+    "position": 15,
+    "total": 17,
+    "journal": "Science Advances",
+    "type": "期刊论文",
+    "why": "SIT 教师论文目录列出项目及合作者，按出版记录核对署名和 DOI。与同篇出现的 Guanyun Wang 分列。",
+    "sources": [
+      {
+        "title": "新加坡理工大学｜Wen Wang",
+        "url": "https://www.singaporetech.edu.sg/directory/faculty/wen-wang"
+      },
+      {
+        "title": "新加坡国立大学 · 2017 年 2 月 3 日讲座与主讲人经历",
+        "url": "https://www.fst.nus.edu.sg/wp-content/uploads/sites/9/2020/06/2017_3FebSeminar.pdf#page=1"
+      },
+      {
+        "title": "卡内基梅隆大学 · 变形意面研究、合作团队与 Wen Wang 访谈",
+        "url": "https://www.cmu.edu/news/stories/archives/2021/may/morphing-pasta.html"
+      }
+    ]
+  },
+  {
     "id": "2002-蒋雪冬",
     "date": "2021-10-23",
     "online": "2022-03-14",
@@ -1374,6 +1464,70 @@
       {
         "title": "ProBalance 中文讲师介绍｜Shengsheng Yu 自列浙江大学药学、创新与创业荣誉学位及 UIC 博士和硕士",
         "url": "https://www.probalancestudio.com/mandarinpilatesclass"
+      }
+    ]
+  },
+  {
+    "id": "2002-王文",
+    "date": "2017-06-13",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://www.sohu.com/a/148427749_224832",
+    "orcid": "",
+    "title": "变形意大利面：从实验室走上餐桌",
+    "author": "王文",
+    "position": 1,
+    "total": 2,
+    "journal": "科研圈 · 公开转载",
+    "type": "科普文章",
+    "why": "正文列王文、姚力宁撰文，另有编辑署名。按转载日期收录。文末所述 CHI 论文另有学术题录。",
+    "sources": [
+      {
+        "title": "《科研圈》署名科普，2017 年 6 月 13 日转载｜王文、姚力宁的强化班经历与论文中英文对照",
+        "url": "https://www.sohu.com/a/148427749_224832"
+      },
+      {
+        "title": "MIT Media Lab · Tangible Media Group｜Wen Wang 在浙大的专业与 ITP 记录",
+        "url": "https://tangible.media.mit.edu/person/wen-wang/"
+      }
+    ]
+  },
+  {
+    "id": "2002-王文",
+    "date": "2017-05-19",
+    "online": "",
+    "print": "",
+    "doi": "10.1126/sciadv.1601984",
+    "url": "https://doi.org/10.1126/sciadv.1601984",
+    "orcid": "",
+    "title": "Harnessing the hygroscopic and biofluorescent behaviors of genetically tractable microbial cells to design biohybrid wearables",
+    "author": "Wen Wang",
+    "position": 1,
+    "total": 18,
+    "journal": "Science Advances",
+    "type": "期刊论文",
+    "why": "PubMed 的第一、二位作者依次为 Wen Wang、Lining Yao。两人的 MIT 合作及设计分工另见作品名录和成员访谈。",
+    "sources": [
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28560325/",
+        "title": "美国国家医学图书馆 PubMed · 28560325｜Science Advances 作者表和机构"
+      },
+      {
+        "title": "《科研圈》署名科普，2017 年 6 月 13 日转载｜王文、姚力宁的强化班经历与论文中英文对照",
+        "url": "https://www.sohu.com/a/148427749_224832"
+      },
+      {
+        "title": "中国设计智造大奖官网｜《会呼吸的衣服》获奖记录、三家单位和五位主创",
+        "url": "https://www.di-award.org/zh/collections/detail/97.html"
+      },
+      {
+        "title": "浙江在线 · 2016 年 3 月 13 日｜王冠云介绍设计团队及姚力宁、王文的具体分工",
+        "url": "https://zjnews.zjol.com.cn/zjnews/201603/t20160313_604422.shtml"
+      },
+      {
+        "title": "MIT Media Lab · Tangible Media Group｜Wen Wang 在浙大的专业与 ITP 记录",
+        "url": "https://tangible.media.mit.edu/person/wen-wang/"
       }
     ]
   }

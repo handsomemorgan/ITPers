@@ -36,10 +36,10 @@ test('同一申请的公开文本和授权公告只收一次相同事件', () =>
     /重复收录专利事件/,
   );
 });
-test('跨档案跳转和研究数据不指向缺失档案及 2025 级', () => {
-  const reserved = people.find((p) => p.year === 2025).id;
-  checkChanged('relations', (a) => (a[0].other = reserved), /仅列名/);
-  checkChanged('circles', (a) => (a[0].members[0].id = reserved), /仅列名/);
+test('跨档案跳转和研究数据不指向缺失档案', () => {
+  const reserved = '2025-缺失档案';
+  checkChanged('relations', (a) => (a[0].other = reserved), /未知档案/);
+  checkChanged('circles', (a) => (a[0].members[0].id = reserved), /未知档案/);
   checkChanged('patents', (a) => a[0].ids.push('1999-测试不存在'), /未知档案/);
   checkChanged('projects', (a) => a[0].members.push(a[0].members[0]), /重复/);
 });

@@ -1690,5 +1690,161 @@
         "url": "https://tidenews.com.cn/news.html?id=3136506"
       }
     ]
+  },
+  {
+    "id": "2004-钟智勇",
+    "other": "",
+    "date": "2010-03 至 2012-03",
+    "a": "钟智勇",
+    "relation": "董事、首席运营官",
+    "b": "杭州合卓信息技术有限公司",
+    "text": "同一份履历列出此前支付宝和此后广州汇韬的任职时间。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "广州汇量 · 2015 年 10 月公开转让说明书申报稿，PDF 第 66 页，钟智勇的任职履历与 Mobvista 起点",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201511110011370021_01.pdf#page=66"
+      }
+    ]
+  },
+  {
+    "id": "2004-钟智勇",
+    "other": "",
+    "date": "2015-07-06 起",
+    "a": "钟智勇",
+    "relation": "创办",
+    "b": "广州红猫私募投资基金管理有限公司",
+    "text": "管理人及浙大分别披露创始人身份和业务方向。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "私募排排网 · 广州红猫私募投资基金管理有限公司，管理人登记及钟智勇履历",
+        "url": "https://dc.simuwang.com/company/CO00000FMX.html"
+      },
+      {
+        "title": "新浪财经 · 广州红猫私募投资基金管理有限公司，公司更名、成立年份及法定代表人",
+        "url": "https://stock.finance.sina.com.cn/xintuo/view/vTrustInfo.php?comid=80556474"
+      },
+      {
+        "url": "http://www.som.zju.edu.cn/2017/0331/c63482a2000428/page.htm",
+        "title": "浙江大学管理学院 · ITP 创业琅琊榜，2017 年 3 月 31 日（统计至 3 月 29 日）"
+      },
+      {
+        "url": "http://www.som.zju.edu.cn/_upload/article/images/4a/51/9a8bd3cf48598d476404375f85c7/7db4784e-4bbc-4b9e-b5e8-4b2ef721ce90.jpg",
+        "title": "浙大管理学院 · 2017 年创业琅琊榜原图 10 / 21"
+      }
+    ]
+  },
+  {
+    "id": "2004-钟智勇",
+    "other": "2004-段威",
+    "date": "2015-07",
+    "a": "钟智勇",
+    "relation": "与段威同在股份公司管理层",
+    "b": "广州汇量网络科技股份有限公司",
+    "text": "段威任总经理，钟智勇任董事、副总经理。两人的职务以当时披露为准。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "广州汇量 · 2015 年 10 月公开转让说明书申报稿，PDF 第 32 页，重组前后管理团队的变化",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201511110011370021_01.pdf#page=32"
+      },
+      {
+        "title": "广州汇量 · 2015 年 10 月公开转让说明书申报稿，PDF 第 66 页，钟智勇的任职履历与 Mobvista 起点",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201511110011370021_01.pdf#page=66"
+      }
+    ]
+  },
+  {
+    "id": "2004-虞益栋",
+    "other": "",
+    "date": "2014 至 2015",
+    "a": "虞益栋",
+    "relation": "创办",
+    "b": "杭州来了网络科技有限公司",
+    "text": "名为“老师来了”的家教平台由该企业运营。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "36氪项目库 · 老师来了，杭州来了网络、学鼎教育及浙大电气的履历",
+        "url": "https://pitchhub.36kr.com/project/2144774987269381"
+      },
+      {
+        "title": "亿欧网经新芽转载 · 虞益栋谈“老师来了”停止运营，2015 年 9 月 27 日",
+        "url": "https://news.newseed.cn/p/1321691"
+      }
+    ]
+  },
+  {
+    "id": "2004-虞益栋",
+    "other": "",
+    "date": "2026-12 查阅",
+    "a": "虞益栋",
+    "relation": "登记为法定代表人",
+    "b": "杭州好学科技有限公司",
+    "text": "企业介绍将其与选课咨询和家长社群联系起来。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "店长直聘 · 杭州好学科技公司与鱼 sir 家长圈，招聘简介及登记信息，2026 年 12 月 28 日更新",
+        "url": "https://www.dianzhangzhipin.com/company/1nN-29W6FQ~~.html"
+      },
+      {
+        "title": "好学科技 · 星庐课评的选课与服务介绍、企业登记摘录",
+        "url": "https://vc.pedaily.cn/company/7693.html"
+      }
+    ]
+  },
+  {
+    "id": "2004-袁寅隽",
+    "other": "",
+    "date": "2021-10-14",
+    "a": "袁寅隽",
+    "relation": "联合创始人、COO",
+    "b": "摇滚动物园",
+    "text": "品牌日化商标与运营主体为上海正喧品牌管理有限公司。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "宝洁中国校友会 · 2021 年年会袁寅隽分享实录，2021 年 10 月 14 日",
+        "url": "https://www.sohu.com/a/494831822_100054128"
+      },
+      {
+        "title": "界面新闻财经号 · 青眼核对上海正喧与品牌、法定代表人变更及商标关系",
+        "url": "https://m.jiemian.com/article/10094665.html"
+      }
+    ]
+  },
+  {
+    "id": "2004-屠文广",
+    "other": "2004-虞益栋",
+    "date": "2017-03-31",
+    "a": "屠文广",
+    "relation": "同一创始团队",
+    "b": "虞益栋",
+    "text": "学鼎教育。2004 级的屠文广和虞益栋共同出现在连锁个性化教育项目学鼎教育的创办记录中。虞益栋此后又做了线上家教平台。",
+    "level": "直载",
+    "sources": [
+      {
+        "url": "http://www.som.zju.edu.cn/2017/0331/c63482a2000428/page.htm",
+        "title": "浙江大学管理学院 · ITP 创业琅琊榜，2017 年 3 月 31 日（统计至 3 月 29 日）"
+      },
+      {
+        "url": "http://www.som.zju.edu.cn/_upload/article/images/4a/51/9a8bd3cf48598d476404375f85c7/a5347783-4659-4f99-9ac7-d69e3f158d0d.jpg",
+        "title": "浙大管理学院 · 2017 年创业琅琊榜原图 9 / 21"
+      },
+      {
+        "url": "http://www.som.zju.edu.cn/_upload/article/images/4a/51/9a8bd3cf48598d476404375f85c7/7db4784e-4bbc-4b9e-b5e8-4b2ef721ce90.jpg",
+        "title": "浙大管理学院 · 2017 年创业琅琊榜原图 10 / 21"
+      },
+      {
+        "title": "新浪科技 · 虞益栋讲解为什么要在线匹配、到线下教学，2014 年 11 月 18 日",
+        "url": "https://tech.sina.com.cn/i/2014-11-18/doc-iavxeafr4842784.shtml"
+      },
+      {
+        "title": "36氪项目库 · 老师来了，杭州来了网络、学鼎教育及浙大电气的履历",
+        "url": "https://pitchhub.36kr.com/project/2144774987269381"
+      }
+    ]
   }
 ]

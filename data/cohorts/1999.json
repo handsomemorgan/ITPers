@@ -33,6 +33,14 @@
         {
           "url": "https://web.archive.org/web/20030729121706id_/http://ckc.zju.edu.cn:80/news/ReadNews.asp?NewsID=782&BigClassID=22&SmallClassID=18&SpecialID=0",
           "title": "浙大竺发〔2003〕10号｜1999级强化班证书获得者"
+        },
+        {
+          "url": "http://www.som.zju.edu.cn/2017/0331/c63482a2000428/page.htm",
+          "title": "浙江大学管理学院 · ITP 创业琅琊榜，2017 年 3 月 31 日（统计至 3 月 29 日）"
+        },
+        {
+          "url": "http://www.som.zju.edu.cn/_upload/article/images/4a/51/9a8bd3cf48598d476404375f85c7/5149f734-cf77-4bad-a8ba-2d02bf82cf9d.jpg",
+          "title": "浙大管理学院 · 2017 年创业琅琊榜原图 1 / 21"
         }
       ],
       "updates": [
@@ -440,6 +448,23 @@
             {
               "title": "杭州网｜“浙大系”创业团队，张洁、方毅与回车科技的周六例会，2018 年 7 月 13 日",
               "url": "https://hznews.hangzhou.com.cn/jingji/content/2018-07/13/content_7035194_3.htm"
+            }
+          ]
+        },
+        {
+          "date": "2017-03-31",
+          "kind": "2017 创业榜",
+          "title": "个推 · 创始人、CEO",
+          "text": "方毅以个推创始人、CEO的身份列入榜单。该项目当时的业务是移动互联网数据服务和消息推送。",
+          "match": "管理学院 2017 年创业琅琊榜第 1 张图第 1 项列为 1999 级。榜单统计至 2017 年 3 月 29 日，职务限当时口径。",
+          "sources": [
+            {
+              "url": "http://www.som.zju.edu.cn/2017/0331/c63482a2000428/page.htm",
+              "title": "浙江大学管理学院 · ITP 创业琅琊榜，2017 年 3 月 31 日（统计至 3 月 29 日）"
+            },
+            {
+              "url": "http://www.som.zju.edu.cn/_upload/article/images/4a/51/9a8bd3cf48598d476404375f85c7/5149f734-cf77-4bad-a8ba-2d02bf82cf9d.jpg",
+              "title": "浙大管理学院 · 2017 年创业琅琊榜原图 1 / 21"
             }
           ]
         },
@@ -973,6 +998,18 @@
         {
           "title": "浙大智慧形态实验室 · X-Hair，UIST 2024，中英双语作者表",
           "url": "https://design.zju.edu.cn/guanyunlab/projects/X-Hair"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33952522/",
+          "title": "美国国家医学图书馆 PubMed · 33952522｜变形意面论文的 17 位署名作者"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36792743/",
+          "title": "美国国家医学图书馆 PubMed · 36792743｜E-seed 论文的 12 位署名作者"
+        },
+        {
+          "url": "https://jzus.zju.edu.cn/opentxt.php?doi=10.1631%2FFITEE.2300314#page=1",
+          "title": "浙江大学学术刊物｜孙凌云的英文名与研究者标识"
         }
       ]
     },

@@ -90,9 +90,9 @@ function codeIndex(arr, prefix) {
 export function compileResearch(people, input) {
   shape(input, Object.keys(schema), '研究资料');
   const data = structuredClone(input);
-  const allowedIDs = new Set(people.filter((p) => p.year !== 2025).map((p) => p.id));
+  const allowedIDs = new Set(people.map((p) => p.id));
   const member = (id, label) => {
-    ok(allowedIDs.has(id), label + ' 引用了未知档案或仅列名的年级，请核对 ' + id);
+    ok(allowedIDs.has(id), label + ' 引用了未知档案，请核对 ' + id);
   };
   for (const k of Object.keys(schema)) {
     rows(data[k], k, 0);

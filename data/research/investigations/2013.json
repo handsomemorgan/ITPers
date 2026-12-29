@@ -660,5 +660,87 @@
         "url": "https://www.guangximinzubao.cn/szb/page/1/2019-09/06/08/2019090608_pdf.pdf#page=1"
       }
     ]
+  },
+  {
+    "id": "2013-孙云云",
+    "title": "从教室录播到会议室调音",
+    "key": "同一组研发人员先处理多路麦克风的音量，后来开始模拟声音在整个房间里的传播。",
+    "story": "在早期录播专利中，需要决定哪一路话筒的声音要放大。2022 年，团队把摄像头的图像也用上了，尝试判断无线麦应覆盖多远。",
+    "now": "2026 年授权的会议声学专利把调音提前到模拟环节。艾力特数字科技官网另列出从 2020 年研发谛听到 2022 年发布 1.0、2024 年升级 2.0 的产品节奏。",
+    "question": "这批专利能说明技术方向与署名合作。孙云云在谛听项目中的具体分工、目前的管理职位和股东身份仍需其他材料。",
+    "sources": [
+      {
+        "url": "http://www.som.zju.edu.cn/2017/0331/c63482a2000428/page.htm",
+        "title": "浙江大学管理学院 · ITP 创业琅琊榜，2017 年 3 月 31 日（统计至 3 月 29 日）"
+      },
+      {
+        "url": "http://www.som.zju.edu.cn/_upload/article/images/4a/51/9a8bd3cf48598d476404375f85c7/3f498263-3444-414a-b4e1-aaadd31a5c0e.jpg",
+        "title": "浙大管理学院 · 2017 年创业琅琊榜原图 19 / 21"
+      },
+      {
+        "title": "全国标准信息公共服务平台 · 安防拾音器通用技术要求，GA/T 1758—2020，起草单位与起草人",
+        "url": "https://std.samr.gov.cn/hb/search/stdHBDetailed?id=BC2064DD224FF6BCE05397BE0A0ADC11"
+      },
+      {
+        "title": "InfoComm 展会 · 2018 年首次参展的杭州艾力特音频及教室声音采集设备",
+        "url": "https://cloud.tencent.com.cn/developer/news/23553"
+      },
+      {
+        "title": "安防知识网 · 2014 年北京安博会专访杭州艾力特音频技术总经理任军军",
+        "url": "https://space.asmag.com.cn/space-news/76400.html"
+      },
+      {
+        "title": "行业会议 · 专业扬声器声学数据库筹备组扩大会议，杭州艾力特数字科技代表任军军",
+        "url": "https://www.elite-audio.com/news/zhuan-ye-yang-sheng-qi-sheng-xue-shu-ju-ku-chou-bei-zu-kuo-da-hui-yi-ji-di-yi-ci-gong-zuo-hui-yi1.html"
+      },
+      {
+        "title": "杭州艾力特数字科技 · 研发时间表，谛听 1.0、2.0 和 2026 年产品",
+        "url": "https://www.elite-audio.com/p/company.html"
+      },
+      {
+        "title": "国家知识产权局 · 温湿度显示屏授权公告首页，专利权人与发明人",
+        "url": "https://patentimages.storage.googleapis.com/78/a4/f6/d9b0c28a855cb1/CN221802963U.pdf#page=1"
+      },
+      {
+        "title": "国家知识产权局 · 无线麦拾音距离发明申请首页，申请人与发明人",
+        "url": "https://patentimages.storage.googleapis.com/6c/f2/01/f9b4b256399e96/CN114679647A.pdf#page=1"
+      },
+      {
+        "title": "转果果 · 实时监测喇叭阻抗，三位发明人与申请人",
+        "url": "https://www.imaibj.cn/patent/details/202511371676"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN111696515A/zh",
+        "title": "Google Patents · 一种用于教学录播的音频混音方法 · CN111696515A"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN111696515B/zh",
+        "title": "Google Patents · 一种用于教学录播的音频混音方法 · CN111696515B"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN114679647A/zh",
+        "title": "Google Patents · 无线麦拾音距离的确定方法、装置、设备及可读存储介质 · CN114679647A"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN114679647B/zh",
+        "title": "Google Patents · 无线麦拾音距离的确定方法、装置、设备及可读存储介质 · CN114679647B"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN122113693A/zh",
+        "title": "Google Patents · 一种基于虚声源法的会议声学仿真方法及系统 · CN122113693A"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN122113693B/zh",
+        "title": "Google Patents · 一种基于虚声源法的会议声学仿真方法及系统 · CN122113693B"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN221802963U/zh",
+        "title": "Google Patents · 一种具有吸入式风扇的温湿度显示屏装置 · CN221802963U"
+      },
+      {
+        "url": "https://patents.google.com/patent/CN121284471A/zh",
+        "title": "Google Patents · 一种实时监测喇叭阻抗的方法 · CN121284471A"
+      }
+    ]
   }
 ]

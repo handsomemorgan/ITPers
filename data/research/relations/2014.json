@@ -1898,5 +1898,41 @@
         "title": "浙江省教育厅｜省级教改备案项目第 12 项，程逵主持"
       }
     ]
+  },
+  {
+    "id": "2014-凌子昂",
+    "other": "",
+    "date": "2018-12-04",
+    "a": "凌子昂",
+    "relation": "创始合伙人",
+    "b": "BitBlock Capital",
+    "text": "论坛主办方的发言人记录与另一场活动嘉宾介绍相符。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "BitBlock Capital · 2018 年 12 月 4 日西安创投论坛回顾，凌子昂主题演讲",
+        "url": "https://cloud.tencent.com/developer/news/366329"
+      },
+      {
+        "title": "行业活动实录 · BitBlock Capital 合伙人凌子昂的嘉宾简介和提问",
+        "url": "https://www.sohu.com/a/234114135_99983297"
+      }
+    ]
+  },
+  {
+    "id": "2014-凌子昂",
+    "other": "",
+    "date": "2023-03-03",
+    "a": "凌子昂",
+    "relation": "报道所列联合创始人",
+    "b": "NFTGo",
+    "text": "按 RootData 高校创业专题发表时的说法。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "RootData 经 ChainCatcher 发布 · 高校创业团队，浙江大学一节，2023 年 3 月 3 日",
+        "url": "https://www.chaincatcher.com/article/2088613"
+      }
+    ]
   }
 ]

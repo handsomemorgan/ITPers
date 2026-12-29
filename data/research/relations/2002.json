@@ -728,6 +728,58 @@
     ]
   },
   {
+    "id": "2002-王文",
+    "other": "",
+    "date": "2018—2025",
+    "a": "Wen Wang",
+    "relation": "创意原型团队负责人",
+    "b": "Nestlé R&D Singapore",
+    "text": "任职起止年取自新加坡理工大学。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "新加坡理工大学｜Wen Wang",
+        "url": "https://www.singaporetech.edu.sg/directory/faculty/wen-wang"
+      }
+    ]
+  },
+  {
+    "id": "2002-王文",
+    "other": "2003-姚力宁",
+    "date": "2017—2021",
+    "a": "王文",
+    "relation": "共同发表食品设计研究",
+    "b": "姚力宁",
+    "text": "两人合作覆盖 CHI 2017、UIST 2019 和 Science Advances 2021。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "ACM CHI 2017 · Transformative Appetite 论文",
+        "url": "https://doi.org/10.1145/3025453.3026019"
+      },
+      {
+        "title": "Morphlour",
+        "url": "https://cir.nii.ac.jp/crid/1360868449270749056"
+      },
+      {
+        "title": "Morphing pasta and beyond.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33952522/"
+      },
+      {
+        "title": "《科研圈》署名科普，2017 年 6 月 13 日转载｜王文、姚力宁的强化班经历与论文中英文对照",
+        "url": "https://www.sohu.com/a/148427749_224832"
+      },
+      {
+        "title": "麻省理工学院 Tangible Media Group 出版目录｜Transformative Appetite 的六位作者",
+        "url": "https://tangible.media.mit.edu/papers/"
+      },
+      {
+        "title": "UIST 2019 · Morphlour 论文首页｜第八、九位作者为 Wen Wang 和 Lining Yao",
+        "url": "https://static1.squarespace.com/static/5fc1dbf8116eb00e3c52b568/t/5fc5e1196457125654077acf/1606803739637/morphlour.pdf#page=1"
+      }
+    ]
+  },
+  {
     "id": "2002-张洁",
     "other": "2012-许旸洋",
     "date": "2025 年度",
@@ -1964,6 +2016,30 @@
     ]
   },
   {
+    "id": "2002-王文",
+    "other": "",
+    "date": "2022–2024",
+    "a": "Wen Wang",
+    "relation": "与两位同事反复共同署名",
+    "b": "Ching Theng Tan、Seinn Lae Waing",
+    "text": "三份雀巢国际申请可对照。合作按各自文件记录，没有证据表明三人共同创办公司。",
+    "level": "直载",
+    "sources": [
+      {
+        "url": "https://patents.google.com/patent/WO2022253662A1/en",
+        "title": "WO2022253662A1 · Food or beverage ingredient composition"
+      },
+      {
+        "url": "https://patents.google.com/patent/WO2024084055A1/en",
+        "title": "WO2024084055A1 · LIQUID FOODSTUFF COMPRISING β-GLUCAN; HYDROLYSATE FROM AN OAT-BASED MATERIAL; AND RELATED METHODS"
+      },
+      {
+        "url": "https://patents.google.com/patent/WO2024213529A1/en",
+        "title": "WO2024213529A1 · Ready-to-drink plant-based beverages with improved stability"
+      }
+    ]
+  },
+  {
     "id": "2002-董霖",
     "other": "",
     "date": "2026-05-22",
@@ -2124,6 +2200,202 @@
       {
         "title": "每日互动｜募集说明书注册稿第 15 页，杭州应景、浙江个知的控制关系及曾用名",
         "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-10-27/f8f19001-c4a8-414e-82aa-54e68a8618e2.PDF#page=15"
+      }
+    ]
+  },
+  {
+    "id": "2002-沈杨",
+    "other": "",
+    "date": "2010-01",
+    "a": "沈杨",
+    "relation": "与何光明等共同出资设立",
+    "b": "杭州无端科技有限公司",
+    "text": "设立时两人的列示出资各为 475 万元。后来向管理团队转让部分权益。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "证监会 · 无端科技股本演变说明，PDF 第 3 页，杭州无端的九名设立股东",
+        "url": "https://www.csrc.gov.cn/csrc/c101803/c1006267/1006267/files/%E6%B5%99%E6%B1%9F%E6%97%A0%E7%AB%AF%E7%A7%91%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E5%85%B3%E4%BA%8E%E5%85%AC%E5%8F%B8%E8%AE%BE%E7%AB%8B%E4%BB%A5%E6%9D%A5%E8%82%A1%E6%9C%AC%E6%BC%94%E5%8F%98%E6%83%85%E5%86%B5%E7%9A%84%E8%AF%B4%E6%98%8E%E5%8F%8A%E5%85%B6%E8%91%A3%E4%BA%8B%E3%80%81%E7%9B%91%E4%BA%8B%E3%80%81%E9%AB%98%E7%BA%A7%E7%AE%A1%E7%90%86%E4%BA%BA%E5%91%98%E7%9A%84%E7%A1%AE%E8%AE%A4%E6%84%8F%E8%A7%81%EF%BC%882017%E5%B9%B412%E6%9C%8820%E6%97%A5%E6%8A%A5%E9%80%81%EF%BC%89.pdf#page=3"
+      },
+      {
+        "title": "证监会 · 无端科技股本演变说明，PDF 第 6 页，管理层激励的转让明细",
+        "url": "https://www.csrc.gov.cn/csrc/c101803/c1006267/1006267/files/%E6%B5%99%E6%B1%9F%E6%97%A0%E7%AB%AF%E7%A7%91%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E5%85%B3%E4%BA%8E%E5%85%AC%E5%8F%B8%E8%AE%BE%E7%AB%8B%E4%BB%A5%E6%9D%A5%E8%82%A1%E6%9C%AC%E6%BC%94%E5%8F%98%E6%83%85%E5%86%B5%E7%9A%84%E8%AF%B4%E6%98%8E%E5%8F%8A%E5%85%B6%E8%91%A3%E4%BA%8B%E3%80%81%E7%9B%91%E4%BA%8B%E3%80%81%E9%AB%98%E7%BA%A7%E7%AE%A1%E7%90%86%E4%BA%BA%E5%91%98%E7%9A%84%E7%A1%AE%E8%AE%A4%E6%84%8F%E8%A7%81%EF%BC%882017%E5%B9%B412%E6%9C%8820%E6%97%A5%E6%8A%A5%E9%80%81%EF%BC%89.pdf#page=6"
+      },
+      {
+        "title": "证监会 · 无端科技股本演变说明，PDF 第 7 页，激励与代持清理后的出资比例",
+        "url": "https://www.csrc.gov.cn/csrc/c101803/c1006267/1006267/files/%E6%B5%99%E6%B1%9F%E6%97%A0%E7%AB%AF%E7%A7%91%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E5%85%B3%E4%BA%8E%E5%85%AC%E5%8F%B8%E8%AE%BE%E7%AB%8B%E4%BB%A5%E6%9D%A5%E8%82%A1%E6%9C%AC%E6%BC%94%E5%8F%98%E6%83%85%E5%86%B5%E7%9A%84%E8%AF%B4%E6%98%8E%E5%8F%8A%E5%85%B6%E8%91%A3%E4%BA%8B%E3%80%81%E7%9B%91%E4%BA%8B%E3%80%81%E9%AB%98%E7%BA%A7%E7%AE%A1%E7%90%86%E4%BA%BA%E5%91%98%E7%9A%84%E7%A1%AE%E8%AE%A4%E6%84%8F%E8%A7%81%EF%BC%882017%E5%B9%B412%E6%9C%8820%E6%97%A5%E6%8A%A5%E9%80%81%EF%BC%89.pdf#page=7"
+      }
+    ]
+  },
+  {
+    "id": "2002-沈杨",
+    "other": "",
+    "date": "2016-03-30",
+    "a": "沈杨",
+    "relation": "向其转让无端老股",
+    "b": "国金天成",
+    "text": "老股转让价款 405 万元，与公司增资分列。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "证监会 · 无端科技股本演变说明，PDF 第 18 页，国金天成受让老股与认缴新股",
+        "url": "https://www.csrc.gov.cn/csrc/c101803/c1006267/1006267/files/%E6%B5%99%E6%B1%9F%E6%97%A0%E7%AB%AF%E7%A7%91%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E5%85%B3%E4%BA%8E%E5%85%AC%E5%8F%B8%E8%AE%BE%E7%AB%8B%E4%BB%A5%E6%9D%A5%E8%82%A1%E6%9C%AC%E6%BC%94%E5%8F%98%E6%83%85%E5%86%B5%E7%9A%84%E8%AF%B4%E6%98%8E%E5%8F%8A%E5%85%B6%E8%91%A3%E4%BA%8B%E3%80%81%E7%9B%91%E4%BA%8B%E3%80%81%E9%AB%98%E7%BA%A7%E7%AE%A1%E7%90%86%E4%BA%BA%E5%91%98%E7%9A%84%E7%A1%AE%E8%AE%A4%E6%84%8F%E8%A7%81%EF%BC%882017%E5%B9%B412%E6%9C%8820%E6%97%A5%E6%8A%A5%E9%80%81%EF%BC%89.pdf#page=18"
+      },
+      {
+        "title": "证监会 · 无端科技股本演变说明，PDF 第 19 页，2016 年 3 月增资后的出资表",
+        "url": "https://www.csrc.gov.cn/csrc/c101803/c1006267/1006267/files/%E6%B5%99%E6%B1%9F%E6%97%A0%E7%AB%AF%E7%A7%91%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E5%85%B3%E4%BA%8E%E5%85%AC%E5%8F%B8%E8%AE%BE%E7%AB%8B%E4%BB%A5%E6%9D%A5%E8%82%A1%E6%9C%AC%E6%BC%94%E5%8F%98%E6%83%85%E5%86%B5%E7%9A%84%E8%AF%B4%E6%98%8E%E5%8F%8A%E5%85%B6%E8%91%A3%E4%BA%8B%E3%80%81%E7%9B%91%E4%BA%8B%E3%80%81%E9%AB%98%E7%BA%A7%E7%AE%A1%E7%90%86%E4%BA%BA%E5%91%98%E7%9A%84%E7%A1%AE%E8%AE%A4%E6%84%8F%E8%A7%81%EF%BC%882017%E5%B9%B412%E6%9C%8820%E6%97%A5%E6%8A%A5%E9%80%81%EF%BC%89.pdf#page=19"
+      },
+      {
+        "title": "证监会 · 无端科技股本演变说明，PDF 第 20 页，出资支付与股份制改造",
+        "url": "https://www.csrc.gov.cn/csrc/c101803/c1006267/1006267/files/%E6%B5%99%E6%B1%9F%E6%97%A0%E7%AB%AF%E7%A7%91%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E5%85%B3%E4%BA%8E%E5%85%AC%E5%8F%B8%E8%AE%BE%E7%AB%8B%E4%BB%A5%E6%9D%A5%E8%82%A1%E6%9C%AC%E6%BC%94%E5%8F%98%E6%83%85%E5%86%B5%E7%9A%84%E8%AF%B4%E6%98%8E%E5%8F%8A%E5%85%B6%E8%91%A3%E4%BA%8B%E3%80%81%E7%9B%91%E4%BA%8B%E3%80%81%E9%AB%98%E7%BA%A7%E7%AE%A1%E7%90%86%E4%BA%BA%E5%91%98%E7%9A%84%E7%A1%AE%E8%AE%A4%E6%84%8F%E8%A7%81%EF%BC%882017%E5%B9%B412%E6%9C%8820%E6%97%A5%E6%8A%A5%E9%80%81%EF%BC%89.pdf#page=20"
+      }
+    ]
+  },
+  {
+    "id": "2002-沈杨",
+    "other": "",
+    "date": "2016-06",
+    "a": "沈杨",
+    "relation": "发起人、董事",
+    "b": "浙江无端科技股份有限公司",
+    "text": "持股和董事任期按改制及申报文件，未延用至今。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "证监会 · 无端科技股本演变说明，PDF 第 21 页，发起人持股、董事及一致行动安排",
+        "url": "https://www.csrc.gov.cn/csrc/c101803/c1006267/1006267/files/%E6%B5%99%E6%B1%9F%E6%97%A0%E7%AB%AF%E7%A7%91%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E5%85%B3%E4%BA%8E%E5%85%AC%E5%8F%B8%E8%AE%BE%E7%AB%8B%E4%BB%A5%E6%9D%A5%E8%82%A1%E6%9C%AC%E6%BC%94%E5%8F%98%E6%83%85%E5%86%B5%E7%9A%84%E8%AF%B4%E6%98%8E%E5%8F%8A%E5%85%B6%E8%91%A3%E4%BA%8B%E3%80%81%E7%9B%91%E4%BA%8B%E3%80%81%E9%AB%98%E7%BA%A7%E7%AE%A1%E7%90%86%E4%BA%BA%E5%91%98%E7%9A%84%E7%A1%AE%E8%AE%A4%E6%84%8F%E8%A7%81%EF%BC%882017%E5%B9%B412%E6%9C%8820%E6%97%A5%E6%8A%A5%E9%80%81%EF%BC%89.pdf#page=21"
+      },
+      {
+        "title": "无端科技创业板招股书申报稿 · 董事任期，PDF 第 230 页（企查查存档）",
+        "url": "https://qccdata.qichacha.com/ReportData/PDF/fe01a4f54faeda9afbd5c0e729c9b908.pdf#page=230"
+      }
+    ]
+  },
+  {
+    "id": "2002-陈博屹",
+    "other": "",
+    "date": "2014-05",
+    "a": "陈博屹",
+    "relation": "与吴亚伦共同设立",
+    "b": "孚尧能源科技（上海）有限公司",
+    "text": "章程各认缴 250 万元，后续等比例增资。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "禾望电气 2018-042 · 孚尧能源股本沿革，第 1 页，发起人和设立时出资",
+        "url": "https://static.cninfo.com.cn/finalpage/2018-05-24/1204997682.PDF#page=1"
+      },
+      {
+        "title": "禾望电气 2018-042 · 孚尧能源股本沿革，第 2 页，增资、中伏持股与四月转让",
+        "url": "https://static.cninfo.com.cn/finalpage/2018-05-24/1204997682.PDF#page=2"
+      }
+    ]
+  },
+  {
+    "id": "2002-陈博屹",
+    "other": "",
+    "date": "2018-04",
+    "a": "陈博屹",
+    "relation": "公告列为两家主体的投资人",
+    "b": "上海珩博企业管理中心、上海孚屹企业管理中心",
+    "text": "两家分别持有孚尧 24.225% 和 23.275%。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "禾望电气 2018-042 · 孚尧能源股本沿革，第 3 页，八家企业持股表和电站业务",
+        "url": "https://static.cninfo.com.cn/finalpage/2018-05-24/1204997682.PDF#page=3"
+      },
+      {
+        "title": "禾望电气 2018-051 · 交易对方上海珩博的投资人，PDF 第 2 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2018-06-16/1205063175.PDF#page=2"
+      },
+      {
+        "title": "禾望电气 2018-051 · 上海孚屹的投资人，PDF 第 3 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2018-06-16/1205063175.PDF#page=3"
+      }
+    ]
+  },
+  {
+    "id": "2002-陈博屹",
+    "other": "",
+    "date": "2020-11-13",
+    "a": "陈博屹",
+    "relation": "担任董事，回避关联交易表决",
+    "b": "深圳市禾望电气股份有限公司",
+    "text": "作为中伏的两位股东之一，亦在转让协议中单列为丙方。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "禾望电气 2020-113 · 交易关系、中伏股权与陈博屹的董事身份，PDF 第 2 页（新浪财经存档）",
+        "url": "https://file.finance.sina.com.cn/211.154.219.97%3A9494/MRGG/CNSESH_STOCK/2020/2020-11/2020-11-14/6724805.PDF#page=2"
+      },
+      {
+        "title": "禾望电气 2020-113 · 交易对方和交易作价，PDF 第 4 页（新浪财经存档）",
+        "url": "https://file.finance.sina.com.cn/211.154.219.97%3A9494/MRGG/CNSESH_STOCK/2020/2020-11/2020-11-14/6724805.PDF#page=4"
+      },
+      {
+        "title": "禾望电气 2020-113 · 关联董事回避表决，PDF 第 9 页（新浪财经存档）",
+        "url": "https://file.finance.sina.com.cn/211.154.219.97%3A9494/MRGG/CNSESH_STOCK/2020/2020-11/2020-11-14/6724805.PDF#page=9"
+      }
+    ]
+  },
+  {
+    "id": "2002-陈博屹",
+    "other": "",
+    "date": "2020-12",
+    "a": "深圳市禾望电气股份有限公司",
+    "relation": "向中伏能源科技集团转让孚尧能源 51% 股权",
+    "b": "中伏能源科技集团有限公司",
+    "text": "交易完成后，禾望不再合并孚尧报表。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "禾望电气 2020-113 · 交易关系、中伏股权与陈博屹的董事身份，PDF 第 2 页（新浪财经存档）",
+        "url": "https://file.finance.sina.com.cn/211.154.219.97%3A9494/MRGG/CNSESH_STOCK/2020/2020-11/2020-11-14/6724805.PDF#page=2"
+      },
+      {
+        "title": "禾望电气 2020-113 · 转让前孚尧的两名直接股东，PDF 第 3 页（新浪财经存档）",
+        "url": "https://file.finance.sina.com.cn/211.154.219.97%3A9494/MRGG/CNSESH_STOCK/2020/2020-11/2020-11-14/6724805.PDF#page=3"
+      },
+      {
+        "title": "财联社 · 禾望电气完成孚尧能源 51% 股权转让，2020 年 12 月 14 日",
+        "url": "https://www.cls.cn/detail/639769"
+      }
+    ]
+  },
+  {
+    "id": "2002-陈博屹",
+    "other": "",
+    "date": "2014-03 至 2021 年报",
+    "a": "陈博屹",
+    "relation": "先后出现在不同主体的任职表",
+    "b": "上海青昀新材料科技有限公司、江苏青昀新材料科技有限公司",
+    "text": "上海为执行董事，江苏为总经理、执行董事。不能用一个成立年份或一张股东表指代两地公司。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "禾望电气 2021 年报，第 44 页 · 上海青昀及中伏的任职",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN202203301556110956_1.pdf?1648672005000.pdf=#page=44"
+      },
+      {
+        "title": "禾望电气 2021 年报，第 45 页 · 江苏青昀、杭州青昀等主体的任职",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN202203301556110956_1.pdf?1648672005000.pdf=#page=45"
+      }
+    ]
+  },
+  {
+    "id": "2002-胡骏",
+    "other": "",
+    "date": "2016",
+    "a": "巍光科技 Wondergate",
+    "relation": "入选首批团队",
+    "b": "HTC Vive X",
+    "text": "团队从事虚拟现实影像的实景采集，报道列胡骏任 CEO、林凡任 CTO。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "极客公园 · Vive X 首批团队，巍光科技 CEO 的 Facebook 和 ProsperWorks 经历",
+        "url": "https://www.geekpark.net/news/216256"
       }
     ]
   }

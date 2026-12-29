@@ -11185,7 +11185,7 @@
   },
   {
     "id": "2008-赵融融",
-    "other": "",
+    "other": "2009-方惠",
     "firm": "杭州六木信息科技有限公司",
     "date": "工商汇总页，截止日未标",
     "holder": "方惠",
@@ -17630,5 +17630,2733 @@
       }
     ],
     "code": "E564"
+  },
+  {
+    "id": "2003-董宝军",
+    "other": "2003-董宝军",
+    "firm": "宁波蓝创投资管理中心（有限合伙）",
+    "date": "2017-03-25",
+    "holder": "董宝军",
+    "unit": "万元",
+    "total": 200,
+    "basis": "六名合伙人出资合计",
+    "direct": 4,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.02,
+    "viaPct": 0.0,
+    "allPct": 0.02,
+    "note": "只列与本档案有关的个人出资。按申报稿出资表记录，未披露个人投资回款。",
+    "sources": [
+      {
+        "title": "宁波震裕科技创业板招股说明书申报稿 · PDF 第 104 页｜宁波蓝创六名合伙人的出资表，第 6 项董宝军",
+        "url": "https://qccdata.qichacha.com/Disclosure/55e70ffd092857e4bf1e11c8d5cd09c9.pdf#page=104"
+      },
+      {
+        "title": "宁波震裕科技创业板招股说明书申报稿 · PDF 第 3 页｜签署日期为 2017 年 3 月 25 日",
+        "url": "https://qccdata.qichacha.com/Disclosure/55e70ffd092857e4bf1e11c8d5cd09c9.pdf#page=3"
+      }
+    ],
+    "code": "E565"
+  },
+  {
+    "id": "2005-苏颖",
+    "other": "",
+    "firm": "上海君陶信息科技有限公司",
+    "date": "36氪项目库，未列更新日",
+    "holder": "北京十月逸栈科技有限公司",
+    "unit": "万元人民币",
+    "total": 500,
+    "basis": "认缴额与注册资本",
+    "direct": 500,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 1.0,
+    "viaPct": 0.0,
+    "allPct": 1.0,
+    "note": "仅指公司的登记认缴份额。没有据此推算苏颖的间接权益，也未认定已实缴。",
+    "sources": [
+      {
+        "title": "36氪项目库 · 心意点点、上海君陶股东及苏颖职业经历",
+        "url": "https://pitchhub.36kr.com/project/1678433626518537"
+      },
+      {
+        "title": "企名片 · 上海君陶注册资本和心意点点团队",
+        "url": "https://s.qimingpian.com/company?id=1890ade7bc0b5b13855e1b4d516de662"
+      },
+      {
+        "title": "生日管家软件用户许可协议 · 开发主体，2021-01-01 生效",
+        "url": "https://m.shengri.cn/agreement.html"
+      }
+    ],
+    "code": "E566"
+  },
+  {
+    "id": "2005-苏颖",
+    "other": "",
+    "firm": "北京十月逸栈科技有限公司",
+    "date": "2017-08 法律意见书",
+    "holder": "北京东方华盖创业投资有限公司",
+    "unit": "百分点",
+    "total": 100,
+    "basis": "同期两家投资机构的直接股比",
+    "direct": 18.1337,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.181337,
+    "viaPct": 0.0,
+    "allPct": 0.181337,
+    "note": "同一份交易法律意见书分两处列出各机构对北京十月逸栈的投资，注册资本均为 401.2656 万元。只列其中两家机构，时点不同，不与上海君陶的项目库数据相乘。",
+    "sources": [
+      {
+        "title": "生日管家软件用户许可协议 · 开发主体，2021-01-01 生效",
+        "url": "https://m.shengri.cn/agreement.html"
+      },
+      {
+        "title": "36氪项目库 · 生日管家和心生集团 B1 轮报道摘要，2018-04-02",
+        "url": "https://pitchhub.36kr.com/project/2051862925945984"
+      },
+      {
+        "title": "广东星辰 2017 年 8 月出具的南方黑芝麻交易法律意见书 · 东方华盖其他投资，第 74 页",
+        "url": "https://qccdata.qichacha.com/Disclosure/e72883516712e33b11f735e575bccca2.pdf#page=74"
+      }
+    ],
+    "code": "E567"
+  },
+  {
+    "id": "2005-苏颖",
+    "other": "",
+    "firm": "北京十月逸栈科技有限公司",
+    "date": "2017-08 法律意见书",
+    "holder": "北京熙信永辉投资中心（有限合伙）",
+    "unit": "百分点",
+    "total": 100,
+    "basis": "同期两家投资机构的直接股比",
+    "direct": 3.01,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.0301,
+    "viaPct": 0.0,
+    "allPct": 0.0301,
+    "note": "同一份交易法律意见书分两处列出各机构对北京十月逸栈的投资，注册资本均为 401.2656 万元。只列其中两家机构，时点不同，不与上海君陶的项目库数据相乘。",
+    "sources": [
+      {
+        "title": "生日管家软件用户许可协议 · 开发主体，2021-01-01 生效",
+        "url": "https://m.shengri.cn/agreement.html"
+      },
+      {
+        "title": "36氪项目库 · 生日管家和心生集团 B1 轮报道摘要，2018-04-02",
+        "url": "https://pitchhub.36kr.com/project/2051862925945984"
+      },
+      {
+        "title": "同一法律意见书 · 北京熙信永辉其他投资，第 89 页",
+        "url": "https://qccdata.qichacha.com/Disclosure/e72883516712e33b11f735e575bccca2.pdf#page=89"
+      }
+    ],
+    "code": "E568"
+  },
+  {
+    "id": "2000-肖宇",
+    "other": "2000-肖宇",
+    "firm": "重庆易宠科技有限公司",
+    "date": "2022-10-26",
+    "holder": "肖宇",
+    "unit": "万元人民币",
+    "total": 413.899954,
+    "basis": "核查意见股东表持股金额",
+    "direct": 72.1978,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.17443297420612905,
+    "viaPct": 0.0,
+    "allPct": 0.17443297420612905,
+    "note": "列五名具名股东，其余股东合计 160.840529 万元，文件未逐一列名。该表并未披露个人实际缴款情况。",
+    "sources": [
+      {
+        "title": "中国银河证券 · 瑞普生物 2022 年新增日常关联交易核查意见，第 3 页，重庆易宠股东金额、实际控制人及杭州平台业务",
+        "url": "https://static.cninfo.com.cn/finalpage/2022-10-26/1214899199.PDF#page=3"
+      },
+      {
+        "title": "中国银河证券 · 瑞普生物 2022 年新增日常关联交易核查意见，第 2 页，关联交易预计额与重庆易宠法定代表人",
+        "url": "https://static.cninfo.com.cn/finalpage/2022-10-26/1214899199.PDF#page=2"
+      }
+    ],
+    "code": "E569"
+  },
+  {
+    "id": "2000-肖宇",
+    "other": "",
+    "firm": "重庆易宠科技有限公司",
+    "date": "2022-10-26",
+    "holder": "和谐成长二期（义乌）投资中心",
+    "unit": "万元人民币",
+    "total": 413.899954,
+    "basis": "核查意见股东表持股金额",
+    "direct": 72.0608,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.17410197634378088,
+    "viaPct": 0.0,
+    "allPct": 0.17410197634378088,
+    "note": "列五名具名股东，其余股东合计 160.840529 万元，文件未逐一列名。该表并未披露个人实际缴款情况。",
+    "sources": [
+      {
+        "title": "中国银河证券 · 瑞普生物 2022 年新增日常关联交易核查意见，第 3 页，重庆易宠股东金额、实际控制人及杭州平台业务",
+        "url": "https://static.cninfo.com.cn/finalpage/2022-10-26/1214899199.PDF#page=3"
+      },
+      {
+        "title": "中国银河证券 · 瑞普生物 2022 年新增日常关联交易核查意见，第 2 页，关联交易预计额与重庆易宠法定代表人",
+        "url": "https://static.cninfo.com.cn/finalpage/2022-10-26/1214899199.PDF#page=2"
+      }
+    ],
+    "code": "E570"
+  },
+  {
+    "id": "2000-肖宇",
+    "other": "",
+    "firm": "重庆易宠科技有限公司",
+    "date": "2022-10-26",
+    "holder": "天津华普海河生物医药产业基金合伙企业（有限合伙）",
+    "unit": "万元人民币",
+    "total": 413.899954,
+    "basis": "核查意见股东表持股金额",
+    "direct": 57.190825,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.13817548044472602,
+    "viaPct": 0.0,
+    "allPct": 0.13817548044472602,
+    "note": "列五名具名股东，其余股东合计 160.840529 万元，文件未逐一列名。该表并未披露个人实际缴款情况。",
+    "sources": [
+      {
+        "title": "中国银河证券 · 瑞普生物 2022 年新增日常关联交易核查意见，第 3 页，重庆易宠股东金额、实际控制人及杭州平台业务",
+        "url": "https://static.cninfo.com.cn/finalpage/2022-10-26/1214899199.PDF#page=3"
+      },
+      {
+        "title": "中国银河证券 · 瑞普生物 2022 年新增日常关联交易核查意见，第 2 页，关联交易预计额与重庆易宠法定代表人",
+        "url": "https://static.cninfo.com.cn/finalpage/2022-10-26/1214899199.PDF#page=2"
+      }
+    ],
+    "code": "E571"
+  },
+  {
+    "id": "2000-肖宇",
+    "other": "",
+    "firm": "重庆易宠科技有限公司",
+    "date": "2022-10-26",
+    "holder": "余振",
+    "unit": "万元人民币",
+    "total": 413.899954,
+    "basis": "核查意见股东表持股金额",
+    "direct": 27.4848,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.06640445289829629,
+    "viaPct": 0.0,
+    "allPct": 0.06640445289829629,
+    "note": "列五名具名股东，其余股东合计 160.840529 万元，文件未逐一列名。该表并未披露个人实际缴款情况。",
+    "sources": [
+      {
+        "title": "中国银河证券 · 瑞普生物 2022 年新增日常关联交易核查意见，第 3 页，重庆易宠股东金额、实际控制人及杭州平台业务",
+        "url": "https://static.cninfo.com.cn/finalpage/2022-10-26/1214899199.PDF#page=3"
+      },
+      {
+        "title": "中国银河证券 · 瑞普生物 2022 年新增日常关联交易核查意见，第 2 页，关联交易预计额与重庆易宠法定代表人",
+        "url": "https://static.cninfo.com.cn/finalpage/2022-10-26/1214899199.PDF#page=2"
+      }
+    ],
+    "code": "E572"
+  },
+  {
+    "id": "2000-肖宇",
+    "other": "",
+    "firm": "重庆易宠科技有限公司",
+    "date": "2022-10-26",
+    "holder": "王刚",
+    "unit": "万元人民币",
+    "total": 413.899954,
+    "basis": "核查意见股东表持股金额",
+    "direct": 24.1252,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.0582875155381148,
+    "viaPct": 0.0,
+    "allPct": 0.0582875155381148,
+    "note": "列五名具名股东，其余股东合计 160.840529 万元，文件未逐一列名。该表并未披露个人实际缴款情况。",
+    "sources": [
+      {
+        "title": "中国银河证券 · 瑞普生物 2022 年新增日常关联交易核查意见，第 3 页，重庆易宠股东金额、实际控制人及杭州平台业务",
+        "url": "https://static.cninfo.com.cn/finalpage/2022-10-26/1214899199.PDF#page=3"
+      },
+      {
+        "title": "中国银河证券 · 瑞普生物 2022 年新增日常关联交易核查意见，第 2 页，关联交易预计额与重庆易宠法定代表人",
+        "url": "https://static.cninfo.com.cn/finalpage/2022-10-26/1214899199.PDF#page=2"
+      }
+    ],
+    "code": "E573"
+  },
+  {
+    "id": "2000-肖宇",
+    "other": "",
+    "firm": "杭州易宠科技有限公司",
+    "date": "2022-09 报道，另有未标更新日的企业索引",
+    "holder": "重庆易宠科技有限公司",
+    "unit": "百分点",
+    "total": 100,
+    "basis": "登记直接股比",
+    "direct": 100,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 1.0,
+    "viaPct": 0.0,
+    "allPct": 1.0,
+    "note": "媒体写明重庆易宠为唯一股东，企业索引列 100%。没有归入任何自然人名下。",
+    "sources": [
+      {
+        "title": "界面转载宠业光年 · 杭州易宠成立时间、股东和法定代表人，2022-09-05",
+        "url": "https://www.jiemian.com/article/8025254.html"
+      },
+      {
+        "title": "innoHere · 重庆易宠主要人员及杭州易宠股权信息",
+        "url": "https://innohere.com/ir/121682/frame.html"
+      }
+    ],
+    "code": "E574"
+  },
+  {
+    "id": "2002-沈杨",
+    "other": "2002-沈杨",
+    "firm": "杭州无端科技有限公司",
+    "date": "2010-01-18",
+    "holder": "沈杨",
+    "unit": "万元",
+    "total": 1000,
+    "basis": "变更后公司注册资本及股东出资表",
+    "direct": 475,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.475,
+    "viaPct": 0.0,
+    "allPct": 0.475,
+    "note": "同一企业的不同历史时点。按原表所列数值折算，比例有尾数差异，以申报稿为准。",
+    "sources": [
+      {
+        "title": "证监会 · 无端科技股本演变说明，PDF 第 3 页，杭州无端的九名设立股东",
+        "url": "https://www.csrc.gov.cn/csrc/c101803/c1006267/1006267/files/%E6%B5%99%E6%B1%9F%E6%97%A0%E7%AB%AF%E7%A7%91%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E5%85%B3%E4%BA%8E%E5%85%AC%E5%8F%B8%E8%AE%BE%E7%AB%8B%E4%BB%A5%E6%9D%A5%E8%82%A1%E6%9C%AC%E6%BC%94%E5%8F%98%E6%83%85%E5%86%B5%E7%9A%84%E8%AF%B4%E6%98%8E%E5%8F%8A%E5%85%B6%E8%91%A3%E4%BA%8B%E3%80%81%E7%9B%91%E4%BA%8B%E3%80%81%E9%AB%98%E7%BA%A7%E7%AE%A1%E7%90%86%E4%BA%BA%E5%91%98%E7%9A%84%E7%A1%AE%E8%AE%A4%E6%84%8F%E8%A7%81%EF%BC%882017%E5%B9%B412%E6%9C%8820%E6%97%A5%E6%8A%A5%E9%80%81%EF%BC%89.pdf#page=3"
+      },
+      {
+        "title": "证监会 · 无端科技股本演变说明，PDF 第 4 页，出资复核说明及六项代持还原",
+        "url": "https://www.csrc.gov.cn/csrc/c101803/c1006267/1006267/files/%E6%B5%99%E6%B1%9F%E6%97%A0%E7%AB%AF%E7%A7%91%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E5%85%B3%E4%BA%8E%E5%85%AC%E5%8F%B8%E8%AE%BE%E7%AB%8B%E4%BB%A5%E6%9D%A5%E8%82%A1%E6%9C%AC%E6%BC%94%E5%8F%98%E6%83%85%E5%86%B5%E7%9A%84%E8%AF%B4%E6%98%8E%E5%8F%8A%E5%85%B6%E8%91%A3%E4%BA%8B%E3%80%81%E7%9B%91%E4%BA%8B%E3%80%81%E9%AB%98%E7%BA%A7%E7%AE%A1%E7%90%86%E4%BA%BA%E5%91%98%E7%9A%84%E7%A1%AE%E8%AE%A4%E6%84%8F%E8%A7%81%EF%BC%882017%E5%B9%B412%E6%9C%8820%E6%97%A5%E6%8A%A5%E9%80%81%EF%BC%89.pdf#page=4"
+      }
+    ],
+    "code": "E575"
+  },
+  {
+    "id": "2002-沈杨",
+    "other": "2002-沈杨",
+    "firm": "杭州无端科技有限公司",
+    "date": "2013-08-19",
+    "holder": "沈杨",
+    "unit": "万元",
+    "total": 1000,
+    "basis": "变更后公司注册资本及股东出资表",
+    "direct": 477.5,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.4775,
+    "viaPct": 0.0,
+    "allPct": 0.4775,
+    "note": "同一企业的不同历史时点。按原表所列数值折算，比例有尾数差异，以申报稿为准。",
+    "sources": [
+      {
+        "title": "证监会 · 无端科技股本演变说明，PDF 第 5 页，第一次股权转让与出资表",
+        "url": "https://www.csrc.gov.cn/csrc/c101803/c1006267/1006267/files/%E6%B5%99%E6%B1%9F%E6%97%A0%E7%AB%AF%E7%A7%91%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E5%85%B3%E4%BA%8E%E5%85%AC%E5%8F%B8%E8%AE%BE%E7%AB%8B%E4%BB%A5%E6%9D%A5%E8%82%A1%E6%9C%AC%E6%BC%94%E5%8F%98%E6%83%85%E5%86%B5%E7%9A%84%E8%AF%B4%E6%98%8E%E5%8F%8A%E5%85%B6%E8%91%A3%E4%BA%8B%E3%80%81%E7%9B%91%E4%BA%8B%E3%80%81%E9%AB%98%E7%BA%A7%E7%AE%A1%E7%90%86%E4%BA%BA%E5%91%98%E7%9A%84%E7%A1%AE%E8%AE%A4%E6%84%8F%E8%A7%81%EF%BC%882017%E5%B9%B412%E6%9C%8820%E6%97%A5%E6%8A%A5%E9%80%81%EF%BC%89.pdf#page=5"
+      }
+    ],
+    "code": "E576"
+  },
+  {
+    "id": "2002-沈杨",
+    "other": "2002-沈杨",
+    "firm": "杭州无端科技有限公司",
+    "date": "2014-06-03",
+    "holder": "沈杨",
+    "unit": "万元",
+    "total": 1000,
+    "basis": "变更后公司注册资本及股东出资表",
+    "direct": 156.185,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.156185,
+    "viaPct": 0.0,
+    "allPct": 0.156185,
+    "note": "同一企业的不同历史时点。按原表所列数值折算，比例有尾数差异，以申报稿为准。",
+    "sources": [
+      {
+        "title": "证监会 · 无端科技股本演变说明，PDF 第 6 页，管理层激励的转让明细",
+        "url": "https://www.csrc.gov.cn/csrc/c101803/c1006267/1006267/files/%E6%B5%99%E6%B1%9F%E6%97%A0%E7%AB%AF%E7%A7%91%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E5%85%B3%E4%BA%8E%E5%85%AC%E5%8F%B8%E8%AE%BE%E7%AB%8B%E4%BB%A5%E6%9D%A5%E8%82%A1%E6%9C%AC%E6%BC%94%E5%8F%98%E6%83%85%E5%86%B5%E7%9A%84%E8%AF%B4%E6%98%8E%E5%8F%8A%E5%85%B6%E8%91%A3%E4%BA%8B%E3%80%81%E7%9B%91%E4%BA%8B%E3%80%81%E9%AB%98%E7%BA%A7%E7%AE%A1%E7%90%86%E4%BA%BA%E5%91%98%E7%9A%84%E7%A1%AE%E8%AE%A4%E6%84%8F%E8%A7%81%EF%BC%882017%E5%B9%B412%E6%9C%8820%E6%97%A5%E6%8A%A5%E9%80%81%EF%BC%89.pdf#page=6"
+      },
+      {
+        "title": "证监会 · 无端科技股本演变说明，PDF 第 7 页，激励与代持清理后的出资比例",
+        "url": "https://www.csrc.gov.cn/csrc/c101803/c1006267/1006267/files/%E6%B5%99%E6%B1%9F%E6%97%A0%E7%AB%AF%E7%A7%91%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E5%85%B3%E4%BA%8E%E5%85%AC%E5%8F%B8%E8%AE%BE%E7%AB%8B%E4%BB%A5%E6%9D%A5%E8%82%A1%E6%9C%AC%E6%BC%94%E5%8F%98%E6%83%85%E5%86%B5%E7%9A%84%E8%AF%B4%E6%98%8E%E5%8F%8A%E5%85%B6%E8%91%A3%E4%BA%8B%E3%80%81%E7%9B%91%E4%BA%8B%E3%80%81%E9%AB%98%E7%BA%A7%E7%AE%A1%E7%90%86%E4%BA%BA%E5%91%98%E7%9A%84%E7%A1%AE%E8%AE%A4%E6%84%8F%E8%A7%81%EF%BC%882017%E5%B9%B412%E6%9C%8820%E6%97%A5%E6%8A%A5%E9%80%81%EF%BC%89.pdf#page=7"
+      }
+    ],
+    "code": "E577"
+  },
+  {
+    "id": "2002-沈杨",
+    "other": "2002-沈杨",
+    "firm": "杭州无端科技有限公司",
+    "date": "2014-07-09",
+    "holder": "沈杨",
+    "unit": "万元",
+    "total": 1000,
+    "basis": "变更后公司注册资本及股东出资表",
+    "direct": 137.4,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.1374,
+    "viaPct": 0.0,
+    "allPct": 0.1374,
+    "note": "同一企业的不同历史时点。按原表所列数值折算，比例有尾数差异，以申报稿为准。",
+    "sources": [
+      {
+        "title": "证监会 · 无端科技股本演变说明，PDF 第 8 页，国金天使入股的交易明细",
+        "url": "https://www.csrc.gov.cn/csrc/c101803/c1006267/1006267/files/%E6%B5%99%E6%B1%9F%E6%97%A0%E7%AB%AF%E7%A7%91%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E5%85%B3%E4%BA%8E%E5%85%AC%E5%8F%B8%E8%AE%BE%E7%AB%8B%E4%BB%A5%E6%9D%A5%E8%82%A1%E6%9C%AC%E6%BC%94%E5%8F%98%E6%83%85%E5%86%B5%E7%9A%84%E8%AF%B4%E6%98%8E%E5%8F%8A%E5%85%B6%E8%91%A3%E4%BA%8B%E3%80%81%E7%9B%91%E4%BA%8B%E3%80%81%E9%AB%98%E7%BA%A7%E7%AE%A1%E7%90%86%E4%BA%BA%E5%91%98%E7%9A%84%E7%A1%AE%E8%AE%A4%E6%84%8F%E8%A7%81%EF%BC%882017%E5%B9%B412%E6%9C%8820%E6%97%A5%E6%8A%A5%E9%80%81%EF%BC%89.pdf#page=8"
+      },
+      {
+        "title": "证监会 · 无端科技股本演变说明，PDF 第 9 页，2014 年 7 月变更后出资表",
+        "url": "https://www.csrc.gov.cn/csrc/c101803/c1006267/1006267/files/%E6%B5%99%E6%B1%9F%E6%97%A0%E7%AB%AF%E7%A7%91%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E5%85%B3%E4%BA%8E%E5%85%AC%E5%8F%B8%E8%AE%BE%E7%AB%8B%E4%BB%A5%E6%9D%A5%E8%82%A1%E6%9C%AC%E6%BC%94%E5%8F%98%E6%83%85%E5%86%B5%E7%9A%84%E8%AF%B4%E6%98%8E%E5%8F%8A%E5%85%B6%E8%91%A3%E4%BA%8B%E3%80%81%E7%9B%91%E4%BA%8B%E3%80%81%E9%AB%98%E7%BA%A7%E7%AE%A1%E7%90%86%E4%BA%BA%E5%91%98%E7%9A%84%E7%A1%AE%E8%AE%A4%E6%84%8F%E8%A7%81%EF%BC%882017%E5%B9%B412%E6%9C%8820%E6%97%A5%E6%8A%A5%E9%80%81%EF%BC%89.pdf#page=9"
+      }
+    ],
+    "code": "E578"
+  },
+  {
+    "id": "2002-沈杨",
+    "other": "2002-沈杨",
+    "firm": "杭州无端科技有限公司",
+    "date": "2014-11-26",
+    "holder": "沈杨",
+    "unit": "万元",
+    "total": 1000,
+    "basis": "变更后公司注册资本及股东出资表",
+    "direct": 125,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.125,
+    "viaPct": 0.0,
+    "allPct": 0.125,
+    "note": "同一企业的不同历史时点。按原表所列数值折算，比例有尾数差异，以申报稿为准。",
+    "sources": [
+      {
+        "title": "证监会 · 无端科技股本演变说明，PDF 第 10 页，2014 年 11 月转让明细",
+        "url": "https://www.csrc.gov.cn/csrc/c101803/c1006267/1006267/files/%E6%B5%99%E6%B1%9F%E6%97%A0%E7%AB%AF%E7%A7%91%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E5%85%B3%E4%BA%8E%E5%85%AC%E5%8F%B8%E8%AE%BE%E7%AB%8B%E4%BB%A5%E6%9D%A5%E8%82%A1%E6%9C%AC%E6%BC%94%E5%8F%98%E6%83%85%E5%86%B5%E7%9A%84%E8%AF%B4%E6%98%8E%E5%8F%8A%E5%85%B6%E8%91%A3%E4%BA%8B%E3%80%81%E7%9B%91%E4%BA%8B%E3%80%81%E9%AB%98%E7%BA%A7%E7%AE%A1%E7%90%86%E4%BA%BA%E5%91%98%E7%9A%84%E7%A1%AE%E8%AE%A4%E6%84%8F%E8%A7%81%EF%BC%882017%E5%B9%B412%E6%9C%8820%E6%97%A5%E6%8A%A5%E9%80%81%EF%BC%89.pdf#page=10"
+      },
+      {
+        "title": "证监会 · 无端科技股本演变说明，PDF 第 11 页，2014 年 11 月变更后出资表",
+        "url": "https://www.csrc.gov.cn/csrc/c101803/c1006267/1006267/files/%E6%B5%99%E6%B1%9F%E6%97%A0%E7%AB%AF%E7%A7%91%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E5%85%B3%E4%BA%8E%E5%85%AC%E5%8F%B8%E8%AE%BE%E7%AB%8B%E4%BB%A5%E6%9D%A5%E8%82%A1%E6%9C%AC%E6%BC%94%E5%8F%98%E6%83%85%E5%86%B5%E7%9A%84%E8%AF%B4%E6%98%8E%E5%8F%8A%E5%85%B6%E8%91%A3%E4%BA%8B%E3%80%81%E7%9B%91%E4%BA%8B%E3%80%81%E9%AB%98%E7%BA%A7%E7%AE%A1%E7%90%86%E4%BA%BA%E5%91%98%E7%9A%84%E7%A1%AE%E8%AE%A4%E6%84%8F%E8%A7%81%EF%BC%882017%E5%B9%B412%E6%9C%8820%E6%97%A5%E6%8A%A5%E9%80%81%EF%BC%89.pdf#page=11"
+      }
+    ],
+    "code": "E579"
+  },
+  {
+    "id": "2002-沈杨",
+    "other": "2002-沈杨",
+    "firm": "杭州无端科技有限公司",
+    "date": "2015-12-29",
+    "holder": "沈杨",
+    "unit": "万元",
+    "total": 1111.1111,
+    "basis": "变更后公司注册资本及股东出资表",
+    "direct": 125,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.11250000112500001,
+    "viaPct": 0.0,
+    "allPct": 0.11250000112500001,
+    "note": "同一企业的不同历史时点。按原表所列数值折算，比例有尾数差异，以申报稿为准。",
+    "sources": [
+      {
+        "title": "证监会 · 无端科技股本演变说明，PDF 第 14 页，维萨投资认购新增注册资本",
+        "url": "https://www.csrc.gov.cn/csrc/c101803/c1006267/1006267/files/%E6%B5%99%E6%B1%9F%E6%97%A0%E7%AB%AF%E7%A7%91%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E5%85%B3%E4%BA%8E%E5%85%AC%E5%8F%B8%E8%AE%BE%E7%AB%8B%E4%BB%A5%E6%9D%A5%E8%82%A1%E6%9C%AC%E6%BC%94%E5%8F%98%E6%83%85%E5%86%B5%E7%9A%84%E8%AF%B4%E6%98%8E%E5%8F%8A%E5%85%B6%E8%91%A3%E4%BA%8B%E3%80%81%E7%9B%91%E4%BA%8B%E3%80%81%E9%AB%98%E7%BA%A7%E7%AE%A1%E7%90%86%E4%BA%BA%E5%91%98%E7%9A%84%E7%A1%AE%E8%AE%A4%E6%84%8F%E8%A7%81%EF%BC%882017%E5%B9%B412%E6%9C%8820%E6%97%A5%E6%8A%A5%E9%80%81%EF%BC%89.pdf#page=14"
+      }
+    ],
+    "code": "E580"
+  },
+  {
+    "id": "2002-沈杨",
+    "other": "2002-沈杨",
+    "firm": "杭州无端科技有限公司",
+    "date": "2016-03-30",
+    "holder": "沈杨",
+    "unit": "万元",
+    "total": 1133.7868,
+    "basis": "变更后公司注册资本及股东出资表",
+    "direct": 121.1735,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.10687503153150134,
+    "viaPct": 0.0,
+    "allPct": 0.10687503153150134,
+    "note": "同一企业的不同历史时点。按原表所列数值折算，比例有尾数差异，以申报稿为准。",
+    "sources": [
+      {
+        "title": "证监会 · 无端科技股本演变说明，PDF 第 18 页，国金天成受让老股与认缴新股",
+        "url": "https://www.csrc.gov.cn/csrc/c101803/c1006267/1006267/files/%E6%B5%99%E6%B1%9F%E6%97%A0%E7%AB%AF%E7%A7%91%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E5%85%B3%E4%BA%8E%E5%85%AC%E5%8F%B8%E8%AE%BE%E7%AB%8B%E4%BB%A5%E6%9D%A5%E8%82%A1%E6%9C%AC%E6%BC%94%E5%8F%98%E6%83%85%E5%86%B5%E7%9A%84%E8%AF%B4%E6%98%8E%E5%8F%8A%E5%85%B6%E8%91%A3%E4%BA%8B%E3%80%81%E7%9B%91%E4%BA%8B%E3%80%81%E9%AB%98%E7%BA%A7%E7%AE%A1%E7%90%86%E4%BA%BA%E5%91%98%E7%9A%84%E7%A1%AE%E8%AE%A4%E6%84%8F%E8%A7%81%EF%BC%882017%E5%B9%B412%E6%9C%8820%E6%97%A5%E6%8A%A5%E9%80%81%EF%BC%89.pdf#page=18"
+      },
+      {
+        "title": "证监会 · 无端科技股本演变说明，PDF 第 19 页，2016 年 3 月增资后的出资表",
+        "url": "https://www.csrc.gov.cn/csrc/c101803/c1006267/1006267/files/%E6%B5%99%E6%B1%9F%E6%97%A0%E7%AB%AF%E7%A7%91%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E5%85%B3%E4%BA%8E%E5%85%AC%E5%8F%B8%E8%AE%BE%E7%AB%8B%E4%BB%A5%E6%9D%A5%E8%82%A1%E6%9C%AC%E6%BC%94%E5%8F%98%E6%83%85%E5%86%B5%E7%9A%84%E8%AF%B4%E6%98%8E%E5%8F%8A%E5%85%B6%E8%91%A3%E4%BA%8B%E3%80%81%E7%9B%91%E4%BA%8B%E3%80%81%E9%AB%98%E7%BA%A7%E7%AE%A1%E7%90%86%E4%BA%BA%E5%91%98%E7%9A%84%E7%A1%AE%E8%AE%A4%E6%84%8F%E8%A7%81%EF%BC%882017%E5%B9%B412%E6%9C%8820%E6%97%A5%E6%8A%A5%E9%80%81%EF%BC%89.pdf#page=19"
+      }
+    ],
+    "code": "E581"
+  },
+  {
+    "id": "2002-沈杨",
+    "other": "2002-沈杨",
+    "firm": "浙江无端科技股份有限公司",
+    "date": "2016-06-02",
+    "holder": "沈杨",
+    "unit": "万股",
+    "total": 5000,
+    "basis": "股份制改造后发起人股数",
+    "direct": 534.3751,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.10687502,
+    "viaPct": 0.0,
+    "allPct": 0.10687502,
+    "note": "同一企业的不同历史时点。按原表所列数值折算，比例有尾数差异，以申报稿为准。",
+    "sources": [
+      {
+        "title": "证监会 · 无端科技股本演变说明，PDF 第 20 页，出资支付与股份制改造",
+        "url": "https://www.csrc.gov.cn/csrc/c101803/c1006267/1006267/files/%E6%B5%99%E6%B1%9F%E6%97%A0%E7%AB%AF%E7%A7%91%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E5%85%B3%E4%BA%8E%E5%85%AC%E5%8F%B8%E8%AE%BE%E7%AB%8B%E4%BB%A5%E6%9D%A5%E8%82%A1%E6%9C%AC%E6%BC%94%E5%8F%98%E6%83%85%E5%86%B5%E7%9A%84%E8%AF%B4%E6%98%8E%E5%8F%8A%E5%85%B6%E8%91%A3%E4%BA%8B%E3%80%81%E7%9B%91%E4%BA%8B%E3%80%81%E9%AB%98%E7%BA%A7%E7%AE%A1%E7%90%86%E4%BA%BA%E5%91%98%E7%9A%84%E7%A1%AE%E8%AE%A4%E6%84%8F%E8%A7%81%EF%BC%882017%E5%B9%B412%E6%9C%8820%E6%97%A5%E6%8A%A5%E9%80%81%EF%BC%89.pdf#page=20"
+      },
+      {
+        "title": "证监会 · 无端科技股本演变说明，PDF 第 21 页，发起人持股、董事及一致行动安排",
+        "url": "https://www.csrc.gov.cn/csrc/c101803/c1006267/1006267/files/%E6%B5%99%E6%B1%9F%E6%97%A0%E7%AB%AF%E7%A7%91%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E5%85%B3%E4%BA%8E%E5%85%AC%E5%8F%B8%E8%AE%BE%E7%AB%8B%E4%BB%A5%E6%9D%A5%E8%82%A1%E6%9C%AC%E6%BC%94%E5%8F%98%E6%83%85%E5%86%B5%E7%9A%84%E8%AF%B4%E6%98%8E%E5%8F%8A%E5%85%B6%E8%91%A3%E4%BA%8B%E3%80%81%E7%9B%91%E4%BA%8B%E3%80%81%E9%AB%98%E7%BA%A7%E7%AE%A1%E7%90%86%E4%BA%BA%E5%91%98%E7%9A%84%E7%A1%AE%E8%AE%A4%E6%84%8F%E8%A7%81%EF%BC%882017%E5%B9%B412%E6%9C%8820%E6%97%A5%E6%8A%A5%E9%80%81%EF%BC%89.pdf#page=21"
+      }
+    ],
+    "code": "E582"
+  },
+  {
+    "id": "2001-张吉",
+    "other": "2001-张吉",
+    "firm": "浙江爬爬婴幼儿用品有限公司",
+    "date": "核准日 2025-09-10",
+    "holder": "张吉",
+    "unit": "万元",
+    "total": 2502.5,
+    "basis": "企业信息页四名股东的认缴额",
+    "direct": 595.595,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.238,
+    "viaPct": 0.0,
+    "allPct": 0.238,
+    "note": "企业信息平台页面所示。核准日未必是持股变更日，实缴栏未给数额。",
+    "sources": [
+      {
+        "title": "水滴点评 · 浙江爬爬婴幼儿用品有限公司，股东、主要成员与核准日",
+        "url": "https://www.shuididp.cn/yp-1b448f77456df5b52ad10b12a7545935.html"
+      }
+    ],
+    "code": "E583"
+  },
+  {
+    "id": "2001-张吉",
+    "other": "",
+    "firm": "浙江爬爬婴幼儿用品有限公司",
+    "date": "核准日 2025-09-10",
+    "holder": "杭州青虎投资管理合伙企业（有限合伙）",
+    "unit": "万元",
+    "total": 2502.5,
+    "basis": "企业信息页四名股东的认缴额",
+    "direct": 225.225,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.09,
+    "viaPct": 0.0,
+    "allPct": 0.09,
+    "note": "企业信息平台页面所示。核准日未必是持股变更日，实缴栏未给数额。",
+    "sources": [
+      {
+        "title": "水滴点评 · 浙江爬爬婴幼儿用品有限公司，股东、主要成员与核准日",
+        "url": "https://www.shuididp.cn/yp-1b448f77456df5b52ad10b12a7545935.html"
+      }
+    ],
+    "code": "E584"
+  },
+  {
+    "id": "2001-张吉",
+    "other": "",
+    "firm": "浙江爬爬婴幼儿用品有限公司",
+    "date": "核准日 2025-09-10",
+    "holder": "爬爬（杭州）产业控股有限公司",
+    "unit": "万元",
+    "total": 2502.5,
+    "basis": "企业信息页四名股东的认缴额",
+    "direct": 1276.275,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.51,
+    "viaPct": 0.0,
+    "allPct": 0.51,
+    "note": "企业信息平台页面所示。核准日未必是持股变更日，实缴栏未给数额。",
+    "sources": [
+      {
+        "title": "水滴点评 · 浙江爬爬婴幼儿用品有限公司，股东、主要成员与核准日",
+        "url": "https://www.shuididp.cn/yp-1b448f77456df5b52ad10b12a7545935.html"
+      }
+    ],
+    "code": "E585"
+  },
+  {
+    "id": "2001-张吉",
+    "other": "",
+    "firm": "浙江爬爬婴幼儿用品有限公司",
+    "date": "核准日 2025-09-10",
+    "holder": "胡巍",
+    "unit": "万元",
+    "total": 2502.5,
+    "basis": "企业信息页四名股东的认缴额",
+    "direct": 405.405,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.162,
+    "viaPct": 0.0,
+    "allPct": 0.162,
+    "note": "企业信息平台页面所示。核准日未必是持股变更日，实缴栏未给数额。",
+    "sources": [
+      {
+        "title": "水滴点评 · 浙江爬爬婴幼儿用品有限公司，股东、主要成员与核准日",
+        "url": "https://www.shuididp.cn/yp-1b448f77456df5b52ad10b12a7545935.html"
+      }
+    ],
+    "code": "E586"
+  },
+  {
+    "id": "2002-陈博屹",
+    "other": "2002-陈博屹",
+    "firm": "孚尧能源科技（上海）有限公司",
+    "date": "2014-05-19",
+    "holder": "陈博屹",
+    "unit": "万元",
+    "total": 500,
+    "basis": "章程及增资决定中的认缴额",
+    "direct": 250,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.5,
+    "viaPct": 0.0,
+    "allPct": 0.5,
+    "note": "章程或决议日期。仅表示该次变更后的登记比例。",
+    "sources": [
+      {
+        "title": "禾望电气 2018-042 · 孚尧能源股本沿革，第 1 页，发起人和设立时出资",
+        "url": "https://static.cninfo.com.cn/finalpage/2018-05-24/1204997682.PDF#page=1"
+      }
+    ],
+    "code": "E587"
+  },
+  {
+    "id": "2002-陈博屹",
+    "other": "",
+    "firm": "孚尧能源科技（上海）有限公司",
+    "date": "2014-05-19",
+    "holder": "吴亚伦",
+    "unit": "万元",
+    "total": 500,
+    "basis": "章程及增资决定中的认缴额",
+    "direct": 250,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.5,
+    "viaPct": 0.0,
+    "allPct": 0.5,
+    "note": "章程或决议日期。仅表示该次变更后的登记比例。",
+    "sources": [
+      {
+        "title": "禾望电气 2018-042 · 孚尧能源股本沿革，第 1 页，发起人和设立时出资",
+        "url": "https://static.cninfo.com.cn/finalpage/2018-05-24/1204997682.PDF#page=1"
+      }
+    ],
+    "code": "E588"
+  },
+  {
+    "id": "2002-陈博屹",
+    "other": "2002-陈博屹",
+    "firm": "孚尧能源科技（上海）有限公司",
+    "date": "2014-10-08",
+    "holder": "陈博屹",
+    "unit": "万元",
+    "total": 5000,
+    "basis": "章程及增资决定中的认缴额",
+    "direct": 2500,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.5,
+    "viaPct": 0.0,
+    "allPct": 0.5,
+    "note": "章程或决议日期。仅表示该次变更后的登记比例。",
+    "sources": [
+      {
+        "title": "禾望电气 2018-042 · 孚尧能源股本沿革，第 2 页，增资、中伏持股与四月转让",
+        "url": "https://static.cninfo.com.cn/finalpage/2018-05-24/1204997682.PDF#page=2"
+      }
+    ],
+    "code": "E589"
+  },
+  {
+    "id": "2002-陈博屹",
+    "other": "",
+    "firm": "孚尧能源科技（上海）有限公司",
+    "date": "2014-10-08",
+    "holder": "吴亚伦",
+    "unit": "万元",
+    "total": 5000,
+    "basis": "章程及增资决定中的认缴额",
+    "direct": 2500,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.5,
+    "viaPct": 0.0,
+    "allPct": 0.5,
+    "note": "章程或决议日期。仅表示该次变更后的登记比例。",
+    "sources": [
+      {
+        "title": "禾望电气 2018-042 · 孚尧能源股本沿革，第 2 页，增资、中伏持股与四月转让",
+        "url": "https://static.cninfo.com.cn/finalpage/2018-05-24/1204997682.PDF#page=2"
+      }
+    ],
+    "code": "E590"
+  },
+  {
+    "id": "2002-陈博屹",
+    "other": "",
+    "firm": "孚尧能源科技（上海）有限公司",
+    "date": "2018-04-05",
+    "holder": "上海珩博企业管理中心",
+    "unit": "万元",
+    "total": 5000,
+    "basis": "转让后八家企业的出资额",
+    "direct": 1211.25,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.24225,
+    "viaPct": 0.0,
+    "allPct": 0.24225,
+    "note": "仅为本轮转让后的股东结构。禾望电气后来收购其中四家的合计 51%。",
+    "sources": [
+      {
+        "title": "禾望电气 2018-042 · 孚尧能源股本沿革，第 2 页，增资、中伏持股与四月转让",
+        "url": "https://static.cninfo.com.cn/finalpage/2018-05-24/1204997682.PDF#page=2"
+      },
+      {
+        "title": "禾望电气 2018-042 · 孚尧能源股本沿革，第 3 页，八家企业持股表和电站业务",
+        "url": "https://static.cninfo.com.cn/finalpage/2018-05-24/1204997682.PDF#page=3"
+      }
+    ],
+    "code": "E591"
+  },
+  {
+    "id": "2002-陈博屹",
+    "other": "",
+    "firm": "孚尧能源科技（上海）有限公司",
+    "date": "2018-04-05",
+    "holder": "上海翀伦企业管理中心",
+    "unit": "万元",
+    "total": 5000,
+    "basis": "转让后八家企业的出资额",
+    "direct": 1211.25,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.24225,
+    "viaPct": 0.0,
+    "allPct": 0.24225,
+    "note": "仅为本轮转让后的股东结构。禾望电气后来收购其中四家的合计 51%。",
+    "sources": [
+      {
+        "title": "禾望电气 2018-042 · 孚尧能源股本沿革，第 2 页，增资、中伏持股与四月转让",
+        "url": "https://static.cninfo.com.cn/finalpage/2018-05-24/1204997682.PDF#page=2"
+      },
+      {
+        "title": "禾望电气 2018-042 · 孚尧能源股本沿革，第 3 页，八家企业持股表和电站业务",
+        "url": "https://static.cninfo.com.cn/finalpage/2018-05-24/1204997682.PDF#page=3"
+      }
+    ],
+    "code": "E592"
+  },
+  {
+    "id": "2002-陈博屹",
+    "other": "",
+    "firm": "孚尧能源科技（上海）有限公司",
+    "date": "2018-04-05",
+    "holder": "上海翀潞企业管理中心",
+    "unit": "万元",
+    "total": 5000,
+    "basis": "转让后八家企业的出资额",
+    "direct": 76.5,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.0153,
+    "viaPct": 0.0,
+    "allPct": 0.0153,
+    "note": "仅为本轮转让后的股东结构。禾望电气后来收购其中四家的合计 51%。",
+    "sources": [
+      {
+        "title": "禾望电气 2018-042 · 孚尧能源股本沿革，第 2 页，增资、中伏持股与四月转让",
+        "url": "https://static.cninfo.com.cn/finalpage/2018-05-24/1204997682.PDF#page=2"
+      },
+      {
+        "title": "禾望电气 2018-042 · 孚尧能源股本沿革，第 3 页，八家企业持股表和电站业务",
+        "url": "https://static.cninfo.com.cn/finalpage/2018-05-24/1204997682.PDF#page=3"
+      }
+    ],
+    "code": "E593"
+  },
+  {
+    "id": "2002-陈博屹",
+    "other": "",
+    "firm": "孚尧能源科技（上海）有限公司",
+    "date": "2018-04-05",
+    "holder": "上海昱默企业管理中心",
+    "unit": "万元",
+    "total": 5000,
+    "basis": "转让后八家企业的出资额",
+    "direct": 51,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.0102,
+    "viaPct": 0.0,
+    "allPct": 0.0102,
+    "note": "仅为本轮转让后的股东结构。禾望电气后来收购其中四家的合计 51%。",
+    "sources": [
+      {
+        "title": "禾望电气 2018-042 · 孚尧能源股本沿革，第 2 页，增资、中伏持股与四月转让",
+        "url": "https://static.cninfo.com.cn/finalpage/2018-05-24/1204997682.PDF#page=2"
+      },
+      {
+        "title": "禾望电气 2018-042 · 孚尧能源股本沿革，第 3 页，八家企业持股表和电站业务",
+        "url": "https://static.cninfo.com.cn/finalpage/2018-05-24/1204997682.PDF#page=3"
+      }
+    ],
+    "code": "E594"
+  },
+  {
+    "id": "2002-陈博屹",
+    "other": "",
+    "firm": "孚尧能源科技（上海）有限公司",
+    "date": "2018-04-05",
+    "holder": "上海韬伦企业管理中心",
+    "unit": "万元",
+    "total": 5000,
+    "basis": "转让后八家企业的出资额",
+    "direct": 1163.75,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.23275,
+    "viaPct": 0.0,
+    "allPct": 0.23275,
+    "note": "仅为本轮转让后的股东结构。禾望电气后来收购其中四家的合计 51%。",
+    "sources": [
+      {
+        "title": "禾望电气 2018-042 · 孚尧能源股本沿革，第 2 页，增资、中伏持股与四月转让",
+        "url": "https://static.cninfo.com.cn/finalpage/2018-05-24/1204997682.PDF#page=2"
+      },
+      {
+        "title": "禾望电气 2018-042 · 孚尧能源股本沿革，第 3 页，八家企业持股表和电站业务",
+        "url": "https://static.cninfo.com.cn/finalpage/2018-05-24/1204997682.PDF#page=3"
+      }
+    ],
+    "code": "E595"
+  },
+  {
+    "id": "2002-陈博屹",
+    "other": "",
+    "firm": "孚尧能源科技（上海）有限公司",
+    "date": "2018-04-05",
+    "holder": "上海孚屹企业管理中心",
+    "unit": "万元",
+    "total": 5000,
+    "basis": "转让后八家企业的出资额",
+    "direct": 1163.75,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.23275,
+    "viaPct": 0.0,
+    "allPct": 0.23275,
+    "note": "仅为本轮转让后的股东结构。禾望电气后来收购其中四家的合计 51%。",
+    "sources": [
+      {
+        "title": "禾望电气 2018-042 · 孚尧能源股本沿革，第 2 页，增资、中伏持股与四月转让",
+        "url": "https://static.cninfo.com.cn/finalpage/2018-05-24/1204997682.PDF#page=2"
+      },
+      {
+        "title": "禾望电气 2018-042 · 孚尧能源股本沿革，第 3 页，八家企业持股表和电站业务",
+        "url": "https://static.cninfo.com.cn/finalpage/2018-05-24/1204997682.PDF#page=3"
+      }
+    ],
+    "code": "E596"
+  },
+  {
+    "id": "2002-陈博屹",
+    "other": "",
+    "firm": "孚尧能源科技（上海）有限公司",
+    "date": "2018-04-05",
+    "holder": "上海璐崟企业管理中心",
+    "unit": "万元",
+    "total": 5000,
+    "basis": "转让后八家企业的出资额",
+    "direct": 73.5,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.0147,
+    "viaPct": 0.0,
+    "allPct": 0.0147,
+    "note": "仅为本轮转让后的股东结构。禾望电气后来收购其中四家的合计 51%。",
+    "sources": [
+      {
+        "title": "禾望电气 2018-042 · 孚尧能源股本沿革，第 2 页，增资、中伏持股与四月转让",
+        "url": "https://static.cninfo.com.cn/finalpage/2018-05-24/1204997682.PDF#page=2"
+      },
+      {
+        "title": "禾望电气 2018-042 · 孚尧能源股本沿革，第 3 页，八家企业持股表和电站业务",
+        "url": "https://static.cninfo.com.cn/finalpage/2018-05-24/1204997682.PDF#page=3"
+      }
+    ],
+    "code": "E597"
+  },
+  {
+    "id": "2002-陈博屹",
+    "other": "",
+    "firm": "孚尧能源科技（上海）有限公司",
+    "date": "2018-04-05",
+    "holder": "上海玺默企业管理中心",
+    "unit": "万元",
+    "total": 5000,
+    "basis": "转让后八家企业的出资额",
+    "direct": 49,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.0098,
+    "viaPct": 0.0,
+    "allPct": 0.0098,
+    "note": "仅为本轮转让后的股东结构。禾望电气后来收购其中四家的合计 51%。",
+    "sources": [
+      {
+        "title": "禾望电气 2018-042 · 孚尧能源股本沿革，第 2 页，增资、中伏持股与四月转让",
+        "url": "https://static.cninfo.com.cn/finalpage/2018-05-24/1204997682.PDF#page=2"
+      },
+      {
+        "title": "禾望电气 2018-042 · 孚尧能源股本沿革，第 3 页，八家企业持股表和电站业务",
+        "url": "https://static.cninfo.com.cn/finalpage/2018-05-24/1204997682.PDF#page=3"
+      }
+    ],
+    "code": "E598"
+  },
+  {
+    "id": "2002-陈博屹",
+    "other": "",
+    "firm": "孚尧能源科技（上海）有限公司",
+    "date": "2020-11-13 签约前",
+    "holder": "深圳市禾望电气股份有限公司",
+    "unit": "万元",
+    "total": 5000,
+    "basis": "公告列出的交易前股权",
+    "direct": 2550,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.51,
+    "viaPct": 0.0,
+    "allPct": 0.51,
+    "note": "以签约公告为时点，12 月披露工商变更完成。",
+    "sources": [
+      {
+        "title": "禾望电气 2020-113 · 转让前孚尧的两名直接股东，PDF 第 3 页（新浪财经存档）",
+        "url": "https://file.finance.sina.com.cn/211.154.219.97%3A9494/MRGG/CNSESH_STOCK/2020/2020-11/2020-11-14/6724805.PDF#page=3"
+      }
+    ],
+    "code": "E599"
+  },
+  {
+    "id": "2002-陈博屹",
+    "other": "",
+    "firm": "孚尧能源科技（上海）有限公司",
+    "date": "2020-11-13 签约前",
+    "holder": "中伏能源科技集团有限公司",
+    "unit": "万元",
+    "total": 5000,
+    "basis": "公告列出的交易前股权",
+    "direct": 2450,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.49,
+    "viaPct": 0.0,
+    "allPct": 0.49,
+    "note": "以签约公告为时点，12 月披露工商变更完成。",
+    "sources": [
+      {
+        "title": "禾望电气 2020-113 · 转让前孚尧的两名直接股东，PDF 第 3 页（新浪财经存档）",
+        "url": "https://file.finance.sina.com.cn/211.154.219.97%3A9494/MRGG/CNSESH_STOCK/2020/2020-11/2020-11-14/6724805.PDF#page=3"
+      }
+    ],
+    "code": "E600"
+  },
+  {
+    "id": "2000-肖宇",
+    "other": "2000-肖宇",
+    "firm": "重庆易宠科技有限公司",
+    "date": "2017-06 招股书",
+    "holder": "肖宇",
+    "unit": "百分点",
+    "total": 100,
+    "basis": "佩蒂股份以参股企业披露的原比例",
+    "direct": 23.234,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.23234,
+    "viaPct": 0.0,
+    "allPct": 0.23234,
+    "note": "招股书只逐一列出六方，其余股东合计约 29.78%。与后期项目库的比例分开。",
+    "sources": [
+      {
+        "title": "佩蒂股份 · 2017 年招股书参股企业一览，易宠的六笔股权，PDF 第 52 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2017-06-28/1203650918.PDF#page=52"
+      },
+      {
+        "title": "佩蒂股份 · 2017 年招股书，易宠其余持股及业务，PDF 第 53 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2017-06-28/1203650918.PDF#page=53"
+      }
+    ],
+    "code": "E601"
+  },
+  {
+    "id": "2000-肖宇",
+    "other": "",
+    "firm": "重庆易宠科技有限公司",
+    "date": "2017-06 招股书",
+    "holder": "重庆德同领航创业投资中心（有限合伙）",
+    "unit": "百分点",
+    "total": 100,
+    "basis": "佩蒂股份以参股企业披露的原比例",
+    "direct": 12.389,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.12389,
+    "viaPct": 0.0,
+    "allPct": 0.12389,
+    "note": "招股书只逐一列出六方，其余股东合计约 29.78%。与后期项目库的比例分开。",
+    "sources": [
+      {
+        "title": "佩蒂股份 · 2017 年招股书参股企业一览，易宠的六笔股权，PDF 第 52 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2017-06-28/1203650918.PDF#page=52"
+      },
+      {
+        "title": "佩蒂股份 · 2017 年招股书，易宠其余持股及业务，PDF 第 53 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2017-06-28/1203650918.PDF#page=53"
+      }
+    ],
+    "code": "E602"
+  },
+  {
+    "id": "2000-肖宇",
+    "other": "",
+    "firm": "重庆易宠科技有限公司",
+    "date": "2017-06 招股书",
+    "holder": "重庆智基智本同浩股权投资中心（有限合伙）",
+    "unit": "百分点",
+    "total": 100,
+    "basis": "佩蒂股份以参股企业披露的原比例",
+    "direct": 12.067,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.12067,
+    "viaPct": 0.0,
+    "allPct": 0.12067,
+    "note": "招股书只逐一列出六方，其余股东合计约 29.78%。与后期项目库的比例分开。",
+    "sources": [
+      {
+        "title": "佩蒂股份 · 2017 年招股书参股企业一览，易宠的六笔股权，PDF 第 52 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2017-06-28/1203650918.PDF#page=52"
+      },
+      {
+        "title": "佩蒂股份 · 2017 年招股书，易宠其余持股及业务，PDF 第 53 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2017-06-28/1203650918.PDF#page=53"
+      }
+    ],
+    "code": "E603"
+  },
+  {
+    "id": "2000-肖宇",
+    "other": "",
+    "firm": "重庆易宠科技有限公司",
+    "date": "2017-06 招股书",
+    "holder": "余振",
+    "unit": "百分点",
+    "total": 100,
+    "basis": "佩蒂股份以参股企业披露的原比例",
+    "direct": 9.682,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.09682,
+    "viaPct": 0.0,
+    "allPct": 0.09682,
+    "note": "招股书只逐一列出六方，其余股东合计约 29.78%。与后期项目库的比例分开。",
+    "sources": [
+      {
+        "title": "佩蒂股份 · 2017 年招股书参股企业一览，易宠的六笔股权，PDF 第 52 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2017-06-28/1203650918.PDF#page=52"
+      },
+      {
+        "title": "佩蒂股份 · 2017 年招股书，易宠其余持股及业务，PDF 第 53 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2017-06-28/1203650918.PDF#page=53"
+      }
+    ],
+    "code": "E604"
+  },
+  {
+    "id": "2000-肖宇",
+    "other": "",
+    "firm": "重庆易宠科技有限公司",
+    "date": "2017-06 招股书",
+    "holder": "王刚",
+    "unit": "百分点",
+    "total": 100,
+    "basis": "佩蒂股份以参股企业披露的原比例",
+    "direct": 8.601,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.08601,
+    "viaPct": 0.0,
+    "allPct": 0.08601,
+    "note": "招股书只逐一列出六方，其余股东合计约 29.78%。与后期项目库的比例分开。",
+    "sources": [
+      {
+        "title": "佩蒂股份 · 2017 年招股书参股企业一览，易宠的六笔股权，PDF 第 52 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2017-06-28/1203650918.PDF#page=52"
+      },
+      {
+        "title": "佩蒂股份 · 2017 年招股书，易宠其余持股及业务，PDF 第 53 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2017-06-28/1203650918.PDF#page=53"
+      }
+    ],
+    "code": "E605"
+  },
+  {
+    "id": "2000-肖宇",
+    "other": "",
+    "firm": "重庆易宠科技有限公司",
+    "date": "2017-06 招股书",
+    "holder": "上海宠域投资管理中心（有限合伙）",
+    "unit": "百分点",
+    "total": 100,
+    "basis": "佩蒂股份以参股企业披露的原比例",
+    "direct": 4.248,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.04248,
+    "viaPct": 0.0,
+    "allPct": 0.04248,
+    "note": "招股书只逐一列出六方，其余股东合计约 29.78%。与后期项目库的比例分开。",
+    "sources": [
+      {
+        "title": "佩蒂股份 · 2017 年招股书参股企业一览，易宠的六笔股权，PDF 第 52 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2017-06-28/1203650918.PDF#page=52"
+      },
+      {
+        "title": "佩蒂股份 · 2017 年招股书，易宠其余持股及业务，PDF 第 53 页",
+        "url": "https://static.cninfo.com.cn/finalpage/2017-06-28/1203650918.PDF#page=53"
+      }
+    ],
+    "code": "E606"
+  },
+  {
+    "id": "2008-胡雪寅",
+    "other": "2008-张岳",
+    "firm": "杭州不等食品科技有限公司",
+    "date": "登记摘要，2026 年查阅",
+    "holder": "张岳",
+    "unit": "万元",
+    "total": 1185.5891,
+    "basis": "动脉网企业页列示的十一笔认缴",
+    "direct": 604.568,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.5099304641043005,
+    "viaPct": 0.0,
+    "allPct": 0.5099304641043005,
+    "note": "合计与该页注册资本相符，36氪列出的比例另见事件。企业表列姓名不能单独作为同名校友认定依据。",
+    "sources": [
+      {
+        "title": "动脉网 · 杭州不等食品科技有限公司，十一笔认缴及变更记录",
+        "url": "https://www.vbdata.cn/comp/67275cb798cd40f608217795e74bb91b"
+      },
+      {
+        "title": "36氪项目库 · 不等食品，张岳、胡雪寅的认缴与稻易品牌",
+        "url": "https://pitchhub.36kr.com/project/1678238533039107"
+      }
+    ],
+    "code": "E607"
+  },
+  {
+    "id": "2008-胡雪寅",
+    "other": "2008-胡雪寅",
+    "firm": "杭州不等食品科技有限公司",
+    "date": "登记摘要，2026 年查阅",
+    "holder": "胡雪寅",
+    "unit": "万元",
+    "total": 1185.5891,
+    "basis": "动脉网企业页列示的十一笔认缴",
+    "direct": 200,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.16869250906574632,
+    "viaPct": 0.0,
+    "allPct": 0.16869250906574632,
+    "note": "合计与该页注册资本相符，36氪列出的比例另见事件。企业表列姓名不能单独作为同名校友认定依据。",
+    "sources": [
+      {
+        "title": "动脉网 · 杭州不等食品科技有限公司，十一笔认缴及变更记录",
+        "url": "https://www.vbdata.cn/comp/67275cb798cd40f608217795e74bb91b"
+      },
+      {
+        "title": "36氪项目库 · 不等食品，张岳、胡雪寅的认缴与稻易品牌",
+        "url": "https://pitchhub.36kr.com/project/1678238533039107"
+      }
+    ],
+    "code": "E608"
+  },
+  {
+    "id": "2008-胡雪寅",
+    "other": "",
+    "firm": "杭州不等食品科技有限公司",
+    "date": "登记摘要，2026 年查阅",
+    "holder": "湖州不等股权投资合伙企业（有限合伙）",
+    "unit": "万元",
+    "total": 1185.5891,
+    "basis": "动脉网企业页列示的十一笔认缴",
+    "direct": 131.952,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.11129656978121678,
+    "viaPct": 0.0,
+    "allPct": 0.11129656978121678,
+    "note": "合计与该页注册资本相符，36氪列出的比例另见事件。企业表列姓名不能单独作为同名校友认定依据。",
+    "sources": [
+      {
+        "title": "动脉网 · 杭州不等食品科技有限公司，十一笔认缴及变更记录",
+        "url": "https://www.vbdata.cn/comp/67275cb798cd40f608217795e74bb91b"
+      },
+      {
+        "title": "36氪项目库 · 不等食品，张岳、胡雪寅的认缴与稻易品牌",
+        "url": "https://pitchhub.36kr.com/project/1678238533039107"
+      }
+    ],
+    "code": "E609"
+  },
+  {
+    "id": "2008-胡雪寅",
+    "other": "",
+    "firm": "杭州不等食品科技有限公司",
+    "date": "登记摘要，2026 年查阅",
+    "holder": "杭州迭代升集投资管理合伙企业（有限合伙）",
+    "unit": "万元",
+    "total": 1185.5891,
+    "basis": "动脉网企业页列示的十一笔认缴",
+    "direct": 61.07,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.051510257643225636,
+    "viaPct": 0.0,
+    "allPct": 0.051510257643225636,
+    "note": "合计与该页注册资本相符，36氪列出的比例另见事件。企业表列姓名不能单独作为同名校友认定依据。",
+    "sources": [
+      {
+        "title": "动脉网 · 杭州不等食品科技有限公司，十一笔认缴及变更记录",
+        "url": "https://www.vbdata.cn/comp/67275cb798cd40f608217795e74bb91b"
+      },
+      {
+        "title": "36氪项目库 · 不等食品，张岳、胡雪寅的认缴与稻易品牌",
+        "url": "https://pitchhub.36kr.com/project/1678238533039107"
+      }
+    ],
+    "code": "E610"
+  },
+  {
+    "id": "2008-胡雪寅",
+    "other": "",
+    "firm": "杭州不等食品科技有限公司",
+    "date": "登记摘要，2026 年查阅",
+    "holder": "杭州险峰三号投资合伙企业（有限合伙）",
+    "unit": "万元",
+    "total": 1185.5891,
+    "basis": "动脉网企业页列示的十一笔认缴",
+    "direct": 54.5062,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.04597393818819691,
+    "viaPct": 0.0,
+    "allPct": 0.04597393818819691,
+    "note": "合计与该页注册资本相符，36氪列出的比例另见事件。企业表列姓名不能单独作为同名校友认定依据。",
+    "sources": [
+      {
+        "title": "动脉网 · 杭州不等食品科技有限公司，十一笔认缴及变更记录",
+        "url": "https://www.vbdata.cn/comp/67275cb798cd40f608217795e74bb91b"
+      },
+      {
+        "title": "36氪项目库 · 不等食品，张岳、胡雪寅的认缴与稻易品牌",
+        "url": "https://pitchhub.36kr.com/project/1678238533039107"
+      }
+    ],
+    "code": "E611"
+  },
+  {
+    "id": "2008-胡雪寅",
+    "other": "",
+    "firm": "杭州不等食品科技有限公司",
+    "date": "登记摘要，2026 年查阅",
+    "holder": "尹盛（股东表姓名，未核同名校友）",
+    "unit": "万元",
+    "total": 1185.5891,
+    "basis": "动脉网企业页列示的十一笔认缴",
+    "direct": 53.48,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.045108376924180564,
+    "viaPct": 0.0,
+    "allPct": 0.045108376924180564,
+    "note": "合计与该页注册资本相符，36氪列出的比例另见事件。企业表列姓名不能单独作为同名校友认定依据。",
+    "sources": [
+      {
+        "title": "动脉网 · 杭州不等食品科技有限公司，十一笔认缴及变更记录",
+        "url": "https://www.vbdata.cn/comp/67275cb798cd40f608217795e74bb91b"
+      },
+      {
+        "title": "36氪项目库 · 不等食品，张岳、胡雪寅的认缴与稻易品牌",
+        "url": "https://pitchhub.36kr.com/project/1678238533039107"
+      }
+    ],
+    "code": "E612"
+  },
+  {
+    "id": "2008-胡雪寅",
+    "other": "",
+    "firm": "杭州不等食品科技有限公司",
+    "date": "登记摘要，2026 年查阅",
+    "holder": "长兴小野常新股权投资合伙企业（有限合伙）",
+    "unit": "万元",
+    "total": 1185.5891,
+    "basis": "动脉网企业页列示的十一笔认缴",
+    "direct": 45.0524,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.038000011977168145,
+    "viaPct": 0.0,
+    "allPct": 0.038000011977168145,
+    "note": "合计与该页注册资本相符，36氪列出的比例另见事件。企业表列姓名不能单独作为同名校友认定依据。",
+    "sources": [
+      {
+        "title": "动脉网 · 杭州不等食品科技有限公司，十一笔认缴及变更记录",
+        "url": "https://www.vbdata.cn/comp/67275cb798cd40f608217795e74bb91b"
+      },
+      {
+        "title": "36氪项目库 · 不等食品，张岳、胡雪寅的认缴与稻易品牌",
+        "url": "https://pitchhub.36kr.com/project/1678238533039107"
+      }
+    ],
+    "code": "E613"
+  },
+  {
+    "id": "2008-胡雪寅",
+    "other": "",
+    "firm": "杭州不等食品科技有限公司",
+    "date": "登记摘要，2026 年查阅",
+    "holder": "西藏云旗创业投资有限公司",
+    "unit": "万元",
+    "total": 1185.5891,
+    "basis": "动脉网企业页列示的十一笔认缴",
+    "direct": 10.9012,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.009194753899137568,
+    "viaPct": 0.0,
+    "allPct": 0.009194753899137568,
+    "note": "合计与该页注册资本相符，36氪列出的比例另见事件。企业表列姓名不能单独作为同名校友认定依据。",
+    "sources": [
+      {
+        "title": "动脉网 · 杭州不等食品科技有限公司，十一笔认缴及变更记录",
+        "url": "https://www.vbdata.cn/comp/67275cb798cd40f608217795e74bb91b"
+      },
+      {
+        "title": "36氪项目库 · 不等食品，张岳、胡雪寅的认缴与稻易品牌",
+        "url": "https://pitchhub.36kr.com/project/1678238533039107"
+      }
+    ],
+    "code": "E614"
+  },
+  {
+    "id": "2008-胡雪寅",
+    "other": "",
+    "firm": "杭州不等食品科技有限公司",
+    "date": "登记摘要，2026 年查阅",
+    "holder": "浙江星汉信息技术股份有限公司",
+    "unit": "万元",
+    "total": 1185.5891,
+    "basis": "动脉网企业页列示的十一笔认缴",
+    "direct": 10,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.008434625453287315,
+    "viaPct": 0.0,
+    "allPct": 0.008434625453287315,
+    "note": "合计与该页注册资本相符，36氪列出的比例另见事件。企业表列姓名不能单独作为同名校友认定依据。",
+    "sources": [
+      {
+        "title": "动脉网 · 杭州不等食品科技有限公司，十一笔认缴及变更记录",
+        "url": "https://www.vbdata.cn/comp/67275cb798cd40f608217795e74bb91b"
+      },
+      {
+        "title": "36氪项目库 · 不等食品，张岳、胡雪寅的认缴与稻易品牌",
+        "url": "https://pitchhub.36kr.com/project/1678238533039107"
+      }
+    ],
+    "code": "E615"
+  },
+  {
+    "id": "2008-胡雪寅",
+    "other": "",
+    "firm": "杭州不等食品科技有限公司",
+    "date": "登记摘要，2026 年查阅",
+    "holder": "海南险峰华兴长青投资中心（有限合伙）",
+    "unit": "万元",
+    "total": 1185.5891,
+    "basis": "动脉网企业页列示的十一笔认缴",
+    "direct": 9.3439,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.007881229677297135,
+    "viaPct": 0.0,
+    "allPct": 0.007881229677297135,
+    "note": "合计与该页注册资本相符，36氪列出的比例另见事件。企业表列姓名不能单独作为同名校友认定依据。",
+    "sources": [
+      {
+        "title": "动脉网 · 杭州不等食品科技有限公司，十一笔认缴及变更记录",
+        "url": "https://www.vbdata.cn/comp/67275cb798cd40f608217795e74bb91b"
+      },
+      {
+        "title": "36氪项目库 · 不等食品，张岳、胡雪寅的认缴与稻易品牌",
+        "url": "https://pitchhub.36kr.com/project/1678238533039107"
+      }
+    ],
+    "code": "E616"
+  },
+  {
+    "id": "2008-胡雪寅",
+    "other": "",
+    "firm": "杭州不等食品科技有限公司",
+    "date": "登记摘要，2026 年查阅",
+    "holder": "长兴迭代股权投资合伙企业（有限合伙）",
+    "unit": "万元",
+    "total": 1185.5891,
+    "basis": "动脉网企业页列示的十一笔认缴",
+    "direct": 4.7154,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.0039772632862431,
+    "viaPct": 0.0,
+    "allPct": 0.0039772632862431,
+    "note": "合计与该页注册资本相符，36氪列出的比例另见事件。企业表列姓名不能单独作为同名校友认定依据。",
+    "sources": [
+      {
+        "title": "动脉网 · 杭州不等食品科技有限公司，十一笔认缴及变更记录",
+        "url": "https://www.vbdata.cn/comp/67275cb798cd40f608217795e74bb91b"
+      },
+      {
+        "title": "36氪项目库 · 不等食品，张岳、胡雪寅的认缴与稻易品牌",
+        "url": "https://pitchhub.36kr.com/project/1678238533039107"
+      }
+    ],
+    "code": "E617"
+  },
+  {
+    "id": "2004-钟智勇",
+    "other": "2004-段威",
+    "firm": "广州汇量网络科技股份有限公司",
+    "date": "2015-10 申报稿",
+    "holder": "段威",
+    "unit": "股",
+    "total": 80141350,
+    "basis": "转让说明书第 19、20 页 16 名股东的总持股数，含锁定和未锁定股份",
+    "direct": 20687968,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.2581434927163069,
+    "viaPct": 0.0,
+    "allPct": 0.2581434927163069,
+    "note": "按当时的股本复算。机构简称沿用原表。普通合伙人的间接出资已含在员工平台所持股份中。",
+    "sources": [
+      {
+        "title": "广州汇量 · 2015 年 10 月公开转让说明书申报稿，PDF 第 19 页，直接持股和锁定情况",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201511110011370021_01.pdf#page=19"
+      },
+      {
+        "title": "广州汇量 · 2015 年 10 月公开转让说明书申报稿，PDF 第 20 页，股本合计和结构图",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201511110011370021_01.pdf#page=20"
+      }
+    ],
+    "code": "E618"
+  },
+  {
+    "id": "2004-钟智勇",
+    "other": "",
+    "firm": "广州汇量网络科技股份有限公司",
+    "date": "2015-10 申报稿",
+    "holder": "广州汇懋投资管理中心（有限合伙）",
+    "unit": "股",
+    "total": 80141350,
+    "basis": "转让说明书第 19、20 页 16 名股东的总持股数，含锁定和未锁定股份",
+    "direct": 16741444,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.2088989516647773,
+    "viaPct": 0.0,
+    "allPct": 0.2088989516647773,
+    "note": "按当时的股本复算。机构简称沿用原表。普通合伙人的间接出资已含在员工平台所持股份中。",
+    "sources": [
+      {
+        "title": "广州汇量 · 2015 年 10 月公开转让说明书申报稿，PDF 第 19 页，直接持股和锁定情况",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201511110011370021_01.pdf#page=19"
+      },
+      {
+        "title": "广州汇量 · 2015 年 10 月公开转让说明书申报稿，PDF 第 20 页，股本合计和结构图",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201511110011370021_01.pdf#page=20"
+      }
+    ],
+    "code": "E619"
+  },
+  {
+    "id": "2004-钟智勇",
+    "other": "2004-钟智勇",
+    "firm": "广州汇量网络科技股份有限公司",
+    "date": "2015-10 申报稿",
+    "holder": "钟智勇",
+    "unit": "股",
+    "total": 80141350,
+    "basis": "转让说明书第 19、20 页 16 名股东的总持股数，含锁定和未锁定股份",
+    "direct": 8916675,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.11126185171574973,
+    "viaPct": 0.0,
+    "allPct": 0.11126185171574973,
+    "note": "按当时的股本复算。机构简称沿用原表。普通合伙人的间接出资已含在员工平台所持股份中。",
+    "sources": [
+      {
+        "title": "广州汇量 · 2015 年 10 月公开转让说明书申报稿，PDF 第 19 页，直接持股和锁定情况",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201511110011370021_01.pdf#page=19"
+      },
+      {
+        "title": "广州汇量 · 2015 年 10 月公开转让说明书申报稿，PDF 第 20 页，股本合计和结构图",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201511110011370021_01.pdf#page=20"
+      }
+    ],
+    "code": "E620"
+  },
+  {
+    "id": "2004-钟智勇",
+    "other": "",
+    "firm": "广州汇量网络科技股份有限公司",
+    "date": "2015-10 申报稿",
+    "holder": "黄伟坚",
+    "unit": "股",
+    "total": 80141350,
+    "basis": "转让说明书第 19、20 页 16 名股东的总持股数，含锁定和未锁定股份",
+    "direct": 4859989,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.060642714403987455,
+    "viaPct": 0.0,
+    "allPct": 0.060642714403987455,
+    "note": "按当时的股本复算。机构简称沿用原表。普通合伙人的间接出资已含在员工平台所持股份中。",
+    "sources": [
+      {
+        "title": "广州汇量 · 2015 年 10 月公开转让说明书申报稿，PDF 第 19 页，直接持股和锁定情况",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201511110011370021_01.pdf#page=19"
+      },
+      {
+        "title": "广州汇量 · 2015 年 10 月公开转让说明书申报稿，PDF 第 20 页，股本合计和结构图",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201511110011370021_01.pdf#page=20"
+      }
+    ],
+    "code": "E621"
+  },
+  {
+    "id": "2004-钟智勇",
+    "other": "",
+    "firm": "广州汇量网络科技股份有限公司",
+    "date": "2015-10 申报稿",
+    "holder": "曹晓欢",
+    "unit": "股",
+    "total": 80141350,
+    "basis": "转让说明书第 19、20 页 16 名股东的总持股数，含锁定和未锁定股份",
+    "direct": 1069624,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.013346718017602649,
+    "viaPct": 0.0,
+    "allPct": 0.013346718017602649,
+    "note": "按当时的股本复算。机构简称沿用原表。普通合伙人的间接出资已含在员工平台所持股份中。",
+    "sources": [
+      {
+        "title": "广州汇量 · 2015 年 10 月公开转让说明书申报稿，PDF 第 19 页，直接持股和锁定情况",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201511110011370021_01.pdf#page=19"
+      },
+      {
+        "title": "广州汇量 · 2015 年 10 月公开转让说明书申报稿，PDF 第 20 页，股本合计和结构图",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201511110011370021_01.pdf#page=20"
+      }
+    ],
+    "code": "E622"
+  },
+  {
+    "id": "2004-钟智勇",
+    "other": "",
+    "firm": "广州汇量网络科技股份有限公司",
+    "date": "2015-10 申报稿",
+    "holder": "马力",
+    "unit": "股",
+    "total": 80141350,
+    "basis": "转让说明书第 19、20 页 16 名股东的总持股数，含锁定和未锁定股份",
+    "direct": 865641,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.010801427727384178,
+    "viaPct": 0.0,
+    "allPct": 0.010801427727384178,
+    "note": "按当时的股本复算。机构简称沿用原表。普通合伙人的间接出资已含在员工平台所持股份中。",
+    "sources": [
+      {
+        "title": "广州汇量 · 2015 年 10 月公开转让说明书申报稿，PDF 第 19 页，直接持股和锁定情况",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201511110011370021_01.pdf#page=19"
+      },
+      {
+        "title": "广州汇量 · 2015 年 10 月公开转让说明书申报稿，PDF 第 20 页，股本合计和结构图",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201511110011370021_01.pdf#page=20"
+      }
+    ],
+    "code": "E623"
+  },
+  {
+    "id": "2004-钟智勇",
+    "other": "",
+    "firm": "广州汇量网络科技股份有限公司",
+    "date": "2015-10 申报稿",
+    "holder": "博冠科技",
+    "unit": "股",
+    "total": 80141350,
+    "basis": "转让说明书第 19、20 页 16 名股东的总持股数，含锁定和未锁定股份",
+    "direct": 7822197,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.09760500665386844,
+    "viaPct": 0.0,
+    "allPct": 0.09760500665386844,
+    "note": "按当时的股本复算。机构简称沿用原表。普通合伙人的间接出资已含在员工平台所持股份中。",
+    "sources": [
+      {
+        "title": "广州汇量 · 2015 年 10 月公开转让说明书申报稿，PDF 第 19 页，直接持股和锁定情况",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201511110011370021_01.pdf#page=19"
+      },
+      {
+        "title": "广州汇量 · 2015 年 10 月公开转让说明书申报稿，PDF 第 20 页，股本合计和结构图",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201511110011370021_01.pdf#page=20"
+      }
+    ],
+    "code": "E624"
+  },
+  {
+    "id": "2004-钟智勇",
+    "other": "",
+    "firm": "广州汇量网络科技股份有限公司",
+    "date": "2015-10 申报稿",
+    "holder": "琢石投资",
+    "unit": "股",
+    "total": 80141350,
+    "basis": "转让说明书第 19、20 页 16 名股东的总持股数，含锁定和未锁定股份",
+    "direct": 3658263,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.04564763383696431,
+    "viaPct": 0.0,
+    "allPct": 0.04564763383696431,
+    "note": "按当时的股本复算。机构简称沿用原表。普通合伙人的间接出资已含在员工平台所持股份中。",
+    "sources": [
+      {
+        "title": "广州汇量 · 2015 年 10 月公开转让说明书申报稿，PDF 第 19 页，直接持股和锁定情况",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201511110011370021_01.pdf#page=19"
+      },
+      {
+        "title": "广州汇量 · 2015 年 10 月公开转让说明书申报稿，PDF 第 20 页，股本合计和结构图",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201511110011370021_01.pdf#page=20"
+      }
+    ],
+    "code": "E625"
+  },
+  {
+    "id": "2004-钟智勇",
+    "other": "",
+    "firm": "广州汇量网络科技股份有限公司",
+    "date": "2015-10 申报稿",
+    "holder": "诚承投资",
+    "unit": "股",
+    "total": 80141350,
+    "basis": "转让说明书第 19、20 页 16 名股东的总持股数，含锁定和未锁定股份",
+    "direct": 4877703,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.060863748863726405,
+    "viaPct": 0.0,
+    "allPct": 0.060863748863726405,
+    "note": "按当时的股本复算。机构简称沿用原表。普通合伙人的间接出资已含在员工平台所持股份中。",
+    "sources": [
+      {
+        "title": "广州汇量 · 2015 年 10 月公开转让说明书申报稿，PDF 第 19 页，直接持股和锁定情况",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201511110011370021_01.pdf#page=19"
+      },
+      {
+        "title": "广州汇量 · 2015 年 10 月公开转让说明书申报稿，PDF 第 20 页，股本合计和结构图",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201511110011370021_01.pdf#page=20"
+      }
+    ],
+    "code": "E626"
+  },
+  {
+    "id": "2004-钟智勇",
+    "other": "",
+    "firm": "广州汇量网络科技股份有限公司",
+    "date": "2015-10 申报稿",
+    "holder": "李石磊",
+    "unit": "股",
+    "total": 80141350,
+    "basis": "转让说明书第 19、20 页 16 名股东的总持股数，含锁定和未锁定股份",
+    "direct": 1441136,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.017982427298766493,
+    "viaPct": 0.0,
+    "allPct": 0.017982427298766493,
+    "note": "按当时的股本复算。机构简称沿用原表。普通合伙人的间接出资已含在员工平台所持股份中。",
+    "sources": [
+      {
+        "title": "广州汇量 · 2015 年 10 月公开转让说明书申报稿，PDF 第 19 页，直接持股和锁定情况",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201511110011370021_01.pdf#page=19"
+      },
+      {
+        "title": "广州汇量 · 2015 年 10 月公开转让说明书申报稿，PDF 第 20 页，股本合计和结构图",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201511110011370021_01.pdf#page=20"
+      }
+    ],
+    "code": "E627"
+  },
+  {
+    "id": "2004-钟智勇",
+    "other": "",
+    "firm": "广州汇量网络科技股份有限公司",
+    "date": "2015-10 申报稿",
+    "holder": "上海文产",
+    "unit": "股",
+    "total": 80141350,
+    "basis": "转让说明书第 19、20 页 16 名股东的总持股数，含锁定和未锁定股份",
+    "direct": 3996692,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.04987053499847457,
+    "viaPct": 0.0,
+    "allPct": 0.04987053499847457,
+    "note": "按当时的股本复算。机构简称沿用原表。普通合伙人的间接出资已含在员工平台所持股份中。",
+    "sources": [
+      {
+        "title": "广州汇量 · 2015 年 10 月公开转让说明书申报稿，PDF 第 19 页，直接持股和锁定情况",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201511110011370021_01.pdf#page=19"
+      },
+      {
+        "title": "广州汇量 · 2015 年 10 月公开转让说明书申报稿，PDF 第 20 页，股本合计和结构图",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201511110011370021_01.pdf#page=20"
+      }
+    ],
+    "code": "E628"
+  },
+  {
+    "id": "2004-钟智勇",
+    "other": "",
+    "firm": "广州汇量网络科技股份有限公司",
+    "date": "2015-10 申报稿",
+    "holder": "芒果海通",
+    "unit": "股",
+    "total": 80141350,
+    "basis": "转让说明书第 19、20 页 16 名股东的总持股数，含锁定和未锁定股份",
+    "direct": 2081596,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.02597405708788285,
+    "viaPct": 0.0,
+    "allPct": 0.02597405708788285,
+    "note": "按当时的股本复算。机构简称沿用原表。普通合伙人的间接出资已含在员工平台所持股份中。",
+    "sources": [
+      {
+        "title": "广州汇量 · 2015 年 10 月公开转让说明书申报稿，PDF 第 19 页，直接持股和锁定情况",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201511110011370021_01.pdf#page=19"
+      },
+      {
+        "title": "广州汇量 · 2015 年 10 月公开转让说明书申报稿，PDF 第 20 页，股本合计和结构图",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201511110011370021_01.pdf#page=20"
+      }
+    ],
+    "code": "E629"
+  },
+  {
+    "id": "2004-钟智勇",
+    "other": "",
+    "firm": "广州汇量网络科技股份有限公司",
+    "date": "2015-10 申报稿",
+    "holder": "海通数媒",
+    "unit": "股",
+    "total": 80141350,
+    "basis": "转让说明书第 19、20 页 16 名股东的总持股数，含锁定和未锁定股份",
+    "direct": 1248980,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.015584713758877284,
+    "viaPct": 0.0,
+    "allPct": 0.015584713758877284,
+    "note": "按当时的股本复算。机构简称沿用原表。普通合伙人的间接出资已含在员工平台所持股份中。",
+    "sources": [
+      {
+        "title": "广州汇量 · 2015 年 10 月公开转让说明书申报稿，PDF 第 19 页，直接持股和锁定情况",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201511110011370021_01.pdf#page=19"
+      },
+      {
+        "title": "广州汇量 · 2015 年 10 月公开转让说明书申报稿，PDF 第 20 页，股本合计和结构图",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201511110011370021_01.pdf#page=20"
+      }
+    ],
+    "code": "E630"
+  },
+  {
+    "id": "2004-钟智勇",
+    "other": "",
+    "firm": "广州汇量网络科技股份有限公司",
+    "date": "2015-10 申报稿",
+    "holder": "元达信资本-聚宝1号",
+    "unit": "股",
+    "total": 80141350,
+    "basis": "转让说明书第 19、20 页 16 名股东的总持股数，含锁定和未锁定股份",
+    "direct": 1457134,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.018182049591128676,
+    "viaPct": 0.0,
+    "allPct": 0.018182049591128676,
+    "note": "按当时的股本复算。机构简称沿用原表。普通合伙人的间接出资已含在员工平台所持股份中。",
+    "sources": [
+      {
+        "title": "广州汇量 · 2015 年 10 月公开转让说明书申报稿，PDF 第 19 页，直接持股和锁定情况",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201511110011370021_01.pdf#page=19"
+      },
+      {
+        "title": "广州汇量 · 2015 年 10 月公开转让说明书申报稿，PDF 第 20 页，股本合计和结构图",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201511110011370021_01.pdf#page=20"
+      }
+    ],
+    "code": "E631"
+  },
+  {
+    "id": "2004-钟智勇",
+    "other": "",
+    "firm": "广州汇量网络科技股份有限公司",
+    "date": "2015-10 申报稿",
+    "holder": "润信鼎泰",
+    "unit": "股",
+    "total": 80141350,
+    "basis": "转让说明书第 19、20 页 16 名股东的总持股数，含锁定和未锁定股份",
+    "direct": 208154,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.0025973358322513907,
+    "viaPct": 0.0,
+    "allPct": 0.0025973358322513907,
+    "note": "按当时的股本复算。机构简称沿用原表。普通合伙人的间接出资已含在员工平台所持股份中。",
+    "sources": [
+      {
+        "title": "广州汇量 · 2015 年 10 月公开转让说明书申报稿，PDF 第 19 页，直接持股和锁定情况",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201511110011370021_01.pdf#page=19"
+      },
+      {
+        "title": "广州汇量 · 2015 年 10 月公开转让说明书申报稿，PDF 第 20 页，股本合计和结构图",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201511110011370021_01.pdf#page=20"
+      }
+    ],
+    "code": "E632"
+  },
+  {
+    "id": "2004-钟智勇",
+    "other": "",
+    "firm": "广州汇量网络科技股份有限公司",
+    "date": "2015-10 申报稿",
+    "holder": "秦圣娴",
+    "unit": "股",
+    "total": 80141350,
+    "basis": "转让说明书第 19、20 页 16 名股东的总持股数，含锁定和未锁定股份",
+    "direct": 208154,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.0025973358322513907,
+    "viaPct": 0.0,
+    "allPct": 0.0025973358322513907,
+    "note": "按当时的股本复算。机构简称沿用原表。普通合伙人的间接出资已含在员工平台所持股份中。",
+    "sources": [
+      {
+        "title": "广州汇量 · 2015 年 10 月公开转让说明书申报稿，PDF 第 19 页，直接持股和锁定情况",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201511110011370021_01.pdf#page=19"
+      },
+      {
+        "title": "广州汇量 · 2015 年 10 月公开转让说明书申报稿，PDF 第 20 页，股本合计和结构图",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201511110011370021_01.pdf#page=20"
+      }
+    ],
+    "code": "E633"
+  },
+  {
+    "id": "2004-钟智勇",
+    "other": "2004-段威",
+    "firm": "广州汇隧投资管理有限公司",
+    "date": "2015-10 申报稿",
+    "holder": "段威",
+    "unit": "万元",
+    "total": 3,
+    "basis": "汇隧出资表",
+    "direct": 2.55,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.85,
+    "viaPct": 0.0,
+    "allPct": 0.85,
+    "note": "汇隧是汇懋的普通合伙人，两家主体不可合并。",
+    "sources": [
+      {
+        "title": "广州汇量 · 2015 年 10 月公开转让说明书申报稿，PDF 第 24 页，员工持股平台与普通合伙人出资",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201511110011370021_01.pdf#page=24"
+      },
+      {
+        "title": "广州汇量 · 2015 年 10 月公开转让说明书申报稿，PDF 第 29 页，两家平台之间的股东关系",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201511110011370021_01.pdf#page=29"
+      }
+    ],
+    "code": "E634"
+  },
+  {
+    "id": "2004-钟智勇",
+    "other": "2004-钟智勇",
+    "firm": "广州汇隧投资管理有限公司",
+    "date": "2015-10 申报稿",
+    "holder": "钟智勇",
+    "unit": "万元",
+    "total": 3,
+    "basis": "汇隧出资表",
+    "direct": 0.15,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.05,
+    "viaPct": 0.0,
+    "allPct": 0.05,
+    "note": "汇隧是汇懋的普通合伙人，两家主体不可合并。",
+    "sources": [
+      {
+        "title": "广州汇量 · 2015 年 10 月公开转让说明书申报稿，PDF 第 24 页，员工持股平台与普通合伙人出资",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201511110011370021_01.pdf#page=24"
+      },
+      {
+        "title": "广州汇量 · 2015 年 10 月公开转让说明书申报稿，PDF 第 29 页，两家平台之间的股东关系",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201511110011370021_01.pdf#page=29"
+      }
+    ],
+    "code": "E635"
+  },
+  {
+    "id": "2004-钟智勇",
+    "other": "",
+    "firm": "广州汇隧投资管理有限公司",
+    "date": "2015-10 申报稿",
+    "holder": "黄伟坚",
+    "unit": "万元",
+    "total": 3,
+    "basis": "汇隧出资表",
+    "direct": 0.15,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.05,
+    "viaPct": 0.0,
+    "allPct": 0.05,
+    "note": "汇隧是汇懋的普通合伙人，两家主体不可合并。",
+    "sources": [
+      {
+        "title": "广州汇量 · 2015 年 10 月公开转让说明书申报稿，PDF 第 24 页，员工持股平台与普通合伙人出资",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201511110011370021_01.pdf#page=24"
+      },
+      {
+        "title": "广州汇量 · 2015 年 10 月公开转让说明书申报稿，PDF 第 29 页，两家平台之间的股东关系",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201511110011370021_01.pdf#page=29"
+      }
+    ],
+    "code": "E636"
+  },
+  {
+    "id": "2004-钟智勇",
+    "other": "",
+    "firm": "广州汇隧投资管理有限公司",
+    "date": "2015-10 申报稿",
+    "holder": "曹晓欢",
+    "unit": "万元",
+    "total": 3,
+    "basis": "汇隧出资表",
+    "direct": 0.15,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.05,
+    "viaPct": 0.0,
+    "allPct": 0.05,
+    "note": "汇隧是汇懋的普通合伙人，两家主体不可合并。",
+    "sources": [
+      {
+        "title": "广州汇量 · 2015 年 10 月公开转让说明书申报稿，PDF 第 24 页，员工持股平台与普通合伙人出资",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201511110011370021_01.pdf#page=24"
+      },
+      {
+        "title": "广州汇量 · 2015 年 10 月公开转让说明书申报稿，PDF 第 29 页，两家平台之间的股东关系",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201511110011370021_01.pdf#page=29"
+      }
+    ],
+    "code": "E637"
+  },
+  {
+    "id": "2004-钟智勇",
+    "other": "2004-段威",
+    "firm": "广州汇懋投资管理中心（有限合伙）",
+    "date": "2015-10 申报稿",
+    "holder": "段威",
+    "unit": "百分点",
+    "total": 100,
+    "basis": "合伙人出资比例",
+    "direct": 99,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.99,
+    "viaPct": 0.0,
+    "allPct": 0.99,
+    "note": "合伙平台为汇量员工持股平台，合伙人名义出资与激励分配不必然一致。",
+    "sources": [
+      {
+        "title": "广州汇量 · 2015 年 10 月公开转让说明书申报稿，PDF 第 20 页，股本合计和结构图",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201511110011370021_01.pdf#page=20"
+      },
+      {
+        "title": "广州汇量 · 2015 年 10 月公开转让说明书申报稿，PDF 第 24 页，员工持股平台与普通合伙人出资",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201511110011370021_01.pdf#page=24"
+      },
+      {
+        "title": "广州汇量 · 2015 年 10 月公开转让说明书申报稿，PDF 第 29 页，两家平台之间的股东关系",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201511110011370021_01.pdf#page=29"
+      }
+    ],
+    "code": "E638"
+  },
+  {
+    "id": "2004-钟智勇",
+    "other": "",
+    "firm": "广州汇懋投资管理中心（有限合伙）",
+    "date": "2015-10 申报稿",
+    "holder": "广州汇隧投资管理有限公司",
+    "unit": "百分点",
+    "total": 100,
+    "basis": "合伙人出资比例",
+    "direct": 1,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.01,
+    "viaPct": 0.0,
+    "allPct": 0.01,
+    "note": "合伙平台为汇量员工持股平台，合伙人名义出资与激励分配不必然一致。",
+    "sources": [
+      {
+        "title": "广州汇量 · 2015 年 10 月公开转让说明书申报稿，PDF 第 20 页，股本合计和结构图",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201511110011370021_01.pdf#page=20"
+      },
+      {
+        "title": "广州汇量 · 2015 年 10 月公开转让说明书申报稿，PDF 第 24 页，员工持股平台与普通合伙人出资",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201511110011370021_01.pdf#page=24"
+      },
+      {
+        "title": "广州汇量 · 2015 年 10 月公开转让说明书申报稿，PDF 第 29 页，两家平台之间的股东关系",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN201511110011370021_01.pdf#page=29"
+      }
+    ],
+    "code": "E639"
+  },
+  {
+    "id": "2004-袁寅隽",
+    "other": "",
+    "firm": "上海正喧品牌管理有限公司",
+    "date": "新芽旧表，未列变更日",
+    "holder": "茅盼攀",
+    "unit": "万元",
+    "total": 138.889,
+    "basis": "旧工商摘录注册资本。六项列示合计为 138.8889 万元，与表头相差 0.0001 万元。",
+    "direct": 58,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.41759966592026726,
+    "viaPct": 0.0,
+    "allPct": 0.41759966592026726,
+    "note": "表中法定代表人和后续媒体核实结果已不同。金额是历史认缴，非实缴额或现时估值。",
+    "sources": [
+      {
+        "title": "新芽 · 摇滚动物园，上海正喧历史工商摘录和认缴表，变动前口径",
+        "url": "https://www.newseed.cn/project/108973"
+      },
+      {
+        "title": "界面新闻财经号 · 青眼核对上海正喧与品牌、法定代表人变更及商标关系",
+        "url": "https://m.jiemian.com/article/10094665.html"
+      }
+    ],
+    "code": "E640"
+  },
+  {
+    "id": "2004-袁寅隽",
+    "other": "2004-袁寅隽",
+    "firm": "上海正喧品牌管理有限公司",
+    "date": "新芽旧表，未列变更日",
+    "holder": "袁寅隽",
+    "unit": "万元",
+    "total": 138.889,
+    "basis": "旧工商摘录注册资本。六项列示合计为 138.8889 万元，与表头相差 0.0001 万元。",
+    "direct": 30.8571,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.22217094226324619,
+    "viaPct": 0.0,
+    "allPct": 0.22217094226324619,
+    "note": "表中法定代表人和后续媒体核实结果已不同。金额是历史认缴，非实缴额或现时估值。",
+    "sources": [
+      {
+        "title": "新芽 · 摇滚动物园，上海正喧历史工商摘录和认缴表，变动前口径",
+        "url": "https://www.newseed.cn/project/108973"
+      },
+      {
+        "title": "界面新闻财经号 · 青眼核对上海正喧与品牌、法定代表人变更及商标关系",
+        "url": "https://m.jiemian.com/article/10094665.html"
+      }
+    ],
+    "code": "E641"
+  },
+  {
+    "id": "2004-袁寅隽",
+    "other": "",
+    "firm": "上海正喧品牌管理有限公司",
+    "date": "新芽旧表，未列变更日",
+    "holder": "苏州源瀚股权投资合伙企业",
+    "unit": "万元",
+    "total": 138.889,
+    "basis": "旧工商摘录注册资本。六项列示合计为 138.8889 万元，与表头相差 0.0001 万元。",
+    "direct": 18.0556,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.1300002159998272,
+    "viaPct": 0.0,
+    "allPct": 0.1300002159998272,
+    "note": "表中法定代表人和后续媒体核实结果已不同。金额是历史认缴，非实缴额或现时估值。",
+    "sources": [
+      {
+        "title": "新芽 · 摇滚动物园，上海正喧历史工商摘录和认缴表，变动前口径",
+        "url": "https://www.newseed.cn/project/108973"
+      },
+      {
+        "title": "界面新闻财经号 · 青眼核对上海正喧与品牌、法定代表人变更及商标关系",
+        "url": "https://m.jiemian.com/article/10094665.html"
+      }
+    ],
+    "code": "E642"
+  },
+  {
+    "id": "2004-袁寅隽",
+    "other": "",
+    "firm": "上海正喧品牌管理有限公司",
+    "date": "新芽旧表，未列变更日",
+    "holder": "杭州险峰三号投资合伙企业（有限合伙）",
+    "unit": "万元",
+    "total": 138.889,
+    "basis": "旧工商摘录注册资本。六项列示合计为 138.8889 万元，与表头相差 0.0001 万元。",
+    "direct": 17.3611,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.124999820000144,
+    "viaPct": 0.0,
+    "allPct": 0.124999820000144,
+    "note": "表中法定代表人和后续媒体核实结果已不同。金额是历史认缴，非实缴额或现时估值。",
+    "sources": [
+      {
+        "title": "新芽 · 摇滚动物园，上海正喧历史工商摘录和认缴表，变动前口径",
+        "url": "https://www.newseed.cn/project/108973"
+      },
+      {
+        "title": "界面新闻财经号 · 青眼核对上海正喧与品牌、法定代表人变更及商标关系",
+        "url": "https://m.jiemian.com/article/10094665.html"
+      }
+    ],
+    "code": "E643"
+  },
+  {
+    "id": "2004-袁寅隽",
+    "other": "",
+    "firm": "上海正喧品牌管理有限公司",
+    "date": "新芽旧表，未列变更日",
+    "holder": "孙启萌",
+    "unit": "万元",
+    "total": 138.889,
+    "basis": "旧工商摘录注册资本。六项列示合计为 138.8889 万元，与表头相差 0.0001 万元。",
+    "direct": 11.1429,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.08022881581694735,
+    "viaPct": 0.0,
+    "allPct": 0.08022881581694735,
+    "note": "表中法定代表人和后续媒体核实结果已不同。金额是历史认缴，非实缴额或现时估值。",
+    "sources": [
+      {
+        "title": "新芽 · 摇滚动物园，上海正喧历史工商摘录和认缴表，变动前口径",
+        "url": "https://www.newseed.cn/project/108973"
+      },
+      {
+        "title": "界面新闻财经号 · 青眼核对上海正喧与品牌、法定代表人变更及商标关系",
+        "url": "https://m.jiemian.com/article/10094665.html"
+      }
+    ],
+    "code": "E644"
+  },
+  {
+    "id": "2004-袁寅隽",
+    "other": "",
+    "firm": "上海正喧品牌管理有限公司",
+    "date": "新芽旧表，未列变更日",
+    "holder": "西藏云旗创业投资有限公司",
+    "unit": "万元",
+    "total": 138.889,
+    "basis": "旧工商摘录注册资本。六项列示合计为 138.8889 万元，与表头相差 0.0001 万元。",
+    "direct": 3.4722,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.024999820000144,
+    "viaPct": 0.0,
+    "allPct": 0.024999820000144,
+    "note": "表中法定代表人和后续媒体核实结果已不同。金额是历史认缴，非实缴额或现时估值。",
+    "sources": [
+      {
+        "title": "新芽 · 摇滚动物园，上海正喧历史工商摘录和认缴表，变动前口径",
+        "url": "https://www.newseed.cn/project/108973"
+      },
+      {
+        "title": "界面新闻财经号 · 青眼核对上海正喧与品牌、法定代表人变更及商标关系",
+        "url": "https://m.jiemian.com/article/10094665.html"
+      }
+    ],
+    "code": "E645"
+  },
+  {
+    "id": "2009-汤乔丹",
+    "other": "2009-汤乔丹",
+    "firm": "北京倍美生活电子商务有限公司",
+    "date": "2023-05-23 注销前",
+    "holder": "汤乔丹",
+    "unit": "万元人民币",
+    "total": 168.9189,
+    "basis": "历史认缴。合伙企业一项按两名合伙人分别折算，避免重复相加。",
+    "direct": 100,
+    "via": "北京倍美电子商务中心（有限合伙）",
+    "stake": 35.1351,
+    "part": 0.5,
+    "ptotal": 50,
+    "ownPct": 0.5920000663040075,
+    "viaPct": 0.0020799981529597933,
+    "allPct": 0.5940800644569673,
+    "note": "按注销前登记摘录的认缴金额计算。合伙协议、实缴、收益分配和表决权另待核实，不能将结果当作清算所得。",
+    "sources": [
+      {
+        "url": "https://www.tianyancha.com/company/3430588623",
+        "title": "天眼查 · 北京倍美生活电子商务有限公司，注销状态、认缴表及主要人员，2026 年 12 月 30 日查阅"
+      },
+      {
+        "url": "https://www.tianyancha.com/company/3417574579",
+        "title": "天眼查 · 北京倍美电子商务中心（有限合伙），注销状态、认缴表及主要人员，2026 年 12 月 30 日查阅"
+      }
+    ],
+    "code": "E646"
+  },
+  {
+    "id": "2009-汤乔丹",
+    "other": "",
+    "firm": "北京倍美生活电子商务有限公司",
+    "date": "2023-05-23 注销前",
+    "holder": "陈泓静",
+    "unit": "万元人民币",
+    "total": 168.9189,
+    "basis": "历史认缴。合伙企业一项按两名合伙人分别折算，避免重复相加。",
+    "direct": 0,
+    "via": "北京倍美电子商务中心（有限合伙）",
+    "stake": 35.1351,
+    "part": 49.5,
+    "ptotal": 50,
+    "ownPct": 0.0,
+    "viaPct": 0.20591981714301952,
+    "allPct": 0.20591981714301952,
+    "note": "按注销前登记摘录的认缴金额计算。合伙协议、实缴、收益分配和表决权另待核实，不能将结果当作清算所得。",
+    "sources": [
+      {
+        "url": "https://www.tianyancha.com/company/3430588623",
+        "title": "天眼查 · 北京倍美生活电子商务有限公司，注销状态、认缴表及主要人员，2026 年 12 月 30 日查阅"
+      },
+      {
+        "url": "https://www.tianyancha.com/company/3417574579",
+        "title": "天眼查 · 北京倍美电子商务中心（有限合伙），注销状态、认缴表及主要人员，2026 年 12 月 30 日查阅"
+      }
+    ],
+    "code": "E647"
+  },
+  {
+    "id": "2009-汤乔丹",
+    "other": "",
+    "firm": "北京倍美生活电子商务有限公司",
+    "date": "2023-05-23 注销前",
+    "holder": "嘉兴源焕股权投资合伙企业（有限合伙）",
+    "unit": "万元人民币",
+    "total": 168.9189,
+    "basis": "历史认缴。合伙企业一项按两名合伙人分别折算，避免重复相加。",
+    "direct": 25.3379,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.1500003848000431,
+    "viaPct": 0.0,
+    "allPct": 0.1500003848000431,
+    "note": "按注销前登记摘录的认缴金额计算。合伙协议、实缴、收益分配和表决权另待核实，不能将结果当作清算所得。",
+    "sources": [
+      {
+        "url": "https://www.tianyancha.com/company/3430588623",
+        "title": "天眼查 · 北京倍美生活电子商务有限公司，注销状态、认缴表及主要人员，2026 年 12 月 30 日查阅"
+      },
+      {
+        "url": "https://www.tianyancha.com/company/3417574579",
+        "title": "天眼查 · 北京倍美电子商务中心（有限合伙），注销状态、认缴表及主要人员，2026 年 12 月 30 日查阅"
+      }
+    ],
+    "code": "E648"
+  },
+  {
+    "id": "2009-汤乔丹",
+    "other": "",
+    "firm": "北京倍美生活电子商务有限公司",
+    "date": "2023-05-23 注销前",
+    "holder": "上海零宜投资合伙企业（有限合伙）",
+    "unit": "万元人民币",
+    "total": 168.9189,
+    "basis": "历史认缴。合伙企业一项按两名合伙人分别折算，避免重复相加。",
+    "direct": 8.4459,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.04999973359997016,
+    "viaPct": 0.0,
+    "allPct": 0.04999973359997016,
+    "note": "按注销前登记摘录的认缴金额计算。合伙协议、实缴、收益分配和表决权另待核实，不能将结果当作清算所得。",
+    "sources": [
+      {
+        "url": "https://www.tianyancha.com/company/3430588623",
+        "title": "天眼查 · 北京倍美生活电子商务有限公司，注销状态、认缴表及主要人员，2026 年 12 月 30 日查阅"
+      },
+      {
+        "url": "https://www.tianyancha.com/company/3417574579",
+        "title": "天眼查 · 北京倍美电子商务中心（有限合伙），注销状态、认缴表及主要人员，2026 年 12 月 30 日查阅"
+      }
+    ],
+    "code": "E649"
+  },
+  {
+    "id": "2009-汤乔丹",
+    "other": "2009-汤乔丹",
+    "firm": "杭州倍美宜颜电子商务有限公司",
+    "date": "2023-06-14 注销前",
+    "holder": "汤乔丹",
+    "unit": "万元人民币",
+    "total": 100,
+    "basis": "历史认缴。两个直接出资人。",
+    "direct": 99,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.99,
+    "viaPct": 0.0,
+    "allPct": 0.99,
+    "note": "按注销前登记摘录的认缴金额计算。合伙协议、实缴、收益分配和表决权另待核实，不能将结果当作清算所得。",
+    "sources": [
+      {
+        "url": "https://www.tianyancha.com/company/3276581784",
+        "title": "天眼查 · 杭州倍美宜颜电子商务有限公司，注销状态、认缴表及主要人员，2026 年 12 月 30 日查阅"
+      }
+    ],
+    "code": "E650"
+  },
+  {
+    "id": "2009-汤乔丹",
+    "other": "",
+    "firm": "杭州倍美宜颜电子商务有限公司",
+    "date": "2023-06-14 注销前",
+    "holder": "陈泓静",
+    "unit": "万元人民币",
+    "total": 100,
+    "basis": "历史认缴。两个直接出资人。",
+    "direct": 1,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.01,
+    "viaPct": 0.0,
+    "allPct": 0.01,
+    "note": "按注销前登记摘录的认缴金额计算。合伙协议、实缴、收益分配和表决权另待核实，不能将结果当作清算所得。",
+    "sources": [
+      {
+        "url": "https://www.tianyancha.com/company/3276581784",
+        "title": "天眼查 · 杭州倍美宜颜电子商务有限公司，注销状态、认缴表及主要人员，2026 年 12 月 30 日查阅"
+      }
+    ],
+    "code": "E651"
+  },
+  {
+    "id": "2009-汤乔丹",
+    "other": "2009-汤乔丹",
+    "firm": "北京倍美电子商务中心（有限合伙）",
+    "date": "2023-05-30 注销前",
+    "holder": "汤乔丹",
+    "unit": "万元人民币",
+    "total": 50,
+    "basis": "历史认缴。两个直接出资人。",
+    "direct": 0.5,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.01,
+    "viaPct": 0.0,
+    "allPct": 0.01,
+    "note": "按注销前登记摘录的认缴金额计算。合伙协议、实缴、收益分配和表决权另待核实，不能将结果当作清算所得。",
+    "sources": [
+      {
+        "url": "https://www.tianyancha.com/company/3417574579",
+        "title": "天眼查 · 北京倍美电子商务中心（有限合伙），注销状态、认缴表及主要人员，2026 年 12 月 30 日查阅"
+      }
+    ],
+    "code": "E652"
+  },
+  {
+    "id": "2009-汤乔丹",
+    "other": "",
+    "firm": "北京倍美电子商务中心（有限合伙）",
+    "date": "2023-05-30 注销前",
+    "holder": "陈泓静",
+    "unit": "万元人民币",
+    "total": 50,
+    "basis": "历史认缴。两个直接出资人。",
+    "direct": 49.5,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.99,
+    "viaPct": 0.0,
+    "allPct": 0.99,
+    "note": "按注销前登记摘录的认缴金额计算。合伙协议、实缴、收益分配和表决权另待核实，不能将结果当作清算所得。",
+    "sources": [
+      {
+        "url": "https://www.tianyancha.com/company/3417574579",
+        "title": "天眼查 · 北京倍美电子商务中心（有限合伙），注销状态、认缴表及主要人员，2026 年 12 月 30 日查阅"
+      }
+    ],
+    "code": "E653"
+  },
+  {
+    "id": "2025-张轩石",
+    "other": "2025-张轩石",
+    "firm": "杭州戴蒙德智能科技有限公司",
+    "date": "2026-12-30 查阅",
+    "holder": "张轩石",
+    "unit": "万元",
+    "total": 100,
+    "basis": "注册资本，三项认缴合计",
+    "direct": 91,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.91,
+    "viaPct": 0.0,
+    "allPct": 0.91,
+    "note": "按登记认缴比例列示，供稿人核对了人员身份。未核得实缴、表决权或代持安排。",
+    "sources": [
+      {
+        "url": "https://www.tianyancha.com/company/8266144186",
+        "title": "天眼查 · 杭州戴蒙德智能科技有限公司，工商信息、股东信息、主要人员。2026 年 12 月 30 日查阅"
+      },
+      {
+        "url": "http://office.ckc.zju.edu.cn/2026/1106/c54306a3223828/page.htm",
+        "title": "关于公示竺可桢学院2026年创新与创业管理强化班拟录取名单的通知"
+      },
+      {
+        "url": "http://office.ckc.zju.edu.cn/2025/1105/c54306a3102614/page.htm",
+        "title": "关于公示竺可桢学院2025年创新与创业管理强化班拟录取名单的通知"
+      }
+    ],
+    "code": "E654"
+  },
+  {
+    "id": "2025-张轩石",
+    "other": "",
+    "firm": "杭州戴蒙德智能科技有限公司",
+    "date": "2026-12-30 查阅",
+    "holder": "杭州赋形智能科技有限公司",
+    "unit": "万元",
+    "total": 100,
+    "basis": "注册资本，三项认缴合计",
+    "direct": 5,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.05,
+    "viaPct": 0.0,
+    "allPct": 0.05,
+    "note": "按登记认缴比例列示，供稿人核对了人员身份。未核得实缴、表决权或代持安排。",
+    "sources": [
+      {
+        "url": "https://www.tianyancha.com/company/8266144186",
+        "title": "天眼查 · 杭州戴蒙德智能科技有限公司，工商信息、股东信息、主要人员。2026 年 12 月 30 日查阅"
+      },
+      {
+        "url": "http://office.ckc.zju.edu.cn/2026/1106/c54306a3223828/page.htm",
+        "title": "关于公示竺可桢学院2026年创新与创业管理强化班拟录取名单的通知"
+      },
+      {
+        "url": "http://office.ckc.zju.edu.cn/2025/1105/c54306a3102614/page.htm",
+        "title": "关于公示竺可桢学院2025年创新与创业管理强化班拟录取名单的通知"
+      }
+    ],
+    "code": "E655"
+  },
+  {
+    "id": "2025-张轩石",
+    "other": "",
+    "firm": "杭州戴蒙德智能科技有限公司",
+    "date": "2026-12-30 查阅",
+    "holder": "陈彦竹",
+    "unit": "万元",
+    "total": 100,
+    "basis": "注册资本，三项认缴合计",
+    "direct": 4,
+    "via": "",
+    "stake": 0,
+    "part": 0,
+    "ptotal": 0,
+    "ownPct": 0.04,
+    "viaPct": 0.0,
+    "allPct": 0.04,
+    "note": "按登记认缴比例列示，供稿人核对了人员身份。未核得实缴、表决权或代持安排。",
+    "sources": [
+      {
+        "url": "https://www.tianyancha.com/company/8266144186",
+        "title": "天眼查 · 杭州戴蒙德智能科技有限公司，工商信息、股东信息、主要人员。2026 年 12 月 30 日查阅"
+      },
+      {
+        "url": "http://office.ckc.zju.edu.cn/2026/1106/c54306a3223828/page.htm",
+        "title": "关于公示竺可桢学院2026年创新与创业管理强化班拟录取名单的通知"
+      },
+      {
+        "url": "http://office.ckc.zju.edu.cn/2025/1105/c54306a3102614/page.htm",
+        "title": "关于公示竺可桢学院2025年创新与创业管理强化班拟录取名单的通知"
+      }
+    ],
+    "code": "E656"
   }
 ]

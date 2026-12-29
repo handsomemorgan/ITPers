@@ -76,5 +76,49 @@
         "url": "https://m.thepaper.cn/newsDetail_forward_33087814"
       }
     ]
+  },
+  {
+    "id": "2024-尤嘉欣",
+    "date": "2026-01-10",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://tidenews.com.cn/tmh_news.html?id=6961e01f8228ee00019e0e3c",
+    "orcid": "",
+    "title": "叶叶叶叶叶！一起比个ye！",
+    "author": "尤嘉欣",
+    "position": 2,
+    "total": 3,
+    "journal": "浙江大学 · 潮新闻",
+    "type": "图文报道",
+    "why": "按文末文字记者顺序计算，摄影和交互设计另署。",
+    "sources": [
+      {
+        "title": "浙江大学 · 潮新闻《叶叶叶叶叶！一起比个ye！》，2026 年 1 月 10 日",
+        "url": "https://tidenews.com.cn/tmh_news.html?id=6961e01f8228ee00019e0e3c"
+      }
+    ]
+  },
+  {
+    "id": "2024-鹿毓文",
+    "date": "2024-11-22",
+    "online": "",
+    "print": "",
+    "doi": "",
+    "url": "https://www.xiaoyuzhoufm.com/episode/673ff21d1d5b500873b4f968",
+    "orcid": "",
+    "title": "阅读｜为你读一本书《天生不同》",
+    "author": "鹿毓文",
+    "position": 1,
+    "total": 1,
+    "journal": "浙江大学图书馆 · 求是音波",
+    "type": "播客 · 主播",
+    "why": "本期仅一位主播，荐书、剪辑和制作分别署名。",
+    "sources": [
+      {
+        "url": "https://www.xiaoyuzhoufm.com/episode/673ff21d1d5b500873b4f968",
+        "title": "浙江大学图书馆《求是音波》 · 阅读｜为你读一本书《天生不同》，2024 年 11 月 22 日"
+      }
+    ]
   }
 ]

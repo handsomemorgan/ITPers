@@ -1674,3 +1674,214 @@ dialog:has(#sections:not([hidden])) #inside {
     min-height: 32px;
   }
 }
+.rolltools,
+.rollfoot,
+.rollhead {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 15px;
+}
+.rolltools {
+  background: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  padding: 11px 0;
+  border-bottom: 1px solid var(--rule);
+}
+.rolltools select,
+.rolltools input {
+  color: inherit;
+  background: #fff;
+  border: 1px solid #c5ccc7;
+  border-radius: 5px;
+  min-width: 0;
+  padding: 10px;
+  font: inherit;
+  font-size: 14px;
+  line-height: 1.35;
+}
+.rolltools input {
+  flex: 1 1 140px;
+}
+.rollfoot {
+  justify-content: space-between;
+  margin-top: 8px;
+  font-size: 13px;
+}
+.rollfoot a {
+  color: var(--wine);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+#inside .rollfoot button {
+  font-size: 14px;
+  padding: 4px 0;
+}
+.rollhead span,
+.rollfoot span,
+#rollcount {
+  font-size: 13px;
+  color: #656861;
+}
+.rollhead strong {
+  font-size: 18px;
+}
+.rollhead em {
+  font-size: 12px;
+  color: #833849;
+  background: #f8eceb;
+  font-style: normal;
+  padding: 2px 6px;
+  border-radius: 3px;
+}
+#inside #rollcount {
+  padding: 10px 0 0;
+  margin-bottom: 0;
+}
+.rollrow {
+  display: flex;
+  gap: 14px;
+  border-bottom: 1px solid var(--rule);
+  padding: 16px 0;
+}
+.rollnum {
+  font: 15px var(--num);
+  color: #7c6860;
+  line-height: 26px;
+  font-variant-numeric: tabular-nums;
+}
+.rollbody {
+  flex: 1;
+  min-width: 0;
+}
+#inside .rollbody p {
+  margin: 4px 0 0;
+}
+#inside .rollpanel {
+  border-left: 3px solid var(--wine);
+  padding: 10px 14px;
+  margin: 18px 0;
+  background: #f7f5f1;
+}
+#inside .rollpanel h3 {
+  font-size: 15px;
+  margin: 0 0 6px;
+}
+#inside .rollpanel p,
+#inside .rollrow p {
+  font-size: 14px;
+  line-height: 1.6;
+}
+#inside .scope {
+  color: #52615d;
+  margin: 4px 0;
+}
+#inside .rollrow.disputed .note {
+  font-size: 13px;
+  color: #86442c;
+}
+@media (max-width: 460px) {
+  .rolltools {
+    gap: 6px;
+  }
+  .rolltools select,
+  .rolltools input {
+    font-size: 16px;
+    padding: 8px 5px;
+  }
+  .rollrow {
+    gap: 9px;
+  }
+  .rollnum {
+    font-size: 13px;
+  }
+  .rollhead {
+    gap: 4px 8px;
+  }
+}
+
+.reviewrow {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0 6px;
+  margin-top: 8px;
+  color: #2d4c4a;
+}
+.reviewrow b {
+  font-size: 15px;
+  color: #225951;
+}
+.reviewrow span {
+  color: #606967;
+  margin-inline-start: 6px;
+}
+@media (max-width: 620px) {
+  .reviewrow span {
+    margin-inline-start: 0;
+    width: 100%;
+  }
+}
+
+.reviewrow {
+  gap: 7px;
+  margin-top: 12px;
+}
+.reviewrow button {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 6px;
+  padding: 5px 12px;
+  border: 1px solid #c9dcd8;
+  color: #294c49;
+  background: #f4f9f7;
+  border-radius: 7px;
+  line-height: 1.5;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+}
+.reviewrow button:hover,
+.reviewrow button[aria-pressed='true'] {
+  border-color: #2e6259;
+  background: #25574f;
+  color: #fff;
+}
+.reviewrow button:is(:hover, [aria-pressed='true']) b {
+  color: #fff;
+}
+.reviewrow button:not([aria-pressed='true']):not(:hover)[data-review='19'] {
+  background: #fff8eb;
+  border-color: #ead7ba;
+  color: #784922;
+}
+.reviewrow button[data-review='19'] b,
+.reviewrow button[data-review='20'] b {
+  color: inherit;
+}
+.reviewrow button:not([aria-pressed='true']):not(:hover)[data-review='20'] {
+  color: #535f67;
+  background: #f8f9f9;
+  border-color: #d9dfdf;
+}
+@media (max-width: 600px) {
+  .reviewrow {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: stretch;
+    gap: 5px;
+  }
+  .reviewrow button {
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1px;
+    padding: 7px 2px;
+    font-size: 12px;
+  }
+  .reviewrow button b {
+    font-size: 16px;
+  }
+}

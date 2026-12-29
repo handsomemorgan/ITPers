@@ -108,6 +108,140 @@ const textOf = (t) =>
     t.events?.map((s) => [s.date, s.event, s.code]),
   ]);
 const B = new Map(P.map((p) => [p.id, p]));
+const publishedCards = data.alumni2017 || [];
+const cardOf = new Map(publishedCards.filter((t) => t.id).map((t) => [t.id, t]));
+let archiveState = null;
+function archiveRows(grade, term) {
+  const match = words(term);
+  return publishedCards.filter(
+    (t) =>
+      (!grade || t.year === Number(grade)) &&
+      match.every((w) =>
+        plain(
+          collect([
+            t.year,
+            t.name,
+            t.org,
+            t.role,
+            t.focus,
+            t.action,
+            t.note,
+            B.get(t.id)?.name,
+            B.get(t.id)?.org,
+          ]),
+        ).includes(w),
+      ),
+  );
+}
+function originalLinks(t) {
+  return ext(t.sources[1]?.url, '图 ' + t.image + ' · 第 ' + t.row + ' 项');
+}
+function archiveDetail(t) {
+  const issue = ['职务辨析', '年级异文', '核正用字', '异字待核'].includes(t.action);
+  const p = B.get(t.id);
+  return (
+    '<article class="rollrow' +
+    (issue ? ' disputed' : '') +
+    '"><div class="rollnum">' +
+    String(t.no).padStart(3, '0') +
+    '</div><div class="rollbody"><div class="rollhead"><strong>' +
+    E(t.name) +
+    '</strong> <span>' +
+    yr(t.year) +
+    '</span>' +
+    (issue ? ' <em>' + E(t.action) + '</em>' : '') +
+    '</div><p>' +
+    E(t.org) +
+    ' · ' +
+    E(t.role) +
+    '</p><p class="scope">' +
+    E(t.focus) +
+    '</p>' +
+    (issue || !p ? note(t.note) : '') +
+    '<div class="rollfoot">' +
+    originalLinks(t) +
+    (p
+      ? '<button data-person="' +
+        E(t.id) +
+        '" class="flatlink">查看' +
+        (p.name !== t.name || p.year !== t.year ? ' ' + E(p.name) + ' ' + yr(p.year) + ' ' : '') +
+        '档案 →</button>'
+      : '<span>原图摘录，未关联个人</span>') +
+    '</div></div></article>'
+  );
+}
+function archivePanel(t) {
+  if (!t) return '';
+  return (
+    '<section class="block rollpanel"><h3>2017 年创业琅琊榜</h3><p>' +
+    E(t.name) +
+    '　' +
+    yr(t.year) +
+    '　' +
+    E(t.org) +
+    ' · ' +
+    E(t.role) +
+    '</p><p class="scope">' +
+    E(t.focus) +
+    '。' +
+    E(t.note) +
+    '</p><div class="rollfoot">' +
+    originalLinks(t) +
+    '<button class="flatlink" data-archive="1">对照同榜人物 →</button></div></section>'
+  );
+}
+function showArchive(grade = 0, term = '', scroll = 0) {
+  if (!publishedCards.length) return;
+  current = null;
+  trail = [];
+  archiveState = { grade, term };
+  const all = publishedCards.length,
+    count = cardOf.size;
+  const options = Array.from(new Set(publishedCards.map((t) => t.year)))
+    .map((v) => '<option value="' + v + '">' + yr(v) + '</option>')
+    .join('');
+  const intro =
+    '<div class="eyebrow">ITP　/　2017.03</div><h2>创业琅琊榜</h2><p class="intro">' +
+    ext(publishedCards[0].sources[0].url, '浙江大学管理学院原文') +
+    '　' +
+    all +
+    ' 张人物卡中，' +
+    count +
+    ' 张已关联档案，' +
+    (all - count) +
+    ' 张保留原图记录。这里按原图顺序和年级展示，职务仅对应 2017 年 3 月的报道。</p>';
+  const controls =
+    '<div class="rolltools"><select id="rolyear" aria-label="按原图年级筛选"><option value="0">原图全部年级</option>' +
+    options +
+    '</select><input id="rollq" type="search" aria-label="查找创业榜" placeholder="姓名、品牌或业务" value="' +
+    E(term) +
+    '"></div><p id="rollcount" role="status"></p><div id="rollcards"></div>';
+  show('2017 创业榜　/　原图核对', intro + controls);
+  const input = $('rollq'),
+    sel = $('rolyear');
+  sel.value = String(grade);
+  input.value = term;
+  const paint = () => {
+    const active = Number(sel.value) || 0;
+    archiveState = { grade: active, term: input.value };
+    const list = archiveRows(active, input.value);
+    $('rollcount').textContent = '显示 ' + list.length + ' / ' + all + ' 张';
+    $('rollcards').innerHTML = list.length
+      ? list.map(archiveDetail).join('')
+      : '<p class="blank">当前条件下没有找到人物。可换个关键词或选择全部年级。</p>';
+    if (typeof history !== 'undefined' && typeof location !== 'undefined') {
+      const hash = '#roll=2017' + (active ? '&year=' + active : '');
+      if (location.hash !== hash)
+        try {
+          history.replaceState(null, '', hash);
+        } catch {}
+    }
+  };
+  sel.onchange = input.oninput = paint;
+  paint();
+  inside.scrollTop = scroll;
+}
+
 const sets = [
   'investigations',
   'relations',
@@ -195,12 +329,25 @@ for (const p of P) {
     ]),
     works: pack([...x.works, ...x.patents]),
   };
+  const oldCard = cardOf.get(p.id);
+  if (p.firmFile)
+    p.buckets.intro += pack((data.firmNotes || []).filter((t) => t.ref === p.firmFile));
+  if (oldCard)
+    p.buckets.intro += plain(
+      collect([oldCard.org, oldCard.name, oldCard.focus, oldCard.role, oldCard.year]),
+    );
   p.text = Object.values(p.buckets).join('|');
   p.unverifiedText = plain(
     collect([
       p.clue,
       p.uncertain ? [p.summary, p.org, p.role, p.education, p.career] : '',
-      pack([...(p.pending || []), ...x.leads]),
+      pack([
+        ...(p.pending || []),
+        ...x.leads,
+        ...(data.firmNotes || []).filter((t) =>
+          (p.pending || []).some((a) => a.firmFile === t.ref),
+        ),
+      ]),
     ]),
   );
 }
@@ -261,6 +408,9 @@ const modes = [
   (p) => p.idx.patents.length,
   (p) => p.revision === '新增名录',
   (p) => p.idx.works.length,
+  (p) => !p.updates?.length && p.unverified,
+  (p) => !p.updates?.length && !p.unverified,
+  (p) => p.status === '学业记录',
 ];
 const dialog = $('modal'),
   inside = $('inside'),
@@ -288,7 +438,7 @@ const browse = [
 const eventCount = () => P.reduce((n, p) => n + (p.updates?.length || 0), 0);
 const inYear = (p) => year < 0 || p.year === year;
 
-function selectYear(y) {
+function selectYear(y, syncAddress = true) {
   year = Number(y);
   $('yearMobile').value = year;
   [...document.querySelectorAll('.yrow')].forEach((b) => {
@@ -314,7 +464,7 @@ function selectYear(y) {
                 : '查看原文',
           )
         : '') +
-      (r.recruit ? ' ' + ext(r.recruit, '招生通知') : '')
+      (r.recruit ? ' ' + ext(r.recruit, r.year === 2012 ? '原录取公告' : '招生通知') : '')
     : '收录 ' +
       num(P.length) +
       ' 条名录记录，涵盖 ' +
@@ -322,6 +472,40 @@ function selectYear(y) {
       ' 个年级。可查阅 ' +
       num(stats.events) +
       ' 条经历与项目，职务以资料日期为准。';
+  if (year >= 2023) {
+    const people = P.filter(inYear),
+      done = people.filter((p) => p.updates?.length).length;
+    const pending = people.filter((p) => !p.updates?.length && p.unverified).length;
+    const open = people.length - done - pending;
+    const reviewBtn = (n, m, t) =>
+      n
+        ? '<button type="button" data-review="' +
+          m +
+          '" aria-pressed="false"><b>' +
+          n +
+          ' 人</b>' +
+          t +
+          '</button>'
+        : '';
+    $('meta').innerHTML +=
+      '<div class="reviewrow">' +
+      reviewBtn(done, 9, '有可核经历') +
+      reviewBtn(pending, 19, '仅有待核线索') +
+      reviewBtn(open, 20, full ? '暂缺材料' : '尚无已核经历') +
+      '</div>';
+  }
+  if (
+    syncAddress &&
+    typeof history !== 'undefined' &&
+    typeof location !== 'undefined' &&
+    !dialog.open
+  ) {
+    const hash = year < 0 ? '' : '#year=' + year;
+    if (location.hash !== hash && (!location.hash || location.hash.startsWith('#year=')))
+      try {
+        history.replaceState(null, '', hash || location.pathname + location.search);
+      } catch {}
+  }
   for (let [id, m, label] of browse) {
     const n = countIf((p) => inYear(p) && modes[m](p));
     $(id).innerHTML = label + '<b>' + n + '</b>';
@@ -335,7 +519,15 @@ function selectYear(y) {
       render();
     };
   }
-  $('browse').hidden = !browse.some(([id]) => !$(id).hidden);
+  const rollButton = $('roll2017');
+  if (rollButton) {
+    const subset =
+      year > 0 ? publishedCards.filter((t) => t.year === year) : year === 0 ? [] : publishedCards;
+    rollButton.hidden = !subset.length;
+    rollButton.innerHTML = '2017 创业榜<b>' + subset.length + '</b>';
+    rollButton.onclick = () => showArchive(year > 0 ? year : 0);
+  }
+  $('browse').hidden = !browse.some(([id]) => !$(id).hidden) && (!rollButton || rollButton.hidden);
   reset();
 }
 const row = (n, total) =>
@@ -395,6 +587,17 @@ $('tabs').onclick = (e) => {
     render();
   }
 };
+$('meta').onclick = (e) => {
+  const btn = e.target.closest?.('[data-review]');
+  if (!btn) return;
+  const m = Number(btn.dataset.review);
+  if (![9, 19, 20].includes(m)) return;
+  q.value = '';
+  tab = 0;
+  circle = null;
+  $('mode').value = Number($('mode').value) === m ? 0 : m;
+  render();
+};
 function reset() {
   circle = null;
   q.value = '';
@@ -432,14 +635,42 @@ function card(p, i) {
   let tags = ok
     ? [p.category.split('/')[0], p.tag || (p.kind === '拟录取' ? '拟录取' : p.status)]
     : [p.status, p.clue || p.pending ? '另有同名线索' : p.kind === '拟录取' ? '入班待核' : ''];
-  if (p.updates?.length && !p.tag) tags = [p.category.split('/')[0], p.updates.length + ' 条动态'];
+  if (p.year >= 2023) {
+    const event = p.updates?.[0];
+    if (event && !ok) {
+      a = event.title;
+      b = [event.date, event.kind].filter(Boolean).join(' · ');
+    } else if (!ok && !event) {
+      a = p.major || (p.pending?.length ? '同名资料待核' : '在校项目待补');
+      b = p.pending?.length
+        ? p.pending[0].kind + ' · 未计入履历'
+        : p.major
+          ? '院系见来源'
+          : '暂无可归属的公开经历';
+      tags = [p.unverified ? '有待核线索' : '已查 · 待补证', p.kind];
+    }
+  }
+  if (p.updates?.length && !p.tag)
+    tags = [p.category.split('/')[0] || p.status, p.updates.length + ' 条动态'];
   if (p.case) tags = [p.tag || p.category.split('/')[0] || '公开资料', '人物专题'];
   if (Number($('mode').value) === 17) tags = [p.category.split('/')[0] || p.kind, '本版补录'];
   if (Number($('mode').value) === 14) tags = ['股权与财务', p.interests + ' 条相关记录'];
   if (Number($('mode').value) === 15) tags = ['团队与交集', p.network + ' 条相关记录'];
   if (Number($('mode').value) === 18) tags = ['论文与作品', p.idx.works.length + ' 条署名'];
   if (Number($('mode').value) === 16) tags = ['专利文件', p.idx.patents.length + ' 份引用'];
-  if (Number($('mode').value) === 6) tags = ['待核线索', '未计入履历'];
+  if ([6, 19].includes(Number($('mode').value))) tags = ['待核线索', '未计入履历'];
+  let cardText = p.case && Number($('mode').value) === 13 ? p.case.title : description(p);
+  if (p.reviewNote && !p.updates?.length) cardText = '复核记录　' + p.reviewNote;
+  if (p.year >= 2023 && !p.updates?.length && p.unverified) {
+    const kind = p.pending?.[0]?.kind || '竞赛或团队';
+    cardText =
+      kind +
+      '中有同名记录。' +
+      (p.major
+        ? '已核对' + p.major + '，仍缺本人参与的独立证据。'
+        : '尚缺能确认年级、院系或团队关系的独立证据。');
+    tags = ['待核 ' + p.unverified + ' 条', '未计入履历'];
+  }
   const match =
     q.value.trim() && plain(p.name) !== plain(q.value) && !p.buckets.intro.includes(plain(q.value))
       ? preferred(p)
@@ -474,7 +705,7 @@ function card(p, i) {
     '">' +
     E(b) +
     '</span></div><p class="desc">' +
-    E(p.case && Number($('mode').value) === 13 ? p.case.title : description(p)) +
+    E(cardText) +
     '</p><div class="foot">' +
     tags
       .filter(Boolean)
@@ -493,7 +724,9 @@ function render() {
       (!circle || circle.has(p.id)) &&
       (!tab || (!p.uncertain && tagList[tab][1](p))) &&
       modes[m](p) &&
-      query.every((w) => p.text.includes(w) || (m === 6 && p.unverifiedText.includes(w))),
+      query.every(
+        (w) => p.text.includes(w) || ((m === 6 || m === 19) && p.unverifiedText.includes(w)),
+      ),
   );
   const direct = (p) =>
     plain(p.name) === plain(q.value)
@@ -506,10 +739,14 @@ function render() {
             ? 1
             : 0;
   if (q.value.trim()) results.sort((a, b) => direct(b) - direct(a));
+  else if (year >= 2023)
+    results.sort((a, b) => Number(!!b.updates?.length) - Number(!!a.updates?.length));
   for (const [id, n] of browse) {
     $(id).classList.toggle('on', m === n);
     $(id).setAttribute?.('aria-pressed', m === n);
   }
+  for (const b of document.querySelectorAll('#meta [data-review]'))
+    b.setAttribute('aria-pressed', Number(b.dataset.review) === m);
   const exact = q.value.trim() ? results.filter((p) => plain(p.name) === plain(q.value)).length : 0;
   $('count').innerHTML =
     exact && results.length > exact
@@ -524,6 +761,22 @@ function render() {
   shown = 0;
   more();
   window.scrollTo(0, 0);
+  if (
+    !results.length &&
+    m !== 6 &&
+    m !== 19 &&
+    query.length &&
+    P.some(
+      (p) =>
+        inYear(p) &&
+        p.unverified &&
+        query.every((w) => p.text.includes(w) || p.unverifiedText.includes(w)),
+    )
+  ) {
+    $('cards').innerHTML =
+      '<div class="empty"><h3>在同名线索里找到了相关资料</h3><p>本人身份或具体经历尚待核实，点击可查看出处和核对理由。</p><button class="btn download" id="leadResults">查看待核线索</button></div>';
+    return;
+  }
   if (!results.length)
     $('cards').innerHTML =
       '<div class="empty"><h3>没有符合条件的记录</h3><p>尝试更短的关键词，或清除当前筛选。</p><button class="btn download" id="moreReset">' +
@@ -532,7 +785,7 @@ function render() {
 }
 function more() {
   let start = shown;
-  shown = Math.min(results.length, shown + 36);
+  shown = Math.min(results.length, shown + (year >= 2023 ? 50 : 36));
   $('cards').insertAdjacentHTML(
     'beforeend',
     results
@@ -547,6 +800,12 @@ $('more').onclick = more;
 $('cards').onclick = (e) => {
   const el = e.target.closest('button');
   if (!el) return;
+  if (el.id === 'leadResults') {
+    circle = null;
+    tab = 0;
+    $('mode').value = 6;
+    return render();
+  }
   if (el.id === 'moreReset') return selectYear(-1);
   trail = [];
   profile(Number(el.dataset.index));
@@ -555,6 +814,7 @@ function section(t, s) {
   return s ? '<section class="block"><h3>' + E(t) + '</h3><p>' + E(s) + '</p></section>' : '';
 }
 function show(title, body, i = -1) {
+  if (!title.startsWith('2017 创业榜')) archiveState = null;
   at = i;
   $('mtitle').textContent = title;
   const profileOpen = !!current;
@@ -1041,6 +1301,38 @@ function bibliography(p, term = '', type = '') {
     )
   );
 }
+function firmDetails(arr, confirmed = false) {
+  const ids = new Set(arr.map((t) => t.firmFile).filter(Boolean));
+  const rows = (data.firmNotes || []).filter((t) => ids.has(t.ref));
+  if (!rows.length) return '';
+  const summary = confirmed
+    ? '供稿人确认人员身份。登记职务和认缴比例见企业资料。上游企业的产品、采购记录单独列出。'
+    : '下列内容核对企业本身。人物身份确认前，公司的任职和股权不合并进个人经历。';
+  return (
+    '<section class="block"><h3>企业资料核对　' +
+    rows.length +
+    '</h3>' +
+    note(summary) +
+    rows
+      .map(
+        (t) =>
+          '<article class="entry">' +
+          rowTitle(t.date, t.kind) +
+          '<div class="sub">' +
+          E(t.firm) +
+          '</div><h4>' +
+          E(t.title) +
+          '</h4><p>' +
+          E(t.text) +
+          '</p>' +
+          note(t.scope) +
+          cites(t.sources, true) +
+          '</article>',
+      )
+      .join('') +
+    '</section>'
+  );
+}
 function leadView(p) {
   return (
     titleBox('待核线索', '以下材料和本人的对应关系或具体内容仍缺证据，不计入已核实经历。') +
@@ -1060,7 +1352,8 @@ function leadView(p) {
         '</article>'
       : '') +
     eventsView(p.pending || [], null, true) +
-    p.idx.leads.map((t) => relationView(t, p)).join('')
+    p.idx.leads.map((t) => relationView(t, p)).join('') +
+    firmDetails(p.pending || [])
   );
 }
 function idView(p) {
@@ -1104,6 +1397,16 @@ function overview(p) {
     E(heading || [p.major, p.group, p.kind].filter(Boolean).join(' · ')) +
     '</p></div></div>';
   html += '<p class="intro">' + E(description(p)) + '</p>';
+  if (p.reviewNote) html += section('本轮核对 · ' + data.edition, p.reviewNote);
+  if (p.noticeDate && p.updates?.length)
+    html += note(
+      '拟录取公示日期为 ' +
+        p.noticeDate +
+        '。' +
+        (p.afterNotice
+          ? '可确认在公示之后的记录有 ' + p.afterNotice + ' 条。'
+          : '现有记录较早或时间不够具体，暂未核到公示后的确切进展。'),
+    );
   if (!p.uncertain) {
     if (p.asof)
       html += rowTitle(
@@ -1111,6 +1414,7 @@ function overview(p) {
         p.status + (p.kind === '拟录取' ? ' · 拟录取' : ''),
       );
     if (p.aliases?.length) html += note('资料中的其他署名　' + p.aliases.join('、'));
+    html += archivePanel(cardOf.get(p.id));
     let c = p.case;
     if (c)
       html +=
@@ -1132,8 +1436,8 @@ function overview(p) {
       section('校园与公开活动', p.life);
     if (p.projects?.length)
       html += block('项目及分工', p.projects.map((t) => '<p>' + E(t) + '</p>').join(''));
-    if (p.updates?.length) {
-      let top = p.updates[0];
+    if (p.updates?.some((t) => t.kind !== '2017 创业榜')) {
+      let top = p.updates.find((t) => t.kind !== '2017 创业榜');
       html += block(
         '最新收录的经历',
         eventsView([top], p) +
@@ -1161,13 +1465,18 @@ function overview(p) {
       );
     else if (p.idx.projects?.length) html += block('项目与团队', groupEntry(p.idx.projects[0], p));
     html += extra('核验备注', p.caution);
+    if (p.firmFile)
+      html +=
+        '<details class="cites"><summary>查阅企业登记、上游股东及采购文件</summary>' +
+        firmDetails([p], true) +
+        '</details>';
   }
   if (p.interests)
     html += '<div class="other">' + btn('查阅股东、融资与财务披露', 'equity') + '</div>';
   if (p.pub) html += '<div class="other">' + btn('查阅作品与专利文件', 'works') + '</div>';
   if (p.unverified)
     html += '<div class="other">' + btn('另有 ' + p.unverified + ' 条待核线索', 'leads') + '</div>';
-  if (p.year === 2025 || (!p.case && !p.updates?.length && !p.network && !p.pub && !p.interests))
+  if (!p.case && !p.updates?.length && !p.network && !p.pub && !p.interests)
     html += block('班籍来源', idView(p));
   else html += '<div class="other">' + btn('查看 ITP 记录和出处', 'sources') + '</div>';
   return html;
@@ -1185,9 +1494,7 @@ function pages(p) {
 }
 function footer(p) {
   const url =
-    'https://github.com/handsomemorgan/ITPers/issues/new?template=' +
-    (p.year === 2025 ? 'roster' : 'profile') +
-    '.yml&title=' +
+    'https://github.com/handsomemorgan/ITPers/issues/new?template=profile.yml&title=' +
     encodeURIComponent('【资料勘误】' + yr(p.year) + ' ' + p.name);
   return (
     '<div class="inlinefoot"><span>' +
@@ -1199,7 +1506,7 @@ function footer(p) {
 }
 function preferred(p) {
   let m = Number($('mode').value);
-  if (m === 6) return 'leads';
+  if (m === 6 || m === 19) return 'leads';
   if (m === 14) return 'equity';
   if (m === 15 || m === 11) return 'network';
   if (m === 16 || m === 18) return 'works';
@@ -1304,16 +1611,34 @@ function removeHash() {
   if (
     typeof history !== 'undefined' &&
     typeof location !== 'undefined' &&
-    location.hash.startsWith('#p=')
+    /^#(?:p=|roll=2017)/.test(location.hash)
   )
     try {
-      history.replaceState(null, '', location.pathname + location.search);
+      history.replaceState(
+        null,
+        '',
+        year >= 0 ? '#year=' + year : location.pathname + location.search,
+      );
     } catch {}
 }
 function shared() {
-  if (typeof location === 'undefined' || !location.hash.startsWith('#p=')) return;
+  if (typeof location === 'undefined' || !location.hash) return;
   const args = new URLSearchParams(location.hash.slice(1));
-  const p = B.get(args.get('p'));
+  if (args.get('roll') === '2017') {
+    const grade = Number(args.get('year'));
+    showArchive(publishedCards.some((t) => t.year === grade) ? grade : 0);
+    return;
+  }
+  if (args.has('year') && !args.has('p')) {
+    const grade = Number(args.get('year'));
+    if (Y.some((y) => y.year === grade)) {
+      if (dialog.open) dialog.close();
+      selectYear(grade);
+    }
+    return;
+  }
+  const pid = args.get('p');
+  const p = B.get(pid) || B.get(data.redirects?.[pid]);
   if (p) {
     trail = [];
     openProfile(p, args.get('part') || 'intro');
@@ -1325,12 +1650,17 @@ const selectPart = (e) => {
 };
 $('sections').onclick = selectPart;
 inside.addEventListener('click', (e) => {
+  if (e.target.closest('[data-archive]')) {
+    showArchive();
+    return;
+  }
   let a = e.target.closest('[data-person]'),
     g = e.target.closest('[data-set]');
   if (a) {
     let next = B.get(a.dataset.person);
     if (!next || next === current) return;
     if (current) trail.push({ p: current, view, scroll: inside.scrollTop });
+    else if (archiveState) trail.push({ roll: { ...archiveState }, scroll: inside.scrollTop });
     openProfile(next);
     return;
   }
@@ -1349,6 +1679,10 @@ inside.addEventListener('click', (e) => {
 $('goBack').onclick = () => {
   const prev = trail.pop();
   if (!prev) return;
+  if (prev.roll) {
+    showArchive(prev.roll.grade, prev.roll.term, prev.scroll);
+    return;
+  }
   openProfile(prev.p, prev.view);
   inside.scrollTop = prev.scroll;
 };
@@ -1380,7 +1714,7 @@ function about() {
     Y.filter((t) => t.year).length +
     ' 个年级。其中 ' +
     official +
-    ' 个年级有录取或拟录取表，4 个有早期校友名册。另有 ' +
+    ' 个年级有录取或拟录取表，4 个有早期校友名册，2012 级有班级名册。另有 ' +
     stats.unknown +
     ' 条记录的年级仍待核。</p>';
   s += section(
@@ -1393,11 +1727,17 @@ function about() {
       kind('拟录取') +
       ' 条，早年校友名册 ' +
       kind('校友名册') +
+      ' 条，班级名册 ' +
+      kind('班级名册') +
       ' 条。其余来自校友报道、班刊与活动记录。按年级与姓名记一条，跨届同名分开列，原文缺字用 □ 表示。名录不能证明本人报到或结业。',
   );
   s += section(
+    '创业榜和班级名册',
+    '2017 年管理学院创业榜可以查到当时的项目和姓名，未覆盖每位成员。2012 级班级名册按原站招生介绍逐行录入，录取公告人数另计。各届规模随选拔制度变化，未以整十或预计招生名额填充缺失姓名。',
+  );
+  s += section(
     '2014 至 2025 级',
-    '按提供的原件和校方公告核对 667 条名单。另据校方材料补录的校友不计入原公告人数。2018 级两处姓名异文见人员档案。2023 至 2025 级为拟录取。2025 级统一按公示顺序列名。',
+    '按提供的原件和校方公告核对 667 条名单。另据校方材料补录的校友不计入原公告人数。2018 级两处姓名异文见人员档案。2023 至 2025 级为拟录取。三届各 50 名，班籍与在校项目分开核实。',
   );
   s += section(
     '人物与项目',
@@ -1443,7 +1783,7 @@ function about() {
           ext(t.source, t.year === 2020 ? '面试公告' : t.status) +
           '<br>' +
           E(t.note) +
-          (t.recruit ? ' ' + ext(t.recruit, '招生通知') : '') +
+          (t.recruit ? ' ' + ext(t.recruit, t.year === 2012 ? '原录取公告' : '招生通知') : '') +
           '</td></tr>',
       )
       .join('') +
@@ -1496,6 +1836,7 @@ dialog.addEventListener('close', () => {
   if (dialog.open) return;
   removeHash();
   trail = [];
+  archiveState = null;
   current = null;
   at = -1;
   inside.innerHTML = '';
@@ -1586,7 +1927,7 @@ $('csv').onclick = () => {
   link.click();
   setTimeout(() => URL.revokeObjectURL(link.href), 2000);
 };
-selectYear(-1);
+selectYear(-1, false);
 shared();
 window.addEventListener?.('hashchange', () => {
   if (!location.hash && dialog.open) dialog.close();

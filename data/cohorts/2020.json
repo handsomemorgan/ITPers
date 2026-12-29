@@ -3441,6 +3441,27 @@
       ],
       "updates": [
         {
+          "date": "2023-05-06",
+          "kind": "科研训练",
+          "title": "自平衡无人自行车项目结题",
+          "text": "汪若瑜参加李屹轩负责的校级科研训练《可人机交互的自平衡无人自行车》，指导教师孟濬。电气学院将该项目列为已结题。",
+          "match": "学院与原档案相合。答辩安排和结果表列出同一题目、负责人和成员，日期依通知正文。",
+          "sources": [
+            {
+              "title": "浙江大学电气工程学院 · 2022 年科研训练、科研实践项目结题结果通知",
+              "url": "https://meetc.zju.edu.cn/2024/0306/c79053a2885909/page.htm"
+            },
+            {
+              "title": "电气工程学院 · 结题汇总表第 29 行，自平衡无人自行车项目",
+              "url": "https://meetc.zju.edu.cn/_upload/article/files/2b/2a/1719f6d74a828f80765fcd15c1ba/b32be824-e6b7-4504-a5dc-ade9a6ff1427.xls"
+            },
+            {
+              "title": "电气工程学院 · 结题答辩分组，自动化组第 14 行",
+              "url": "https://meetc.zju.edu.cn/_upload/article/files/30/2a/dbf00ca4425a822c66452bc6b834/37f87bd4-4620-4954-affc-d8f46b6b8b92.xls"
+            }
+          ]
+        },
+        {
           "date": "2023-03",
           "kind": "教育",
           "title": "获推荐参加巴黎综合理工大学交换项目",
@@ -3752,6 +3773,23 @@
         }
       ],
       "updates": [
+        {
+          "date": "2023-05-16",
+          "kind": "科研训练",
+          "title": "模拟市民的出行需求",
+          "text": "浙大建筑工程学院把《Activity-based 城市交通需求预测仿真系统构建》列入 2022 年度 SRTP 结题答辩。土木 1 组第 2 项列出陈志坚的名字。",
+          "match": "在读时间、姓名和建筑工程学院三项相符。仅记录答辩安排，没有根据分组推测其最终成绩。",
+          "sources": [
+            {
+              "title": "建筑工程学院 · 2022 年科研训练结题答辩通知，2023 年 5 月 16 日",
+              "url": "http://www.ccea.zju.edu.cn/2023/0516/c18413a2757804/page.htm"
+            },
+            {
+              "title": "建筑工程学院 · 结题答辩名单，建筑城规 1 组第 3 项与土木 1 组第 2 项",
+              "url": "http://www.ccea.zju.edu.cn/_upload/article/files/0f/d3/f4752fe5450cb81f74fa63f1caaf/c4b5072e-7dc7-4f67-ad2b-2bacdb4583f7.xlsx"
+            }
+          ]
+        },
         {
           "date": "2022-07",
           "kind": "社团工作",
@@ -4637,6 +4675,23 @@
             {
               "url": "https://doi.org/10.1145/3654777.3676360",
               "title": "X-Hair: 3D Printing Hair-like Structures with Multi-form, Multi-property and Multi-function"
+            }
+          ]
+        },
+        {
+          "date": "2023-05-16",
+          "kind": "科研训练",
+          "title": "城市热岛对居民的影响",
+          "text": "浙大建筑工程学院把《城市热岛特征及其对人体健康的影响研究》列入 2022 年度 SRTP 结题答辩。建筑城规 1 组第 3 项列出郑淳远的名字。",
+          "match": "在读时间、姓名和建筑工程学院三项相符。仅记录答辩安排，没有根据分组推测其最终成绩。",
+          "sources": [
+            {
+              "title": "建筑工程学院 · 2022 年科研训练结题答辩通知，2023 年 5 月 16 日",
+              "url": "http://www.ccea.zju.edu.cn/2023/0516/c18413a2757804/page.htm"
+            },
+            {
+              "title": "建筑工程学院 · 结题答辩名单，建筑城规 1 组第 3 项与土木 1 组第 2 项",
+              "url": "http://www.ccea.zju.edu.cn/_upload/article/files/0f/d3/f4752fe5450cb81f74fa63f1caaf/c4b5072e-7dc7-4f67-ad2b-2bacdb4583f7.xlsx"
             }
           ]
         },

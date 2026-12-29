@@ -46,7 +46,14 @@ test('运行界面逻辑，检查年级筛选、搜索、项目、详情和导�
   get('directory').textContent = page.match(
     /<script id="directory" type="application\/json">([\s\S]*?)<\/script>/,
   )[1];
+  const location = { hash: '#year=2025', pathname: '/', search: '' };
   const ctx = vm.createContext({
+    location,
+    history: {
+      replaceState(_state, _title, url) {
+        location.hash = url.startsWith('#') ? url : '';
+      },
+    },
     document: {
       getElementById: get,
       querySelector: get,
@@ -56,9 +63,16 @@ test('运行界面逻辑，检查年级筛选、搜索、项目、详情和导�
       addEventListener() {},
     },
     window: { scrollTo() {} },
+    URLSearchParams,
   });
   const run = (s) => vm.runInContext(s, ctx, { timeout: 5000 });
   run(page.match(/<script>([\s\S]*?)<\/script>/)[1]);
+  assert.equal(location.hash, '#year=2025');
+  assert.equal(run('results.length'), 50);
+  assert.equal(run('shown'), 50);
+  assert.ok(run('results.every(p=>p.year===2025)'));
+  run('selectYear(-1)');
+  assert.equal(location.hash, '');
   assert.equal(run('results.length'), data.people.length);
   run(
     'for(let i=0;i<results.length;i++){profile(i);if(!inside.innerHTML.includes(E(results[i].name))||!inside.innerHTML.includes("github.com/handsomemorgan/ITPers/issues/new"))throw new Error(results[i].id)}',
@@ -81,6 +95,33 @@ test('运行界面逻辑，检查年级筛选、搜索、项目、详情和导�
   assert.ok(run('results.some(p=>p.id===data.works[0].id)'));
   run("reset();$('mode').value=13;render()");
   assert.equal(run('results.length'), data.investigations.length);
+  run('showArchive(0)');
+  assert.equal(get('rollcount').textContent, '显示 107 / 107 张');
+  run("$('rollq').value='迅实';$('rollq').oninput()");
+  assert.ok(get('rollcards').innerHTML.includes('金良'));
+  run("$('rollq').value='';$('rolyear').value='2004';$('rolyear').onchange()");
+  assert.equal(
+    get('rollcount').textContent,
+    '显示 ' + data.alumni2017.filter((x) => x.year === 2004).length + ' / 107 张',
+  );
+  ctx.location.hash = '#p=0-Wen%20Wang';
+  run('shared()');
+  assert.ok(get('inside').innerHTML.includes('王文'));
+  for (const year of [2023, 2024, 2025]) {
+    ctx.location.hash = '#year=' + year;
+    run('shared()');
+    assert.equal(run('results.length'), 50);
+    const n = data.people.filter((p) => p.year === year && p.updates?.length).length;
+    assert.ok(get('meta').innerHTML.includes('<b>' + n + ' 人</b>'));
+    if (n) assert.ok(run('!!results[0].updates.length'));
+    const total = [9, 19, 20].map((m) => run('P.filter(p=>inYear(p)&&modes[' + m + '](p)).length'));
+    assert.equal(total[0], n);
+    assert.equal(
+      total.reduce((a, b) => a + b, 0),
+      50,
+    );
+    assert.equal(run('shown'), 50);
+  }
   run('selectYear(2025)');
   assert.equal(run('results.length'), 50);
   run('selectYear(-1);q.value="烛龙科技";render(q.value)');
