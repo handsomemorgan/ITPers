@@ -32,9 +32,9 @@
 | [2020](../data/cohorts/2020.json) | [录取名册（链接为面试公告）](http://office.ckc.zju.edu.cn/2021/1110/c54306a2440463/page.htm) | 60 | 60 | 38 | 210 |
 | [2021](../data/cohorts/2021.json) | [录取名单](http://office.ckc.zju.edu.cn/2022/1214/c54306a2702014/page.htm) | 54 | 54 | 36 | 167 |
 | [2022](../data/cohorts/2022.json) | [录取名单](http://office.ckc.zju.edu.cn/2023/1030/c54306a2819779/page.htm) | 50 | 50 | 34 | 158 |
-| [2023](../data/cohorts/2023.json) | [拟录取公示](http://office.ckc.zju.edu.cn/2024/1030/c54306a2981689/page.htm) | 50 | 50 | 33 | 137 |
+| [2023](../data/cohorts/2023.json) | [拟录取公示](http://office.ckc.zju.edu.cn/2024/1030/c54306a2981689/page.htm) | 50 | 50 | 33 | 138 |
 | [2024](../data/cohorts/2024.json) | [拟录取公示](http://office.ckc.zju.edu.cn/2025/1105/c54306a3102614/page.htm) | 50 | 50 | 20 | 64 |
-| [2025](../data/cohorts/2025.json) | [拟录取公示](http://office.ckc.zju.edu.cn/2026/1106/c54306a3223828/page.htm) | 50 | 50 | 17 | 44 |
+| [2025](../data/cohorts/2025.json) | [拟录取公示](http://office.ckc.zju.edu.cn/2026/1106/c54306a3223828/page.htm) | 50 | 50 | 17 | 45 |
 | [待核](../data/cohorts/unknown.json) | 年级未明 | 9 | — | 8 | 49 |
 
 ## 各级资料说明

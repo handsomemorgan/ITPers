@@ -3890,7 +3890,7 @@
     "contest": "第八届中国国际“互联网+”大学生创新创业大赛 · 高教主赛道",
     "award": "省赛金奖、全国金奖及季军",
     "text": "王振阳负责。项目用可变化的虚拟宠物反映作息和活动状态，给用户提供直观反馈。学校明确团队获本科生创意组金奖，教育部附件 D4 列季军。",
-    "note": "指导教师组的陈璞未与学生名录合并。",
+    "note": "指导教师组的陈璞未与学生名录合并。 高博会项目展页写明，“谓尔”由杭州问尔信息技术有限公司运营，项目名与公司名首字不同。 苹果中国区商店列该公司为应用提供者。2021 年移动应用创新赛列王振阳、徐瑞柏、李想三人为开发者。",
     "members": [
       {
         "id": "2019-陈珂涵",
@@ -3914,6 +3914,38 @@
       {
         "title": "浙大计算机学院云创计划招募稿转载 · 丁继峥团队省赛冠军、谓尔全国四强",
         "url": "https://www.sohu.com/a/753817415_121123685"
+      },
+      {
+        "title": "浙江在线｜王振阳向库克介绍虚拟宠物的起点和迭代，2025 年 3 月 27 日",
+        "url": "https://zjnews.zjol.com.cn/zjnews/202503/t20250327_30903813.shtml"
+      },
+      {
+        "title": "中国高等教育博览会实践创新成果展｜浙江大学“谓尔”项目表中的公司、成员与天使轮信息",
+        "url": "https://www.heecshop.cn/school/startup-project/2301.html"
+      },
+      {
+        "title": "浙江大学 X-Lab｜创新项目、产业合作和 Delta X 介绍",
+        "url": "https://xlab.zju.edu.cn/ecosystem/innovation"
+      },
+      {
+        "url": "https://www.tianyancha.com/company/5430551088",
+        "title": "天眼查｜杭州问尔信息技术有限公司，登记股东、持股起始日期与主要人员"
+      },
+      {
+        "url": "https://www.tianyancha.com/company/7650555285",
+        "title": "天眼查｜杭州技述工坊企业管理合伙企业（有限合伙），合伙人、出资与投资"
+      },
+      {
+        "title": "人民日报客户端｜第六届移动应用创新赛的三名开发者和获奖作品",
+        "url": "https://www.peopleapp.com/rmharticle/30025639002"
+      },
+      {
+        "title": "Apple App Store 中国区｜谓尔，版本历史记录、功能说明与提供者",
+        "url": "https://apps.apple.com/cn/app/%E8%B0%93%E5%B0%94/id6473676484"
+      },
+      {
+        "title": "杭州问尔信息技术有限公司｜谓尔官网",
+        "url": "https://www.wheretech.com.cn/"
       }
     ],
     "stages": [
@@ -6985,7 +7017,7 @@
     "contest": "第七届中国国际“互联网+”大学生创新创业大赛 · 产业命题赛道",
     "award": "全国银奖",
     "text": "王振阳负责，成员包括王雨桐、蓝宁宁与木号晴。研究如何让智能产品更适合老年人使用。",
-    "note": "",
+    "note": "同期报道介绍了队友的 X-Spider。教育部表用的是产业命题题名，未逐一列出机器人研发分工。",
     "members": [
       {
         "id": "2020-蓝宁宁",
@@ -7010,6 +7042,10 @@
       {
         "title": "浙江省教育厅 · 第八届互联网+大赛，PDF 第 16 页，铜奖第 3、8 项（检索摘录）（公开索引，旧页暂未直达）",
         "url": "https://jyt.zj.gov.cn/module/download/downfile.jsp?classid=0&filename=a846ed847f7f4fcd8aeed6077ecc3fb5.pdf#page=16"
+      },
+      {
+        "title": "浙江在线｜e-WORKS、王振阳与 X-Spider 机器人，2021 年 11 月 12 日",
+        "url": "https://guoqi.zjol.com.cn/202111/t20211112_23352171.shtml"
       }
     ],
     "stages": [
@@ -8214,6 +8250,10 @@
       {
         "title": "浙江省第十四届“挑战杯”创业计划竞赛获奖表｜“创写科技”项目名称，PDF 第 24 页",
         "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3099/site/attach/0/2ae2e999cbb54a98b8c4e0a49a6b04c2.pdf#page=24"
+      },
+      {
+        "title": "浙江大学 X-Lab｜创新项目、产业合作和 Delta X 介绍",
+        "url": "https://xlab.zju.edu.cn/ecosystem/innovation"
       }
     ],
     "stages": [
@@ -9447,7 +9487,7 @@
     "contest": "AI Hackathon Tour 高校联赛 · 行业与生产力变革",
     "award": "晋级决赛",
     "text": "ZJU·Geek 从浙江大学赛区晋级，进入南京决赛名单。参赛者自述与团队名单可以分别查阅。",
-    "note": "决赛名单没有公布个人排名或技术分工。",
+    "note": "决赛名单没有公布个人排名或技术分工。 浙大站活动见 X-Lab 官网。凤凰网浙江报道，3 月 7 至 8 日的比赛有 21 支队伍从 82 支初赛队伍中晋级。",
     "members": [
       {
         "id": "2025-潘昶玮",
@@ -9471,6 +9511,44 @@
       {
         "title": "AI Hackathon Tour 高校联赛｜南京决赛作品一览，浙大赛区 ZJU·Geek",
         "url": "https://m.sohu.com/a/998251571_122105141/"
+      },
+      {
+        "title": "浙江大学 X-Lab｜首页活动报名，AI Hackathon Tour 2026 浙江大学站",
+        "url": "https://xlab.zju.edu.cn/"
+      },
+      {
+        "title": "凤凰网浙江｜3 月 7 至 8 日浙江大学站赛程及入围统计，2026 年 3 月 9 日",
+        "url": "https://zj.ifeng.com/c/8rLfcC9XJsw"
+      }
+    ],
+    "stages": []
+  },
+  {
+    "year": 2026,
+    "title": "NEST · ZJU-China",
+    "contest": "第 23 届国际基因工程机器大赛（iGEM）",
+    "award": "本科生组金牌",
+    "text": "在 11 月 13 至 16 日巴黎总决赛上，浙大 ZJU-China 团队的 NEST 项目获本科生组金牌，同时获最佳创业奖、最佳生物制造项目奖两项提名。项目关注关节软骨修复，指导教师为陈铭、杨帆。",
+    "note": "最佳创业奖、最佳生物制造项目奖只计提名。成员分工按本届队伍的官网列示。",
+    "members": [
+      {
+        "id": "2023-朱熠烁",
+        "role": "实验组成员",
+        "match": "课题组的 NEST 年度名单同时写出朱熠烁和 Yishuo Zhu，专业标注药学，与 2023 级国家奖学金记录相符。项目、学校与赛报一致。"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://bis.zju.edu.cn/binfo/members/zju_china.htm",
+        "title": "浙大陈铭课题组｜ZJU-China 历年参赛成员，2026 年 NEST 队中英文姓名及专业"
+      },
+      {
+        "url": "https://zjubiolab.zju.edu.cn/page/article/show/c49f0c031993468fa40cb0e502d25d8b",
+        "title": "浙大生物学国家级实验教学示范中心｜2026 年 12 月 14 日发布的团队赛报"
+      },
+      {
+        "url": "https://2026.igem.wiki/zju-china/members",
+        "title": "NEST 团队官方网站｜2026 年成员及分工，Yishuo Zhu"
       }
     ],
     "stages": []

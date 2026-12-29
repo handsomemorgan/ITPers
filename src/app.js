@@ -661,7 +661,7 @@ function card(p, i) {
     ? [p.category.split('/')[0], p.tag || (p.kind === '拟录取' ? '拟录取' : p.status)]
     : [p.status, p.clue || p.pending ? '另有同名线索' : p.kind === '拟录取' ? '入班待核' : ''];
   if (p.year >= 2023) {
-    const event = p.updates?.[0];
+    const event = p.updates?.find((t) => t.kind !== '团队后续') || p.updates?.[0];
     if (event && !ok) {
       a = event.title;
       b = [event.date, event.kind].filter(Boolean).join(' · ');
@@ -1388,9 +1388,11 @@ function firmDetails(arr, confirmed = false) {
   const ids = new Set(arr.map((t) => t.firmFile).filter(Boolean));
   const rows = (data.firmNotes || []).filter((t) => ids.has(t.ref));
   if (!rows.length) return '';
-  const summary = confirmed
-    ? '供稿人确认人员身份。登记职务和认缴比例见企业资料。上游企业的产品、采购记录单独列出。'
-    : '下列内容核对企业本身。人物身份确认前，公司的任职和股权不合并进个人经历。';
+  const summary = !confirmed
+    ? '下列材料只用来核对公司。工商记录中的同名人员与本档案的关系仍待核实，企业任职和出资未计入个人履历。'
+    : ids.has('lianxin')
+      ? '钟智勇的任期按广州汇量披露。杭州合卓后更名为杭州连欣婴童用品有限公司，后来的股东和交易单列。'
+      : '供稿人确认人员身份。登记职务和认缴比例见企业资料。上游企业的产品、采购记录单独列出。';
   return (
     '<section class="block"><h3>企业资料核对　' +
     rows.length +
@@ -1526,7 +1528,9 @@ function overview(p) {
     if (p.projects?.length)
       html += block('项目及分工', p.projects.map((t) => '<p>' + E(t) + '</p>').join(''));
     if (p.updates?.some((t) => t.kind !== '2017 创业榜')) {
-      let top = p.updates.find((t) => t.kind !== '2017 创业榜');
+      let top =
+        p.updates.find((t) => !['2017 创业榜', '团队后续', '队友项目'].includes(t.kind)) ||
+        p.updates.find((t) => t.kind !== '2017 创业榜');
       html += block(
         '最新收录的经历',
         eventsView([top], p) +
@@ -1556,7 +1560,11 @@ function overview(p) {
     html += extra('核验备注', p.caution);
     if (p.firmFile)
       html +=
-        '<details class="cites"><summary>查阅企业登记、上游股东及采购文件</summary>' +
+        '<details class="cites teamnote"><summary>' +
+        (p.firmFile === 'lianxin'
+          ? '查阅合卓更名、出资与熙浪股份交易记录'
+          : '查阅企业登记、上游股东及采购文件') +
+        '</summary>' +
         firmDetails([p], true) +
         '</details>';
     if (p.case && p.idx.projects.some((t) => projectNotes(t).length))

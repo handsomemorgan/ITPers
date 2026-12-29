@@ -844,5 +844,157 @@
         "url": "https://web-cshd.hbjt.com.cn/article/draft/share/446845?hbId=V3MqmD7V3YQW&id=446845&scene=1"
       }
     ]
+  },
+  {
+    "id": "2023-吴佳米",
+    "title": "保护地表水，氮输入上限为什么会变",
+    "key": "两篇论文分别改变了观察的空间尺度和时间尺度",
+    "story": "2025 年，吴佳米负责浙大本科生未来学术新星计划第 27 项，研究氮、磷的环境边界。次年 2 月的论文把问题细分到县。团队发现，以 2020 年为例，活性氮排入大气、经径流进入地表水、淋溶进入地下水的量，分别比汇总后的安全上限高 54%、262% 和 258%。吴佳米参与了这项研究的数据整理和研究调查。",
+    "now": "5 月的论文换了一个问题。为了维持地表水质，整个系统每年最多能输入多少氮？团队估算，这一上限从 1980 年的 2,700 万吨降到 2006 年的 1,700 万吨，又在 2020 年升到 3,400 万吨。这里算的是进入系统的氮，不能和第一篇流入河流的氮直接相减。",
+    "question": "两篇论文均为合作研究。第二篇的署名次序能确定，个人承担了哪些计算尚待贡献说明。学校立项表也未将论文列为该课题的结项成果。",
+    "sources": [
+      {
+        "url": "https://doi.org/10.1093/nsr/nwag113",
+        "title": "National Science Review｜正文、作者贡献及 2026 年 2 月 16 日在线日期"
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42066090/",
+        "title": "Science Advances｜地表水氮安全边界、作者表"
+      },
+      {
+        "title": "Science Advances · 论文首页的十位作者及单位编号",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13134628/pdf/#page=1"
+      },
+      {
+        "title": "浙大本科生院｜未来学术新星第二期正式立项表，第 27、29 项",
+        "url": "https://bksy.zju.edu.cn/2025/0707/c28345a3068270/page.htm"
+      },
+      {
+        "title": "浙大本科生院 · 康奈尔大学交流推荐及候补，农业资源与环境专业",
+        "url": "https://ugrs.zju.edu.cn/dwjlfwpt/2025/0919/c42842a3083174/page.htm"
+      }
+    ]
+  },
+  {
+    "id": "2023-姜中涵",
+    "title": "怎样让一颗球留在原地，连续起跳",
+    "key": "三张答辩表都能找到姜中涵负责的球形机器人课题",
+    "story": "研究团队选用六杆和弹簧构成的储能机构，设定的目标是让球形机器人原地多级跳跃。2025 年 3 月的立项答辩表列姜中涵为负责学生，彭程至和王从宇参与，王酉指导。",
+    "now": "同年 11 月，控制学院中期安排把这项课题列为国创项目。2026 年 5 月，项目再次进入结题答辩安排。9 月的辅修班推免资格公示也把姜中涵的院系列为控制科学与工程学院。",
+    "question": "三次答辩安排能说明项目推进到哪一步。可重复的跳跃次数、原型机演示和最后的结题评价仍要看团队或学院公布的成果。",
+    "sources": [
+      {
+        "title": "浙大材料学院 · 2023 级主修专业第一轮接收公示第 31 项",
+        "url": "https://mse.zju.edu.cn/2023/1103/c50983a2822409/page.htm"
+      },
+      {
+        "title": "竺可桢学院｜2023 级辅修班本科生推荐免试研究生资格公示，2026 年 9 月 8 日",
+        "url": "http://office.ckc.zju.edu.cn/2026/0908/c54306a3200092/page.htm"
+      },
+      {
+        "title": "竺可桢学院公示附表｜辅修班学生姓名、所在学院及候补标注",
+        "url": "http://office.ckc.zju.edu.cn/_upload/article/files/e0/06/f17d5ac2495199abbcc4acdbbee1/4b14ff6e-3f6b-498c-9af0-4ea3f6f521ae.xls"
+      },
+      {
+        "title": "竺可桢学院｜2024 年创新与创业管理强化班拟录取名单",
+        "url": "http://office.ckc.zju.edu.cn/2024/1030/c54306a2981689/page.htm"
+      },
+      {
+        "title": "竺可桢学院｜面向 2023 级本科生的强化班选拔通知",
+        "url": "http://office.ckc.zju.edu.cn/2024/0910/c54306a2960490/page.htm"
+      },
+      {
+        "title": "控制学院｜2025 年科研训练立项答辩分组附件",
+        "url": "http://www.cse.zju.edu.cn/_upload/article/files/95/ca/3bdfb60e447dbcb166c874021ef8/a607b306-5264-4f5d-aee4-92ebcc79ea03.xls"
+      },
+      {
+        "title": "控制学院｜2025 年中期答辩分组附件",
+        "url": "http://www.cse.zju.edu.cn/_upload/article/files/9b/e2/045fba1640fcbf84d4d1142daf10/fd618b7d-0458-4376-aac3-795e006d8074.xls"
+      },
+      {
+        "title": "控制学院｜2025 年科研训练中期检查通知",
+        "url": "http://www.cse.zju.edu.cn/2025/1124/c39326a3109599/page.htm"
+      },
+      {
+        "title": "控制学院｜2025 年立项项目结题答辩名单，2026 年 5 月",
+        "url": "http://www.cse.zju.edu.cn/_upload/article/files/67/cf/aa91cfbb49d585434d24fee2a9e7/b48afba8-bc48-4f2c-91d4-63ce8bfbfc35.xls"
+      },
+      {
+        "title": "控制学院｜2026 年 5 月 22 日结题答辩安排",
+        "url": "http://www.cse.zju.edu.cn/2026/0515/c39326a3163142/page.htm"
+      }
+    ]
+  },
+  {
+    "id": "2023-朱珈漪",
+    "title": "两期读书节目里的同一个声音",
+    "key": "两期主播都是朱珈漪，其他署名有了变化",
+    "story": "朱珈漪在 2023 年浙大齐越朗诵艺术节校内选拔中参加五人合诵《我的祖国》。一年后，浙大图书馆的《为你读一本书》请朱珈漪担任《认知觉醒》一期的主播，聊的是一个人如何把反思变成行动。",
+    "now": "2025 年 1 月的《爱的艺术》转向人和人之间的情感联系，主持人仍是朱珈漪。上期参与后期制作的杨清心这次担任荐书人，任晨宇负责制作和剪辑。同年 4 月，公管学院的“忆启云疗”项目表列朱珈漪为参与学生。",
+    "question": "节目署名可以核到具体工作。学院材料只列课题成员，尚不能确认朱珈漪在这个项目中是否也承担表达或传播工作。",
+    "sources": [
+      {
+        "title": "齐越朗诵艺术节 · 浙江大学 2023 年校内选拔公示转载",
+        "url": "https://www.sohu.com/a/728260244_121124008"
+      },
+      {
+        "title": "求是音波｜《认知觉醒》单期制作名单",
+        "url": "https://www.xiaoyuzhoufm.com/episode/6719bd6ed6db5bf959e423b5"
+      },
+      {
+        "title": "《求是音波》2025 年 1 月 3 日｜《爱的艺术》单集",
+        "url": "https://www.xiaoyuzhoufm.com/episode/6777d606ea667aba3421b9e4"
+      },
+      {
+        "title": "浙江大学图书馆《求是音波》｜各期节目和人员分工",
+        "url": "https://www.xiaoyuzhoufm.com/podcast/663c82b1f3517e63e4a65055"
+      },
+      {
+        "title": "浙大公管学院｜2025 年国创、省创和 SRTP 立项结果，第 4 项与第 13 项",
+        "url": "http://www.spa.zju.edu.cn/spaoffice/2025/0414/c15599a3037687/page.htm"
+      }
+    ]
+  },
+  {
+    "id": "2023-朱熠烁",
+    "title": "三份名单里的朱熠烁",
+    "key": "校内课题负责人、省赛队员和国际赛实验组成员",
+    "story": "2025 年，浙大的未来学术新星计划把朱熠烁列为第 29 项的负责人。同年浙江省大学生创新大赛上，朱熠烁与木晨璋等人同列 ImmuneFlow，获得省赛金奖。两份材料能分别核到担任负责人的课题和共同参赛的团队。",
+    "now": "2026 年的第三份名单来自 ZJU-China。陈铭课题组把朱熠烁的中文姓名、英文拼写和药学专业放在一起。赛队官网进一步列出其在实验组的分工。11 月巴黎决赛结束后，校方在 12 月的赛报中确认 NEST 获本科生组金牌。",
+    "question": "校方同时列出最佳创业奖和最佳生物制造项目奖两项提名。金牌和两项提名都属于团队，没有据此认定个人获奖或成立企业。",
+    "sources": [
+      {
+        "url": "https://bis.zju.edu.cn/binfo/members/zju_china.htm",
+        "title": "浙大陈铭课题组｜ZJU-China 历年参赛成员，2026 年 NEST 队中英文姓名及专业"
+      },
+      {
+        "url": "https://zjubiolab.zju.edu.cn/page/article/show/c49f0c031993468fa40cb0e502d25d8b",
+        "title": "浙大生物学国家级实验教学示范中心｜2026 年 12 月 14 日发布的团队赛报"
+      },
+      {
+        "url": "https://2026.igem.wiki/zju-china/members",
+        "title": "NEST 团队官方网站｜2026 年成员及分工，Yishuo Zhu"
+      },
+      {
+        "title": "浙大本科生院｜未来学术新星第二期正式立项表，第 27、29 项",
+        "url": "https://bksy.zju.edu.cn/2025/0707/c28345a3068270/page.htm"
+      },
+      {
+        "url": "https://hudong.moe.gov.cn/srcsite/A05/s7505/202612/t20261218_1462974.html",
+        "title": "教育部｜2025—2026 学年本科生国家奖学金，中央高校附件"
+      },
+      {
+        "title": "强化班省赛回顾转载｜木晨璋年级及 ImmuneFlow 省赛分工",
+        "url": "https://www.sohu.com/a/914486193_121124334"
+      },
+      {
+        "url": "http://office.ckc.zju.edu.cn/2024/1030/c54306a2981689/page.htm",
+        "title": "浙江大学竺可桢学院 · 2024 年强化班拟录取公示"
+      },
+      {
+        "title": "浙大省赛报道转载 · 项目推荐院系",
+        "url": "https://www.sohu.com/a/914229497_121117455"
+      }
+    ]
   }
 ]
