@@ -104,6 +104,10 @@
         "title": "天眼查 · 杭州戴蒙德智能科技有限公司，工商信息、股东信息、主要人员。2026 年 12 月 30 日查阅"
       },
       {
+        "title": "水滴信用 · 杭州赋形智能的两位股东及对外投资表，含戴蒙德 5% 出资、法定代表人张轩石",
+        "url": "https://m.shuidi.cn/company-44f4b70a3ddbcbe7d6abd818287e1f01.html"
+      },
+      {
         "url": "http://office.ckc.zju.edu.cn/2026/1106/c54306a3223828/page.htm",
         "title": "关于公示竺可桢学院2026年创新与创业管理强化班拟录取名单的通知"
       },
@@ -114,10 +118,6 @@
       {
         "url": "https://www.tianyancha.com/company/5652802713",
         "title": "天眼查 · 杭州赋形智能科技有限公司，股东、人员及两笔对外投资。2026 年 12 月 30 日查阅"
-      },
-      {
-        "title": "水滴信用 · 杭州赋形智能科技有限公司，两位股东的出资与比例",
-        "url": "https://m.shuidi.cn/company-44f4b70a3ddbcbe7d6abd818287e1f01.html"
       },
       {
         "title": "浙江大学 · 李坰其与考拉工作室，2020 年 1 月 17 日",
@@ -134,6 +134,68 @@
       {
         "title": "河南省政府采购网 · 采购文件附件，制造商、数量与技术要求，PDF 第 9 页第 4、5 项",
         "url": "https://dengzhou.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/nanyang/rootfiles/2025/11/19/8de14ff710044cba8b77b4e1755d23b5.pdf#page=9"
+      }
+    ]
+  },
+  {
+    "id": "2025-潘昶玮",
+    "title": "两份团队名单和一张开发者名片",
+    "key": "在 AI Hackathon Tour 的名单里，要找的是“灵知”和 ZJU·Geek。魔搭社区复赛表把它放在行业与生产力变革赛道，南京决赛作品名单也能找到这两个名称。潘昶玮的个人名片把自己与这件作品联系在一起。",
+    "story": "另一份名单有更具体的个人署名。浙大蓝田学园的立项表第 70 行和结题表第 66 行都列出“静籁归真·众享空间”。项目由王佑行负责，潘昶玮与孙睿是参与学生，两人后来又在同一届 ITP 公示里出现。",
+    "now": "潘昶玮在名片的强鹰计划一栏写了裘加林。强鹰招募页把这位微脉创始人列入人工智能赛道。浙大的讲座预告还记载，裘加林读的是管理学院工商管理专业，进入医疗信息化行业后再创业。",
+    "question": "决赛材料能核实队名、作品和晋级阶段，个人参赛与导师组信息来自名片。未见决赛个人奖项、项目代码分工或在导师企业的任职资料。",
+    "sources": [
+      {
+        "title": "潘昶玮｜本人公开名片的项目和社团栏目，早期检索记录",
+        "url": "https://bonjour.bio/w026t4"
+      },
+      {
+        "title": "强鹰 23 期招募介绍转载｜人工智能赛道，微脉技术裘加林",
+        "url": "https://www.10100.com/article/33769685"
+      },
+      {
+        "title": "浙江大学｜管理学院与微脉校企签约暨公开讲座，裘加林及其创业经历",
+        "url": "https://www.zju.edu.cn/2018/0605/c33485a816385/pagem.htm"
+      },
+      {
+        "title": "浙大介绍强鹰计划｜企业家导师带徒的实践安排",
+        "url": "https://www.zju.edu.cn/_upload/article/files/82/31/2d48f8b047f298dfeae9ee6cd0fa/52bf921d-79d5-419f-a723-6b4e727c7abd.pdf#page=16"
+      },
+      {
+        "title": "InfoQ · AI Hackathon Tour 高校联赛决赛项目名单，浙江大学赛区，2026 年 3 月 19 日",
+        "url": "https://www.sohu.com/a/998669506_355140"
+      },
+      {
+        "title": "魔搭社区 · AI Hackathon Tour 复赛入围名单，灵知与 ZJU·Geek",
+        "url": "https://www.modelscope.cn/events/179/%E5%A4%8D%E8%B5%9B%E5%85%A5%E5%9B%B4%E5%90%8D%E5%8D%95%EF%BC%88%E6%BB%9A%E5%8A%A8%E5%88%B6%EF%BC%89"
+      },
+      {
+        "title": "AI Hackathon Tour 高校联赛｜南京决赛作品一览，浙大赛区 ZJU·Geek",
+        "url": "https://m.sohu.com/a/998251571_122105141/"
+      },
+      {
+        "title": "蓝田学园 · 院级项目结题表，列明负责人、参与学生与项目结果",
+        "url": "http://lantian.zju.edu.cn/_upload/article/files/5a/56/f5ac4ae14541be946b67e5919162/33d141a9-f227-4bef-869e-7d5babbcdc32.xls"
+      },
+      {
+        "title": "蓝田学园 · 2025—2026 学年 SQTP 项目结题结果公示，2026-06-09",
+        "url": "http://lantian.zju.edu.cn/ltoffice/2026/0609/c20208a3176684/page.htm"
+      },
+      {
+        "title": "蓝田学园 · 2025—2026 学年 SQTP 立项汇总表，首张工作表",
+        "url": "http://lantian.zju.edu.cn/_upload/article/files/ce/76/e915da4643f9b0b5945590430692/2f9b2334-f05b-43ac-aef8-8d421178fe34.xls"
+      },
+      {
+        "title": "蓝田学园 · 结题答辩展示通知所附立项汇总表",
+        "url": "http://lantian.zju.edu.cn/ltoffice/2026/0512/c20208a3161664/page.htm"
+      },
+      {
+        "title": "竺可桢学院 · 2025 级强化班拟录取学生公示",
+        "url": "http://office.ckc.zju.edu.cn/2026/1106/c54306a3223828/page.htm"
+      },
+      {
+        "title": "蓝田学园 · 2025—2026 学年大学生素质训练项目申报通知",
+        "url": "http://lantian.zju.edu.cn/ltoffice/2025/1027/c20208a3096346/page.htm"
       }
     ]
   }

@@ -1829,6 +1829,23 @@ dialog:has(#sections:not([hidden])) #inside {
   gap: 7px;
   margin-top: 12px;
 }
+.meta .after-link {
+  font: inherit;
+  color: #245c51;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  padding: 1px 4px;
+  background: transparent;
+  border: none;
+  border-radius: 4px;
+}
+.meta .after-link:hover,
+.meta .after-link[aria-pressed='true'] {
+  background: #245c51;
+  color: #fff;
+  text-decoration: none;
+}
 .reviewrow button {
   display: inline-flex;
   align-items: baseline;

@@ -68,17 +68,17 @@
     "other": "",
     "date": "2024 级",
     "a": "项君航",
-    "relation": "对应本科生条目",
+    "relation": "本科生成员",
     "b": "侯廷军课题组",
-    "text": "英文组员名册对应 Junhang Xiang，药学背景和年份相合。",
-    "level": "交叉",
+    "text": "中文名册的本科生栏目直接列项君航，英文名为 Junhang Xiang，药学背景与年级相符。",
+    "level": "直载",
     "sources": [
       {
         "title": "浙大生物学实验教学中心 · 生命科学导论实验名单第 112 项",
         "url": "https://zjubiolab.zju.edu.cn/page/article/show/b5b2f8cee8b34b7a9d625f7db1dee9e6"
       },
       {
-        "title": "浙大侯廷军课题组 · 本科生 Junhang Xiang 的起止学年及研究方向",
+        "title": "浙江大学侯廷军课题组｜中文成员页，本科生木晨璋、项君航，研究生刘毅飞、戈婧萱",
         "url": "https://cadd.zju.edu.cn/people"
       }
     ]
@@ -384,6 +384,74 @@
       {
         "url": "http://office.ckc.zju.edu.cn/2025/1028/c54306a3096830/page.htm",
         "title": "关于公布竺可桢学院2025年创新与创业管理强化班专家面试名单的通知"
+      }
+    ]
+  },
+  {
+    "id": "2024-贾盛翔",
+    "other": "",
+    "date": "2025",
+    "a": "光印万物",
+    "relation": "同队参赛",
+    "b": "郑灵杰",
+    "text": "团队中列有贾盛翔和郑灵杰。上一届 X-MORE 由郑灵杰负责。两个项目都有杨宗银、周晓馨指导，应用场景涉及反复擦写。两份竞赛名单各自独立。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "教育部 · 全国大学生创新大赛（2025）产业赛道 · PDF 第 22 页，序号 195 光印万物",
+        "url": "https://www.moe.gov.cn/srcsite/A08/s7056/202602/W020260804327237681876.pdf#page=22"
+      },
+      {
+        "title": "教育部 · 全国大学生创新大赛（2024）高教主赛道 · PDF 第 42 页，序号 389 X-MORE：个性表达光",
+        "url": "https://www.moe.gov.cn/srcsite/A08/s7056/202504/W020250902544273269100.pdf#page=42"
+      },
+      {
+        "title": "浙大伊利诺伊大学联合学院｜光印万物的参赛成员与指导教师，附技术说明",
+        "url": "https://zjui.intl.zju.edu.cn/news/3377"
+      },
+      {
+        "title": "浙大管理学院｜X-MORE 设计、队员和采访。2024 年 10 月 29 日",
+        "url": "https://m.thepaper.cn/newsDetail_forward_29186981"
+      }
+    ]
+  },
+  {
+    "id": "2024-贾盛翔",
+    "other": "",
+    "date": "2026-10-14",
+    "a": "光印万物",
+    "relation": "队员及技术方向对照",
+    "b": "杭州晶易光电有限公司",
+    "text": "《浙江日报》将浙大电子科学与技术专业的郑灵杰列为晶易光电创始人之一，报道该公司的手写板用液晶膜已开始小批量生产。浙大与晶易的两件申请均列陈银鹏、杨宗银、上官福托三人为发明人。未见伊然、赵冬姝或贾盛翔列名。报道没有说明竞赛成果与公司产品之间的授权或转让安排，不能据此认定队员在公司任职、持股或参与生产。",
+    "level": "团队背景",
+    "sources": [
+      {
+        "title": "教育部 · 全国大学生创新大赛（2025）产业赛道 · PDF 第 22 页，序号 195 光印万物",
+        "url": "https://www.moe.gov.cn/srcsite/A08/s7056/202602/W020260804327237681876.pdf#page=22"
+      },
+      {
+        "title": "教育部 · 全国大学生创新大赛（2024）高教主赛道 · PDF 第 42 页，序号 389 X-MORE：个性表达光",
+        "url": "https://www.moe.gov.cn/srcsite/A08/s7056/202504/W020250902544273269100.pdf#page=42"
+      },
+      {
+        "title": "浙大伊利诺伊大学联合学院｜光印万物的参赛成员与指导教师，附技术说明",
+        "url": "https://zjui.intl.zju.edu.cn/news/3377"
+      },
+      {
+        "title": "浙大管理学院｜X-MORE 设计、队员和采访。2024 年 10 月 29 日",
+        "url": "https://m.thepaper.cn/newsDetail_forward_29186981"
+      },
+      {
+        "title": "浙江日报｜从升级教室，到升级学习，2026 年 10 月 14 日第 7 版，晶易光电与郑灵杰访谈",
+        "url": "https://zjrb.zjol.com.cn/html/2026-10/14/content_3937845.htm?div=-1"
+      },
+      {
+        "title": "项目背景专利（未列本人）｜浙江大学申请 CN119960235A，2025-01-13 提交",
+        "url": "https://patents.google.com/patent/CN119960235A/zh"
+      },
+      {
+        "title": "项目背景专利（未列本人）｜杭州晶易光电申请 CN120447268A，2025-05-30 提交",
+        "url": "https://patents.google.com/patent/CN120447268A/en"
       }
     ]
   }

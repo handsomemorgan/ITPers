@@ -20,7 +20,7 @@
 | [2008](../data/cohorts/2008.json) | [录取名单](http://office.ckc.zju.edu.cn/2010/0414/c54306a1803334/page.htm) | 42 | 40 | 20 | 121 |
 | [2009](../data/cohorts/2009.json) | [部分实名](http://office.ckc.zju.edu.cn/2011/0411/c54306a1803348/page.htm) | 11 | — | 10 | 78 |
 | [2010](../data/cohorts/2010.json) | [部分实名](https://edp.zju.edu.cn/news/53) | 20 | — | 16 | 107 |
-| [2011](../data/cohorts/2011.json) | [录取名单](http://office.ckc.zju.edu.cn/2012/1121/c54306a1803361/page.htm) | 41 | 40 | 15 | 91 |
+| [2011](../data/cohorts/2011.json) | [录取名单](http://office.ckc.zju.edu.cn/2012/1121/c54306a1803361/page.htm) | 41 | 40 | 15 | 92 |
 | [2012](../data/cohorts/2012.json) | [班级名册](https://web.archive.org/web/20150215220128id_/http://itper.org/index.php/Index/viewPost/id/33) | 39 | — | 22 | 70 |
 | [2013](../data/cohorts/2013.json) | [录取名单](https://web.archive.org/web/20150215214251id_/http://itper.org/index.php/Index/viewPost/id/39) | 60 | 60 | 30 | 182 |
 | [2014](../data/cohorts/2014.json) | [录取名册](https://web.archive.org/web/20160803131819id_/http://itper.org/index.php/Index/viewPost/id/46) | 63 | 61 | 31 | 219 |
@@ -32,9 +32,9 @@
 | [2020](../data/cohorts/2020.json) | [录取名册（链接为面试公告）](http://office.ckc.zju.edu.cn/2021/1110/c54306a2440463/page.htm) | 60 | 60 | 38 | 210 |
 | [2021](../data/cohorts/2021.json) | [录取名单](http://office.ckc.zju.edu.cn/2022/1214/c54306a2702014/page.htm) | 54 | 54 | 36 | 167 |
 | [2022](../data/cohorts/2022.json) | [录取名单](http://office.ckc.zju.edu.cn/2023/1030/c54306a2819779/page.htm) | 50 | 50 | 34 | 158 |
-| [2023](../data/cohorts/2023.json) | [拟录取公示](http://office.ckc.zju.edu.cn/2024/1030/c54306a2981689/page.htm) | 50 | 50 | 33 | 126 |
-| [2024](../data/cohorts/2024.json) | [拟录取公示](http://office.ckc.zju.edu.cn/2025/1105/c54306a3102614/page.htm) | 50 | 50 | 20 | 63 |
-| [2025](../data/cohorts/2025.json) | [拟录取公示](http://office.ckc.zju.edu.cn/2026/1106/c54306a3223828/page.htm) | 50 | 50 | 17 | 40 |
+| [2023](../data/cohorts/2023.json) | [拟录取公示](http://office.ckc.zju.edu.cn/2024/1030/c54306a2981689/page.htm) | 50 | 50 | 33 | 137 |
+| [2024](../data/cohorts/2024.json) | [拟录取公示](http://office.ckc.zju.edu.cn/2025/1105/c54306a3102614/page.htm) | 50 | 50 | 20 | 64 |
+| [2025](../data/cohorts/2025.json) | [拟录取公示](http://office.ckc.zju.edu.cn/2026/1106/c54306a3223828/page.htm) | 50 | 50 | 17 | 44 |
 | [待核](../data/cohorts/unknown.json) | 年级未明 | 9 | — | 8 | 49 |
 
 ## 各级资料说明
@@ -53,7 +53,7 @@
 - **2008**　2010年4月公布40人，依当时大二春季选拔推定为2008级，原表仅列院系。另有 2 名校友见于其他材料，其中胡雪寅见于 2017 年管理学院创业榜。补录不计入原名单。
 - **2009**　2011年4月录取公告仅存导语，按当时大二春季选拔推定为2009级。未核得附件姓名。另据 2017 年管理学院创业榜核对校友年级。
 - **2010**　管理学院报道提到从2010级起学制变为两年半。未核得整届录取名单。
-- **2011**　校方公布40人。两处缺字有一处由访学报道补齐，另一处保留□。另有 1 名校友见于其他材料，其中张智宇见于 2017 年管理学院创业榜。补录不计入原名单。
+- **2011**　校方公布40人。两处缺字分别据访学报道和浙大同届交流面试名单补齐，仍待无损录取原表复核。另有 1 名校友见于其他材料，其中张智宇见于 2017 年管理学院创业榜。补录不计入原名单。
 - **2012**　2014 年强化班官网招生介绍列明 2012 级班级成员 39 人。已按名册逐行收录。另有 2013 年 11 月录取公告，但未取得原始附件，两者不可等同。
 - **2013**　2014年12月正式录取本科生40人、校友12人、研究生8人。已据强化班原站两张名单图核对。
 - **2014**　所提供工作簿共 61 人，本科 40 人、研究生 13 人、校友 8 人。原站公告可查，姓名按工作簿收录。另有 2 名校友见于其他材料，其中黄秉新、凌子昂见于 2017 年管理学院创业榜。补录不计入原名单。

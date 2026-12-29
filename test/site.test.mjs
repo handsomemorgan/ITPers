@@ -121,6 +121,13 @@ test('运行界面逻辑，检查年级筛选、搜索、项目、详情和导�
       50,
     );
     assert.equal(run('shown'), 50);
+    ctx.location.hash = '#year=' + year + '&since=notice';
+    run('shared()');
+    const later = run('P.filter(p=>p.year===' + year + '&&p.afterNotice>0).length');
+    assert.ok(later > 0 && later < n);
+    assert.equal(run('results.length'), later);
+    assert.ok(run('results.every(p=>p.afterNotice>0)'));
+    assert.ok(run('results.every(p=>p.updates.some(t=>t.followUp&&t.kind!=="团队后续"))'));
   }
   run('selectYear(2025)');
   assert.equal(run('results.length'), 50);

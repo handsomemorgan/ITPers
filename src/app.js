@@ -332,6 +332,7 @@ for (const p of P) {
   const oldCard = cardOf.get(p.id);
   if (p.firmFile)
     p.buckets.intro += pack((data.firmNotes || []).filter((t) => t.ref === p.firmFile));
+  for (const group of x.projects) p.buckets.network += ' ' + pack(projectNotes(group));
   if (oldCard)
     p.buckets.intro += plain(
       collect([oldCard.org, oldCard.name, oldCard.focus, oldCard.role, oldCard.year]),
@@ -350,6 +351,7 @@ for (const p of P) {
       ]),
     ]),
   );
+  if (p.pending?.[0]?.preview) p.unverifiedText += plain(p.pending[0].preview);
 }
 const countIf = (fn) => P.filter(fn).length;
 const stats = {
@@ -412,6 +414,21 @@ const modes = [
   (p) => !p.updates?.length && !p.unverified,
   (p) => p.status === '学业记录',
 ];
+// Public results often predate the ITP announcement. A partial date must fall wholly after the notice.
+for (const p of P.filter((r) => r.year >= 2023)) {
+  const grade = Y.find((y) => y.year === p.year);
+  const start = p.noticeDate || /^20\d\d-\d\d-\d\d(?= 公示拟录取)/.exec(grade?.note || '')?.[0];
+  if (!start) continue;
+  p.noticeDate = start;
+  p.afterNotice = (p.updates || []).filter((t) => {
+    const d = /^20\d\d(?:-\d\d(?:-\d\d)?)?/.exec(t.date)?.[0];
+    t.followUp = Boolean(
+      d && d > start && t.kind !== '团队后续' && !/查阅|查询|检索|访问|截至/.test(t.date),
+    );
+    return t.followUp;
+  }).length;
+}
+modes[22] = (p) => p.year >= 2023 && p.afterNotice > 0;
 const dialog = $('modal'),
   inside = $('inside'),
   q = $('query');
@@ -475,6 +492,14 @@ function selectYear(y, syncAddress = true) {
   if (year >= 2023) {
     const people = P.filter(inYear),
       done = people.filter((p) => p.updates?.length).length;
+    const later = people.filter(modes[22]).length;
+    if (later)
+      $('meta').innerHTML = $('meta').innerHTML.replace(
+        /公示后有明确日期记录的共 \d+ 人。/,
+        '<button type="button" class="after-link" data-review="22" aria-pressed="false">其中 ' +
+          later +
+          ' 人有公示后记录</button>',
+      );
     const pending = people.filter((p) => !p.updates?.length && p.unverified).length;
     const open = people.length - done - pending;
     const reviewBtn = (n, m, t) =>
@@ -591,7 +616,7 @@ $('meta').onclick = (e) => {
   const btn = e.target.closest?.('[data-review]');
   if (!btn) return;
   const m = Number(btn.dataset.review);
-  if (![9, 19, 20].includes(m)) return;
+  if (![9, 19, 20, 22].includes(m)) return;
   q.value = '';
   tab = 0;
   circle = null;
@@ -660,15 +685,25 @@ function card(p, i) {
   if (Number($('mode').value) === 16) tags = ['专利文件', p.idx.patents.length + ' 份引用'];
   if ([6, 19].includes(Number($('mode').value))) tags = ['待核线索', '未计入履历'];
   let cardText = p.case && Number($('mode').value) === 13 ? p.case.title : description(p);
+  if (Number($('mode').value) === 22) {
+    const latest = p.updates.find((t) => t.followUp);
+    if (latest) {
+      a = latest.title;
+      b = latest.date + ' · ' + latest.kind;
+      cardText = latest.text;
+      tags = ['公示后 ' + p.afterNotice + ' 条', p.category.split('/')[0] || '在校记录'];
+    }
+  }
   if (p.reviewNote && !p.updates?.length) cardText = '复核记录　' + p.reviewNote;
   if (p.year >= 2023 && !p.updates?.length && p.unverified) {
     const kind = p.pending?.[0]?.kind || '竞赛或团队';
-    cardText =
-      kind +
-      '中有同名记录。' +
-      (p.major
-        ? '已核对' + p.major + '，仍缺本人参与的独立证据。'
-        : '尚缺能确认年级、院系或团队关系的独立证据。');
+    cardText = p.pending?.[0]?.preview
+      ? '同名待核　' + p.pending[0].preview
+      : kind +
+        '中有同名记录。' +
+        (p.major
+          ? '已核对' + p.major + '，仍缺本人参与的独立证据。'
+          : '尚缺能确认年级、院系或团队关系的独立证据。');
     tags = ['待核 ' + p.unverified + ' 条', '未计入履历'];
   }
   const match =
@@ -718,6 +753,20 @@ function card(p, i) {
 function render() {
   const query = words(q.value),
     m = Number($('mode').value);
+  if (
+    year >= 2023 &&
+    !dialog.open &&
+    typeof location !== 'undefined' &&
+    typeof history !== 'undefined'
+  ) {
+    const base = '#year=' + year,
+      after = base + '&since=notice',
+      hash = m === 22 ? after : base;
+    if ((location.hash === base || location.hash === after) && location.hash !== hash)
+      try {
+        history.replaceState(null, '', hash);
+      } catch {}
+  }
   results = P.filter(
     (p) =>
       inYear(p) &&
@@ -893,6 +942,39 @@ function groupLink(t) {
         ' 位成员 →</button>'
     : '';
 }
+function projectNotes(t) {
+  return t.contest
+    ? (data.firmNotes || []).filter((n) => n.ref === 'project:' + t.year + ':' + t.title)
+    : [];
+}
+function projectBrief(t) {
+  const rows = projectNotes(t);
+  if (!rows.length) return '';
+  return (
+    '<details class="cites teamnote"><summary>项目背景 · 企业与股东资料（' +
+    rows.length +
+    ' 项）</summary>' +
+    note('以下资料沿项目负责人、队友或指导教师展开，不代表每名成员都在企业任职或持股。') +
+    rows
+      .map(
+        (n) =>
+          '<article class="entry">' +
+          rowTitle(n.date, n.kind) +
+          '<div class="sub">' +
+          E(n.firm) +
+          '</div><h4>' +
+          E(n.title) +
+          '</h4><p>' +
+          E(n.text) +
+          '</p>' +
+          note(n.scope) +
+          cites(n.sources, true) +
+          '</article>',
+      )
+      .join('') +
+    '</details>'
+  );
+}
 function groupEntry(t, p) {
   let stages = (t.stages || [])
     .map(
@@ -924,6 +1006,7 @@ function groupEntry(t, p) {
     memberRows(t.members, p) +
     stages +
     note(t.note) +
+    projectBrief(t) +
     groupLink(t) +
     cites(t.sources, true) +
     '</article>'
@@ -940,7 +1023,7 @@ function eventsView(arr, p, unchecked = false) {
         '<article class="entry' +
         (unchecked ? ' candidate' : '') +
         '">' +
-        rowTitle(t.date, t.kind) +
+        rowTitle(t.date, t.kind + (t.followUp ? ' · 公示后' : '')) +
         '<h4>' +
         E(t.title) +
         '</h4><p>' +
@@ -1396,7 +1479,9 @@ function overview(p) {
     '</h2><p>' +
     E(heading || [p.major, p.group, p.kind].filter(Boolean).join(' · ')) +
     '</p></div></div>';
-  html += '<p class="intro">' + E(description(p)) + '</p>';
+  const pendingOnly = !p.updates?.length && p.pending?.[0]?.preview;
+  if (pendingOnly) html += section('同名待核 · 未计入本人履历', p.pending[0].preview);
+  else html += '<p class="intro">' + E(description(p)) + '</p>';
   if (p.reviewNote) html += section('本轮核对 · ' + data.edition, p.reviewNote);
   if (p.noticeDate && p.updates?.length)
     html += note(
@@ -1413,7 +1498,11 @@ function overview(p) {
         '简介资料时点　' + p.asof,
         p.status + (p.kind === '拟录取' ? ' · 拟录取' : ''),
       );
-    if (p.aliases?.length) html += note('资料中的其他署名　' + p.aliases.join('、'));
+    if (p.aliases?.length)
+      html += note(
+        (p.aliases.some((n) => n.includes('□')) ? '原名单缺字　' : '资料中的其他署名　') +
+          p.aliases.join('、'),
+      );
     html += archivePanel(cardOf.get(p.id));
     let c = p.case;
     if (c)
@@ -1470,12 +1559,22 @@ function overview(p) {
         '<details class="cites"><summary>查阅企业登记、上游股东及采购文件</summary>' +
         firmDetails([p], true) +
         '</details>';
+    if (p.case && p.idx.projects.some((t) => projectNotes(t).length))
+      html += btn('查阅项目的企业与出资资料', 'network');
   }
   if (p.interests)
     html += '<div class="other">' + btn('查阅股东、融资与财务披露', 'equity') + '</div>';
   if (p.pub) html += '<div class="other">' + btn('查阅作品与专利文件', 'works') + '</div>';
   if (p.unverified)
-    html += '<div class="other">' + btn('另有 ' + p.unverified + ' 条待核线索', 'leads') + '</div>';
+    html +=
+      '<div class="other">' +
+      btn(
+        pendingOnly
+          ? '查看 ' + p.unverified + ' 条原始线索与核对理由'
+          : '另有 ' + p.unverified + ' 条待核线索',
+        'leads',
+      ) +
+      '</div>';
   if (!p.case && !p.updates?.length && !p.network && !p.pub && !p.interests)
     html += block('班籍来源', idView(p));
   else html += '<div class="other">' + btn('查看 ITP 记录和出处', 'sources') + '</div>';
@@ -1510,7 +1609,7 @@ function preferred(p) {
   if (m === 14) return 'equity';
   if (m === 15 || m === 11) return 'network';
   if (m === 16 || m === 18) return 'works';
-  if (m === 9) return 'activity';
+  if (m === 9 || m === 22) return 'activity';
   const keys = words(q.value).filter((w) => !plain(p.name).includes(w) && String(p.year) !== w);
   if (!keys.length || keys.every((w) => p.buckets.intro.includes(w))) return 'intro';
   for (const k of ['works', 'equity', 'network', 'activity'])
@@ -1608,6 +1707,7 @@ function openProfile(p, part = 'intro') {
   }
 }
 function removeHash() {
+  const suffix = year >= 2023 && Number($('mode').value) === 22 ? '&since=notice' : '';
   if (
     typeof history !== 'undefined' &&
     typeof location !== 'undefined' &&
@@ -1617,7 +1717,7 @@ function removeHash() {
       history.replaceState(
         null,
         '',
-        year >= 0 ? '#year=' + year : location.pathname + location.search,
+        year >= 0 ? '#year=' + year + suffix : location.pathname + location.search,
       );
     } catch {}
 }
@@ -1633,7 +1733,12 @@ function shared() {
     const grade = Number(args.get('year'));
     if (Y.some((y) => y.year === grade)) {
       if (dialog.open) dialog.close();
-      selectYear(grade);
+      const later = grade >= 2023 && args.get('since') === 'notice';
+      selectYear(grade, !later);
+      if (later) {
+        $('mode').value = 22;
+        render();
+      }
     }
     return;
   }
@@ -1729,7 +1834,7 @@ function about() {
       kind('校友名册') +
       ' 条，班级名册 ' +
       kind('班级名册') +
-      ' 条。其余来自校友报道、班刊与活动记录。按年级与姓名记一条，跨届同名分开列，原文缺字用 □ 表示。名录不能证明本人报到或结业。',
+      ' 条。其余来自校友报道、班刊与活动记录。按年级与姓名记一条，跨届同名分开列，原表姓名有乱码时保留缺字说明，补字依据见个人名册记录。名录不能证明本人报到或结业。',
   );
   s += section(
     '创业榜和班级名册',
