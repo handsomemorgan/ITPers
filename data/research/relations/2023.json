@@ -1054,5 +1054,25 @@
         "url": "http://www.isee.zju.edu.cn/_upload/article/files/29/3b/eaa8fb274485abb55845af5d5ce5/0a51ebe1-49e4-4606-82e1-99d4df9981fb.xlsx"
       }
     ]
+  },
+  {
+    "id": "2023-丁弈",
+    "other": "2023-徐予哲",
+    "date": "2025-09-26",
+    "a": "丁弈",
+    "relation": "同任 ITP 招生联系人",
+    "b": "徐予哲",
+    "text": "2025 年校方招生通知面向 2024 级本科生。按文末列名记录，不据此推定参与面试评审。",
+    "level": "直载",
+    "sources": [
+      {
+        "title": "浙大竺可桢学院 · 2025 年创新与创业管理强化班招生通知，文末招生咨询栏",
+        "url": "http://office.ckc.zju.edu.cn/2025/0925/c54306a3085672/page.htm"
+      },
+      {
+        "url": "http://office.ckc.zju.edu.cn/2024/1030/c54306a2981689/page.htm",
+        "title": "关于公布竺可桢学院2024年创新与创业管理强化班拟录取名单的通知"
+      }
+    ]
   }
 ]

@@ -2285,6 +2285,27 @@
           ]
         },
         {
+          "date": "2018-10-08",
+          "kind": "校园服务",
+          "title": "列为 2018 年 ITP 招生联系人",
+          "text": "竺可桢学院在强化班招生通知的咨询说明中列出郑炎钊。该通知面向下一届，公告还公布了报名与宣讲安排。",
+          "match": "校方同一项目的前一届录取名单与次年招生通知均列完整姓名，历届名录中只有一条对应记录。仅按通知列出的职责记录。",
+          "sources": [
+            {
+              "url": "http://office.ckc.zju.edu.cn/2018/1008/c54306a1770731/page.htm",
+              "title": "浙大竺可桢学院 · 2018 年强化班招生通知，文末咨询栏"
+            },
+            {
+              "url": "https://web.archive.org/web/20180830215016id_/http://itper.org/index.php/Index/viewPost/id/66",
+              "title": "竺可桢学院2016级创新与创业管理强化班录取名单（ITP 原站存档）"
+            },
+            {
+              "url": "https://web.archive.org/web/20181119052459id_/http://itper.org/Tpl/default/Public/attached/image/20171110223056_40580.gif",
+              "title": "ITP 2016级录取名单 · 本科生（原站存档图）"
+            }
+          ]
+        },
+        {
           "date": "2018",
           "kind": "创赛",
           "title": "炽云科技 · 全国金奖",

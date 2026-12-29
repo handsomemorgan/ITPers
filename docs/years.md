@@ -25,15 +25,15 @@
 | [2013](../data/cohorts/2013.json) | [录取名单](https://web.archive.org/web/20150215214251id_/http://itper.org/index.php/Index/viewPost/id/39) | 60 | 60 | 30 | 182 |
 | [2014](../data/cohorts/2014.json) | [录取名册](https://web.archive.org/web/20160803131819id_/http://itper.org/index.php/Index/viewPost/id/46) | 63 | 61 | 31 | 219 |
 | [2015](../data/cohorts/2015.json) | [录取名册](https://web.archive.org/web/20170627222314id_/http://itper.org/index.php/Index/viewPost/id/60) | 60 | 60 | 41 | 223 |
-| [2016](../data/cohorts/2016.json) | [录取名单](https://web.archive.org/web/20180830215016id_/http://itper.org/index.php/Index/viewPost/id/66) | 60 | 59 | 37 | 192 |
-| [2017](../data/cohorts/2017.json) | [录取名单](http://office.ckc.zju.edu.cn/2018/1128/c54306a1770784/page.htm) | 59 | 59 | 39 | 214 |
+| [2016](../data/cohorts/2016.json) | [录取名单](https://web.archive.org/web/20180830215016id_/http://itper.org/index.php/Index/viewPost/id/66) | 60 | 59 | 37 | 193 |
+| [2017](../data/cohorts/2017.json) | [录取名单](http://office.ckc.zju.edu.cn/2018/1128/c54306a1770784/page.htm) | 59 | 59 | 39 | 215 |
 | [2018](../data/cohorts/2018.json) | [录取名单](http://office.ckc.zju.edu.cn/2019/1226/c54306a1908497/page.htm) | 60 | 60 | 43 | 234 |
 | [2019](../data/cohorts/2019.json) | [录取名单](http://office.ckc.zju.edu.cn/2020/1127/c54306a2221122/page.htm) | 54 | 54 | 41 | 186 |
 | [2020](../data/cohorts/2020.json) | [录取名册（链接为面试公告）](http://office.ckc.zju.edu.cn/2021/1110/c54306a2440463/page.htm) | 60 | 60 | 38 | 210 |
 | [2021](../data/cohorts/2021.json) | [录取名单](http://office.ckc.zju.edu.cn/2022/1214/c54306a2702014/page.htm) | 54 | 54 | 36 | 167 |
-| [2022](../data/cohorts/2022.json) | [录取名单](http://office.ckc.zju.edu.cn/2023/1030/c54306a2819779/page.htm) | 50 | 50 | 33 | 156 |
-| [2023](../data/cohorts/2023.json) | [拟录取公示](http://office.ckc.zju.edu.cn/2024/1030/c54306a2981689/page.htm) | 50 | 50 | 32 | 124 |
-| [2024](../data/cohorts/2024.json) | [拟录取公示](http://office.ckc.zju.edu.cn/2025/1105/c54306a3102614/page.htm) | 50 | 50 | 19 | 61 |
+| [2022](../data/cohorts/2022.json) | [录取名单](http://office.ckc.zju.edu.cn/2023/1030/c54306a2819779/page.htm) | 50 | 50 | 34 | 158 |
+| [2023](../data/cohorts/2023.json) | [拟录取公示](http://office.ckc.zju.edu.cn/2024/1030/c54306a2981689/page.htm) | 50 | 50 | 33 | 126 |
+| [2024](../data/cohorts/2024.json) | [拟录取公示](http://office.ckc.zju.edu.cn/2025/1105/c54306a3102614/page.htm) | 50 | 50 | 20 | 63 |
 | [2025](../data/cohorts/2025.json) | [拟录取公示](http://office.ckc.zju.edu.cn/2026/1106/c54306a3223828/page.htm) | 50 | 50 | 17 | 40 |
 | [待核](../data/cohorts/unknown.json) | 年级未明 | 9 | — | 8 | 49 |
 
@@ -65,8 +65,8 @@
 - **2020**　所提供四张录取名单合计 60 人，本科 50 人、研究生 5 人、校友 5 人。本科原图序号 45 重复，按实际姓名计。校方链接为专家面试公告，仅用于核对姓名与院系。
 - **2021**　2022年正式录取54人。对照专家面试表，本科50人、研究生3人、校友1人。
 - **2022**　2023年录取本科生50人，主修学院来自同年专家面试名单。
-- **2023**　2024-10-30 公示拟录取 50 人。原表仅列姓名。下方统计含此前经历。公示后有明确日期记录的共 32 人。
-- **2024**　2025-11-05 公示拟录取 50 人。院系按同年专家面试名单核对。下方统计含此前经历。公示后有明确日期记录的共 25 人。
+- **2023**　2024-10-30 公示拟录取 50 人。原表仅列姓名。下方统计含此前经历。公示后有明确日期记录的共 33 人。
+- **2024**　2025-11-05 公示拟录取 50 人。院系按同年专家面试名单核对。下方统计含此前经历。公示后有明确日期记录的共 26 人。
 - **2025**　2026-11-06 公示拟录取 50 人。招生对象为 2025 级本科生。下方统计含此前经历。公示后有明确日期记录的共 8 人。
 - **待核**　公开材料提及 ITP 经历，未能确定对应年级。请查每条记录的班籍依据。
 
